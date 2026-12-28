@@ -354,8 +354,8 @@
    "source": "Some activity may still be seen by sites, search engines, internet providers, or your employer.",
    "original": "Es posible que algunos sitios web, motores de búsqueda, proveedores de internet o su empleador sigan viendo cierta actividad.",
    "text": "Es posible que algunos sitios web, motores de búsqueda, proveedores de internet o tu empleador sigan viendo cierta actividad.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The formal possessive \"su\" doesn't match the informal register used across the locale. Changed it to \"tu\".",
    "pontoon_pk": 12706164,
@@ -363,7 +363,10 @@
     "id": 34839,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/aboutPrivateBrowsing.ftl/?string=340634",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -387,8 +390,8 @@
    "source": "{ -brand-short-name } automatically asks participating sites not to sell or share your personal data.",
    "original": "{ -brand-short-name } solicita automáticamente a los sitios participantes que no vendan ni compartan sus datos personales.",
    "text": "{ -brand-short-name } solicita automáticamente a los sitios participantes que no vendan ni compartan tus datos personales.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The formal possessive \"sus\" doesn't match the informal register used across the locale. Changed it to \"tus\".",
    "pontoon_pk": 12706165,
@@ -396,7 +399,10 @@
     "id": 34840,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/aboutPrivateBrowsing.ftl/?string=340638",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -420,8 +426,8 @@
    "source": "Yes. We know this is disruptive, and we’re working on a fix to prevent it. Follow our progress in Bugzilla bug 2072739.",
    "original": "Sí. Sabemos que esto causa inconvenientes y estamos trabajando en una solución para evitarlo. Pueden seguir nuestro progreso en el error 2072739 de Bugzilla.",
    "text": "Sí. Sabemos que esto causa inconvenientes y estamos trabajando en una solución para evitarlo. Puedes seguir nuestro progreso en el error 2072739 de Bugzilla.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Pueden\" speaks to the user as a group, but the locale addresses the user as informal tú. Changed it to \"Puedes\".",
    "pontoon_pk": 12706167,
@@ -429,7 +435,10 @@
     "id": 34842,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/aboutRestartRequired.ftl/?string=340823",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -453,8 +462,8 @@
    "source": "{ -brand-short-name } needs to finish an update. Restart to keep things secure and smooth.",
    "original": "{ -brand-short-name } necesita finalizar una actualización. Reinícielo para mantener la seguridad y el buen funcionamiento.",
    "text": "{ -brand-short-name } necesita finalizar una actualización. Reinícialo para mantener la seguridad y el buen funcionamiento.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The formal imperative \"Reinícielo\" doesn't match the locale's informal register. Changed it to \"Reinícialo\".",
    "pontoon_pk": 12706166,
@@ -462,7 +471,10 @@
     "id": 34841,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/aboutRestartRequired.ftl/?string=340810",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -486,8 +498,8 @@
    "source": "An extension, <img data-l10n-name=\"addon-icon\"/> { $addonName }, is hiding some of your tabs. You can still access all of your tabs from <img data-l10n-name=\"all-tabs-icon\"/>.",
    "original": "Una extensión, <img data-l10n-name=\"addon-icon\"/> { $addonName }, está ocultando algunas de sus pestañas. Todavía puedes acceder a todas tus pestañas desde <img data-l10n-name=\"all-tabs-icon\"/>.",
    "text": "Una extensión, <img data-l10n-name=\"addon-icon\"/> { $addonName }, está ocultando algunas de tus pestañas. Todavía puedes acceder a todas tus pestañas desde <img data-l10n-name=\"all-tabs-icon\"/>.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The first sentence uses formal \"sus\" but the second uses informal \"puedes\" and \"tus\". Changed it to \"tus\" for consistency.",
    "pontoon_pk": 12706168,
@@ -495,7 +507,10 @@
     "id": 34843,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/appMenuNotifications.ftl/?string=345254",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -519,8 +534,8 @@
    "source": "No tab groups to suggest right now. Check again later.",
    "original": "No hay grupos de pestañas para sugerir en este momento. Vuelva a intentarlo más tarde.",
    "text": "No hay grupos de pestañas para sugerir en este momento. Vuelve a intentarlo más tarde.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The formal imperative \"Vuelva\" doesn't match the locale's informal register. Changed it to \"Vuelve\".",
    "pontoon_pk": 12706169,
@@ -528,7 +543,10 @@
     "id": 34844,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/autoTabGrouping.ftl/?string=341337",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -554,8 +572,8 @@
    "text": "Prevención de pérdida de datos (DLP) por { $agentName }. Haz clic para saber más información.",
    "full_original": ".tooltiptext = Prevención de pérdida de datos (DLP) por { $agentName }. Haga click para saber más información.",
    "full_text": ".tooltiptext = Prevención de pérdida de datos (DLP) por { $agentName }. Haz clic para saber más información.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Changed the formal \"Haga\" to informal \"Haz\" to match the locale, and the English spelling \"click\" to the Spanish \"clic\".",
    "pontoon_pk": 12706171,
@@ -563,7 +581,10 @@
     "id": 34846,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/browser.ftl/?string=303157",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -589,8 +610,8 @@
    "text": "A",
    "full_original": ".accesskey = A\n.label = AirDrop, mensajes y más…",
    "full_text": ".accesskey = A\n.label = AirDrop, Mensajes y más…",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Messages\" here is the name of the macOS app, which Spanish macOS calls \"Mensajes\", capitalised. Capitalised it.",
    "pontoon_pk": 12706170,
@@ -598,7 +619,10 @@
     "id": 34845,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/browser.ftl/?string=341142",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -622,8 +646,8 @@
    "source": "Highlight text to choose an action",
    "original": "Resalte el texto para elegir una acción",
    "text": "Resalta el texto para elegir una acción",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Resalte\" is the formal (usted) form, while the locale uses informal address; changed to \"Resalta\".",
    "pontoon_pk": 12706172,
@@ -631,7 +655,10 @@
     "id": 34847,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/genai.ftl/?string=343623",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -657,8 +684,8 @@
    "text": "S",
    "full_original": ".accesskey = S\n.label = Utiliza la selección para buscar",
    "full_text": ".accesskey = S\n.label = Usar la selección para buscar",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Menu commands in this locale use the infinitive (e.g. \"Abrir en una nueva ventana privada\"); changed the imperative \"Utiliza\" to \"Usar\".",
    "pontoon_pk": 12706173,
@@ -666,7 +693,10 @@
     "id": 34848,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/menubar.ftl/?string=344579",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -690,8 +720,8 @@
    "source": "Move Down",
    "original": "Descender",
    "text": "Mover hacia abajo",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The paired item Move Up is translated \"Mover hacia arriba\"; changed \"Descender\" to the matching \"Mover hacia abajo\".",
    "pontoon_pk": 12706174,
@@ -699,7 +729,10 @@
     "id": 34849,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/newtab/newtab.ftl/?string=322397",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -723,8 +756,8 @@
    "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
    "original": "Escanea el código QR para descargar { -brand-product-name } para móvil. Una vez instalado, seleccione \"Sincronizar con el móvil\" para acceder a sus contraseñas, marcadores y mucho más sobre la marcha.",
    "text": "Escanea el código QR para descargar { -brand-product-name } para móvil. Una vez instalado, seleccione \"Sincronización con el móvil\" para acceder a sus contraseñas, marcadores y mucho más sobre la marcha.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The quoted text names the button whose label is \"Sincronización con el móvil\"; updated the quote to match it (alternatively the button label could be changed instead).",
    "pontoon_pk": 12706175,
@@ -732,7 +765,10 @@
     "id": 34850,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/browser/browser/newtab/onboarding.ftl/?string=315341",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -2832,8 +2868,8 @@
    "text": "Calificación",
    "full_original": ".value = Clasificación",
    "full_text": ".value = Calificación",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Clasificación\" means classification; changed to \"Calificación\" to match the other \"Rating\" string (addon-detail-rating-label) in the same file.",
    "pontoon_pk": 12706238,
@@ -2841,7 +2877,10 @@
     "id": 34913,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/about/aboutAddons.ftl/?string=192082",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2865,8 +2904,8 @@
    "source": "Subject Key ID",
    "original": "ID de clave de asunto",
    "text": "ID de clave del sujeto",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"asunto\" is the email-subject sense; in certificates the Subject is the entity, rendered \"sujeto\" in \"Nombres alternativos del sujeto\". Changed to \"del sujeto\" for consistency.",
    "pontoon_pk": 12706239,
@@ -2874,7 +2913,10 @@
     "id": 34914,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/about/certviewer.ftl/?string=204030",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2900,8 +2942,8 @@
    "text": "Compras",
    "full_original": ".label = Comprar",
    "full_text": ".label = Compras",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The container label uses the verb \"Comprar\"; the sibling labels (Trabajo, Banca) are nouns, so this changes it to \"Compras\".",
    "pontoon_pk": 12706240,
@@ -2909,7 +2951,10 @@
     "id": 34915,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/global/contextual-identity.ftl/?string=340329",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2933,8 +2978,8 @@
    "source": "The character “{ $character }” is not allowed in profile names. Please choose a different name.",
    "original": "El carácter \"{ $character }\" no está permitido en los nombres de perfil. Selecciona otro nombre.",
    "text": "El carácter “{ $character }” no está permitido en los nombres de perfil. Selecciona otro nombre.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Replaces the straight double quotes around the character with curly quotes, as in the source and the locale's usual convention.",
    "pontoon_pk": 12706241,
@@ -2942,7 +2987,10 @@
     "id": 34916,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/global/createProfileWizard.ftl/?string=348116",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -3065,8 +3113,8 @@
    "source": "Enter line number",
    "original": "Introduzca número de línea",
    "text": "Introduce número de línea",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Introduzca\" is the formal (usted) form; the locale uses informal address, so it is changed to \"Introduce\".",
    "pontoon_pk": 12706245,
@@ -3074,7 +3122,10 @@
     "id": 34920,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/global/viewSource.ftl/?string=341760",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -3098,8 +3149,8 @@
    "source": "Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.",
    "original": "Alguien haciéndose pasar por el sitio podría intentar robar su información. Su configuración de conexión también podría estar configurada incorrectamente.",
    "text": "Alguien haciéndose pasar por el sitio podría intentar robar tu información. Tu configuración de conexión también podría estar configurada incorrectamente.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The string addresses the user formally (su/Su); changed to tu/Tu to match the informal address used across the locale and other error pages.",
    "pontoon_pk": 12706246,
@@ -3107,7 +3158,10 @@
     "id": 34921,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-MX/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347223",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

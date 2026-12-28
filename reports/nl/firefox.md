@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 107 of 19,003 |
+| **Strings reviewed this run** | 35 of 19,022 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,15 +20,66 @@ Also for nl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ### 🆕 New findings (1)
 
-- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The progress label "Creating your widget" is rendered as a command ("Create your widget") instead of a status.
-    - Current: `Uw widget maken`
-    - Source: `aria-label: Creating your widget`
-    - Suggest: `Uw widget wordt gemaakt`
-    - The developer comment says this labels the placeholder of a widget being made, which is a status. The infinitive "Uw widget maken" reads like an action label in this UI (compare "Een widget maken" on the create button), so screen-reader users hear a command instead of progress.
+- `places-mobile-bookmarks-folder-title` — `toolkit/toolkit/places/places.ftl` — 'Mobiel-bladwijzers' is not correct Dutch: the adjective needs the -e ending and no hyphen.
+    - Current: `Mobiel-bladwijzers`
+    - Source: `Mobile Bookmarks`
+    - Suggest: `Mobiele bladwijzers`
+    - In the en-US 'Mobile Bookmarks', 'Mobile' is an adjective. In Dutch it must agree with the noun and become 'Mobiele bladwijzers'. A hyphenated compound like 'Mobiel-bladwijzers' isn't a valid Dutch form.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (17)
 
-_Nothing was fixed._
+- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — Here "watch" (monitor a page) is translated as "bekijken" (view), but the other task strings use "volgen".
+    - Current: `U kunt maximaal { $maxUrls } pagina bekijken`
+    - Source: `{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.`
+    - Suggest: `U kunt maximaal { $maxUrls } pagina volgen`
+    - In this feature, "watch" means monitoring pages for changes. The rest of the feature uses "volgen" for this ("Voeg ten minste één pagina toe om te volgen", "prijzen en inhoud volgen"). "Bekijken" means "look at / view", which suggests a limit on how many pages you can view. The same fix applies to the [other] variant ("pagina’s volgen").
+- `smartwindow-tasks-notification-match-body` — `browser/browser/aiWindow.ftl` — 'Watching' (monitoring) is translated as 'bekijkt' (looking at) instead of the feature's term 'volgen'.
+    - Current: `op een pagina die u bekijkt`
+    - Source: `{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.`
+    - Suggest: `op een pagina die u volgt`
+    - The developer comment defines a monitor as a task that watches a page. The rest of the feature renders this as 'volgen' (e.g. 'wordt nu gevolgd', 'Te volgen pagina’s'). 'bekijkt' suggests the user is looking at the page right now. The same fix applies to the [one] and [other] variants ('die u volgt').
+- `smartwindow-group-tabs-empty` — `browser/browser/autoTabGrouping.ftl` — “Tab groups” is rendered as “tabbladengroepen” here but as “Tabbladgroepen” everywhere else in the same panel.
+    - Current: `tabbladengroepen`
+    - Source: `No tab groups to suggest right now. Check again later.`
+    - Suggest: `tabbladgroepen`
+    - The same en-US term “tab groups” is translated as “Tabbladgroepen” in smartwindow-group-tabs-view-tab-groups, smartwindow-group-tabs-groups-list and confirmation-hint-tab-group-saved. This string uses a different compound form, which is inconsistent within the same surface.
+- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — ‘Privévenster’ is capitalized mid-sentence, inconsistent with ‘privévenster’ used for the same command in places.ftl.
+    - Current: `nieuw Privévenster`
+    - Source: `accesskey: P label: Open in New Private Window`
+    - Suggest: `nieuw privévenster`
+    - Sentence-case label; the identical en-US label in places.ftl is rendered ‘Openen in nieuw privévenster’ in lowercase.
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — The Refresh feature is called 'opfrissen' for the button and 'verversen' for the prompt in the same sentence.
+    - Current: `{ -brand-short-name } te verversen`
+    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
+    - Suggest: `{ -brand-short-name } op te frissen`
+    - The en-US uses the same term 'Refresh { -brand-short-name }' for both the button and the prompt. The Dutch names the feature 'opfrissen' in the button label, so switching to 'verversen' in the same sentence is inconsistent terminology.
+- `ipprotection-summer-promo-offramp-default-browser-incentive-description` — `browser/browser/ipProtection.ftl` — "plaatsen" while the file uses "locaties".
+    - Source: `Make { -brand-product-name } your go-to browser and get more than 20 extra places to browse from after August 31.`
+- `menu-application-show-all` — `browser/browser/menubar.ftl` — "Toon alles" while pocket-panel-button-show-all and about-config-show-all use "Alles tonen".
+    - Source: `label: Show All`
+    - Suggest: `.label`
+- `newtab-sports-widget-suspended` — `browser/browser/newtab/newtab.ftl` — newtab-sports-widget-suspended vs newtab-sports-widget-match-aria-label-upcoming-suspended (.aria-label) — "Onderbroken" vs "opgeschort".
+    - Source: `Suspended`
+- `places-untag-bookmark` — `browser/browser/places.ftl` — "Tag verwijderen" while places-view-sort-col-tags, places-view-sortby-tags use "Labels".
+    - Source: `accesskey: R label: Remove Tag`
+- `policy-AutoLaunchProtocolsFromOrigins` — `browser/browser/policies/policies-descriptions.ftl` — policy-AllowedDomainsForApps, policy-AutoLaunchProtocolsFromOrigins — imperative "Definieer …" while all other ~130 entries in the file use the infinitive.
+    - Source: `Define a list of external protocols that can be used from listed origins without prompting the user.`
+- `policy-DisableBuiltinPDFViewer` — `browser/browser/policies/policies-descriptions.ftl` — policy-DisableBuiltinPDFViewer vs policy-PDFjs — "PDF-viewer" vs "PDF-lezer" in adjacent policies.
+    - Source: `Disable PDF.js, the built-in PDF viewer in { -brand-short-name }.`
+- `permissions-exceptions-popup-window3` — `browser/browser/preferences/permissions.ftl` — permissions-exceptions-popup-window3 (.title) vs permissions-exceptions-popup-window2 — preferences/permissions.ftl — "Allowed Websites" as "Toegestane websites" vs "Websites met toestemming"; and -window3 uses "doorleidingen" where the whole tree otherwise uses "omleidingen" for third-party redirects (site-permissions-unblock-redirect, browser.ftl pop-up strings).
+    - Source: `style: { permissions-window2.style } title: Allowed Websites - Pop-ups and Third-Party Redirects`
+    - Suggest: `.title`
+- `preferences-doh-enabled-detailed-desc-1` — `browser/browser/preferences/preferences.ftl` — "aanbieder" where all sibling DoH strings use "provider".
+    - Source: `Use the provider you select`
+- `preferences-doh-overview-custom` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
+    - Source: `description: Always use secure DNS with control over your provider and fallback behavior. label: Custom`
+- `preferences-doh-overview-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-setting-default (.label), preferences-doh-overview-default (.label) — preferences/preferences.ftl — Current: "Standaard bescherming" → Suggest: "Standaardbescherming"
+    - Source: `description: Use secure DNS in regions where it’s available. label: Default protection`
+    - Suggest: `"Standaardbescherming"`
+- `preferences-doh-overview-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
+    - Source: `description: Use secure DNS in regions where it’s available. label: Default protection`
+- `preferences-doh-radio-custom` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
+    - Source: `description: Always use secure DNS with control over your provider and fallback behavior label: Custom`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,9 +99,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 366 |
-| Strings | 19,003 |
-| Missing strings | 29 |
+| Files | 367 |
+| Strings | 19,022 |
+| Missing strings | 33 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -67,13 +118,16 @@ _Nothing retired._
 
 ### Completeness
 
-**29 strings** are not translated yet, concentrated in:
+**33 strings** are not translated yet, concentrated in:
 
 - `browser/browser/customWidgets.ftl` — 21
 - `devtools/client/toolbox.ftl` — 3
+- `toolkit/toolkit/places/places.ftl` — 2
 - `devtools/client/debugger.ftl` — 1
 - `toolkit/toolkit/firefoxlabs/features.ftl` — 1
 - `browser/browser/aiFeatures.ftl` — 1
+- `browser/browser/browser.ftl` — 1
+- `browser/browser/genai.ftl` — 1
 - `browser/browser/ipProtection.ftl` — 1
 - `browser/browser/newtab/newtab.ftl` — 1
 
@@ -100,14 +154,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (365)
+## 3. Open findings (311)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 9 |
 | 2 | Wrong content (says something other than the English) | 131 |
-| 3 | Degraded language (grammar, spelling, terminology) | 224 |
+| 3 | Degraded language (grammar, spelling, terminology) | 170 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -472,9 +526,6 @@ _Nothing reported._
 - `preferences-default-zoom-select` — `browser/browser/preferences/preferences.ftl` — preferences-default-zoom-label, preferences-default-zoom, preferences-default-zoom-select (.aria-label) — preferences/preferences.ftl — Current: "Standaard zoom" → Suggest: "Standaardzoom" (the warning strings already write it closed)
     - Source: `aria-label: Default zoom`
     - Suggest: `"Standaardzoom"`
-- `preferences-doh-overview-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-setting-default (.label), preferences-doh-overview-default (.label) — preferences/preferences.ftl — Current: "Standaard bescherming" → Suggest: "Standaardbescherming"
-    - Source: `description: Use secure DNS in regions where it’s available. label: Default protection`
-    - Suggest: `"Standaardbescherming"`
 - `preferences-doh-setting-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-setting-default (.label), preferences-doh-overview-default (.label) — preferences/preferences.ftl — Current: "Standaard bescherming" → Suggest: "Standaardbescherming"
     - Source: `accesskey: D label: Default Protection`
     - Suggest: `"Standaardbescherming"`
@@ -509,130 +560,23 @@ _Nothing reported._
     - Source: `title: Not Blocking Third-Party Cookies`
 - `tab-context-separate-split-view` — `browser/browser/tabbrowser.ftl` — two verbs for the same "Separate" action in one file. Current: "Gesplitste weergave afzonderen" → Suggest: "Gesplitste weergave scheiden" (cf. split-view-menuitem-separate-tabs)
     - Source: `accesskey: t label: Separate Split View`
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — Wrong adjective inflection: 'Huidige venster' should be 'Huidig venster'.
+    - Current: `Huidige venster`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `Huidig venster`
+    - 'Venster' is neuter (het venster). With no article in front, the adjective takes no -e, so it must be 'Huidig venster'. That is also how the sibling string tabbrowser-manager-current-window-tab-group-expanded renders it.
 - _…and 47 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `about-logins-import-report-no-change2` — `browser/browser/aboutLogins.ftl` — about-logins-import-report-row-description-no-change2, -modified2, about-logins-import-report-no-change2 — aboutLogins.ftl — "entry" rendered three ways in one file: "invoer" (= data input, wrong), "vermelding", "item".
-    - Source: `{$count ->} [other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Duplicate entries</div> <div data-l10n-name="not-imported">(not imported)</div>`
-    - Suggest: `-modified2`
 - `about-logins-import-report-row-description-no-change2` — `browser/browser/aboutLogins.ftl` — about-logins-import-report-row-description-no-change2, -modified2, about-logins-import-report-no-change2 — aboutLogins.ftl — "entry" rendered three ways in one file: "invoer" (= data input, wrong), "vermelding", "item".
     - Source: `Duplicate: Exact match of existing entry`
     - Suggest: `-modified2`
-- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — Here "watch" (monitor a page) is translated as "bekijken" (view), but the other task strings use "volgen".
-    - Current: `U kunt maximaal { $maxUrls } pagina bekijken`
-    - Source: `{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.`
-    - Suggest: `U kunt maximaal { $maxUrls } pagina volgen`
-    - In this feature, "watch" means monitoring pages for changes. The rest of the feature uses "volgen" for this ("Voeg ten minste één pagina toe om te volgen", "prijzen en inhoud volgen"). "Bekijken" means "look at / view", which suggests a limit on how many pages you can view. The same fix applies to the [other] variant ("pagina’s volgen").
-- `smartwindow-tasks-notification-match-body` — `browser/browser/aiWindow.ftl` — 'Watching' (monitoring) is translated as 'bekijkt' (looking at) instead of the feature's term 'volgen'.
-    - Current: `op een pagina die u bekijkt`
-    - Source: `{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.`
-    - Suggest: `op een pagina die u volgt`
-    - The developer comment defines a monitor as a task that watches a page. The rest of the feature renders this as 'volgen' (e.g. 'wordt nu gevolgd', 'Te volgen pagina’s'). 'bekijkt' suggests the user is looking at the page right now. The same fix applies to the [one] and [other] variants ('die u volgt').
-- `smartwindow-group-tabs-empty` — `browser/browser/autoTabGrouping.ftl` — “Tab groups” is rendered as “tabbladengroepen” here but as “Tabbladgroepen” everywhere else in the same panel.
-    - Current: `tabbladengroepen`
-    - Source: `No tab groups to suggest right now. Check again later.`
-    - Suggest: `tabbladgroepen`
-    - The same en-US term “tab groups” is translated as “Tabbladgroepen” in smartwindow-group-tabs-view-tab-groups, smartwindow-group-tabs-groups-list and confirmation-hint-tab-group-saved. This string uses a different compound form, which is inconsistent within the same surface.
-- `turn-on-scheduled-backups-error-default-dir-denied` — `browser/browser/backupSettings.ftl` — "back-upmap" while the file otherwise uses "reservekopie".
-    - Source: `We couldn’t access your backup folder. Try picking a new location.`
-- `urlbar-result-action-switch-to-tabgroup` — `browser/browser/browser.ftl` — urlbar-result-action-switch-to-tabgroup, mr2022-onboarding-live-language-switch-to, firefoxview-opentabs-pinned-tab (.title) — "Switch to" rendered as "Omschakelen", "Overschakelen" and "Wisselen".
-    - Source: `Switch to { $group }`
-- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — ‘Privévenster’ is capitalized mid-sentence, inconsistent with ‘privévenster’ used for the same command in places.ftl.
-    - Current: `nieuw Privévenster`
-    - Source: `accesskey: P label: Open in New Private Window`
-    - Suggest: `nieuw privévenster`
-    - Sentence-case label; the identical en-US label in places.ftl is rendered ‘Openen in nieuw privévenster’ in lowercase.
-- `customkeys-dev-inspector` — `browser/browser/customkeys.ftl` — "DOM- en stijlcontrole" loses the tool name; cf. customkeys-dev-storage "Opslag-inspector".
-    - Source: `DOM and Style Inspector`
-- `closed-browser-notifications-callout-title` — `browser/browser/featureCallout.ftl` — ‘Webnotificaties’ differs from ‘meldingen’ used for notifications in the body of the same callout.
-    - Current: `Webnotificaties`
-    - Source: `Get web notifications with { -brand-short-name } closed`
-    - Suggest: `Webmeldingen`
-    - The same callout's body translates notifications as ‘meldingen’, which is the standard nl term. The title's ‘notificaties’ is inconsistent with it.
-- `firefoxview-opentabs-pinned-tab` — `browser/browser/firefoxView.ftl` — urlbar-result-action-switch-to-tabgroup, mr2022-onboarding-live-language-switch-to, firefoxview-opentabs-pinned-tab (.title) — "Switch to" rendered as "Omschakelen", "Overschakelen" and "Wisselen".
-    - Source: `title: Switch to { $tabTitle }`
-- `link-preview-first-time-setup-message` — `browser/browser/genai.ftl` — "belangrijkste punten" while link-preview-key-points-header, link-preview-setup-faster-next-time, link-preview-settings-key-points use "hoofdpunten".
-    - Source: `This may take a moment. You’ll see key points more quickly next time.`
-- `ipprotection-summer-promo-offramp-default-browser-incentive-description` — `browser/browser/ipProtection.ftl` — "plaatsen" while the file uses "locaties".
-    - Source: `Make { -brand-product-name } your go-to browser and get more than 20 extra places to browse from after August 31.`
-- `menu-application-show-all` — `browser/browser/menubar.ftl` — "Toon alles" while pocket-panel-button-show-all and about-config-show-all use "Alles tonen".
-    - Source: `label: Show All`
-    - Suggest: `.label`
-- `menu-view-enter-full-screen` — `browser/browser/menubar.ftl` — "Schermvullende weergave" while its siblings menu-view-exit-full-screen / menu-view-full-screen use "Volledig scherm".
-    - Source: `accesskey: F label: Enter Full Screen`
-- `newtab-menu-section-unfollow-topic` — `browser/browser/newtab/newtab.ftl` — newtab-menu-section-unfollow-topic, newtab-section-unfollow-button — newtab/newtab.ftl — "Ontvolgen" (a non-standard neologism) vs "niet meer volgen" in newtab-menu-section-unfollow, newtab-section-unfollow-topic, newtab-section-toast-unfollow.
-    - Source: `Unfollow`
-- `newtab-picture-header` — `browser/browser/newtab/newtab.ftl` — newtab-picture-header, newtab-picture-menu-hide-photo, newtab-picture-image-alt — newtab/newtab.ftl — "Afbeelding van de dag" vs "Foto van de dag" in newtab-picture-header-main, home-prefs-picture-header, newtab-custom-widget-picture-toggle, newtab-picture-menu-show-photo, newtab-picture-widget-menu-button — both shown side by side in the same widget.
-    - Source: `Picture of the day · Wikimedia Commons`
-- `newtab-picture-image-alt` — `browser/browser/newtab/newtab.ftl` — newtab-picture-header, newtab-picture-menu-hide-photo, newtab-picture-image-alt — newtab/newtab.ftl — "Afbeelding van de dag" vs "Foto van de dag" in newtab-picture-header-main, home-prefs-picture-header, newtab-custom-widget-picture-toggle, newtab-picture-menu-show-photo, newtab-picture-widget-menu-button — both shown side by side in the same widget.
-    - Source: `Wikimedia Commons picture of the day`
-- `newtab-section-unfollow-button` — `browser/browser/newtab/newtab.ftl` — newtab-menu-section-unfollow-topic, newtab-section-unfollow-button — newtab/newtab.ftl — "Ontvolgen" (a non-standard neologism) vs "niet meer volgen" in newtab-menu-section-unfollow, newtab-section-unfollow-topic, newtab-section-toast-unfollow.
-    - Source: `Unfollow`
-- `newtab-sports-widget-match-aria-label-upcoming-suspended` — `browser/browser/newtab/newtab.ftl` — newtab-sports-widget-suspended vs newtab-sports-widget-match-aria-label-upcoming-suspended (.aria-label) — "Onderbroken" vs "opgeschort".
-    - Source: `aria-label: { $homeTeam } vs. { $awayTeam }, suspended`
-- `newtab-sports-widget-suspended` — `browser/browser/newtab/newtab.ftl` — newtab-sports-widget-suspended vs newtab-sports-widget-match-aria-label-upcoming-suspended (.aria-label) — "Onderbroken" vs "opgeschort".
-    - Source: `Suspended`
-- `newtab-topsites-hover-card-header` — `browser/browser/newtab/newtab.ftl` — newtab-custom-web-notifications-toggle (.description), newtab-topsites-hover-card-header — newtab/newtab.ftl — "Meldingen" vs "notificaties" in the same feature's own label.
-    - Source: `Notifications from { $site }`
-    - Suggest: `.description`
-- `newtab-weather-opt-in-headline` — `browser/browser/newtab/newtab.ftl` — newtab-weather-opt-in-headline, newtab-widget-message-focus-forecasts-title, -body — newtab/newtab.ftl — "weersvoorspelling" vs "weersverwachting" elsewhere.
-    - Source: `Get your local weather forecast`
-- `newtab-widget-message-focus-forecasts-title` — `browser/browser/newtab/newtab.ftl` — newtab-weather-opt-in-headline, newtab-widget-message-focus-forecasts-title, -body — newtab/newtab.ftl — "weersvoorspelling" vs "weersverwachting" elsewhere.
-    - Source: `One spot for focus, forecasts, and more`
-- `newtab-widget-timer-decrease-min` — `browser/browser/newtab/newtab.ftl` — newtab/newtab.ftl — mismatched verb pair ("verminderen" / "verlengen"). Suggest: "verkorten" / "verlengen".
-    - Source: `title: Decrease 1 minute`
-- `create-backup-screen-2-all-list-2` — `browser/browser/newtab/onboarding.ftl` — create-backup-screen-2-easy-list-2, create-backup-screen-2-all-list-2, fx-backup-confirmation-screen-easy-setup-item-text-3 — "betaalmethoden" vs "betalingsmethoden" in fxa-adoption-credit-cards-backup-title/-subtitle, policy-AutofillCreditCardEnabled.
-    - Source: `Includes passwords and payments`
-- `create-backup-screen-2-easy-list-2` — `browser/browser/newtab/onboarding.ftl` — create-backup-screen-2-easy-list-2, create-backup-screen-2-all-list-2, fx-backup-confirmation-screen-easy-setup-item-text-3 — "betaalmethoden" vs "betalingsmethoden" in fxa-adoption-credit-cards-backup-title/-subtitle, policy-AutofillCreditCardEnabled.
-    - Source: `Doesn’t include passwords and payments`
-- `fx-backup-confirmation-screen-easy-setup-item-text-3` — `browser/browser/newtab/onboarding.ftl` — create-backup-screen-2-easy-list-2, create-backup-screen-2-all-list-2, fx-backup-confirmation-screen-easy-setup-item-text-3 — "betaalmethoden" vs "betalingsmethoden" in fxa-adoption-credit-cards-backup-title/-subtitle, policy-AutofillCreditCardEnabled.
-    - Source: `Passwords and payments not included`
-- `mr2-onboarding-start-browsing-button-label` — `browser/browser/newtab/onboarding.ftl` — mr2-onboarding-start-browsing-button-label, onboarding-genai-sidebar-secondary-button — "Beginnen met surfen" vs "Beginnen met browsen" elsewhere.
-    - Source: `Start browsing`
-- `mr2022-onboarding-live-language-switch-to` — `browser/browser/newtab/onboarding.ftl` — urlbar-result-action-switch-to-tabgroup, mr2022-onboarding-live-language-switch-to, firefoxview-opentabs-pinned-tab (.title) — "Switch to" rendered as "Omschakelen", "Overschakelen" and "Wisselen".
-    - Source: `Switch to { $negotiatedLanguage }`
-- `onboarding-genai-sidebar-secondary-button` — `browser/browser/newtab/onboarding.ftl` — mr2-onboarding-start-browsing-button-label, onboarding-genai-sidebar-secondary-button — "Beginnen met surfen" vs "Beginnen met browsen" elsewhere.
-    - Source: `Start browsing`
-- `restored-from-backup-success-no-checklist-subtitle` — `browser/browser/newtab/onboarding.ftl` — "back-ups" while the file otherwise uses "reservekopie".
-    - Source: `You can turn backup on for this device in <a data-l10n-name="settings">Settings</a>.`
-- `origin-controls-toolbar-button-permission-needed` — `browser/browser/originControls.ftl` — "Machtiging benodigd" vs origin-controls-state-when-clicked "Toestemming nodig". (See also S-3.)
-    - Source: `label: { $extensionTitle } tooltiptext: { $extensionTitle } Permission needed`
-    - Suggest: `.tooltiptext`
-- `places-untag-bookmark` — `browser/browser/places.ftl` — "Tag verwijderen" while places-view-sort-col-tags, places-view-sortby-tags use "Labels".
-    - Source: `accesskey: R label: Remove Tag`
-- `policy-AllowedDomainsForApps` — `browser/browser/policies/policies-descriptions.ftl` — policy-AllowedDomainsForApps, policy-AutoLaunchProtocolsFromOrigins — imperative "Definieer …" while all other ~130 entries in the file use the infinitive.
-    - Source: `Define domains allowed to access Google Workspace.`
-- `policy-AutoLaunchProtocolsFromOrigins` — `browser/browser/policies/policies-descriptions.ftl` — policy-AllowedDomainsForApps, policy-AutoLaunchProtocolsFromOrigins — imperative "Definieer …" while all other ~130 entries in the file use the infinitive.
-    - Source: `Define a list of external protocols that can be used from listed origins without prompting the user.`
-- `policy-DisableBuiltinPDFViewer` — `browser/browser/policies/policies-descriptions.ftl` — policy-DisableBuiltinPDFViewer vs policy-PDFjs — "PDF-viewer" vs "PDF-lezer" in adjacent policies.
-    - Source: `Disable PDF.js, the built-in PDF viewer in { -brand-short-name }.`
-- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — The Refresh feature is called 'opfrissen' for the button and 'verversen' for the prompt in the same sentence.
-    - Current: `{ -brand-short-name } te verversen`
-    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
-    - Suggest: `{ -brand-short-name } op te frissen`
-    - The en-US uses the same term 'Refresh { -brand-short-name }' for both the button and the prompt. The Dutch names the feature 'opfrissen' in the button label, so switching to 'verversen' in the same sentence is inconsistent terminology.
-- `policy-PDFjs` — `browser/browser/policies/policies-descriptions.ftl` — policy-DisableBuiltinPDFViewer vs policy-PDFjs — "PDF-viewer" vs "PDF-lezer" in adjacent policies.
-    - Source: `Disable or configure PDF.js, the built-in PDF viewer in { -brand-short-name }.`
-- `permissions-exceptions-popup-window3` — `browser/browser/preferences/permissions.ftl` — permissions-exceptions-popup-window3 (.title) vs permissions-exceptions-popup-window2 — preferences/permissions.ftl — "Allowed Websites" as "Toegestane websites" vs "Websites met toestemming"; and -window3 uses "doorleidingen" where the whole tree otherwise uses "omleidingen" for third-party redirects (site-permissions-unblock-redirect, browser.ftl pop-up strings).
-    - Source: `style: { permissions-window2.style } title: Allowed Websites - Pop-ups and Third-Party Redirects`
-    - Suggest: `.title`
 - `content-blocking-and-isolating-etp-warning-description-4` — `browser/browser/preferences/preferences.ftl` — preferences-etp-level-warning-message (.message), content-blocking-and-isolating-etp-warning-description-4 — preferences/preferences.ftl — the quoted "Fix site issues" reference appears in three forms and matches neither real label (content-blocking-baseline-exceptions-3 "Grote problemen met de website verhelpen", content-blocking-convenience-exceptions-3 "Kleine problemen met de website oplossen…
     - Source: `{ -brand-short-name } recommends using the “Fix site issues” settings to reduce broken site features and content. If a site seems broken, try turning off tracking protection for that site to load all content.`
     - Suggest: `.message`
-- `preferences-doh-enabled-detailed-desc-1` — `browser/browser/preferences/preferences.ftl` — "aanbieder" where all sibling DoH strings use "provider".
-    - Source: `Use the provider you select`
-- `preferences-doh-overview-custom` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
-    - Source: `description: Always use secure DNS with control over your provider and fallback behavior. label: Custom`
-- `preferences-doh-overview-default` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
-    - Source: `description: Use secure DNS in regions where it’s available. label: Default protection`
-- `preferences-doh-radio-custom` — `browser/browser/preferences/preferences.ftl` — preferences-doh-overview-default, preferences-doh-overview-custom, preferences-doh-radio-default (.description), preferences-doh-radio-custom — preferences/preferences.ftl — "secure DNS" as "Veilige DNS" while preferences-doh-default-desc, -strict-desc, permissions-exceptions-manage-doh-desc, preferences-doh-fallback-label and preferences-doh-default-detailed-desc-1 use "Beveiligde DNS".
-    - Source: `description: Always use secure DNS with control over your provider and fallback behavior label: Custom`
 - `preferences-etp-custom-control-group` — `browser/browser/preferences/preferences.ftl` — preferences-etp-level-custom (.description) vs preferences-etp-custom-control-group (.description) — "beschermingsmaatregelen" vs "beschermingsinstellingen" for the same en-US string.
     - Source: `description: Choose which protections to turn on or off. label: Tracking protection`
-    - Suggest: `.description`
-- `preferences-etp-level-custom` — `browser/browser/preferences/preferences.ftl` — preferences-etp-level-custom (.description) vs preferences-etp-custom-control-group (.description) — "beschermingsmaatregelen" vs "beschermingsinstellingen" for the same en-US string.
-    - Source: `description: Choose which protections to turn on or off. label: Custom`
     - Suggest: `.description`
 - `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — preferences-etp-level-warning-message (.message), content-blocking-and-isolating-etp-warning-description-4 — preferences/preferences.ftl — the quoted "Fix site issues" reference appears in three forms and matches neither real label (content-blocking-baseline-exceptions-3 "Grote problemen met de website verhelpen", content-blocking-convenience-exceptions-3 "Kleine problemen met de website oplossen…
     - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
@@ -649,8 +593,6 @@ _Nothing reported._
     - Source: `tooltiptext: Apply briefcase avatar`
 - `craft-avatar-tooltip` — `browser/browser/profiles.ftl` — briefcase-avatar-tooltip, craft-avatar-tooltip, barbell-avatar-tooltip, video-game-controller-avatar-tooltip (.tooltiptext) — profiles.ftl — each tooltip names the avatar differently from its own -avatar / -avatar-alt pair ("Aktetas" vs "Werkmap", "Handwerk" vs "Knutselen", "Barbell" vs "Halter", "Gamecontroller" vs "Videogamecontroller").
     - Source: `tooltiptext: Apply craft avatar`
-- `video-game-controller-avatar-tooltip` — `browser/browser/profiles.ftl` — briefcase-avatar-tooltip, craft-avatar-tooltip, barbell-avatar-tooltip, video-game-controller-avatar-tooltip (.tooltiptext) — profiles.ftl — each tooltip names the avatar differently from its own -avatar / -avatar-alt pair ("Aktetas" vs "Werkmap", "Handwerk" vs "Knutselen", "Barbell" vs "Halter", "Gamecontroller" vs "Videogamecontroller").
-    - Source: `tooltiptext: Apply video game controller avatar`
 - `protections-panel-cross-site-tracking-cookies` — `browser/browser/protectionsPanel.ftl` — "advertentiebureaus" (ad agencies) where the identical paragraph cookie-tab-content in protections.ftl says "adverteerders".
     - Source: `These cookies follow you from site to site to gather data about what you do online. They are set by third parties such as advertisers and analytics companies.`
 - `un-refresh-button` — `browser/installer/custom.ftl` — The Refresh button uses 'verversen' while the rest of the refresh dialog says 'opfrissen'.
@@ -660,14 +602,112 @@ _Nothing reported._
     - The same feature (Refresh Firefox) is called 'opfrissen' in un-refresh-page-title, un-refresh-page-explanation and warn-manually-close-app-refresh. 'Verversen' normally means reloading a page, so the button does not match the action named on the same page.
 - `about-debugging-setup-usb-disabled` — `devtools/client/aboutdebugging.ftl` — about-debugging-setup-usb-disabled, about-debugging-setup-usb-step-enable-debug2, about-debugging-sidebar — "debugging" vs "foutopsporing" for the same concept in one file.
     - Source: `Enabling this will download and add the required Android USB debugging components to { -brand-shorter-name }.`
-- `about-debugging-setup-usb-step-enable-debug2` — `devtools/client/aboutdebugging.ftl` — about-debugging-setup-usb-disabled, about-debugging-setup-usb-step-enable-debug2, about-debugging-sidebar — "debugging" vs "foutopsporing" for the same concept in one file.
-    - Source: `Enable USB Debugging in the Android Developer Menu.`
-- `about-debugging-sidebar` — `devtools/client/aboutdebugging.ftl` — about-debugging-setup-usb-disabled, about-debugging-setup-usb-step-enable-debug2, about-debugging-sidebar — "debugging" vs "foutopsporing" for the same concept in one file.
-    - Source: `heading: Debugging`
 - `inspector-emulation-panel-reduced-motion-no-preference` — `devtools/client/inspector.ftl` — inspector-emulation-panel-reduced-motion-no-preference (.aria-label) — "verminderde bewegingsemulatie" vs "Beperkte-bewegingsemulatie" in -reduced-motion-reduce / -reduced-motion-none.
     - Source: `(value): No preference aria-label: Enable no preference for reduced motion emulation`
     - Suggest: `.aria-label`
-- _…and 47 more; see `state/` for the full list._
+- `network-menu-summary-transferred` — `devtools/client/netmonitor.ftl` — network-menu-summary-transferred vs network-menu-summary-tooltip-transferred — "overgebracht" vs "overgedragen".
+    - Source: `{ $formattedContentSize } / { $formattedTransferredSize } transferred`
+- `styleeditor-visibility-toggle-system` — `devtools/client/styleeditor.ftl` — styleeditor-visibility-toggle-system (.tooltiptext) — "Systeemstylesheets" while the file uses "stijlblad(en)".
+    - Source: `tooltiptext: System style sheets can’t be disabled`
+    - Suggest: `.tooltiptext`
+- `options-show-user-agent-shadow-dom-tooltip` — `devtools/client/toolbox-options.ftl` — options-show-user-agent-shadow-dom-tooltip (.title) — "schaduw-DOM-elementen" while its own label keeps "Shadow DOM".
+    - Source: `title: Turning this on will show Shadow DOM elements handled by the browser.`
+    - Suggest: `.title`
+- `css-compatibility-deprecated-supported-message` — `devtools/client/tooltips.ftl` — "W3C-normen" vs "W3C-standaarden" in all sibling css-compatibility- strings.
+    - Source: `<strong>{ $property }</strong> is deprecated by W3C standards.`
+- `inactive-css-no-size-containment-fix` — `devtools/client/tooltips.ftl` — inactive-css-no-size-containment-fix, inactive-css-not-for-internal-table-elements-fix, -except-table-cells-fix (and their -fix-1 variants) — "de property" vs "de eigenschap" in inactive-css-not-floated-fix, inactive-css-position-property-on-unpositioned-box-fix, inactive-css-border-image-fix.
+    - Source: `Try setting its <strong>display</strong> property to something else than <strong>none</strong>, <strong>contents</strong>, <strong>table</strong>, or <strong>inline-table</strong> and make sure it’s not within a table o…`
+- `inactive-css-not-for-internal-table-elements-fix` — `devtools/client/tooltips.ftl` — inactive-css-no-size-containment-fix, inactive-css-not-for-internal-table-elements-fix, -except-table-cells-fix (and their -fix-1 variants) — "de property" vs "de eigenschap" in inactive-css-not-floated-fix, inactive-css-position-property-on-unpositioned-box-fix, inactive-css-border-image-fix.
+    - Source: `Try setting its <strong>display</strong> property to something else than <strong>table-cell</strong>, <strong>table-column</strong>, <strong>table-row</strong>, <strong>table-column-group</strong>, <strong>table-row-gro…`
+- `inactive-css-not-grid-or-flex-container-or-multicol-container` — `devtools/client/tooltips.ftl` — inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated "flex-container / grid-container / flex-items" vs the closed "flexcontainer / gridcontainer / flexitem" used in the neighbouring strings.
+    - Source: `<strong>{ $property }</strong> has no effect on this element since it’s not a flex container, a grid container, or a multi-column container.`
+- `inactive-css-only-non-grid-or-flex-item` — `devtools/client/tooltips.ftl` — inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated "flex-container / grid-container / flex-items" vs the closed "flexcontainer / gridcontainer / flexitem" used in the neighbouring strings.
+    - Source: `<strong>{ $property }</strong> has no effect because it cannot be used on grid or flex items.`
+- `flextype-dual` — `devtools/shared/highlighters.ftl` — inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated "flex-container / grid-container / flex-items" vs the closed "flexcontainer / gridcontainer / flexitem" used in the neighbouring strings.
+    - Source: `Flex Container/Item`
+- `gridtype-dual` — `devtools/shared/highlighters.ftl` — inactive-css-not-grid-or-flex-container-or-multicol-container, inactive-css-only-non-grid-or-flex-item, inactive-css-not-inline-or-tablecell, flextype-dual, gridtype-dual — hyphenated "flex-container / grid-container / flex-items" vs the closed "flexcontainer / gridcontainer / flexitem" used in the neighbouring strings.
+    - Source: `Grid Container/Item`
+- `csp-report-only-trusted-types-policy-violation` — `dom/dom/csp.ftl` — "Report-Only policy" is rendered as "Alleen-rapportagebeleid", while every sibling string uses "Report-Only-beleid".
+    - Current: `(Alleen-rapportagebeleid)`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“`
+    - Suggest: `(Report-Only-beleid)`
+    - Report-Only is the CSP policy mode name and is kept as "Report-Only-beleid" in all the other strings in this file.
+- `about-glean-adhoc-explanation2` — `toolkit/toolkit/about/aboutGlean.ftl` — about-glean-adhoc-note, about-glean-adhoc-explanation2 — "metrische …"/"metriek" vs "statistiek" throughout the file.
+    - Source: `For more <i>ad hoc</i> testing, you can also determine the current value of a particular piece of instrumentation by opening a devtools console here on <code>about:glean</code> and using the <code>testGetValue()</code>…`
+- `about-glean-adhoc-note` — `toolkit/toolkit/about/aboutGlean.ftl` — about-glean-adhoc-note, about-glean-adhoc-explanation2 — "metrische …"/"metriek" vs "statistiek" throughout the file.
+    - Source: `Please note that you are using the Glean JS API by using the devtools console. This means the metric category and metric name are formatted in <code>camelCase</code> unlike in the Rust and C++ APIs.`
+- `about-logging-current-log-file` — `toolkit/toolkit/about/aboutLogging.ftl` — "logboekbestand" vs "logbestand"; about-logging-set-log-modules uses "Logmodules" while the rest of the file uses "logboekmodules".
+    - Source: `Current log file:`
+- `about-logging-new-log-file` — `toolkit/toolkit/about/aboutLogging.ftl` — "logboekbestand" vs "logbestand"; about-logging-set-log-modules uses "Logmodules" while the rest of the file uses "logboekmodules".
+    - Source: `New log file:`
+- `about-networking-flags` — `toolkit/toolkit/about/aboutNetworking.ftl` — about-networking-flags vs url-classifier-debug- — see B.
+    - Source: `Extra flags`
+    - Suggest: `url-classifier-debug-`
+- `about-pdf-feature-details-description` — `toolkit/toolkit/about/aboutPDF.ftl` — “outlines” (PDF document outline / bookmarks) translated as “contouren”, a graphical term.
+    - Current: `Gebruik contouren, bijlagen en eigenschappen`
+    - Source: `Use outlines, attachments, and properties to move through PDFs.`
+    - Suggest: `Gebruik overzichten, bijlagen en eigenschappen`
+    - In PDF viewers “outline” is the document structure/bookmark panel; “contouren” means visual outlines and is the wrong terminology.
+- `about-reader-layout-header` — `toolkit/toolkit/about/aboutReader.ftl` — "Vormgeving" vs "opmaak" in about-reader-toolbar-text-layout-controls.
+    - Source: `Layout`
+- `about-reader-word-spacing-label` — `toolkit/toolkit/about/aboutReader.ftl` — "-spatiëring" vs "-afstand" in the sibling about-reader-character-spacing-label.
+    - Source: `label: Word spacing`
+    - Suggest: `.label`
+- `about-telemetry-keyed-histogram-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — about-telemetry-keyed-histogram-section vs about-telemetry-keyed-scalar-section — "Sleutelhistogrammen" (= key histograms) vs untranslated "Keyed Scalars".
+    - Source: `Keyed Histograms`
+- `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — about-telemetry-keyed-histogram-section vs about-telemetry-keyed-scalar-section — "Sleutelhistogrammen" (= key histograms) vs untranslated "Keyed Scalars".
+    - Source: `Keyed Scalars`
+- `third-party-blocking-requires-restart` — `toolkit/toolkit/about/aboutThirdParty.ftl` — "externe module" vs "module van derden" everywhere else in the file.
+    - Source: `To block a third-party module, { -brand-short-name } must restart.`
+- `about-webrtc-remote-send-ssrc` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "Op afstand verzendende SSRC" vs "Extern" in about-webrtc-type-remote, about-webrtc-remote-candidate.
+    - Source: `Remote Sending SSRC`
+- `autofill-delete-payment-method-os-prompt-macos` — `toolkit/toolkit/formautofill/formAutofill.ftl` — "betalingsmethode" is inconsistent with "betalingsgegevens"/"Betaalmethode" used elsewhere for payment method information.
+    - Current: `opgeslagen betalingsmethode verwijderen`
+    - Source: `delete stored payment method information`
+    - Suggest: `opgeslagen betalingsgegevens verwijderen`
+    - The en-US "stored payment method information" is rendered as "opgeslagen betalingsgegevens" in the sibling Windows string; the macOS string uses a different term for the same concept.
+- `webext-perms-header-required-perms` — `toolkit/toolkit/global/extensions.ftl` — webext-perms-header-required-perms, webext-perms-header-update-required-perms — see S-3.
+    - Source: `Required permissions:`
+- `cert-error-key-pinning-failure` — `toolkit/toolkit/neterror/certError.ftl` — "publieke sleutel" vs "openbare sleutel" everywhere else.
+    - Source: `{ -brand-short-name } blocked your visit to this site because the certificate provided for { $hostname } uses a different public key than expected.`
+- `fp-certerror-unknown-issuer-why-dangerous-body` — `toolkit/toolkit/neterror/certError.ftl` — "intermediaire certificaten" vs "tussencertificaten" in cert-error-trust-unknown-issuer, cert-error-path-len-constraint-invalid.
+    - Source: `There’s an issue with the site’s certificate. It’s possible that a bad actor is trying to impersonate the site. Sites use certificates issued by a certificate authority to prove they’re really who they say they are. { -…`
+- `psmerr-ssl2-disabled` — `toolkit/toolkit/neterror/nsserrors.ftl` — "pagina" where every other "site" in the file is "website".
+    - Source: `Can’t connect securely because the site uses an older, insecure version of the SSL protocol.`
+- `pdfjs-current-outline-item-button` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-current-outline-item-button (.title), pdfjs-current-outline-item-button-label — pdfviewer/viewer.ftl — "inhoudsopgave" vs "Documentoverzicht" in pdfjs-document-outline-button, pdfjs-views-manager-outlines-title1.
+    - Source: `title: Find Current Outline Item`
+    - Suggest: `.title`
+- `pdfjs-current-outline-item-button-label` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-current-outline-item-button (.title), pdfjs-current-outline-item-button-label — pdfviewer/viewer.ftl — "inhoudsopgave" vs "Documentoverzicht" in pdfjs-document-outline-button, pdfjs-views-manager-outlines-title1.
+    - Source: `Current Outline Item`
+    - Suggest: `.title`
+- `pdfjs-digital-signature-properties-sub-signatures` — `toolkit/toolkit/pdfviewer/viewer.ftl` — the "Sub-" prefix is lost and "ondertekening" is used where the file otherwise says "handtekening". Suggest: "Subhandtekening(en)".
+    - Source: `{$count ->} [one] Sub-signature ({ $count }) [other] Sub-signatures ({ $count })`
+- `pdfjs-editor-add-saved-signature-button` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — "ondertekening" (the act) where the file's own term is "handtekening" (the signature),…
+    - Source: `title: Saved signature: { $description }`
+    - Suggest: `.aria-description`
+- `pdfjs-editor-add-signature-container` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — "ondertekening" (the act) where the file's own term is "handtekening" (the signature),…
+    - Source: `aria-label: Signature controls and saved signatures`
+    - Suggest: `.aria-description`
+- `pdfjs-editor-add-signature-dialog-label` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — "ondertekening" (the act) where the file's own term is "handtekening" (the signature),…
+    - Source: `This modal allows the user to create a signature to add to a PDF document. The user can edit the name (which also serves as the alt text), and optionally save the signature for repeated use.`
+    - Suggest: `.aria-description`
+- `pdfjs-editor-delete-signature-button-label1` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — "ondertekening" (the act) where the file's own term is "handtekening" (the signature),…
+    - Source: `Remove saved signature`
+    - Suggest: `.aria-description`
+- `pdfjs-editor-delete-signature-button1` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — "ondertekening" (the act) where the file's own term is "handtekening" (the signature),…
+    - Source: `title: Remove saved signature`
+    - Suggest: `.aria-description`
+- `pdfjs-editor-free-highlight-thickness-title` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "accentuering" where the file uses "markeren/markering".
+    - Source: `title: Change thickness when highlighting items other than text`
+    - Suggest: `.title`
+- `pdfjs-editor-signature-editor1` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-editor-signature-editor1 (.aria-description), pdfjs-editor-add-signature-container (.aria-label), pdfjs-editor-add-saved-signature-button (.title), pdfjs-editor-delete-signature-button1 (.title), pdfjs-editor-delete-signature-button-label1, pdfjs-editor-add-signature-dialog-label — pdfviewer/viewer.ftl — "ondertekening" (the act) where the file's own term is "handtekening" (the signature),…
+    - Source: `aria-description: Signature editor: { $description }`
+    - Suggest: `.aria-description`
+- `pdfjs-free-text2` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pdfjs-free-text2 (.default-content) vs pdfjs-editor-edit-comment-dialog-text-input (.placeholder) — "Start met typen…" vs "Begin met typen…" for the same en-US string.
+    - Source: `aria-label: Text Editor default-content: Start typing…`
+    - Suggest: `.default-content`
+- `printui-paper-size-label` — `toolkit/toolkit/printing/printUI.ftl` — "Papierafmeting" vs "Papierformaat" in printui-error-invalid-margin and printDialogs.ftl.
+    - Source: `Paper size`
 
 ### E. Typography, punctuation & spacing
 
@@ -678,23 +718,60 @@ _Nothing reported._
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (7)
 
-_Nothing dismissed._
+- `closed-browser-notifications-callout-title` — `browser/browser/featureCallout.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `link-preview-first-time-setup-message` — `browser/browser/genai.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `newtab-picture-header` — `browser/browser/newtab/newtab.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `newtab-picture-image-alt` — `browser/browser/newtab/newtab.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `newtab-sports-widget-match-aria-label-upcoming-suspended` — `browser/browser/newtab/newtab.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `origin-controls-toolbar-button-permission-needed` — `browser/browser/originControls.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; likely reason (inferred): The suggestion is identical to the original label and never changes the tooltip wording that the finding is about, so it fixed nothing.
+- `policy-AllowedDomainsForApps` — `browser/browser/policies/policies-descriptions.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/nl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (9)
+### Closed by the fixer (40)
 
+- `about-debugging-setup-usb-step-enable-debug2` — `devtools/client/aboutdebugging.ftl` — auto-suggest (2026-12-23, string 03ff6ece): This string already uses 'foutopsporing', the term used in most of the file; the only odd one out is about-debugging-setup-usb-disabled.
+- `about-debugging-sidebar` — `devtools/client/aboutdebugging.ftl` — auto-suggest (2026-12-23, string 9891dd3c): This heading already uses 'Foutopsporing', the term used in most of the file; the only odd one out is about-debugging-setup-usb-disabled.
+- `about-logging-set-log-file` — `toolkit/toolkit/about/aboutLogging.ftl` — auto-suggest (2026-12-23, string a258470d): unreliable finding: This string already uses 'logbestand', the term used by most of its siblings.
+- `about-logins-import-report-no-change2` — `browser/browser/aboutLogins.ftl` — auto-suggest (2026-12-23, string 16a35942): unreliable finding: This string already uses 'vermelding' for 'entry'; the inconsistency the finding names lies in another string.
 - `about-processes-total-memory-size-changed` — `toolkit/toolkit/about/aboutProcesses.ftl` — auto-suggest (2026-11-30, string 3afcab4c): This string already has the space between number and unit that the finding calls correct Dutch.
+- `addon-permissions-managed-by-policy` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string f15df424): unreliable finding: The finding only refers to 'S-3' and names no defect, and the translation reads correctly.
+- `create-backup-screen-2-all-list-2` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string 03c5f1f7): unreliable finding: 'betaalmethoden' and 'betalingsmethoden' are both standard Dutch; this is a stylistic choice.
+- `create-backup-screen-2-easy-list-2` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string 29eb7fd5): unreliable finding: 'betaalmethoden' and 'betalingsmethoden' are both standard Dutch; this is a stylistic choice.
+- `customkeys-dev-inspector` — `browser/browser/customkeys.ftl` — auto-suggest (2026-12-23, string c1858463): unreliable finding: 'DOM- en stijlcontrole' is a valid rendering, and a single comparison does not show that a fixed tool name is required here.
 - `download-utils-time-pair` — `toolkit/toolkit/downloads/downloadUtils.ftl` — auto-suggest (2026-11-30, string 1f101b9b): This string already has the space between number and unit that the finding calls correct Dutch.
+- `firefoxview-opentabs-pinned-tab` — `browser/browser/firefoxView.ftl` — auto-suggest (2026-12-23, string c7d2ae60): unreliable finding: "Wisselen naar" is the normal Dutch for switching to a tab; the other strings cited are different contexts (language switching), so variation there is not clearly an error.
+- `fx-backup-confirmation-screen-easy-setup-item-text-3` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string 0228f2e8): unreliable finding: 'betaalmethoden' and 'betalingsmethoden' are both standard Dutch; this is a stylistic choice.
 - `fx100-thank-you-subtitle` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-11-30, string b38e1731): unreliable finding: '100ste' and '100e' are both standard Dutch ordinal spellings; choosing one is stylistic.
 - `fx100-upgrade-thank-you-body` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-11-30, string 0546ce59): unreliable finding: '100e' and '100ste' are both standard Dutch ordinal spellings; choosing one is stylistic.
+- `inactive-css-not-inline-or-tablecell` — `devtools/client/tooltips.ftl` — auto-suggest (2026-12-23, string 3acb67a3): unreliable finding: This string contains no flex/grid compounds; "table-cell-element" keeps the CSS value "table-cell" literally, so the hyphenation is justified.
 - `ip-protection-vpn-upgrade-link-1` — `browser/browser/ipProtection.ftl` — auto-suggest (2026-11-30, string 1d66bc85): The en-US description also ends with a period, so the Dutch period mirrors the source.
 - `july-jam-body` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-11-30, string 85c07a1b): unreliable finding: Both '3.000' and '3000' are correct Dutch for four-digit numbers; harmonising is a stylistic choice.
+- `menu-view-enter-full-screen` — `browser/browser/menubar.ftl` — auto-suggest (2026-12-23, string 97ee4071): unreliable finding: "Schermvullende weergave" is a correct label for this menu item; aligning it would need new wording and possibly a new access key, which is a stylistic choice.
+- `mr2-onboarding-start-browsing-button-label` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string a11307fc): unreliable finding: 'surfen' and 'browsen' are both common Dutch for browsing; the choice is stylistic.
+- `mr2022-onboarding-live-language-switch-to` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string d0ff4a6c): unreliable finding: 'Overschakelen naar' is a correct, common rendering of 'Switch to'; varied verbs across unrelated contexts are not a defect.
+- `narrate-toggle-label` — `toolkit/toolkit/global/narrate.ftl` — auto-suggest (2026-12-23, string b33466bd): unreliable finding: 'Hardop lezen' is a correct rendering of 'Read aloud'; the header wording cannot be verified here and the change is stylistic.
+- `network-menu-summary-tooltip-transferred` — `devtools/client/netmonitor.ftl` — auto-suggest (2026-12-23, string 0158f288): "overgedragen" is the appropriate term; the inconsistency is resolved by changing "overgebracht" in network-menu-summary-transferred instead.
 - `newtab-custom-weather-toggle` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-11-30, string 598d61ad): The Dutch description has no final period, matching en-US.
+- `newtab-menu-section-unfollow-topic` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string 37f4a471): unreliable finding: "Ontvolgen" is an accepted Dutch word, and the short form suits a button; it is not clearly an error.
+- `newtab-section-unfollow-button` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string 37f4a471): unreliable finding: "Ontvolgen" is an accepted Dutch word, and the short form suits a button; it is not clearly an error.
+- `newtab-topsites-hover-card-header` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string c4515597): unreliable finding: 'Meldingen' is the standard Dutch Firefox term for notifications; any inconsistency lies in the other string, not this one.
+- `newtab-weather-opt-in-headline` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string 466de273): unreliable finding: 'weersvoorspelling' and 'weersverwachting' are both correct Dutch; choosing one is stylistic.
+- `newtab-widget-message-focus-forecasts-title` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string 6496c49b): unreliable finding: 'weersvoorspellingen' is correct Dutch; preferring 'weersverwachting' is stylistic.
+- `newtab-widget-timer-decrease-min` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string d05ee81e): unreliable finding: 'Met 1 minuut verminderen' is understandable and correct; 'verkorten' would be a stylistic preference.
+- `onboarding-genai-sidebar-secondary-button` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string a11307fc): unreliable finding: "Beginnen met surfen" is idiomatic Dutch and the other onboarding string cited appears to use the same wording; choosing surfen vs browsen is a stylistic preference.
+- `pdfjs-editor-edit-comment-dialog-text-input` — `toolkit/toolkit/pdfviewer/viewer.ftl` — auto-suggest (2026-12-23, string 0b6ba348): "Begin met typen…" is correct idiomatic Dutch; the inconsistency is resolved by aligning pdfjs-free-text2 to this wording.
+- `policy-PDFjs` — `browser/browser/policies/policies-descriptions.ftl` — auto-suggest (2026-12-23, string 3b62e985): "PDF-lezer" is kept as the term here; the inconsistency is resolved by aligning policy-DisableBuiltinPDFViewer to it.
 - `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 8acef860): Curly single quotes ‘…’ are the nl tree's majority quote convention (839 vs 9 curly-double), so this is not a defect.
+- `preferences-etp-level-custom` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string c630b84a): unreliable finding: This string's wording is kept; the inconsistency is resolved by aligning preferences-etp-custom-control-group to it.
+- `restored-from-backup-success-no-checklist-subtitle` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string 1c4038f4): unreliable finding: "back-ups" is standard Dutch for backups, and nothing shown establishes "reservekopie" as the mandated term for this feature.
 - `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-11-30, string f8326fc6): unreliable finding: Both '3000' and '3.000' are correct Dutch for four-digit numbers; harmonising is a stylistic choice.
+- `turn-on-scheduled-backups-error-default-dir-denied` — `browser/browser/backupSettings.ftl` — auto-suggest (2026-12-23, string f5cad935): unreliable finding: 'back-upmap' is standard Dutch, and the claim that the file otherwise uses 'reservekopie' has no supporting evidence.
+- `urlbar-result-action-switch-to-tabgroup` — `browser/browser/browser.ftl` — auto-suggest (2026-12-23, string df5d89ea): unreliable finding: 'Omschakelen naar' is correct Dutch; making one verb consistent across unrelated features is a style choice.
+- `video-game-controller-avatar-tooltip` — `browser/browser/profiles.ftl` — auto-suggest (2026-12-23, string 54556974): unreliable finding: 'Gamecontroller' is a normal short form of 'videogamecontroller' and names the same object, so the difference is stylistic.
+- `webext-perms-header-update-required-perms` — `toolkit/toolkit/global/extensions.ftl` — auto-suggest (2026-12-23, string e6163bce): unreliable finding: The finding only points to another note (S-3) and names no defect; the translation is a correct rendering of the source.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/nl/dismissed.txt` brings the finding back now._
 
@@ -727,8 +804,25 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (159)
+### Fixed to date (176)
 
+- `smartwindow-tasks-form-error-max-urls` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-notification-match-body` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-group-tabs-empty` — `browser/browser/autoTabGrouping.ftl` — fixed 2026-12-28
+- `main-context-menu-open-link-new-private-window-2` — `browser/browser/browserContext.ftl` — fixed 2026-12-28
+- `ipprotection-summer-promo-offramp-default-browser-incentive-description` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `menu-application-show-all` — `browser/browser/menubar.ftl` — fixed 2026-12-28
+- `newtab-sports-widget-suspended` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `places-untag-bookmark` — `browser/browser/places.ftl` — fixed 2026-12-28
+- `policy-AutoLaunchProtocolsFromOrigins` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-DisableBuiltinPDFViewer` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `permissions-exceptions-popup-window3` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-28
+- `preferences-doh-enabled-detailed-desc-1` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-doh-overview-custom` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-doh-overview-default` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-doh-overview-default` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-doh-radio-custom` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
 - `certificate-viewer-directory-name` — `toolkit/toolkit/about/certviewer.ftl` — fixed 2026-12-21
 - `urlbar-menuitem-paste-and-go` — `browser/browser/browser.ftl` — fixed 2026-12-14
 - `newtab-custom-web-notifications-toggle` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
@@ -752,20 +846,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — fixed 2026-11-09
 - `policy-DisableThirdPartyModuleBlocking` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-05
 - `policy-Handlers` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-05
-- `policy-LegacyProfiles` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-05
-- `home-prefs-weather-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-05
-- `inactive-css-at-position-try-not-supported` — `devtools/client/tooltips.ftl` — fixed 2026-11-05
-- `inactive-css-first-letter-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — fixed 2026-11-05
-- `inactive-css-first-line-pseudo-element-not-supported` — `devtools/client/tooltips.ftl` — fixed 2026-11-05
-- `pippki-reset-password-confirmation-message` — `security/manager/security/pippki/pippki.ftl` — fixed 2026-11-05
-- `crashreporter-checkbox-send-report` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-11-05
-- `addon-badge-line4` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-11-05
-- `about-httpsonly-explanation-continue` — `toolkit/toolkit/about/aboutHttpsOnlyError.ftl` — fixed 2026-11-05
-- `trustpanel-description-disabled` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `urlbar-placeholder-search-mode-other-actions` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `urlbar-result-action-search-actions` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `settings-translations-subpage-never-translate-sites-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-08-24
-- `protections-vpn-header-content-subscribed` — `browser/browser/protections.ftl` — fixed 2026-08-24
-- `set-background-fill` — `browser/browser/setDesktopBackground.ftl` — fixed 2026-08-24
-- `duplicate-tab2` — `browser/browser/tabContextMenu.ftl` — fixed 2026-08-24
-- `duplicate-tabs2` — `browser/browser/tabContextMenu.ftl` — fixed 2026-08-24

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 18,770 |
+| **Strings reviewed this run** | 19 of 18,789 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,770 |
-| Missing strings | 262 |
+| Files | 366 |
+| Strings | 18,789 |
+| Missing strings | 266 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -63,7 +63,7 @@ _Nothing retired._
 
 ### Completeness
 
-**262 strings** are not translated yet, concentrated in:
+**266 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 87
 - `browser/browser/customWidgets.ftl` — 45
@@ -104,15 +104,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (286)
+## 3. Open findings (281)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 129 |
-| 2 | Wrong content (says something other than the English) | 114 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 127 |
+| 2 | Wrong content (says something other than the English) | 112 |
 | 3 | Degraded language (grammar, spelling, terminology) | 39 |
-| 4 | Cosmetic (typography, spacing) | 4 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -1051,11 +1051,6 @@ _Nothing reported._
     - Source: `{$total ->} [1] This will remove the password saved to { -brand-short-name } on all your synced devices and remove any breach alerts. You cannot undo this action. [other] This will remove all passwords saved to { -brand…`
     - Suggest: `καθώς και τυχόν ειδοποιήσεις παραβίασης`
     - Same misspelling as in contextual-manager-passwords-remove-all-message; the plural accusative is «ειδοποιήσεις».
-- `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — `default-browser-guidance-notification-body-instruction-win10` quotes “Πρόγραμμα περιήγησης Web” but the string it names, `desktop-entry-generic-name`, reads “Πρόγραμμα περιήγησης”
-    - Current: `Βήμα 1: Μεταβείτε στις Ρυθμίσεις > Προεπιλεγμένες εφαρμογές Βήμα 2: Κάντε κύλιση προς τα κάτω στο «Πρόγραμμα περιήγησης Web» Βήμα 3: Επιλέξτε το { -brand-short-name }`
-    - Source: `Step 1: Go to Settings > Default apps Step 2: Scroll down to “Web browser” Step 3: Select and choose { -brand-short-name }`
-    - Suggest: `Πρόγραμμα περιήγησης`
-    - In the source this string quotes “Web browser”, which is exactly the value of `desktop-entry-generic-name` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `taskbar-tabs-media-callout-subtitle-v3` — `browser/browser/featureCallout.ftl` — Missing «σαν» before «μια εφαρμογή».
     - Current: `Εκκινήστε τους ιστοτόπους πολυμέσων σας μια εφαρμογή`
     - Source: `Launch your media sites like an app in a streamlined window protected by { -brand-short-name }.`
@@ -1151,11 +1146,6 @@ _Nothing reported._
     - Source: `Learn more about deceptive sites and phishing at <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_suppo…`
     - Suggest: `σχετικά με τους παραπλανητικούς ιστοτόπους`
     - Accusative plural requires «παραπλανητικούς»; «παραπλανητικού» is a genitive singular form and does not agree with «τους ιστοτόπους».
-- `tab-context-close-duplicate-tabs2` — `browser/browser/tabContextMenu.ftl` — "Close Duplicates of This Tab" is rendered with a bare genitive «καρτέλας», which is ungrammatical and loses "this".
-    - Current: `Κλείσιμο διπλότυπων καρτέλας`
-    - Source: `accesskey: x label: Close Duplicates of This Tab`
-    - Suggest: `Κλείσιμο διπλότυπων αυτής της καρτέλας`
-    - A genitive noun without an article cannot follow «διπλότυπων» here; as written the label reads as a fragment and no longer says the duplicates are of the current tab.
 - `translations-manage-error-remove` — `browser/browser/translations.ftl` — Article without the required final nu before a vowel: «τη αφαίρεση».
     - Current: `κατά τη αφαίρεση`
     - Source: `There was an error removing the language files. Please try again.`
@@ -1181,11 +1171,6 @@ _Nothing reported._
     - Source: `Record call stacks`
     - Suggest: `Καταγραφή στοιβών κλήσεων`
     - The term for a stack used throughout this file is «στοίβα». «Στοιβάδα» is a different word meaning layer or pile, and the tooltip for this same option correctly uses «στοιβών κλήσεων».
-- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “Τοπικής λειτουργίας” but the string it names, `options-local-mode-label`, reads “Τοπική λειτουργία”
-    - Current: `Μπορείτε επίσης να φορτώσετε αυτό το έγγραφο από το «{ $url }» μέσω της «Τοπικής λειτουργίας» των εργαλείων ανάπτυξης, η οποία μπορεί να ενεργοποιηθεί στον πίνακα ρυθμίσεων.`
-    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
-    - Suggest: `Τοπική λειτουργία`
-    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `clientSendOOBTitle` — `devtools/shared/debugger.properties` — “Client” is «δέκτης» here but «πελάτης» in the paired dialog in the same file.
     - Current: `Αναγνώριση δέκτη`
     - Source: `Client Identification`
@@ -1296,7 +1281,22 @@ _Nothing reported._
     - Source: `message: { $name } is incompatible with { -brand-short-name } { $version }.`
     - Suggest: `ασύμβατο με το { -brand-short-name } { $version }`
     - The tree treats the brand as neuter (“το { -brand-short-name }”) in 267+ places; masculine “τον” occurs only 3 times tree-wide, including this one.
-- _…and 8 more; see `state/` for the full list._
+- `list-empty-recent-updates` — `toolkit/toolkit/about/aboutAddons.ftl` — Missing the required second accent on “πρόσθετα” before the enclitic “σας”.
+    - Current: `κάποιο από τα πρόσθετα σας`
+    - Source: `value: You haven’t recently updated any add-ons`
+    - Suggest: `κάποιο από τα πρόσθετά σας`
+    - Same orthographic rule as addon-updates-installed; the enclitic “σας” requires the second accent.
+- `about-telemetry-page-subtitle` — `toolkit/toolkit/about/aboutTelemetry.ftl` — The brand name takes a masculine article against the locale's neuter convention.
+    - Current: `να βελτιώσουμε τον { -brand-full-name }`
+    - Source: `This page shows the information about performance, hardware, usage and customizations collected by Telemetry. This information is submitted to { $telemetryServerOwner } to help improve { -brand-full-name }.`
+    - Suggest: `να βελτιώσουμε το { -brand-full-name }`
+    - Same agreement issue as aboutAddons: the locale consistently uses the neuter article with the brand name.
+- `about-webauthn-ctap2-enroll-feedback-merge-failure` — `toolkit/toolkit/about/aboutWebauthn.ftl` — The sentence begins with a genitive “Αποτυχίας” where the nominative is required.
+    - Current: `Αποτυχίας συγχώνευσης δείγματος.`
+    - Source: `Sample merge failure.`
+    - Suggest: `Αποτυχία συγχώνευσης δείγματος.`
+    - en-US “Sample merge failure.” is a nominal phrase; the head noun must be nominative “Αποτυχία”, as in the neighbouring feedback strings.
+- _…and 4 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1325,11 +1325,6 @@ _Nothing reported._
     - Source: `A meta tag was used to declare the character encoding as UTF-16. This was interpreted as an UTF-8 declaration instead.`
     - Suggest: `UTF-16.`
     - Greek does not put a space before a full stop.
-- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — The quotes are curly single quotes instead of the locale's guillemets.
-    - Current: `‘background-color’`
-    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
-    - Suggest: `«background-color»`
-    - The locale convention is guillemets, and the sibling strings write ‘transform’ as «transform». The same fix applies to ‘current-color’.
 
 ---
 
@@ -1342,9 +1337,14 @@ _Nothing reported._
 
 _One line each in `locales/el/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (1)
+### Closed by the fixer (6)
 
 - `about-networking-http-clear-cache-button` — `toolkit/toolkit/about/aboutNetworking.ftl` — auto-suggest (2026-11-30, string 9e98b6f9): unreliable finding: The adjacent strings can't be checked, and «προσωρινή μνήμη» is an acceptable term for cache; this is a terminology preference.
+- `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — auto-suggest (2026-12-23, string 09d948b1): The quoted label is the Windows 10 Settings > Default apps entry, which Greek Windows shows as «Πρόγραμμα περιήγησης Web». It is not the Firefox string desktop-entry-generic-name, so it must match the Windows wording.
+- `extensions-warning-update-security2` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string 09654ef2): The translation as displayed has only a single space between «ενημερώσεων» and «προσθέτων».
+- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 4ffef126): unreliable finding: The en-US source uses the same curly single quotes, and curly single quotes are used about 120 times in the el tree, so mirroring the source is not clearly a defect.
+- `tab-context-close-duplicate-tabs2` — `browser/browser/tabContextMenu.ftl` — auto-suggest (2026-12-23, string b1166bd4): unreliable finding: An article-less genitive is normal in compact Greek menu labels and the context makes clear which tab is meant; adding «αυτής της» is a stylistic expansion.
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — auto-suggest (2026-12-23, string ca1d604e): «Τοπικής λειτουργίας» is simply the genitive of the label «Τοπική λειτουργία», required by «μέσω της»; the label is still recognisable.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/el/dismissed.txt` brings the finding back now._
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `cecab41b2b34` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `cecab41b2b34` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 28 of 18,417 |
+| **Strings reviewed this run** | 327 of 18,641 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -20,35 +20,335 @@ Also for vi: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ### 🆕 New findings (5)
 
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Translation garbles the message: "chẳng hạn như lỗi độ dài" means "such as a length error", not "as length".
-    - Current: `Lỗi phân tích '{ $value }' giá trị thuộc tính MathML chẳng hạn như lỗi độ dài.`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `Lỗi phân tích giá trị thuộc tính MathML ‘{ $value }’ dưới dạng độ dài.`
-    - The source says the attribute value could not be parsed as a length. The Vietnamese says there was an error parsing the value "such as a length error", which means something else.
-- `mathml-invalid-child` — `dom/dom/layout.ftl` — "is not allowed as a child of" is rendered as "is not a child of".
-    - Current: `không phải là con của`
-    - Source: `Invalid markup: <{ $childTag }> is not allowed as a child of <{ $parentTag }>.`
-    - Suggest: `không được phép là con của`
-    - The error is that the element is a child of the parent but isn't allowed to be. The Vietnamese says it is not a child at all.
-- `mathml-sub-sup-mismatch` — `dom/dom/layout.ftl` — "Incomplete subscript/superscript pair" is rendered as "not enough subscript/superscript pairs".
-    - Current: `Không đủ cặp subscript/superscript`
-    - Source: `Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.`
-    - Suggest: `Cặp subscript/superscript không hoàn chỉnh`
-    - The source means a single pair is missing one of its parts. "Không đủ cặp" says there are too few pairs.
-- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — A missing "khi" makes the value the subject of "đang phân tích" (is parsing).
-    - Current: `{ $value } đang phân tích thuộc tính`
-    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
-    - Suggest: `{ $value } khi phân tích thuộc tính`
-    - The source means the unexpected value was found while parsing the attribute. As written, the sentence says the value is parsing the attribute.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes are used where the source and the sibling string use curly quotes.
-    - Current: `'{ $value }' cho thuộc tính '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ cho thuộc tính ‘{ $attribute }’`
-    - The source uses ‘ ’, the sibling mathml-attribute-parsing-error keeps ‘ ’, and the locale convention is typographic quotes.
+- `download-ui-downloads-folder-name` — `toolkit/toolkit/downloads/downloadUI.ftl` — The name for the downloads folder is translated as "Downloads page" (Trang tải xuống) instead of "Downloads".
+    - Current: `Trang tải xuống`
+    - Source: `Downloads`
+    - Suggest: `Tải xuống`
+    - The developer comment says this is the name of the folder where downloaded files are saved. "Trang" means "page", so the folder would be called "Downloads page". The locale uses "Tải xuống" for Downloads elsewhere, for example places-organizer-query-downloads.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is translated as the rules of the user's own website, when it means the user's rules for websites.
+    - Current: `Các quy tắc của trang web của bạn`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Các quy tắc trang web của bạn`
+    - In the en-US, "website rules" means the per-site VPN rules the user sets. "quy tắc của trang web của bạn" reads as "the rules of your website", as if the user owned a site.
+- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — The English term "unquoted" is cut short to "unquote", which also doesn't match the earlier "unquoted" in the same message.
+    - Current: `của một thuộc tính unquote.`
+    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
+    - Suggest: `của một thuộc tính unquoted.`
+    - The source says "unquoted attribute value". "unquote" is a truncated form, and the same string uses "unquoted" earlier.
+- `SSL_ERROR_CERT_KEA_MISMATCH` — `security/manager/chrome/pipnss/nsserrors.properties` — "Certificate" is rendered as "Chứng thực" (authentication), not the term "chứng chỉ" used everywhere else.
+    - Current: `Chứng thực được cung cấp`
+    - Source: `The certificate provided cannot be used with the selected key exchange algorithm.`
+    - Suggest: `Chứng chỉ được cung cấp`
+    - en-US says "certificate". The rest of the security strings in this batch translate it as "chứng chỉ". "Chứng thực" means authentication or attestation, so it is the wrong term here.
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — "Chia sẻ" is capitalized in the middle of a sentence, after a comma.
+    - Current: `Chia sẻ { -brand-product-name }`
+    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
+    - Suggest: `chia sẻ { -brand-product-name }`
+    - This link sits mid-sentence after a comma, and the source has it in lowercase ("share"). The other links in the same sentence are lowercase too.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (101)
 
-_Nothing was fixed._
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — Typo: 'Quyên gói' instead of 'Quyên góp' (donate)
+    - Current: `Quyên gói tài chính`
+    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
+    - Suggest: `Quyên góp tài chính`
+    - 'Quyên gói' isn't a word. The sibling string 'helpus' correctly says 'Quyên góp tài chính'.
+- `about-private-browsing-not-private` — `browser/browser/aboutPrivateBrowsing.ftl` — The word 'riêng tư' appears twice in a row
+    - Current: `cửa sổ riêng tư riêng tư`
+    - Source: `You are currently not in a private window.`
+    - Suggest: `cửa sổ riêng tư`
+    - en-US is 'You are currently not in a private window.' The repeated word is a copy error.
+- `welcome-back-page-info-link` — `browser/browser/aboutSessionRestore.ftl` — Passive marker missing: the sentence says the add-ons 'have deleted' rather than 'have been removed'
+    - Current: `Tiện ích mở rộng và tùy biến của bạn đã xóa`
+    - Source: `Your add-ons and customizations have been removed and your browser settings have been restored to their defaults. If this didn’t fix your issue, <a data-l10n-name="link-more">learn more about what you can do.</a>`
+    - Suggest: `Tiện ích mở rộng và tùy biến của bạn đã bị xóa`
+    - Without 'bị', the add-ons become the ones doing the deleting. en-US: 'Your add-ons and customizations have been removed'.
+- `crashed-report-sent` — `browser/browser/aboutTabCrashed.ftl` — Misspelling 'trở lên' for 'trở nên' (become)
+    - Current: `trở lên tốt hơn`
+    - Source: `Crash report already submitted; thank you for helping make { -brand-short-name } better!`
+    - Suggest: `trở nên tốt hơn`
+    - 'trở nên' means 'become'. 'trở lên' is a common error.
+- `crashed-request-help-message` — `browser/browser/aboutTabCrashed.ftl` — Common misspelling 'chuẩn đoán' for 'chẩn đoán' (diagnose)
+    - Current: `chuẩn đoán`
+    - Source: `Crash reports help us diagnose problems and make { -brand-short-name } better.`
+    - Suggest: `chẩn đoán`
+    - The standard spelling of 'diagnose' is 'chẩn đoán'.
+- `crashed-restore-all-button` — `browser/browser/aboutTabCrashed.ftl` — Spelling: 'toàn bổ' instead of 'toàn bộ'
+    - Current: `toàn bổ`
+    - Source: `Restore All Crashed Tabs`
+    - Suggest: `toàn bộ`
+    - Wrong tone mark. 'toàn bộ' means 'all'.
+- `account-multiple-tabs-arriving-from-multiple-devices` — `browser/browser/accounts.ftl` — The noun 'thẻ' (tabs) is missing after the count
+    - Current: `{ $tabCount } đã tới từ thiết bị đã kết nối của bạn`
+    - Source: `{$tabCount ->} [one] { $tabCount } tab has arrived from your connected devices [other] { $tabCount } tabs have arrived from your connected devices`
+    - Suggest: `{ $tabCount } thẻ đã tới từ các thiết bị đã kết nối của bạn`
+    - As written it reads 'N have arrived from your connected device', with no noun. The sibling strings include 'thẻ'.
+- `aiwindow-input-model-select-auto-description` — `browser/browser/aiWindow.ftl` — "model" is rendered as "mẫu" (template/sample), but everywhere else in this surface, including identical strings, it is "mô hình".
+    - Current: `chọn mẫu phù hợp nhất`
+    - Source: `{ -smart-window-brand-name } picks the best model for your task`
+    - Suggest: `chọn mô hình phù hợp nhất`
+    - The en-US refers to the AI model. The identical strings smart-window-model-auto and smartwindow-onboarding-model-auto-description use "mô hình". "mẫu" means template or sample, which is the wrong term here.
+- `identity-description-active-loaded-insecure` — `browser/browser/browser.ftl` — 'etc.' was written as 'vâng vâng' ('yes yes') instead of 'vân vân' / 'v.v.'
+    - Current: `vâng vâng`
+    - Source: `Information you share with this site could be viewed by others (like passwords, messages, credit cards, etc.).`
+    - Suggest: `v.v.`
+    - The Vietnamese for 'etc.' is 'vân vân' (v.v.). 'vâng vâng' means 'yes, yes'.
+- `identity-passive-loaded` — `browser/browser/browser.ftl` — Typo: 'thành phân' instead of 'thành phần' (parts)
+    - Current: `thành phân`
+    - Source: `Parts of this page are not secure (such as images).`
+    - Suggest: `thành phần`
+    - Missing tone mark changes the word. 'thành phần' means components/parts.
+- `quickactions-addons` — `browser/browser/browser.ftl` — Typo: 'tiện tích' instead of 'tiện ích'
+    - Current: `Xem tiện tích`
+    - Source: `View add-ons`
+    - Suggest: `Xem tiện ích`
+    - 'tiện tích' is not a word. The term used everywhere else is 'tiện ích'.
+- `main-context-menu-forward-2` — `browser/browser/browserContext.ftl` — The 'Forward' button label is the non-word 'Tiếc tục'
+    - Current: `Tiếc tục`
+    - Source: `accesskey: F aria-label: Forward tooltiptext: Go forward one page ({ $shortcut })`
+    - Suggest: `Tiến`
+    - 'Tiếc tục' is a misspelling of 'Tiếp tục' (continue), which is the wrong word anyway. The macOS item and customkeys use 'Tiến' for Forward. This label also feeds toolbar-button-forward-2.
+- `main-context-menu-forward-3` — `browser/browser/browserContext.ftl` — The 'Forward' aria-label is the non-word 'Tiếc tục'
+    - Current: `Tiếc tục`
+    - Source: `aria-label: Forward tooltiptext: Go forward one page ({ $shortcut })`
+    - Suggest: `Tiến`
+    - Same misspelling. Screen readers will read out a non-word.
+- `toolbar-button-forward-3` — `browser/browser/browserContext.ftl` — The 'Forward' toolbar label is the non-word 'Tiếc tục'
+    - Current: `Tiếc tục`
+    - Source: `label: Forward`
+    - Suggest: `Tiến`
+    - Same misspelling as main-context-menu-forward-2. 'Tiến' is the established term.
+- `crashed-subframe-message` — `browser/browser/contentCrash.ftl` — Misspelling 'bị vớ' (should mean 'crashed')
+    - Current: `đã bị vớ`
+    - Source: `<strong>Part of this page crashed.</strong> To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.`
+    - Suggest: `đã bị lỗi`
+    - 'vớ' means 'sock'. The matching .title string uses 'đã bị lỗi'.
+- `firefox-relay-get-unlimited-masks` — `browser/browser/firefoxRelay.ftl` — Typo: 'Muản lý' instead of 'Quản lý' (Manage)
+    - Current: `Muản lý mặt nạ`
+    - Source: `accesskey: M label: Manage masks`
+    - Suggest: `Quản lý mặt nạ`
+    - 'Muản' is not a word.
+- `firefoxview-tabpickup-password-locked-description-2` — `browser/browser/firefoxView.ftl` — Typo: 'ther' instead of 'thẻ'
+    - Current: `các ther`
+    - Source: `For your privacy, synced tabs are protected. Enter your { -brand-short-name } primary password to see tabs from your other devices.`
+    - Suggest: `các thẻ`
+    - Keyboard slip for 'thẻ' (tabs).
+- `ip-protection-bandwidth-left-this-month-gb` — `browser/browser/ipProtection.ftl` — Typo: 'tổng só' instead of 'tổng số'
+    - Current: `tổng só`
+    - Source: `{ $usageLeft } GB of { $maxUsage } GB left this month`
+    - Suggest: `tổng số`
+    - Wrong diacritic. The sibling strings use 'tổng số'.
+- `ip-protection-site-rule-duplicate-error` — `browser/browser/ipProtection.ftl` — Typo: 'Trạng' instead of 'Trang' (site/page)
+    - Current: `Trạng này`
+    - Source: `This site already has a rule.`
+    - Suggest: `Trang này`
+    - 'Trạng' is a different word. The error is about the website already having a rule.
+- `windows-10-eos-challenger-callout-title` — `browser/browser/newtab/asrouter.ftl` — Typo: 'điểm nhắn' should be 'điểm nhấn'.
+    - Current: `Đó chính là điểm nhắn.`
+    - Source: `{ -brand-product-name } isn’t preloaded like other Big Tech browsers. That’s the point.`
+    - Suggest: `Đó chính là điểm nhấn.`
+    - 'điểm nhấn' (the point/highlight) is what is meant. 'nhắn' means to send a message.
+- `newtab-carousel-play` — `browser/browser/newtab/newtab.ftl` — Spelling error: 'Tiêp' should be 'Tiếp'.
+    - Current: `Tiêp tục tự động phát`
+    - Source: `aria-label: Resume autoplay`
+    - Suggest: `Tiếp tục tự động phát`
+    - The accent is missing on 'Tiếp'.
+- `newtab-topic-selection-subtitle` — `browser/browser/newtab/newtab.ftl` — Ungrammatical double classifier 'Các người chuyên gia'.
+    - Current: `Các người chuyên gia giám tuyển`
+    - Source: `Choose two or more topics. Our expert curators prioritize stories tailored to your interests. Update anytime.`
+    - Suggest: `Các chuyên gia giám tuyển`
+    - 'người' is redundant before 'chuyên gia' after 'Các', which makes the phrase ungrammatical.
+- `newtab-widget-section-show-less` — `browser/browser/newtab/newtab.ftl` — Typo: 'ích' should be 'ít' (fewer).
+    - Current: `Hiện ích widget hơn`
+    - Source: `label: Show fewer widgets`
+    - Suggest: `Hiện ít widget hơn`
+    - 'Show fewer widgets' needs 'ít'. 'ích' is a different word and the label reads as garbled.
+- `smartwindow-existing-user-fx-tou-body` — `browser/browser/newtab/onboarding.ftl` — Typo: 'diều khoản' should be 'điều khoản'.
+    - Current: `diều khoản sử dụng`
+    - Source: `To use { -smart-window-brand-name }, please accept the <a data-l10n-name="terms_of_use">Terms of Use</a> and updated <a data-l10n-name="privacy_notice">Privacy Notice</a>.`
+    - Suggest: `điều khoản sử dụng`
+    - 'd' was typed in place of 'đ'.
+- `smartwindow-switcher-callout` — `browser/browser/newtab/onboarding.ftl` — Typo: 'thông mình' should be 'thông minh'.
+    - Current: `cửa sổ thông mình`
+    - Source: `Switch between Smart and Classic Windows anytime.`
+    - Suggest: `cửa sổ thông minh`
+    - Misspelling of 'thông minh' (smart).
+- `policy-DisableRemoteSettingsAndAcceptSecurityConsequences` — `browser/browser/policies/policies-descriptions.ftl` — Typo: 'tự xa' should be 'từ xa' (remote).
+    - Current: `cài đặt tự xa`
+    - Source: `Disable remote settings.`
+    - Suggest: `cài đặt từ xa`
+    - 'từ xa' means remote. 'tự xa' is not a word.
+- `policy-SkipTermsOfUse2` — `browser/browser/policies/policies-descriptions.ftl` — Typo: 'diều khoản' should be 'điều khoản'.
+    - Current: `diều khoản sử dụng thay mặt`
+    - Source: `Do not display the Terms of Use and Privacy Notice upon startup. You represent that you accept and have the authority to accept the Terms of Use on behalf of all individuals to whom you provide access to this browser.`
+    - Suggest: `điều khoản sử dụng thay mặt`
+    - 'd' was typed in place of 'đ'. The first mention in the same string is spelled correctly.
+- `httpsonly-radio-enabled-pbm` — `browser/browser/preferences/preferences.ftl` — The feature name 'HTTPS-Only Mode' loses its 'Only' and becomes 'HTTPS mode'.
+    - Current: `Chỉ kích hoạt chế độ HTTPS trong các cửa sổ riêng tư`
+    - Source: `label: Enable HTTPS-Only Mode in private windows only`
+    - Suggest: `Chỉ kích hoạt chế độ chỉ HTTPS trong các cửa sổ riêng tư`
+    - Every sibling string uses 'chế độ chỉ HTTPS'. Here 'Chỉ' was moved to the front as 'only enable', so the feature name no longer matches.
+- `protections-popup-footer-protection-label-custom` — `browser/browser/protectionsPanel.ftl` — The 'Custom' ETP level is 'Tùy chọn' here but 'Tùy chỉnh' in Settings.
+    - Current: `Tùy chọn`
+    - Source: `(value): Custom label: Custom`
+    - Suggest: `Tùy chỉnh`
+    - preferences.ftl names the same level 'Tùy chỉnh' (enhanced-tracking-protection-setting-custom). The panel footer should match it, and 'Tùy chọn' means 'Options'.
+- `refresh-profile` — `browser/browser/safeMode.ftl` — 'Refresh Firefox' is 'Cài đặt lại' ('Reinstall') here but 'Làm mới' everywhere else.
+    - Current: `Cài đặt lại { -brand-short-name }`
+    - Source: `label: Refresh { -brand-short-name }`
+    - Suggest: `Làm mới { -brand-short-name }`
+    - The very next string in this dialog says 'làm mới { -brand-short-name }', as do resetProfile.ftl, browser.ftl and asrouter.ftl. 'Cài đặt lại' suggests a reinstall.
+- `about-debugging-multiprocess-toolbox-description` — `devtools/client/aboutdebugging.ftl` — 'Process' is rendered as 'quy trình' (procedure)
+    - Current: `Quy trình chính và quy trình nội dung`
+    - Source: `Main Process and Content Processes for the target browser`
+    - Suggest: `Tiến trình chính và tiến trình nội dung`
+    - The same file and the rest of devtools use 'tiến trình' for an OS process. 'quy trình' means a workflow or procedure.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Hiệu ứng CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Hiệu ứng CSS`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Chuyển hình CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Chuyển hình CSS`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Hiệu ứng Script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Hiệu ứng Script`
+    - The source uses an em dash, and the em dash is the vi house dash.
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — The space before the opening parenthesis is missing.
+    - Current: `{ $iterationStart }({ $time })`
+    - Source: `Iteration start: { $iterationStart } ({ $time })`
+    - Suggest: `{ $iterationStart } ({ $time })`
+    - The source has a space between the value and the parenthesis. Without it, the number runs into the bracket in the visible text.
+- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — Missing space between the arrow and the URL.
+    - Current: `→{ $url }`
+    - Source: `View source in Style Editor → { $url }`
+    - Suggest: `→ { $url }`
+    - The en-US has a space after the arrow, and so does the sibling Debugger string. Without it the arrow runs straight into the URL.
+- `font-inspector-no-fonts-used` — `devtools/client/font-inspector.ftl` — "element" is translated as "các yếu tố" (plural "factors") instead of the DevTools term "phần tử".
+    - Current: `các yếu tố hiện tại`
+    - Source: `No fonts used on the current element.`
+    - Suggest: `phần tử hiện tại`
+    - Elsewhere in DevTools, a DOM element is "Phần tử" (e.g. changes-element-style-label). "Yếu tố" means factor, and the plural "các" does not fit the singular "current element".
+- `inspector.browserStyles.label` — `devtools/client/inspector.properties` — 'Styles' is rendered as 'Mẫu' (template)
+    - Current: `Mẫu trình duyệt`
+    - Source: `Browser Styles`
+    - Suggest: `Kiểu của trình duyệt`
+    - The nearby filter strings use 'kiểu' for styles, and toolbox-options uses 'Hiển thị kiểu của trình duyệt'. 'Mẫu' means template or sample.
+- `memory-individuals-state-fetching-full` — `devtools/client/memory.ftl` — "Individuals" (heap objects) is rendered as "cá nhân" (persons), inconsistent with "cá thể" used in the sibling error string.
+    - Current: `các cá nhân trong nhóm`
+    - Source: `Fetching individuals in group…`
+    - Suggest: `các cá thể trong nhóm`
+    - In the memory tool, individuals are object instances; "cá nhân" means individual people. memory-individuals-state-error-full correctly uses "cá thể".
+- `memory-label-display-call-stack` — `devtools/client/memory.ftl` — "JavaScript stack" is left in English, while the sibling strings translate it as "ngăn xếp JavaScript".
+    - Current: `JavaScript stack`
+    - Source: `title: Label objects by the JavaScript stack recorded when it was allocated`
+    - Suggest: `ngăn xếp JavaScript`
+    - memory-census-display-call-stack renders the same phrase as "ngăn xếp JavaScript". Leaving "stack" in English here is inconsistent.
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — "call stack" is translated as "ngăn xếp cuộc gọi" (a stack of phone calls), while the same string and its siblings use "ngăn xếp lệnh gọi".
+    - Current: `ngăn xếp cuộc gọi`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `ngăn xếp lệnh gọi`
+    - "cuộc gọi" means a phone call. The correct programming term, "lệnh gọi", is used later in this same string and in the other strings.
+- `heapview.field.count` — `devtools/client/memory.properties` — The 'Count' column is labelled 'Tổng số' (total), so it cannot be told apart from 'Total Count'
+    - Current: `Tổng số`
+    - Source: `Count`
+    - Suggest: `Số lượng`
+    - Count excludes subgroups and Total Count includes them. 'Tổng số' and 'Tổng cộng' both mean total.
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “Local Mode” but the string it names, `options-local-mode-label`, reads “Chế độ cục bộ (local mode)”
+    - Current: `Document này cũng có thể được tải từ “{ $url }” bằng “Local Mode” của DevTools, có thể bật trong bảng cài đặt.`
+    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
+    - Suggest: `Chế độ cục bộ (local mode)`
+    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `toolbox.debugTargetInfo.targetType.process` — `devtools/client/toolbox.properties` — 'Process' is rendered as 'Quá trình' instead of the locale's 'Tiến trình'
+    - Current: `Quá trình`
+    - Source: `Process`
+    - Suggest: `Tiến trình`
+    - Everywhere else, including the same file ('đa tiến trình', 'tiến trình chính'), the locale uses 'tiến trình' for an OS process.
+- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — "elements" is rendered as "yếu tố" (factor) instead of the established markup term "phần tử".
+    - Current: `các yếu tố “mglyph”`
+    - Source: `Use “alt” attribute to label “mglyph” elements.`
+    - Suggest: `các phần tử “mglyph”`
+    - In markup, "element" is translated as "phần tử" throughout the locale (e.g. "phần tử meta" in csp.properties). "yếu tố" means factor or component, which is the wrong term for a MathML element.
+- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — 'Blocked' is rendered as 'bị khóa' (locked), while the matching unblock message uses 'chặn'.
+    - Current: `hiện đã bị khóa`
+    - Source: `Requests to URL containing “{ $url }” are now blocked`
+    - Suggest: `hiện đã bị chặn`
+    - The :block and :unblock messages should use the same term. 'Chặn' is the correct word for blocking requests, and 'khóa' means lock.
+- `webconsole-editor-toolbar-next-expression-button-tooltip` — `devtools/shared/webconsole.ftl` — The code term "Expression" is rendered as "Biểu hiện" (manifestation/symptom) rather than "biểu thức".
+    - Current: `Biểu hiện tiếp theo`
+    - Source: `Next Expression`
+    - Suggest: `Biểu thức tiếp theo`
+    - A code expression is "biểu thức", which this same toolbar already uses in the execute button tooltip. "Biểu hiện" is the wrong term.
+- `webconsole-editor-toolbar-prev-expression-button-tooltip` — `devtools/shared/webconsole.ftl` — The code term "Expression" is rendered as "Biểu hiện" (manifestation/symptom) rather than "biểu thức".
+    - Current: `Biểu hiện trước đó`
+    - Source: `Previous Expression`
+    - Suggest: `Biểu thức trước đó`
+    - A code expression is "biểu thức", which this same toolbar already uses in the execute button tooltip ("Chạy biểu thức"). "Biểu hiện" means symptom or manifestation.
+- `webconsole.message.commands.blockedURL` — `devtools/shared/webconsole.properties` — 'Blocked' is rendered as 'khóa' (locked)
+    - Current: `hiện đã bị khóa`
+    - Source: `Requests to URL containing “%S” are now blocked`
+    - Suggest: `hiện đã bị chặn`
+    - Request blocking is 'chặn' everywhere else, including the :block usage text and the netmonitor strings.
+- `FullscreenDeniedNotFocusedTab` — `dom/chrome/dom/dom.properties` — "Element" is rendered as "yếu tố" instead of the usual "phần tử".
+    - Current: `yếu tố yêu cầu`
+    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
+    - Suggest: `phần tử yêu cầu`
+    - The same messages elsewhere use "phần tử" for a DOM element. "Yếu tố" means factor and is wrong here.
+- `KillAddonScriptGlobalMessage` — `dom/chrome/dom/dom.properties` — "extension script" is rendered as "tập lệnh mở rộng" (expanded script) instead of using the locale's term for extension.
+    - Current: `Ngăn tập lệnh mở rộng chạy`
+    - Source: `Prevent the extension script from running on this page until it next reloads`
+    - Suggest: `Ngăn tập lệnh của tiện ích mở rộng chạy`
+    - The locale translates 'extension' as 'tiện ích mở rộng', as in KillAddonScriptMessage. On its own, 'tập lệnh mở rộng' reads as 'extended script'.
+- `RemovedFullscreenElement` — `dom/chrome/dom/dom.properties` — "Element" is rendered as "yếu tố" instead of the usual "phần tử".
+    - Current: `yếu tố toàn màn hình`
+    - Source: `Exited fullscreen because fullscreen element was removed from document.`
+    - Suggest: `phần tử toàn màn hình`
+    - The same messages elsewhere use "phần tử" for a DOM element. "Yếu tố" means factor and is wrong here.
+- `WebExtensionUncheckedLastError` — `dom/chrome/dom/dom.properties` — The English verb "check" is left untranslated in the middle of a Vietnamese sentence.
+    - Current: `không được check`
+    - Source: `browser.runtime.lastError value was not checked: %S`
+    - Suggest: `không được kiểm tra`
+    - "checked" is ordinary prose, not an identifier. The locale translates it elsewhere as "kiểm tra".
+- `html-parser-error-deep-tree` — `dom/dom/htmlparser.ftl` — "elements" is rendered as "yếu tố" (factor) instead of the term "phần tử" used elsewhere in this file.
+    - Current: `513 yếu tố`
+    - Source: `The document tree is too deep. The tree will be flattened to be 513 elements deep.`
+    - Suggest: `513 phần tử`
+    - Every other string in this file translates HTML elements as "phần tử"; "yếu tố" means "factor" and is wrong here.
+- `html-parser-error-eof-without-gt` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
+    - Current: `">"`
+    - Source: `Saw end of file without the previous tag ending with “>”. Ignoring tag.`
+    - Suggest: `“>”`
+    - The source and the vi convention both use curly double quotes.
+- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
+    - Current: `"PUBLIC"`
+    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
+    - Suggest: `“PUBLIC”`
+    - The source and the vi convention both use curly double quotes.
+- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
+    - Current: `"SYSTEM"`
+    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
+    - Suggest: `“SYSTEM”`
+    - The source and the vi convention both use curly double quotes.
+- `html-parser-error-quirky-doctype` — `dom/dom/htmlparser.ftl` — "Quirky" is rendered as the insulting "què quặt" (crippled), which doesn't match the "chế độ Quirks" term in the verbose string.
+    - Current: `Doctype què quặt.`
+    - Source: `Quirky doctype. Expected “<!DOCTYPE html>”.`
+    - Suggest: `Doctype ở chế độ Quirks.`
+    - "Quirky" here refers to Quirks Mode, which the verbose string calls "chế độ Quirks". "què quặt" means crippled or lame and is both wrong and insulting.
+- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — The opening quote and the = sign are jumbled into the word “Ký tự”, so the text reads garbled.
+    - Current: `“=Ký tự " xuất hiện`
+    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
+    - Suggest: `Ký tự “=” xuất hiện`
+    - The en-US names the “=” character. Here the quotes and the character are out of place.
+- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The locale convention is typographic quotes, and the source uses ‘ ’.
+- _…and 41 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -68,30 +368,28 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,417 |
-| Missing strings | 615 |
+| Files | 367 |
+| Strings | 18,641 |
+| Missing strings | 414 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 1 |
 | Source-language spellings left unchanged | 0 |
-| Access keys not in their label | 714 |
+| Access keys not in their label | 718 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 76 |
+| Typography deviations from this locale's own norm | 69 |
 
 ### Completeness
 
-**615 strings** are not translated yet, concentrated in:
+**414 strings** are not translated yet, concentrated in:
 
-- `browser/browser/aiWindow.ftl` — 133
 - `devtools/client/debugger.properties` — 57
-- `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutWebauthn.ftl` — 42
 - `dom/chrome/dom/dom.properties` — 31
 - `devtools/client/tooltips.ftl` — 28
@@ -101,10 +399,8 @@ _Nothing retired._
 - `toolkit/toolkit/about/url-classifier.ftl` — 16
 - `browser/browser/newtab/newtab.ftl` — 14
 - `dom/dom/csp.ftl` — 11
-
-**Files absent from the locale:**
-
-- `browser/browser/customWidgets.ftl`
+- `dom/chrome/security/csp.properties` — 11
+- `devtools/client/perftools.ftl` — 11
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -114,24 +410,24 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 691, `curly-single` 194, `straight-double` 90 | **curly-double** |
-| apostrophe | `typographic` 196, `straight` 11 | **typographic** |
-| ellipsis | `char` 431, `ascii` 18 | **char** |
-| dash | `em` 74, `en` 3 | **em** |
+| quotes | `curly-double` 705, `curly-single` 211, `straight-double` 83 | **curly-double** |
+| apostrophe | `typographic` 213, `straight` 11 | **typographic** |
+| ellipsis | `char` 433, `ascii` 18 | **char** |
+| dash | `em` 79, `en` 3 | **em** |
 | nbsp | `space-before-punctuation` 6 | **space-before-punctuation** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **accesskey — 714 strings** — 714 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
-    - Affected: `addon-install-accept-button`, `addon-install-cancel-button`, `addon-manage-extensions-shortcuts`, `addon-open-about-debugging`, `addon-updates-reset-updates-to-automatic`, `addon-updates-reset-updates-to-manual`, `addon-updates-update-addons-automatically`, `addon-updates-view-updates`, `addressbar-locbar-bookmarks-option`, `addressbar-locbar-clipboard-option`, `addressbar-locbar-engines-option-1`, `addressbar-locbar-openpage-option` …and 695 more
-- **typography — 76 strings** — 76 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `about-debugging-network-location-form-duplicate`, `about-debugging-network-location-form-invalid`, `about-debugging-setup-usb-status-updating`, `about-debugging-setup-usb-updating-button`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `about-unloads-column-weight`, `accessibility-progress-finishing`, `badApp`, `browser-languages-downloading` …and 63 more
+- **accesskey — 718 strings** — 718 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
+    - Affected: `addon-install-accept-button`, `addon-install-cancel-button`, `addon-manage-extensions-shortcuts`, `addon-open-about-debugging`, `addon-updates-reset-updates-to-automatic`, `addon-updates-reset-updates-to-manual`, `addon-updates-update-addons-automatically`, `addon-updates-view-updates`, `addressbar-locbar-bookmarks-option`, `addressbar-locbar-clipboard-option`, `addressbar-locbar-engines-option-1`, `addressbar-locbar-openpage-option` …and 699 more
+- **typography — 69 strings** — 69 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `about-debugging-network-location-form-duplicate`, `about-debugging-network-location-form-invalid`, `about-debugging-setup-usb-status-updating`, `about-debugging-setup-usb-updating-button`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `about-unloads-column-weight`, `accessibility-progress-finishing`, `badApp`, `browser-languages-downloading` …and 56 more
 
 ---
 
-## 3. Open findings (604)
+## 3. Open findings (507)
 
 > **Reads as a deliberate edit (4).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -160,10 +456,10 @@ _Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 191 |
-| 2 | Wrong content (says something other than the English) | 262 |
-| 3 | Degraded language (grammar, spelling, terminology) | 111 |
-| 4 | Cosmetic (typography, spacing) | 40 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 154 |
+| 2 | Wrong content (says something other than the English) | 258 |
+| 3 | Degraded language (grammar, spelling, terminology) | 80 |
+| 4 | Cosmetic (typography, spacing) | 15 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -531,6 +827,11 @@ _Also listed under their own category below._
     - Source: `File moved or missing`
     - Suggest: `bị di chuyển hoặc bị mất`
     - The en-US says the file was moved or is missing (the comment says it is no longer at the original folder). "bị xoá" means deleted, which the browser cannot know, and it collides with the separate "File deleted" string.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is translated as the rules of the user's own website, when it means the user's rules for websites.
+    - Current: `Các quy tắc của trang web của bạn`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Các quy tắc trang web của bạn`
+    - In the en-US, "website rules" means the per-site VPN rules the user sets. "quy tắc của trang web của bạn" reads as "the rules of your website", as if the user owned a site.
 - `ipprotection-holiday-promo-offramp-description` — `browser/browser/ipProtection.ftl` — The monthly VPN data limit is translated as a monthly storage capacity limit.
     - Current: `Giới hạn dung lượng lưu trữ hàng tháng`
     - Source: `On public Wi-Fi or shopping? Use VPN to help keep your browsing private. Your { $maxUsage } GB monthly limit returns February 1.`
@@ -766,12 +1067,7 @@ _Also listed under their own category below._
     - Source: `marquee`
     - Suggest: `vùng chữ chạy`
     - The WAI-ARIA marquee role means a live region of scrolling, non-essential information (like a ticker). "vùng đánh dấu" means a marked region, so screen-reader users hear the wrong idea, closer to a highlight or selection.
-- `DeprecatedTestingAttributeWarning` — `dom/chrome/dom/dom.properties` — Message translated despite the developer note saying not to translate this testing-only string.
-    - Current: `TestingDeprecatedInterface.deprecatedAttribute là thuộc tính chỉ thử nghiệm và đây là thông báo thử nghiệm đã dừng phát triển.`
-    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
-    - Suggest: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
-    - Developer comment: "Do not translate this message. It's just testing only."
-- _…and 133 more; see `state/` for the full list._
+- _…and 135 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -1075,265 +1371,20 @@ _Also listed under their own category below._
     - Source: `Almost standards mode doctype. Expected “<!DOCTYPE html>”.`
     - Suggest: `gần đạt chuẩn`
     - 'Almost standards' means nearly meeting the standard, which is 'đạt chuẩn'. 'đặt' (to place) is a spelling error here.
-- _…and 53 more; see `state/` for the full list._
+- _…and 52 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — Typo: 'Quyên gói' instead of 'Quyên góp' (donate)
-    - Current: `Quyên gói tài chính`
-    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
-    - Suggest: `Quyên góp tài chính`
-    - 'Quyên gói' isn't a word. The sibling string 'helpus' correctly says 'Quyên góp tài chính'.
-- `about-private-browsing-not-private` — `browser/browser/aboutPrivateBrowsing.ftl` — The word 'riêng tư' appears twice in a row
-    - Current: `cửa sổ riêng tư riêng tư`
-    - Source: `You are currently not in a private window.`
-    - Suggest: `cửa sổ riêng tư`
-    - en-US is 'You are currently not in a private window.' The repeated word is a copy error.
-- `welcome-back-page-info-link` — `browser/browser/aboutSessionRestore.ftl` — Passive marker missing: the sentence says the add-ons 'have deleted' rather than 'have been removed'
-    - Current: `Tiện ích mở rộng và tùy biến của bạn đã xóa`
-    - Source: `Your add-ons and customizations have been removed and your browser settings have been restored to their defaults. If this didn’t fix your issue, <a data-l10n-name="link-more">learn more about what you can do.</a>`
-    - Suggest: `Tiện ích mở rộng và tùy biến của bạn đã bị xóa`
-    - Without 'bị', the add-ons become the ones doing the deleting. en-US: 'Your add-ons and customizations have been removed'.
-- `crashed-report-sent` — `browser/browser/aboutTabCrashed.ftl` — Misspelling 'trở lên' for 'trở nên' (become)
-    - Current: `trở lên tốt hơn`
-    - Source: `Crash report already submitted; thank you for helping make { -brand-short-name } better!`
-    - Suggest: `trở nên tốt hơn`
-    - 'trở nên' means 'become'. 'trở lên' is a common error.
-- `crashed-request-help-message` — `browser/browser/aboutTabCrashed.ftl` — Common misspelling 'chuẩn đoán' for 'chẩn đoán' (diagnose)
-    - Current: `chuẩn đoán`
-    - Source: `Crash reports help us diagnose problems and make { -brand-short-name } better.`
-    - Suggest: `chẩn đoán`
-    - The standard spelling of 'diagnose' is 'chẩn đoán'.
-- `crashed-restore-all-button` — `browser/browser/aboutTabCrashed.ftl` — Spelling: 'toàn bổ' instead of 'toàn bộ'
-    - Current: `toàn bổ`
-    - Source: `Restore All Crashed Tabs`
-    - Suggest: `toàn bộ`
-    - Wrong tone mark. 'toàn bộ' means 'all'.
-- `account-multiple-tabs-arriving-from-multiple-devices` — `browser/browser/accounts.ftl` — The noun 'thẻ' (tabs) is missing after the count
-    - Current: `{ $tabCount } đã tới từ thiết bị đã kết nối của bạn`
-    - Source: `{$tabCount ->} [one] { $tabCount } tab has arrived from your connected devices [other] { $tabCount } tabs have arrived from your connected devices`
-    - Suggest: `{ $tabCount } thẻ đã tới từ các thiết bị đã kết nối của bạn`
-    - As written it reads 'N have arrived from your connected device', with no noun. The sibling strings include 'thẻ'.
-- `aiwindow-input-model-select-auto-description` — `browser/browser/aiWindow.ftl` — "model" is rendered as "mẫu" (template/sample), but everywhere else in this surface, including identical strings, it is "mô hình".
-    - Current: `chọn mẫu phù hợp nhất`
-    - Source: `{ -smart-window-brand-name } picks the best model for your task`
-    - Suggest: `chọn mô hình phù hợp nhất`
-    - The en-US refers to the AI model. The identical strings smart-window-model-auto and smartwindow-onboarding-model-auto-description use "mô hình". "mẫu" means template or sample, which is the wrong term here.
-- `identity-description-active-loaded-insecure` — `browser/browser/browser.ftl` — 'etc.' was written as 'vâng vâng' ('yes yes') instead of 'vân vân' / 'v.v.'
-    - Current: `vâng vâng`
-    - Source: `Information you share with this site could be viewed by others (like passwords, messages, credit cards, etc.).`
-    - Suggest: `v.v.`
-    - The Vietnamese for 'etc.' is 'vân vân' (v.v.). 'vâng vâng' means 'yes, yes'.
-- `identity-passive-loaded` — `browser/browser/browser.ftl` — Typo: 'thành phân' instead of 'thành phần' (parts)
-    - Current: `thành phân`
-    - Source: `Parts of this page are not secure (such as images).`
-    - Suggest: `thành phần`
-    - Missing tone mark changes the word. 'thành phần' means components/parts.
-- `quickactions-addons` — `browser/browser/browser.ftl` — Typo: 'tiện tích' instead of 'tiện ích'
-    - Current: `Xem tiện tích`
-    - Source: `View add-ons`
-    - Suggest: `Xem tiện ích`
-    - 'tiện tích' is not a word. The term used everywhere else is 'tiện ích'.
-- `main-context-menu-forward-2` — `browser/browser/browserContext.ftl` — The 'Forward' button label is the non-word 'Tiếc tục'
-    - Current: `Tiếc tục`
-    - Source: `accesskey: F aria-label: Forward tooltiptext: Go forward one page ({ $shortcut })`
-    - Suggest: `Tiến`
-    - 'Tiếc tục' is a misspelling of 'Tiếp tục' (continue), which is the wrong word anyway. The macOS item and customkeys use 'Tiến' for Forward. This label also feeds toolbar-button-forward-2.
-- `main-context-menu-forward-3` — `browser/browser/browserContext.ftl` — The 'Forward' aria-label is the non-word 'Tiếc tục'
-    - Current: `Tiếc tục`
-    - Source: `aria-label: Forward tooltiptext: Go forward one page ({ $shortcut })`
-    - Suggest: `Tiến`
-    - Same misspelling. Screen readers will read out a non-word.
-- `toolbar-button-forward-3` — `browser/browser/browserContext.ftl` — The 'Forward' toolbar label is the non-word 'Tiếc tục'
-    - Current: `Tiếc tục`
-    - Source: `label: Forward`
-    - Suggest: `Tiến`
-    - Same misspelling as main-context-menu-forward-2. 'Tiến' is the established term.
-- `crashed-subframe-message` — `browser/browser/contentCrash.ftl` — Misspelling 'bị vớ' (should mean 'crashed')
-    - Current: `đã bị vớ`
-    - Source: `<strong>Part of this page crashed.</strong> To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.`
-    - Suggest: `đã bị lỗi`
-    - 'vớ' means 'sock'. The matching .title string uses 'đã bị lỗi'.
-- `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — `default-browser-guidance-notification-body-instruction-win10` quotes “Trình duyệt Web” but the string it names, `desktop-entry-generic-name`, reads “Trình duyệt web”
-    - Current: `Bước 1: Đi tới Cài đặt > Ứng dụng mặc định Bước 2: Cuộn xuống đến “Trình duyệt Web” Bước 3: Chọn { -brand-short-name }`
-    - Source: `Step 1: Go to Settings > Default apps Step 2: Scroll down to “Web browser” Step 3: Select and choose { -brand-short-name }`
-    - Suggest: `Trình duyệt web`
-    - In the source this string quotes “Web browser”, which is exactly the value of `desktop-entry-generic-name` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `downloads-state-blocked-parental-controls` — `browser/browser/downloads.ftl` — "Parental Controls" is rendered as the odd "trình kiểm soát con" instead of the Windows feature name.
     - Current: `trình kiểm soát con`
     - Source: `Blocked by Parental Controls`
     - Suggest: `Kiểm soát của phụ huynh`
     - The developer comment asks for the Windows feature name to be used consistently. "trình kiểm soát con" reads literally as "child controller" and does not match the Vietnamese Windows name for Parental Controls.
-- `firefox-relay-get-unlimited-masks` — `browser/browser/firefoxRelay.ftl` — Typo: 'Muản lý' instead of 'Quản lý' (Manage)
-    - Current: `Muản lý mặt nạ`
-    - Source: `accesskey: M label: Manage masks`
-    - Suggest: `Quản lý mặt nạ`
-    - 'Muản' is not a word.
-- `firefoxview-tabpickup-password-locked-description-2` — `browser/browser/firefoxView.ftl` — Typo: 'ther' instead of 'thẻ'
-    - Current: `các ther`
-    - Source: `For your privacy, synced tabs are protected. Enter your { -brand-short-name } primary password to see tabs from your other devices.`
-    - Suggest: `các thẻ`
-    - Keyboard slip for 'thẻ' (tabs).
-- `ip-protection-bandwidth-left-this-month-gb` — `browser/browser/ipProtection.ftl` — Typo: 'tổng só' instead of 'tổng số'
-    - Current: `tổng só`
-    - Source: `{ $usageLeft } GB of { $maxUsage } GB left this month`
-    - Suggest: `tổng số`
-    - Wrong diacritic. The sibling strings use 'tổng số'.
-- `ip-protection-site-rule-duplicate-error` — `browser/browser/ipProtection.ftl` — Typo: 'Trạng' instead of 'Trang' (site/page)
-    - Current: `Trạng này`
-    - Source: `This site already has a rule.`
-    - Suggest: `Trang này`
-    - 'Trạng' is a different word. The error is about the website already having a rule.
-- `windows-10-eos-challenger-callout-title` — `browser/browser/newtab/asrouter.ftl` — Typo: 'điểm nhắn' should be 'điểm nhấn'.
-    - Current: `Đó chính là điểm nhắn.`
-    - Source: `{ -brand-product-name } isn’t preloaded like other Big Tech browsers. That’s the point.`
-    - Suggest: `Đó chính là điểm nhấn.`
-    - 'điểm nhấn' (the point/highlight) is what is meant. 'nhắn' means to send a message.
-- `newtab-carousel-play` — `browser/browser/newtab/newtab.ftl` — Spelling error: 'Tiêp' should be 'Tiếp'.
-    - Current: `Tiêp tục tự động phát`
-    - Source: `aria-label: Resume autoplay`
-    - Suggest: `Tiếp tục tự động phát`
-    - The accent is missing on 'Tiếp'.
-- `newtab-topic-selection-subtitle` — `browser/browser/newtab/newtab.ftl` — Ungrammatical double classifier 'Các người chuyên gia'.
-    - Current: `Các người chuyên gia giám tuyển`
-    - Source: `Choose two or more topics. Our expert curators prioritize stories tailored to your interests. Update anytime.`
-    - Suggest: `Các chuyên gia giám tuyển`
-    - 'người' is redundant before 'chuyên gia' after 'Các', which makes the phrase ungrammatical.
-- `newtab-widget-section-show-less` — `browser/browser/newtab/newtab.ftl` — Typo: 'ích' should be 'ít' (fewer).
-    - Current: `Hiện ích widget hơn`
-    - Source: `label: Show fewer widgets`
-    - Suggest: `Hiện ít widget hơn`
-    - 'Show fewer widgets' needs 'ít'. 'ích' is a different word and the label reads as garbled.
-- `smartwindow-existing-user-fx-tou-body` — `browser/browser/newtab/onboarding.ftl` — Typo: 'diều khoản' should be 'điều khoản'.
-    - Current: `diều khoản sử dụng`
-    - Source: `To use { -smart-window-brand-name }, please accept the <a data-l10n-name="terms_of_use">Terms of Use</a> and updated <a data-l10n-name="privacy_notice">Privacy Notice</a>.`
-    - Suggest: `điều khoản sử dụng`
-    - 'd' was typed in place of 'đ'.
-- `smartwindow-switcher-callout` — `browser/browser/newtab/onboarding.ftl` — Typo: 'thông mình' should be 'thông minh'.
-    - Current: `cửa sổ thông mình`
-    - Source: `Switch between Smart and Classic Windows anytime.`
-    - Suggest: `cửa sổ thông minh`
-    - Misspelling of 'thông minh' (smart).
-- `policy-DisableRemoteSettingsAndAcceptSecurityConsequences` — `browser/browser/policies/policies-descriptions.ftl` — Typo: 'tự xa' should be 'từ xa' (remote).
-    - Current: `cài đặt tự xa`
-    - Source: `Disable remote settings.`
-    - Suggest: `cài đặt từ xa`
-    - 'từ xa' means remote. 'tự xa' is not a word.
-- `policy-SkipTermsOfUse2` — `browser/browser/policies/policies-descriptions.ftl` — Typo: 'diều khoản' should be 'điều khoản'.
-    - Current: `diều khoản sử dụng thay mặt`
-    - Source: `Do not display the Terms of Use and Privacy Notice upon startup. You represent that you accept and have the authority to accept the Terms of Use on behalf of all individuals to whom you provide access to this browser.`
-    - Suggest: `điều khoản sử dụng thay mặt`
-    - 'd' was typed in place of 'đ'. The first mention in the same string is spelled correctly.
-- `httpsonly-radio-enabled-pbm` — `browser/browser/preferences/preferences.ftl` — The feature name 'HTTPS-Only Mode' loses its 'Only' and becomes 'HTTPS mode'.
-    - Current: `Chỉ kích hoạt chế độ HTTPS trong các cửa sổ riêng tư`
-    - Source: `label: Enable HTTPS-Only Mode in private windows only`
-    - Suggest: `Chỉ kích hoạt chế độ chỉ HTTPS trong các cửa sổ riêng tư`
-    - Every sibling string uses 'chế độ chỉ HTTPS'. Here 'Chỉ' was moved to the front as 'only enable', so the feature name no longer matches.
-- `protections-popup-footer-protection-label-custom` — `browser/browser/protectionsPanel.ftl` — The 'Custom' ETP level is 'Tùy chọn' here but 'Tùy chỉnh' in Settings.
-    - Current: `Tùy chọn`
-    - Source: `(value): Custom label: Custom`
-    - Suggest: `Tùy chỉnh`
-    - preferences.ftl names the same level 'Tùy chỉnh' (enhanced-tracking-protection-setting-custom). The panel footer should match it, and 'Tùy chọn' means 'Options'.
-- `refresh-profile` — `browser/browser/safeMode.ftl` — 'Refresh Firefox' is 'Cài đặt lại' ('Reinstall') here but 'Làm mới' everywhere else.
-    - Current: `Cài đặt lại { -brand-short-name }`
-    - Source: `label: Refresh { -brand-short-name }`
-    - Suggest: `Làm mới { -brand-short-name }`
-    - The very next string in this dialog says 'làm mới { -brand-short-name }', as do resetProfile.ftl, browser.ftl and asrouter.ftl. 'Cài đặt lại' suggests a reinstall.
-- `about-debugging-multiprocess-toolbox-description` — `devtools/client/aboutdebugging.ftl` — 'Process' is rendered as 'quy trình' (procedure)
-    - Current: `Quy trình chính và quy trình nội dung`
-    - Source: `Main Process and Content Processes for the target browser`
-    - Suggest: `Tiến trình chính và tiến trình nội dung`
-    - The same file and the rest of devtools use 'tiến trình' for an OS process. 'quy trình' means a workflow or procedure.
-- `font-inspector-no-fonts-used` — `devtools/client/font-inspector.ftl` — "element" is translated as "các yếu tố" (plural "factors") instead of the DevTools term "phần tử".
-    - Current: `các yếu tố hiện tại`
-    - Source: `No fonts used on the current element.`
-    - Suggest: `phần tử hiện tại`
-    - Elsewhere in DevTools, a DOM element is "Phần tử" (e.g. changes-element-style-label). "Yếu tố" means factor, and the plural "các" does not fit the singular "current element".
-- `inspector.browserStyles.label` — `devtools/client/inspector.properties` — 'Styles' is rendered as 'Mẫu' (template)
-    - Current: `Mẫu trình duyệt`
-    - Source: `Browser Styles`
-    - Suggest: `Kiểu của trình duyệt`
-    - The nearby filter strings use 'kiểu' for styles, and toolbox-options uses 'Hiển thị kiểu của trình duyệt'. 'Mẫu' means template or sample.
-- `memory-individuals-state-fetching-full` — `devtools/client/memory.ftl` — "Individuals" (heap objects) is rendered as "cá nhân" (persons), inconsistent with "cá thể" used in the sibling error string.
-    - Current: `các cá nhân trong nhóm`
-    - Source: `Fetching individuals in group…`
-    - Suggest: `các cá thể trong nhóm`
-    - In the memory tool, individuals are object instances; "cá nhân" means individual people. memory-individuals-state-error-full correctly uses "cá thể".
-- `memory-label-display-call-stack` — `devtools/client/memory.ftl` — "JavaScript stack" is left in English, while the sibling strings translate it as "ngăn xếp JavaScript".
-    - Current: `JavaScript stack`
-    - Source: `title: Label objects by the JavaScript stack recorded when it was allocated`
-    - Suggest: `ngăn xếp JavaScript`
-    - memory-census-display-call-stack renders the same phrase as "ngăn xếp JavaScript". Leaving "stack" in English here is inconsistent.
-- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — "call stack" is translated as "ngăn xếp cuộc gọi" (a stack of phone calls), while the same string and its siblings use "ngăn xếp lệnh gọi".
-    - Current: `ngăn xếp cuộc gọi`
-    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
-    - Suggest: `ngăn xếp lệnh gọi`
-    - "cuộc gọi" means a phone call. The correct programming term, "lệnh gọi", is used later in this same string and in the other strings.
-- `heapview.field.count` — `devtools/client/memory.properties` — The 'Count' column is labelled 'Tổng số' (total), so it cannot be told apart from 'Total Count'
-    - Current: `Tổng số`
-    - Source: `Count`
-    - Suggest: `Số lượng`
-    - Count excludes subgroups and Total Count includes them. 'Tổng số' and 'Tổng cộng' both mean total.
-- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “Local Mode” but the string it names, `options-local-mode-label`, reads “Chế độ cục bộ (local mode)”
-    - Current: `Document này cũng có thể được tải từ “{ $url }” bằng “Local Mode” của DevTools, có thể bật trong bảng cài đặt.`
-    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
-    - Suggest: `Chế độ cục bộ (local mode)`
-    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `toolbox.debugTargetInfo.targetType.process` — `devtools/client/toolbox.properties` — 'Process' is rendered as 'Quá trình' instead of the locale's 'Tiến trình'
-    - Current: `Quá trình`
-    - Source: `Process`
-    - Suggest: `Tiến trình`
-    - Everywhere else, including the same file ('đa tiến trình', 'tiến trình chính'), the locale uses 'tiến trình' for an OS process.
-- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — "elements" is rendered as "yếu tố" (factor) instead of the established markup term "phần tử".
-    - Current: `các yếu tố “mglyph”`
-    - Source: `Use “alt” attribute to label “mglyph” elements.`
-    - Suggest: `các phần tử “mglyph”`
-    - In markup, "element" is translated as "phần tử" throughout the locale (e.g. "phần tử meta" in csp.properties). "yếu tố" means factor or component, which is the wrong term for a MathML element.
 - `rule.togglePseudo.tooltip` — `devtools/shared/styleinspector.properties` — 'Pseudo-classes' is rendered as 'lớp giả định' (hypothetical classes)
     - Current: `Chuyển đổi các lớp giả định`
     - Source: `Toggle pseudo-classes`
     - Suggest: `Bật/tắt các lớp giả`
     - The identical tooltip in inspector.properties uses 'lớp giả'. 'giả định' means assumed or hypothetical.
-- `webconsole-commands-blocked-url` — `devtools/shared/webconsole-commands.ftl` — 'Blocked' is rendered as 'bị khóa' (locked), while the matching unblock message uses 'chặn'.
-    - Current: `hiện đã bị khóa`
-    - Source: `Requests to URL containing “{ $url }” are now blocked`
-    - Suggest: `hiện đã bị chặn`
-    - The :block and :unblock messages should use the same term. 'Chặn' is the correct word for blocking requests, and 'khóa' means lock.
-- `webconsole-editor-toolbar-next-expression-button-tooltip` — `devtools/shared/webconsole.ftl` — The code term "Expression" is rendered as "Biểu hiện" (manifestation/symptom) rather than "biểu thức".
-    - Current: `Biểu hiện tiếp theo`
-    - Source: `Next Expression`
-    - Suggest: `Biểu thức tiếp theo`
-    - A code expression is "biểu thức", which this same toolbar already uses in the execute button tooltip. "Biểu hiện" is the wrong term.
-- `webconsole-editor-toolbar-prev-expression-button-tooltip` — `devtools/shared/webconsole.ftl` — The code term "Expression" is rendered as "Biểu hiện" (manifestation/symptom) rather than "biểu thức".
-    - Current: `Biểu hiện trước đó`
-    - Source: `Previous Expression`
-    - Suggest: `Biểu thức trước đó`
-    - A code expression is "biểu thức", which this same toolbar already uses in the execute button tooltip ("Chạy biểu thức"). "Biểu hiện" means symptom or manifestation.
-- `webconsole.message.commands.blockedURL` — `devtools/shared/webconsole.properties` — 'Blocked' is rendered as 'khóa' (locked)
-    - Current: `hiện đã bị khóa`
-    - Source: `Requests to URL containing “%S” are now blocked`
-    - Suggest: `hiện đã bị chặn`
-    - Request blocking is 'chặn' everywhere else, including the :block usage text and the netmonitor strings.
-- `FullscreenDeniedNotFocusedTab` — `dom/chrome/dom/dom.properties` — "Element" is rendered as "yếu tố" instead of the usual "phần tử".
-    - Current: `yếu tố yêu cầu`
-    - Source: `Request for fullscreen was denied because requesting element is not in the currently focused tab.`
-    - Suggest: `phần tử yêu cầu`
-    - The same messages elsewhere use "phần tử" for a DOM element. "Yếu tố" means factor and is wrong here.
-- `KillAddonScriptGlobalMessage` — `dom/chrome/dom/dom.properties` — "extension script" is rendered as "tập lệnh mở rộng" (expanded script) instead of using the locale's term for extension.
-    - Current: `Ngăn tập lệnh mở rộng chạy`
-    - Source: `Prevent the extension script from running on this page until it next reloads`
-    - Suggest: `Ngăn tập lệnh của tiện ích mở rộng chạy`
-    - The locale translates 'extension' as 'tiện ích mở rộng', as in KillAddonScriptMessage. On its own, 'tập lệnh mở rộng' reads as 'extended script'.
-- `RemovedFullscreenElement` — `dom/chrome/dom/dom.properties` — "Element" is rendered as "yếu tố" instead of the usual "phần tử".
-    - Current: `yếu tố toàn màn hình`
-    - Source: `Exited fullscreen because fullscreen element was removed from document.`
-    - Suggest: `phần tử toàn màn hình`
-    - The same messages elsewhere use "phần tử" for a DOM element. "Yếu tố" means factor and is wrong here.
-- `WebExtensionUncheckedLastError` — `dom/chrome/dom/dom.properties` — The English verb "check" is left untranslated in the middle of a Vietnamese sentence.
-    - Current: `không được check`
-    - Source: `browser.runtime.lastError value was not checked: %S`
-    - Suggest: `không được kiểm tra`
-    - "checked" is ordinary prose, not an identifier. The locale translates it elsewhere as "kiểm tra".
 - `WindowCloseByScriptBlockedWarning` — `dom/chrome/dom/dom.properties` — "script" is left in English and the sentence narrows "opened by a script" to windows the script itself created.
     - Current: `Một script chỉ được phép đóng cửa sổ do nó tạo ra.`
     - Source: `Scripts may only close windows that were opened by a script.`
@@ -1374,45 +1425,89 @@ _Also listed under their own category below._
     - Source: `Consecutive hyphens did not terminate a comment. “--” is not permitted inside a comment, but e.g. “- -” is.`
     - Suggest: `nhưng chẳng hạn “- -” thì được phép`
     - “e.g.” is not Vietnamese. It should be translated as “chẳng hạn” or “ví dụ”.
-- `html-parser-error-deep-tree` — `dom/dom/htmlparser.ftl` — "elements" is rendered as "yếu tố" (factor) instead of the term "phần tử" used elsewhere in this file.
-    - Current: `513 yếu tố`
-    - Source: `The document tree is too deep. The tree will be flattened to be 513 elements deep.`
-    - Suggest: `513 phần tử`
-    - Every other string in this file translates HTML elements as "phần tử"; "yếu tố" means "factor" and is wrong here.
-- _…and 36 more; see `state/` for the full list._
+- `layout-compositor-animation-warning-maybe-anchor-or-ancestor-of` — `dom/dom/layout.ftl` — "compositor", "animations" and other terms are left in English, while the strings around it already translate them.
+    - Current: `Không thể chạy animations của potential anchor và các ancestors của nó trên compositor`
+    - Source: `Animations of a potential anchor and their ancestors cannot be run on the compositor`
+    - Suggest: `Không thể chạy hoạt ảnh của phần tử neo tiềm năng và các phần tử tổ tiên của nó trên bộ tổng hợp`
+    - The other compositor warnings use "bộ tổng hợp" and "hoạt ảnh"/"hình động". This one is a half-English mix.
+- `SEC_ERROR_PKCS12_IMPORTING_CERT_CHAIN` — `security/manager/chrome/pipnss/nsserrors.properties` — "certificate chain" is left in English.
+    - Current: `certificate chain`
+    - Source: `Unable to import. Error attempting to import certificate chain.`
+    - Suggest: `chuỗi chứng chỉ`
+    - The locale translates certificate as "chứng chỉ" throughout this file.
+- `SSL_ERROR_CIPHER_DISALLOWED_FOR_VERSION` — `security/manager/chrome/pipnss/nsserrors.properties` — "peer" is left in English, unlike the rest of the file.
+    - Current: `SSL peer đã chọn`
+    - Source: `SSL peer selected a cipher suite disallowed for the selected protocol version.`
+    - Suggest: `Máy ngang hàng SSL đã chọn`
+    - Every other string in this file translates "peer" as "máy ngang hàng".
+- `SSL_ERROR_EXPORT_ONLY_SERVER` — `security/manager/chrome/pipnss/nsserrors.properties` — "Peer" is left in English, although the locale translates it as "máy ngang hàng" elsewhere.
+    - Current: `Peer không hỗ trợ`
+    - Source: `Unable to communicate securely. Peer does not support high-grade encryption.`
+    - Suggest: `Máy ngang hàng không hỗ trợ`
+    - Inconsistent terminology: other strings in this file render peer as "máy ngang hàng".
+- `SSL_ERROR_US_ONLY_SERVER` — `security/manager/chrome/pipnss/nsserrors.properties` — "Peer" is left in English, although the locale translates it as "máy ngang hàng" elsewhere.
+    - Current: `Peer yêu cầu`
+    - Source: `Unable to communicate securely. Peer requires high-grade encryption which is not supported.`
+    - Suggest: `Máy ngang hàng yêu cầu`
+    - Inconsistent terminology: other strings in this file render peer as "máy ngang hàng".
+- `add-module-failure` — `security/manager/security/certificates/deviceManager.ftl` — "module" was left in English, while the same file uses "mô-đun" elsewhere.
+    - Current: `Không thể thêm module`
+    - Source: `Unable to add module`
+    - Suggest: `Không thể thêm mô-đun`
+    - devinfo-modname and load-module-help-empty-module-name both use "Mô-đun", so this string is inconsistent with the rest of the surface.
+- `del-module-error` — `security/manager/security/certificates/deviceManager.ftl` — "module" was left in English, while the same file uses "mô-đun" elsewhere.
+    - Current: `Không thể xóa module`
+    - Source: `Unable to delete module`
+    - Suggest: `Không thể xóa mô-đun`
+    - Other strings in this file use "mô-đun", so this string is inconsistent.
+- `del-module-warning` — `security/manager/security/certificates/deviceManager.ftl` — "module" was left in English, while the same file uses "mô-đun" elsewhere.
+    - Current: `xóa module bảo mật`
+    - Source: `Are you sure you want to delete this security module?`
+    - Suggest: `xóa mô-đun bảo mật`
+    - Other strings in this file use "mô-đun", so this string is inconsistent.
+- `load-device-info` — `security/manager/security/certificates/deviceManager.ftl` — "module" is left in English, but the same dialog uses "mô-đun".
+    - Current: `module bạn muốn thêm`
+    - Source: `Enter the information for the module you want to add.`
+    - Suggest: `mô-đun bạn muốn thêm`
+    - Sibling strings (load-device-modname, load-device-filename, devmgr-devlist) consistently use the Vietnamese "mô-đun".
+- `load-device-modname-default` — `security/manager/security/certificates/deviceManager.ftl` — "Module" is left in English, but the same dialog uses "mô-đun".
+    - Current: `Module PKCS#11 Mới`
+    - Source: `value: New PKCS#11 Module`
+    - Suggest: `Mô-đun PKCS#11 mới`
+    - It is inconsistent with "Tên mô-đun" and "Tên tập tin mô-đun" in the same dialog.
+- `about-webauthn-info-subsection-title` — `toolkit/toolkit/about/aboutWebauthn.ftl` — 'Authenticator info' is rendered with the same term the page uses for 'credentials'.
+    - Current: `Thông tin xác thực`
+    - Source: `Authenticator info`
+    - Suggest: `Thông tin trình xác thực`
+    - 'Thông tin xác thực' is also the page's term for credentials, for example in about-webauthn-credential-list-subsection-title. That makes the two sections hard to tell apart.
+- `about-webrtc-local-sdp-heading` — `toolkit/toolkit/about/aboutWebrtc.ftl` — 'Local' is rendered as 'nội bộ' (internal) in the SDP headings, but as 'Cục bộ' elsewhere on the same page.
+    - Current: `SDP nội bộ`
+    - Source: `Local SDP`
+    - Suggest: `SDP cục bộ`
+    - about-webrtc-type-local uses 'Cục bộ'. 'nội bộ' means internal, which is a different concept from local.
+- `about-config-search-input1` — `toolkit/toolkit/about/config.ftl` — 'preference' is rendered as 'tùy chỉnh', which this file uses for 'custom'. The placeholder reads as 'search custom name'.
+    - Current: `Tìm kiếm tên tùy chỉnh`
+    - Source: `placeholder: Search preference name`
+    - Suggest: `Tìm kiếm tên tùy chọn`
+    - The rest of the file uses 'tùy chọn' for preference and 'tùy chỉnh' for custom (see about-config-pref-accessible-value-custom).
+- `browser-utils-url-scheme` — `toolkit/toolkit/global/browser-utils.ftl` — English word order kept: the modifier comes before the noun
+    - Current: `{ $scheme } tài nguyên`
+    - Source: `{ $scheme } resource`
+    - Suggest: `Tài nguyên { $scheme }`
+    - In Vietnamese the noun comes before its modifier, so the current text reads as 'jar: resource' in English order.
 
 ### E. Typography, punctuation & spacing
 
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — "Chia sẻ" is capitalized in the middle of a sentence, after a comma.
+    - Current: `Chia sẻ { -brand-product-name }`
+    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
+    - Suggest: `chia sẻ { -brand-product-name }`
+    - This link sits mid-sentence after a comma, and the source has it in lowercase ("share"). The other links in the same sentence are lowercase too.
 - `dialogTitleEdit` — `browser/chrome/browser/places/bookmarkProperties.properties` — Straight quotes are used, while the en-US and the rest of this file use curly quotes.
     - Current: `"%S"`
     - Source: `Properties for “%S”`
     - Suggest: `“%S”`
     - dialogTitleEditBookmark in the same file uses “%S”.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Hiệu ứng CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Hiệu ứng CSS`
-    - The source uses an em dash, and the em dash is the vi house dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Chuyển hình CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Chuyển hình CSS`
-    - The source uses an em dash, and the em dash is the vi house dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Hiệu ứng Script`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Hiệu ứng Script`
-    - The source uses an em dash, and the em dash is the vi house dash.
-- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — The space before the opening parenthesis is missing.
-    - Current: `{ $iterationStart }({ $time })`
-    - Source: `Iteration start: { $iterationStart } ({ $time })`
-    - Suggest: `{ $iterationStart } ({ $time })`
-    - The source has a space between the value and the parenthesis. Without it, the number runs into the bracket in the visible text.
-- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — Missing space between the arrow and the URL.
-    - Current: `→{ $url }`
-    - Source: `View source in Style Editor → { $url }`
-    - Suggest: `→ { $url }`
-    - The en-US has a space after the arrow, and so does the sibling Debugger string. Without it the arrow runs straight into the URL.
 - `markup-context-menu-edit-attribute` — `devtools/client/inspector.ftl` — Uses straight double quotes where the locale uses curly quotes.
     - Current: `"{ $name }"`
     - Source: `accesskey: E label: Edit Attribute “{ $name }”`
@@ -1458,126 +1553,16 @@ _Also listed under their own category below._
     - Source: `Content-Security-Policy: Couldn’t process unknown directive ‘{ $directive }’`
     - Suggest: `‘{ $directive }’`
     - The en-US uses ‘ ’, and the other strings in this file keep the curly single quotes.
-- `html-parser-error-eof-without-gt` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
-    - Current: `">"`
-    - Source: `Saw end of file without the previous tag ending with “>”. Ignoring tag.`
-    - Suggest: `“>”`
-    - The source and the vi convention both use curly double quotes.
-- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
-    - Current: `"PUBLIC"`
-    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
-    - Suggest: `“PUBLIC”`
-    - The source and the vi convention both use curly double quotes.
-- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — Straight double quotes instead of the locale's curly quotes.
-    - Current: `"SYSTEM"`
-    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
-    - Suggest: `“SYSTEM”`
-    - The source and the vi convention both use curly double quotes.
-- `html-parser-error-unquoted-attribute-equals` — `dom/dom/htmlparser.ftl` — The opening quote and the = sign are jumbled into the word “Ký tự”, so the text reads garbled.
-    - Current: `“=Ký tự " xuất hiện`
-    - Source: `“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.`
-    - Suggest: `Ký tự “=” xuất hiện`
-    - The en-US names the “=” character. Here the quotes and the character are out of place.
-- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-name-or-namespace-expected` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected attribute name or namespace but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-selector-no-bar` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `Cần '\|' nhưng lại thấy '{ $snippet }'`
-    - Source: `Expected ‘\|’ but found ‘{ $snippet }’.`
-    - Suggest: `Cần ‘\|’ nhưng lại thấy ‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-type-selector-not-type` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'*' nhưng lại thấy '{ $snippet }'`
-    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
-    - Suggest: `‘*’ nhưng lại thấy ‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-unknown-at-rule` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-unknown-namespace-prefix` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown namespace prefix ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-unknown-property` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown property ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `css-value-parsing-error` — `dom/dom/layout.ftl` — Uses straight single quotes where the source and the locale use curly ones.
-    - Current: `'{ $snippet }'`
-    - Source: `Error in parsing value for ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The locale convention is typographic quotes, and the source uses ‘ ’.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes are used where the source and the sibling string use curly quotes.
-    - Current: `'{ $value }' cho thuộc tính '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ cho thuộc tính ‘{ $attribute }’`
-    - The source uses ‘ ’, the sibling mathml-attribute-parsing-error keeps ‘ ’, and the locale convention is typographic quotes.
 - `user-context-color-violet` — `toolkit/toolkit/global/contextual-identity.ftl` — Violet and Purple have the same label, so the two swatches look identical
     - Current: `Tím`
     - Source: `label: Violet`
     - Suggest: `Tím hồng`
     - user-context-color-purple is also 'Tím', which leaves two identical labels in the colour picker.
-- `create-profile-name-invalid-character` — `toolkit/toolkit/global/createProfileWizard.ftl` — Straight double quotes are used instead of the locale's curly quotes.
-    - Current: `"{ $character }"`
-    - Source: `The character “{ $character }” is not allowed in profile names. Please choose a different name.`
-    - Suggest: `“{ $character }”`
-    - The locale convention is curly double quotes, and the en-US uses curly quotes here too.
-- `profile-selection-delete-message` — `toolkit/toolkit/global/profileSelection.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $path }"`
-    - Source: `Deleting a profile will remove the profile from the list of available profiles and cannot be undone. You may also choose to delete the profile data files, including your settings, certificates and other user-related dat…`
-    - Suggest: `“{ $path }”`
-    - The vi convention is curly double quotes, which the en-US also uses here.
-- `profile-selection-invalid-name-message` — `toolkit/toolkit/global/profileSelection.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $name }"`
-    - Source: `The profile name “{ $name }” is not allowed.`
-    - Suggest: `“{ $name }”`
-    - The vi convention is curly double quotes, which the en-US also uses here.
 - `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — Straight single quotes and a hyphen are used instead of curly quotes and an em dash.
     - Current: `Hồ sơ: '{ $name }' - Đường dẫn: '{ $path }'`
     - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
     - Suggest: `Hồ sơ: ‘{ $name }’ — Đường dẫn: ‘{ $path }’`
     - The en-US uses typographic quotes and an em dash, and the locale conventions use curly quotes and the em dash.
-- `profile-selection-rename-prompt` — `toolkit/toolkit/global/profileSelection.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $name }"`
-    - Source: `Rename the profile “{ $name }” to:`
-    - Suggest: `“{ $name }”`
-    - The vi convention is curly double quotes, which the en-US also uses here.
 
 ---
 
@@ -1589,9 +1574,9 @@ _Nothing dismissed._
 
 _One line each in `locales/vi/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — auto-suggest (2026-12-23, string d36c9df0): unreliable finding: The quoted label is the Windows Settings 'Web browser' entry, not Firefox's desktop-entry string, so the right capitalization depends on Vietnamese Windows, which cannot be checked here.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/vi/dismissed.txt` brings the finding back now._
 
@@ -1605,45 +1590,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (70)
+### Fixed to date (170)
 
-- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-14
-- `about-debugging-setup-network-troubleshoot` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-14
-- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — fixed 2026-12-07
-- `customkeys-history-reopen-tab-current-window` — `browser/browser/customkeys.ftl` — fixed 2026-12-07
-- `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — fixed 2026-12-07
-- `migration-chrome-windows-password-import-step3` — `browser/browser/migrationWizard.ftl` — fixed 2026-12-07
-- `launch-on-login-autostart-infobar-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-07
-- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-07
-- `ask-on-close-multiple-tabs-pbmode` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-07
-- `site-data-settings-window` — `browser/browser/preferences/siteDataSettings.ftl` — fixed 2026-12-07
-- `item-cookies-site-data-description2` — `browser/browser/sanitize.ftl` — fixed 2026-12-07
-- `sidebar-pins-promo-text` — `browser/browser/sidebar.ftl` — fixed 2026-12-07
-- `tabbrowser-confirm-close-all-duplicate-tabs-text` — `browser/browser/tabbrowser.ftl` — fixed 2026-12-07
-- `styleeditor-no-stylesheet-tip` — `devtools/client/styleeditor.ftl` — fixed 2026-12-07
-- `accessibility.text.label.issue.glyph` — `devtools/shared/accessibility.properties` — fixed 2026-12-07
-- `webconsole-commands-usage-block` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-07
-- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
-- `FullscreenDeniedContainerNotAllowed` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
-- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
-- `MediaLoadUnsupportedMimeType` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
-- `MediaLoadUnsupportedTypeAttribute` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
-- `TitleWithStatus` — `dom/chrome/layout/MediaDocument.properties` — fixed 2026-12-07
-- `MimeNotCss` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `MimeNotCssWarn` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `PEColorNotColor` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `PEMQExpectedFeatureName` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `PEParseDeclarationDeclExpected` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `PEPseudoClassArgNotIdent` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `PEPseudoSelUnknown` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `PEUnknownFontDesc` — `dom/chrome/layout/css.properties` — fixed 2026-12-07
-- `errEndTagAfterBody` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errEndTagSeenWithSelectOpen` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errEndTagViolatesNestingRules` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errGarbageInColgroup` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errImage` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errNoDigitsInNCR` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errNoSelectInTableScope` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
-- `errNonSpaceInColgroupInFragment` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-07
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — fixed 2026-12-28
+- `about-private-browsing-not-private` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-28
+- `welcome-back-page-info-link` — `browser/browser/aboutSessionRestore.ftl` — fixed 2026-12-28
+- `crashed-report-sent` — `browser/browser/aboutTabCrashed.ftl` — fixed 2026-12-28
+- `crashed-request-help-message` — `browser/browser/aboutTabCrashed.ftl` — fixed 2026-12-28
+- `crashed-restore-all-button` — `browser/browser/aboutTabCrashed.ftl` — fixed 2026-12-28
+- `account-multiple-tabs-arriving-from-multiple-devices` — `browser/browser/accounts.ftl` — fixed 2026-12-28
+- `aiwindow-input-model-select-auto-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `identity-description-active-loaded-insecure` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `identity-passive-loaded` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `quickactions-addons` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `main-context-menu-forward-2` — `browser/browser/browserContext.ftl` — fixed 2026-12-28
+- `main-context-menu-forward-3` — `browser/browser/browserContext.ftl` — fixed 2026-12-28
+- `toolbar-button-forward-3` — `browser/browser/browserContext.ftl` — fixed 2026-12-28
+- `crashed-subframe-message` — `browser/browser/contentCrash.ftl` — fixed 2026-12-28
+- `firefox-relay-get-unlimited-masks` — `browser/browser/firefoxRelay.ftl` — fixed 2026-12-28
+- `firefoxview-tabpickup-password-locked-description-2` — `browser/browser/firefoxView.ftl` — fixed 2026-12-28
+- `ip-protection-bandwidth-left-this-month-gb` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `ip-protection-site-rule-duplicate-error` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `windows-10-eos-challenger-callout-title` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `newtab-carousel-play` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-topic-selection-subtitle` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-widget-section-show-less` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `smartwindow-existing-user-fx-tou-body` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `smartwindow-switcher-callout` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `policy-DisableRemoteSettingsAndAcceptSecurityConsequences` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-SkipTermsOfUse2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `httpsonly-radio-enabled-pbm` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `protections-popup-footer-protection-label-custom` — `browser/browser/protectionsPanel.ftl` — fixed 2026-12-28
+- `refresh-profile` — `browser/browser/safeMode.ftl` — fixed 2026-12-28
+- `about-debugging-multiprocess-toolbox-description` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-28
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-tooltip-iteration-start` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — fixed 2026-12-28
+- `font-inspector-no-fonts-used` — `devtools/client/font-inspector.ftl` — fixed 2026-12-28
+- `inspector.browserStyles.label` — `devtools/client/inspector.properties` — fixed 2026-12-28
+- `memory-individuals-state-fetching-full` — `devtools/client/memory.ftl` — fixed 2026-12-28
+- `memory-label-display-call-stack` — `devtools/client/memory.ftl` — fixed 2026-12-28

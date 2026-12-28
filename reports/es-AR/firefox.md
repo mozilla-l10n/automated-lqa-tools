@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 73 of 18,942 |
+| **Strings reviewed this run** | 83 of 18,980 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,22 +18,285 @@ Also for es-AR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (5)
 
-- `widget-studio-sidebar-empty-description` — `browser/browser/customWidgets.ftl` — The main verb ("fill") is missing, so the sentence doesn't make sense.
-    - Current: `Se puede con widgets`
-    - Source: `Fill it with widgets you can use while you browse.`
-    - Suggest: `Se puede llenar con widgets`
-    - en-US "Fill it with widgets you can use while you browse"; the es-AR leaves out the verb "llenar", so the sentence says nothing.
-- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — The instruction code is placed in front of a full clause and isn't grammatically part of the sentence.
-    - Current: `<?{ $target }?> la instrucción de procesamiento no tiene`
-    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
-    - Suggest: `La instrucción de procesamiento <?{ $target }?> no tiene`
-    - In en-US "<?x?> processing instruction" works as a noun modifier; in Spanish the code has to follow "La instrucción de procesamiento", otherwise the sentence is ungrammatical.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The plural verb "comiencen" attaches to "libros" instead of to the singular "registro" that starts with those books.
+    - Current: `que comiencen con Orgullo y prejuicio`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `que comience con Orgullo y prejuicio`
+    - In the en-US, the log is what starts with Pride and Prejudice and The Hobbit. The verb should agree with "registro" (singular), not "libros".
+- `newtab-widget-about-description-label` — `browser/browser/newtab/newtab.ftl` — The personal "a" is wrongly placed before an object that isn't a person ("este widget").
+    - Current: `Cómo describió a este widget`
+    - Source: `How you described this widget`
+    - Suggest: `Cómo describió este widget`
+    - In Spanish, the direct-object marker "a" is used for people, not for inanimate things like a widget.
+- `privacy-spoof-english` — `toolkit/toolkit/global/resistFingerPrinting.ftl` — The sentence says the change makes it harder to identify you and harder to improve privacy, instead of making you harder to identify and improving privacy.
+    - Current: `hará más difícil identificar y mejorar la privacidad`
+    - Source: `Changing your language setting to English will make you more difficult to identify and enhance your privacy. Do you want to request English language versions of web pages?`
+    - Suggest: `hará que sea más difícil identificarlo y mejorará su privacidad`
+    - en-US: 'will make you more difficult to identify and enhance your privacy'. In the es-AR, 'mejorar la privacidad' sits under 'más difícil', so the setting reads as hindering privacy, and the object 'you' is missing.
+- `printui-two-sided-printing-long-edge` — `toolkit/toolkit/printing/printUI.ftl` — 'Doblar' (fold) is used for 'Flip'.
+    - Current: `Doblar por el borde largo`
+    - Source: `Flip on long edge`
+    - Suggest: `Voltear por el borde largo`
+    - The developer comment says to flip the sheet as if it were bound along its long edge. 'Doblar' means to fold, which names a different action.
+- `APIDeprecationWarning` — `netwerk/necko.properties` — The acute accent character ´ is used as a quotation mark.
+    - Current: `´%1$S´ está obsoleto, por favor use ´%2$S´`
+    - Source: `Warning: ‘%1$S’ deprecated, please use ‘%2$S’`
+    - Suggest: `‘%1$S’ está obsoleto, por favor use ‘%2$S’`
+    - The source uses typographic single quotes. ´ is a spacing accent, not a quotation mark.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (50)
 
-_Nothing was fixed._
+- `smartwindow-tasks-chat-page-not-watchable` — `browser/browser/aiWindow.ftl` — There is a capital letter right after an em dash in the middle of a sentence.
+    - Current: `— El seguimiento`
+    - Source: `I can’t watch this page — watching works on regular web pages, not { -brand-short-name }’s own screens.<br/> Open the page you want checked and type { $command } there.`
+    - Suggest: `— el seguimiento`
+    - The dash joins two parts of one sentence, so the word after it should be lowercase, as in the en-US ('— watching works').
+- `genai-prompts-summarize-page` — `browser/browser/genai.ftl` — Imperative uses tuteo "Resume"/"Debes" while the rest of the locale (and this same file) uses the usted form.
+    - Current: `Resume la página web en { $url } usando un lenguaje preciso y conciso. Debes usar encabezados y listas con viñetas en el resumen para hacerlo escaneable. Debes mantener el significado y exactitud fáctica.`
+    - Source: `Please summarize the webpage at { $url } using precise and concise language. Use headers and bulleted lists in the summary, to make it scannable. Maintain the meaning and factual accuracy.`
+    - Suggest: `Resuma la página web en { $url } usando un lenguaje preciso y conciso. Use encabezados y listas con viñetas en el resumen para hacerlo escaneable. Mantenga el significado y la exactitud fáctica.`
+    - es-AR Firefox consistently addresses with usted (e.g. "Obtenga acceso rápido…", "Seleccione { -brand-short-name }…" in this batch); this string switches to tú/vos forms.
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — Spurious space before the colon.
+    - Current: `pantalla completa DOM :`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `pantalla completa DOM:`
+    - Spanish does not put a space before a colon. The rest of the locale doesn't either.
+- `notifications-filter` — `browser/browser/preferences/preferences.ftl` — "sitios Web" is capitalized, inconsistent with "sitios web" used in the adjacent strings of the same panel.
+    - Current: `Buscar sitios Web`
+    - Source: `placeholder: Search websites`
+    - Suggest: `Buscar sitios web`
+    - The same settings panel renders "website(s)" as "sitio web" / "sitios web" in lowercase (header, empty-state, card label); standard Spanish spelling writes "web" in lowercase here.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corregir problemas del sitio” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corregir problema del sitio”
+    - Current: `heading: ¡Atención! Algunos sitios pueden no funcionar como se esperaba. message: Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Corregir problema del sitio`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `skip-troubleshoot-refresh-profile` — `browser/browser/safeMode.ftl` — Tuteo "puedes" in a file and tree that address the user with usted.
+    - Current: `También puedes omitir`
+    - Source: `You can also skip troubleshooting and refresh { -brand-short-name }, instead.`
+    - Suggest: `También puede omitir`
+    - The rest of the file uses usted ("Sus complementos", "Puede intentar"), and usted is overwhelmingly dominant across the locale.
+- `nsis-click-uninstall` — `browser/installer/override.ftl` — The button name "Desinstalar" is lowercase, unlike the other button names in the installer instructions.
+    - Current: `Haga clic en desinstalar`
+    - Source: `Click Uninstall to start the uninstallation.`
+    - Suggest: `Haga clic en Desinstalar`
+    - The source refers to the Uninstall button by name. The other instructions capitalize button labels ("Siguiente", "Instalar", "Examinar"), so the lowercase form is inconsistent and does not read as a button label.
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — Typo: "matenimiento" instead of "mantenimiento".
+    - Current: `matenimiento`
+    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
+    - Suggest: `mantenimiento`
+    - The word is misspelled. It should be "mantenimiento" (maintenance).
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animación CSS`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Transición CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transición CSS`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `animation-inspector-playback-rate` — `devtools/client/animation-inspector.ftl` — The letter x is used instead of the multiplication sign ×.
+    - Current: `{ $rate }x`
+    - Source: `{ $rate }×`
+    - Suggest: `{ $rate }×`
+    - The en-US uses the multiplication sign (U+00D7) for the rate multiplier.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animación de script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animación de script`
+    - The en-US uses an em dash, and the locale's established dash is the em dash.
+- `boxmodel-info-label` — `devtools/client/boxmodel.ftl` — "Width", "height" and "position" are left in English in an otherwise translated label.
+    - Current: `Width { $width }, height { $height }, position { $position }`
+    - Source: `Dimensions: Width { $width }, height { $height }, position { $position }`
+    - Suggest: `ancho { $width }, alto { $height }, posición { $position }`
+    - The label starts with the translated "Dimensiones" and then switches to English words.
+- `boxmodel-size-label` — `devtools/client/boxmodel.ftl` — "Width" and "height" are left in English in an otherwise translated label.
+    - Current: `Width { $width }, height { $height }`
+    - Source: `Size: Width { $width }, height { $height }`
+    - Suggest: `ancho { $width }, alto { $height }`
+    - The label starts with the translated "Tamaño" and then switches to English words.
+- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — There is no space between the arrow and the URL.
+    - Current: `→{ $url }`
+    - Source: `View source in Style Editor → { $url }`
+    - Suggest: `→ { $url }`
+    - The en-US has a space after the arrow, and so does the matching Debugger string. Without it the URL runs straight into the arrow in the text the user sees.
+- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — Misspelling: "covertir" should be "convertir".
+    - Current: `covertir`
+    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
+    - Suggest: `convertir`
+    - Spelling error. The Spanish verb is "convertir".
+- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — There is no space between the colon and the error message.
+    - Current: `cadena:{ $error }`
+    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
+    - Suggest: `cadena: { $error }`
+    - The en-US has a space after the colon. Without it, the error text runs straight into the colon.
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Registros presistentes” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Registros persistentes”
+    - Current: `console.clear() se evitó debido a “Registros presistentes”`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `Registros persistentes`
+    - In the source this string quotes “Persist Logs”, which is exactly the value of `webconsole.console.settings.menu.item.enablePersistentLogs.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `ImageMapPolyWrongNumberOfCoords` — `dom/chrome/layout/layout_errors.properties` — `ImageMapPolyWrongNumberOfCoords` uses three dots where this locale uses …
+    - Current: `El atributo "coords" del tag <area shape="poly"> no tiene el formato "x1,y1,x2,y2 ...".`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - The tree uses … 462 times against 2 ASCII runs.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is a left single quotation mark instead of a right one.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - The source closes with ’, and a left quote (‘) used as a closing quote is wrong.
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — "would block" is rendered as "debería bloquear" (should block) instead of the conditional.
+    - Current: `debería bloquear`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `bloquearía`
+    - The en-US means a hypothetical ("would"), not an obligation. The other Report-Only strings use "bloquearía".
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — The label uses the plural "Políticas" where the source and every sibling string use the singular.
+    - Current: `(Políticas Report-Only)`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `(Política Report-Only)`
+    - The source says "(Report-Only policy)" in the singular, and every other string renders it as "(Política Report-Only)".
+- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method name.
+    - Current: `Document.releaseCapture ()`
+    - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
+    - Suggest: `Document.releaseCapture()`
+    - Code identifiers should match the source exactly.
+- `dom-deprecated-element-release-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method names.
+    - Current: `Element.releaseCapture () está en desuso. Utilice Element.releasePointerCapture ()`
+    - Source: `Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
+    - Suggest: `Element.releaseCapture() está en desuso. Utilice Element.releasePointerCapture()`
+    - Code identifiers should match the source exactly.
+- `dom-deprecated-element-set-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method names.
+    - Current: `Element.setCapture () está en desuso. Utilice Element.setPointerCapture ()`
+    - Source: `Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }`
+    - Suggest: `Element.setCapture() está en desuso. Utilice Element.setPointerCapture()`
+    - Code identifiers should match the source exactly, as Element.setCapture().
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The English word "attribute" is left over after "atributo" and repeats it.
+    - Current: `atributo "allowfullscreen" attribute`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `atributo "allowfullscreen"`
+    - Only "allowfullscreen" is marked do-not-translate. The trailing "attribute" is a leftover English word that repeats "atributo".
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "fullscreen" is left in English, while every other fullscreen message uses "pantalla completa".
+    - Current: `El pedido para fullscreen`
+    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
+    - Suggest: `El pedido de pantalla completa`
+    - The developer comment only protects "iframe" and "allowfullscreen". The other dom-fullscreen-denied strings all translate the term as "pantalla completa".
+- `dom-fullscreen-element-removed` — `dom/dom/dom.ftl` — 'fullscreen' is left in English, but the locale translates it as 'pantalla completa' everywhere else.
+    - Current: `el elemento fullscreen`
+    - Source: `Exited fullscreen because fullscreen element was removed from document.`
+    - Suggest: `el elemento en pantalla completa`
+    - Every other fullscreen string in this file uses 'pantalla completa'.
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Uses an ASCII ellipsis instead of the ellipsis character.
+    - Current: `x1,y1,x2,y2 ...`
+    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
+    - Suggest: `x1,y1,x2,y2 …`
+    - The locale's convention is the single ellipsis character, and the source and the matching string next to it both use "…".
+- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — "member" left in English while other manifest strings use "miembro".
+    - Current: `El id member no resolvió`
+    - Source: `The id member did not resolve to a valid URL.`
+    - Suggest: `El miembro id no resolvió`
+    - Mixing English and Spanish breaks the grammar; sibling strings translate member as "miembro".
+- `dom-manifest-id-not-same-origin` — `dom/dom/manifest.ftl` — "member" left in English while other manifest strings use "miembro".
+    - Current: `El id member debe tener el mismo origen que start_url member.`
+    - Source: `The id member must have the same origin as the start_url member.`
+    - Suggest: `El miembro id debe tener el mismo origen que el miembro start_url.`
+    - Sibling strings translate member as "miembro"; the half-English phrase is ungrammatical.
+- `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — "repeated purpose(s)" translated as "unsupported purposes".
+    - Current: `propósito/s no admitidos`
+    - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
+    - Suggest: `propósito/s repetido/s`
+    - Source says the purposes are repeated, not unsupported.
+- `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — Missing spaces before the variables, so words run together.
+    - Current: `El elemento{ $memberName } en el índice{ $index }`
+    - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
+    - Suggest: `El elemento { $memberName } en el índice { $index }`
+    - The output reads e.g. "El elementoicons en el índice2".
+- `dom-manifest-image-unusable` — `dom/dom/manifest.ftl` — Missing spaces before the variables, so words run together.
+    - Current: `El elemento{ $memberName } en el índice{ $index }`
+    - Source: `{ $memberName } item at index { $index } lacks a usable purpose. It will be ignored.`
+    - Suggest: `El elemento { $memberName } en el índice { $index }`
+    - The output reads e.g. "El elementoicons en el índice2".
+- `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — "item" rendered as "artículo" (article/product) instead of "elemento".
+    - Current: `El artículo { $memberName }`
+    - Source: `{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }`
+    - Suggest: `El elemento { $memberName }`
+    - "item" here means a list entry; the sibling manifest strings use "elemento".
+- `APIDeprecationWarning` — `netwerk/necko.properties` — Tú-form imperative “usa” instead of the locale’s usted form.
+    - Current: `por favor usa ´%2$S´`
+    - Source: `Warning: ‘%1$S’ deprecated, please use ‘%2$S’`
+    - Suggest: `use ‘%2$S’`
+    - The locale uses usted throughout (“Use … en su lugar” in dom.properties); this string switches address form.
+- `pipnss-user-cert-imported` — `security/manager/security/pipnss/pipnss.ftl` — There's a stray space before the period.
+    - Current: `personal .`
+    - Source: `Your personal certificate has been installed. You should keep a backup copy of this certificate.`
+    - Suggest: `personal.`
+    - Spanish doesn't put a space before a period, and the user sees this space in the text.
+- `content-uses-tiling` — `toolkit/toolkit/about/aboutSupport.ftl` — “Tiling” rendered as “baldosas” (floor tiles) here but as “mosaicos” in the adjacent uses-tiling row.
+    - Current: `content-uses-tiling = Utiliza baldosas (contenido)`
+    - Source: `Uses Tiling (Content)`
+    - Suggest: `Utiliza mosaicos (contenido)`
+    - Two consecutive rows for the same graphics feature use different terms, and “baldosas” is not used for graphics tiling anywhere else in the tree.
+- `webext-perms-description-trialML` — `toolkit/toolkit/global/extensionPermissions.ftl` — Tuteo "tu dispositivo" among usted forms
+    - Current: `Descargar y ejecutar modelos de IA en tu dispositivo`
+    - Source: `Download and run AI models on your device`
+    - Suggest: `Descargar y ejecutar modelos de IA en su dispositivo`
+    - All other permission descriptions in the file use "su" (e.g. "Acceder a su ubicación").
+- `permission-dialog-unset-description` — `toolkit/toolkit/global/handlerDialog.ftl` — Tuteo "Tendrás" breaks the usted register
+    - Current: `Tendrás que elegir una aplicación.`
+    - Source: `You’ll need to choose an application.`
+    - Suggest: `Tendrá que elegir una aplicación.`
+    - Every other string in this file and the surrounding tree uses usted ("Elegir…", "se puede cambiar").
+- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — The source's em dash is rendered as a plain hyphen.
+    - Current: `' - Ruta:`
+    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
+    - Suggest: `' — Ruta:`
+    - The source uses an em dash as a separator, and the em dash is this locale's established house dash.
+- `privacy-spoof-english` — `toolkit/toolkit/global/resistFingerPrinting.ftl` — Language name capitalized as in English
+    - Current: `Cambiar la configuración de idioma a Inglés`
+    - Source: `Changing your language setting to English will make you more difficult to identify and enhance your privacy. Do you want to request English language versions of web pages?`
+    - Suggest: `Cambiar la configuración de idioma a inglés`
+    - Spanish writes language names in lowercase; the string capitalizes "Inglés" twice, following English convention.
+- `certerror-expired-cert-what-can-you-do-about-it-clock` — `toolkit/toolkit/neterror/netError.ftl` — Mixes "su computadora" with tuteo "tu sistema"
+    - Current: `en la configuración de tu sistema`
+    - Source: `Your computer clock is set to { $now }. Make sure your computer is set to the correct date, time, and time zone in your system settings, and then refresh <b>{ $hostname }</b>.`
+    - Suggest: `en la configuración de su sistema`
+    - The same sentence uses usted ("su computadora", "Asegúrese"); "tu" breaks the register mid-string.
+- `pdfjs-editor-alt-text-settings-show-dialog-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — Mixes tuteo "Te" with usted "asegurarse"
+    - Current: `Te ayuda a asegurarse de que todas las imágenes tengan texto alternativo.`
+    - Source: `Helps you make sure all your images have alt text.`
+    - Suggest: `Ayuda a asegurarse de que todas las imágenes tengan texto alternativo.`
+    - The file and the whole tree address the user with "usted"; "Te" is inconsistent even within this one sentence.
+- `printui-error-invalid-start-overflow` — `toolkit/toolkit/printing/printUI.ftl` — Closing curly quote is an opening quote
+    - Current: `el número “hasta“.`
+    - Source: `The “from” page number must be smaller than the “to” page number.`
+    - Suggest: `el número “hasta”.`
+    - The pair should be “ … ”; the file (and tree) otherwise uses matched curly quotes.
+- `printui-two-sided-printing-long-edge` — `toolkit/toolkit/printing/printUI.ftl` — "edge" rendered as "margen" in one string, "borde" in the next
+    - Current: `Doblar por el margen largo`
+    - Source: `Flip on long edge`
+    - Suggest: `Doblar por el borde largo`
+    - The paired string printui-two-sided-printing-short-edge uses "borde"; "margen" means margin, a different print concept already used for printui-margins.
+- `smartwindow-tasks-history-error-request` — `browser/browser/aiWindow.ftl` — There are two spaces between "intentarlo" and "en".
+    - Current: `intentarlo  en`
+    - Source: `{ -smart-window-brand-name } couldn’t process this request. This task will try again at its next scheduled time.`
+    - Suggest: `intentarlo en`
+    - The extra space is in the text the user reads. Every sibling error string has a single space here.
+- `mui-text-welcome-info-title` — `browser/installer/mui.ftl` — There's a double space between "de" and "instalación" in the welcome title.
+    - Current: `asistente de  instalación`
+    - Source: `Welcome to the { $BrandFullNameDA } Setup Wizard`
+    - Suggest: `asistente de instalación`
+    - Users see this extra space in the welcome screen title. The en-US has a single space there.
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — There is a double space before "Mozilla Firefox".
+    - Current: `versión de  Mozilla Firefox`
+    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
+    - Suggest: `versión de Mozilla Firefox`
+    - The visible text contains two spaces between words.
+- `fp-neterror-vpn-error-description-1` — `toolkit/toolkit/neterror/netError.ftl` — Mixed form of address in one string: usted imperative "Intente conectarse" alongside voseo/tuteo possessive "tu ubicación".
+    - Current: `Intente conectarse de nuevo.`
+    - Source: `Try connecting again. Without VPN connected, { $hostname } can see your location.`
+    - Suggest: `Intentá conectarte de nuevo.`
+    - The same message addresses the user formally (Intente conectarse) and informally (tu ubicación); es-AR Firefox uses voseo, so the imperative should be "Intentá conectarte" to match "tu".
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -53,9 +316,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 366 |
-| Strings | 18,942 |
-| Missing strings | 90 |
+| Files | 367 |
+| Strings | 18,980 |
+| Missing strings | 75 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -64,28 +327,28 @@ _Nothing retired._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 2 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 107 |
+| Typography deviations from this locale's own norm | 104 |
 
 ### Completeness
 
-**90 strings** are not translated yet, concentrated in:
+**75 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 23
-- `browser/browser/customWidgets.ftl` — 16
-- `browser/browser/newtab/newtab.ftl` — 12
+- `browser/browser/newtab/newtab.ftl` — 11
 - `toolkit/toolkit/about/url-classifier.ftl` — 6
 - `browser/browser/newtab/onboarding.ftl` — 5
+- `browser/browser/customWidgets.ftl` — 4
 - `dom/chrome/dom/dom.properties` — 3
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
 - `browser/browser/featureCallout.ftl` — 3
 - `browser/browser/preferences/preferences.ftl` — 3
 - `toolkit/toolkit/about/aboutLogging.ftl` — 2
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 2
 - `dom/dom/deprecations.ftl` — 1
+- `dom/dom/layout.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -95,31 +358,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 632, `straight-double` 172, `curly-single` 116 | **curly-double** |
-| apostrophe | `typographic` 133, `straight` 79 | _mixed_ |
-| ellipsis | `char` 456, `ascii` 2 | **char** |
-| dash | `em` 69, `en` 1 | **em** |
-| nbsp | `total` 5, `before-punctuation` 3, `space-before-punctuation` 8 | _mixed_ |
+| quotes | `curly-double` 635, `straight-double` 170, `curly-single` 119 | **curly-double** |
+| apostrophe | `typographic` 136, `straight` 79 | _mixed_ |
+| ellipsis | `char` 458 | **char** |
+| dash | `em` 73, `en` 1 | **em** |
+| nbsp | `total` 5, `before-punctuation` 3, `space-before-punctuation` 7 | _mixed_ |
 | inverted marks | `open-question` 391, `open-exclamation` 75 | **open-question** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 107 strings** — 107 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockExtensionScriptWithWrongExt`, `CORPBlocked`, `CompositorAnimationWarningHasCurrentColor`, `CookieAllowedForOriginByHeuristic`, `CookieAllowedForOriginByStorageAccessAPI`, `CookieLaxForcedForBeta2`, `CookieOversize`, `CookiePartitionedForeign2`, `CookieRejectedByPermissionManager`, `CookieRejectedForNonSameSiteness`, `CookieRejectedInvalidCharName`, `CookieRejectedInvalidDomain` …and 93 more
+- **typography — 104 strings** — 104 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockExtensionScriptWithWrongExt`, `CORPBlocked`, `CompositorAnimationWarningHasCurrentColor`, `CookieAllowedForOriginByHeuristic`, `CookieAllowedForOriginByStorageAccessAPI`, `CookieLaxForcedForBeta2`, `CookieOversize`, `CookiePartitionedForeign2`, `CookieRejectedByPermissionManager`, `CookieRejectedForNonSameSiteness`, `CookieRejectedInvalidCharName`, `CookieRejectedInvalidDomain` …and 92 more
 
 ---
 
-## 3. Open findings (454)
+## 3. Open findings (397)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 47 |
-| 2 | Wrong content (says something other than the English) | 161 |
-| 3 | Degraded language (grammar, spelling, terminology) | 189 |
-| 4 | Cosmetic (typography, spacing) | 52 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 37 |
+| 2 | Wrong content (says something other than the English) | 158 |
+| 3 | Degraded language (grammar, spelling, terminology) | 165 |
+| 4 | Cosmetic (typography, spacing) | 32 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -774,6 +1037,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: Y label: Yes, take me to { $hostName }`
     - Suggest: `Sí, ir a`
     - en-US "Yes" is the adverb "sí", which needs an accent. Without it, "si" means "if".
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The plural verb "comiencen" attaches to "libros" instead of to the singular "registro" that starts with those books.
+    - Current: `que comiencen con Orgullo y prejuicio`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `que comience con Orgullo y prejuicio`
+    - In the en-US, the log is what starts with Pride and Prejudice and The Hobbit. The verb should agree with "registro" (singular), not "libros".
 - `downloads-unblock-type-uncommon` — `browser/browser/downloads.ftl` — Missing accent in "comunmente".
     - Current: `comunmente`
     - Source: `This file is not commonly downloaded and may not be safe to open. It may contain a virus or make unexpected changes to your programs and settings.`
@@ -814,6 +1082,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
     - Suggest: `{ $count } carácter restante`
     - The singular of "caracteres" is spelled "carácter" in Spanish (it's stressed on the second-to-last syllable and ends in -r, so it takes an accent). Without the accent it's a spelling error.
+- `newtab-widget-about-description-label` — `browser/browser/newtab/newtab.ftl` — The personal "a" is wrongly placed before an object that isn't a person ("este widget").
+    - Current: `Cómo describió a este widget`
+    - Source: `How you described this widget`
+    - Suggest: `Cómo describió este widget`
+    - In Spanish, the direct-object marker "a" is used for people, not for inanimate things like a widget.
 - `onboarding-refresh-fro-import-body` — `browser/browser/newtab/onboarding.ftl` — Pronoun disagreement: "los datos" (plural) referenced by singular "lo".
     - Current: `{ -brand-product-name } nunca lo venderá.`
     - Source: `Your personal data stays personal. { -brand-product-name } will never sell it.`
@@ -1019,178 +1292,18 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `A web page is slowing down %1$S. To speed up your browser, stop that page.`
     - Suggest: `Una página web está ralentizando %1$S.`
     - en-US: "A web page is slowing down %1$S". With "se", the sentence reads as the page slowing itself; the parallel strings processHang.selected_tab.label and processHang.specific_tab.label correctly omit it.
-- `unblockTypeUncommon2` — `browser/chrome/browser/downloads/downloads.properties` — Missing accent in "comunmente"
-    - Current: `Este archivo no es comunmente descargado`
-    - Source: `This file is not commonly downloaded and may not be safe to open. It may contain a virus or make unexpected changes to your programs and settings.`
-    - Suggest: `Este archivo no es comúnmente descargado`
-    - The adverb formed from "común" keeps the accent: "comúnmente".
-- `clearSiteDataPromptText` — `browser/chrome/browser/siteData.properties` — "Este" should be the neuter "Esto"
-    - Current: `Este puede desconectarlo de sitios web`
-    - Source: `Selecting ‘Clear Now’ will clear all cookies and site data stored by %S. This may sign you out of websites and remove offline web content.`
-    - Suggest: `Esto puede desconectarlo de sitios web`
-    - en-US "This may sign you out of websites" refers to the whole preceding action, which requires the neuter demonstrative "Esto"; "Este" would have to agree with a masculine noun.
-- _…and 107 more; see `state/` for the full list._
+- _…and 106 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `smartwindow-onboarding-memories-label` — `browser/browser/aiWindow.ftl` — Uses formal "usted" where es-AR uses vos.
-    - Current: `aprende sobre usted`
-    - Source: `Choose how { -smart-window-brand-name } learns about you`
-    - Suggest: `aprende sobre vos`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `smartwindow-onboarding-memories-none-description` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Verá menos sugerencias personalizadas y es posible que tenga que repetir`
-    - Source: `You’ll see fewer tailored suggestions and may need to repeat details across chats.`
-    - Suggest: `Vas a ver menos sugerencias personalizadas y es posible que tengas que repetir`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `smartwindow-onboarding-model-label` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Elija su modelo de IA`
-    - Source: `Pick your AI model`
-    - Suggest: `Elegí tu modelo de IA`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `smartwindow-onboarding-subtitle` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Configure { -smart-window-brand-name } a su gusto. Puede hacer cambios`
-    - Source: `Set up { -smart-window-brand-name } the way you like. Make changes anytime in settings.`
-    - Suggest: `Configurá { -smart-window-brand-name } a tu gusto. Podés hacer cambios`
-    - Doesn't match the locale's voseo, which the other Smart Window strings use.
-- `smartwindow-onboarding-welcome-subtitle` — `browser/browser/aiWindow.ftl` — Uses formal usted forms where es-AR uses voseo.
-    - Current: `Trabaja a su lado para hacer las cosas. Planifique, compare, explore y mucho más.`
-    - Source: `It works alongside you to get stuff done. Plan, compare, explore, and more.`
-    - Suggest: `Trabaja a tu lado para hacer las cosas. Planificá, compará, explorá y mucho más.`
-    - es-AR addresses the user with vos/tu, as the other Smart Window strings here do ("chateás", "tu tarea"). These onboarding strings switch to usted.
-- `appmenu-new-tab-controlled-message` — `browser/browser/appMenuNotifications.ftl` — This string speaks to the user informally as "ves", while the strings around it use the formal "usted" form.
-    - Current: `cambió la página que ves cuando se abre`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, changed the page you see when you open a new tab.`
-    - Suggest: `cambió la página que ve cuando abre`
-    - The companion message appmenu-homepage-controlled-message says "la página que ve cuando abre su página de inicio", and other strings in this batch also use "usted" ("Revise", "Edite", "Aún puede acceder"). Here "ves" is the informal vos/tú form, which breaks the locale's form of address in the same notification surface.
-- `callout-pdfjs-draw-body-a` — `browser/browser/featureCallout.ftl` — Uses the peninsular "usted" imperative forms instead of the es-AR voseo/register used elsewhere.
-    - Current: `Haga anotaciones en los archivos PDF y luego guarde los cambios.`
-    - Source: `Mark up PDFs, then save your changes.`
-    - Suggest: `Hacé anotaciones en los archivos PDF y luego guardá los cambios.`
-    - es-AR addresses the user with voseo imperatives; "Haga"/"guarde" is the wrong form of address for this locale.
-- `genai-prompts-summarize-page` — `browser/browser/genai.ftl` — Imperative uses tuteo "Resume"/"Debes" while the rest of the locale (and this same file) uses the usted form.
-    - Current: `Resume la página web en { $url } usando un lenguaje preciso y conciso. Debes usar encabezados y listas con viñetas en el resumen para hacerlo escaneable. Debes mantener el significado y exactitud fáctica.`
-    - Source: `Please summarize the webpage at { $url } using precise and concise language. Use headers and bulleted lists in the summary, to make it scannable. Maintain the meaning and factual accuracy.`
-    - Suggest: `Resuma la página web en { $url } usando un lenguaje preciso y conciso. Use encabezados y listas con viñetas en el resumen para hacerlo escaneable. Mantenga el significado y la exactitud fáctica.`
-    - es-AR Firefox consistently addresses with usted (e.g. "Obtenga acceso rápido…", "Seleccione { -brand-short-name }…" in this batch); this string switches to tú/vos forms.
-- `perm-midi-share-with-file` — `browser/browser/permissions.ftl` — Uses informal 'tus' where the sibling MIDI prompts use 'sus'.
-    - Current: `tus dispositivos MIDI`
-    - Source: `Allow this local file to access your MIDI devices?`
-    - Suggest: `sus dispositivos MIDI`
-    - The surrounding prompts (perm-midi-share-with-site, perm-midi-share-sysex-with-site, perm-midi-share-sysex-with-file) all address the user with 'sus'. This one switches to 'tus', which is inconsistent on the same surface.
-- `notifications-filter` — `browser/browser/preferences/preferences.ftl` — "sitios Web" is capitalized, inconsistent with "sitios web" used in the adjacent strings of the same panel.
-    - Current: `Buscar sitios Web`
-    - Source: `placeholder: Search websites`
-    - Suggest: `Buscar sitios web`
-    - The same settings panel renders "website(s)" as "sitio web" / "sitios web" in lowercase (header, empty-state, card label); standard Spanish spelling writes "web" in lowercase here.
-- `preferences-ai-controls-sidebar-chatbot-group-3` — `browser/browser/preferences/preferences.ftl` — Uses the peninsular "usted" imperative "Mantenga" instead of the es-AR voseo/impersonal register used elsewhere in the string.
-    - Current: `Mantenga un chatbot a la vista mientras se navega.`
-    - Source: `description: Keep a chatbot in view as you browse. Choose from multiple providers and switch anytime. label: AI chatbot providers in sidebar`
-    - Suggest: `Mantené un chatbot a la vista mientras navegás.`
-    - es-AR addresses the user with voseo ("Mantené"), not the "usted" form "Mantenga"; the rest of the string already switches to an impersonal construction, so the register is inconsistent.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corregir problemas del sitio” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corregir problema del sitio”
-    - Current: `heading: ¡Atención! Algunos sitios pueden no funcionar como se esperaba. message: Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Corregir problema del sitio`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `default-bookmarks-firefox-community` — `browser/browser/profile/default-bookmarks.ftl` — Tuteo imperative in a file that otherwise uses voseo
     - Current: `default-bookmarks-firefox-community = Participa`
     - Source: `Get Involved`
     - Suggest: `Participá`
     - The neighbouring bookmark titles use the Argentine voseo imperative ("Obtené ayuda", "Personalizá Firefox"); "Participa" is the tuteo form and breaks that form of address within the same surface.
-- `nsis-click-uninstall` — `browser/installer/override.ftl` — The button name "Desinstalar" is lowercase, unlike the other button names in the installer instructions.
-    - Current: `Haga clic en desinstalar`
-    - Source: `Click Uninstall to start the uninstallation.`
-    - Suggest: `Haga clic en Desinstalar`
-    - The source refers to the Uninstall button by name. The other instructions capitalize button labels ("Siguiente", "Instalar", "Examinar"), so the lowercase form is inconsistent and does not read as a button label.
-- `boxmodel-info-label` — `devtools/client/boxmodel.ftl` — "Width", "height" and "position" are left in English in an otherwise translated label.
-    - Current: `Width { $width }, height { $height }, position { $position }`
-    - Source: `Dimensions: Width { $width }, height { $height }, position { $position }`
-    - Suggest: `ancho { $width }, alto { $height }, posición { $position }`
-    - The label starts with the translated "Dimensiones" and then switches to English words.
-- `boxmodel-size-label` — `devtools/client/boxmodel.ftl` — "Width" and "height" are left in English in an otherwise translated label.
-    - Current: `Width { $width }, height { $height }`
-    - Source: `Size: Width { $width }, height { $height }`
-    - Suggest: `ancho { $width }, alto { $height }`
-    - The label starts with the translated "Tamaño" and then switches to English words.
-- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Registros presistentes” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Registros persistentes”
-    - Current: `console.clear() se evitó debido a “Registros presistentes”`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `Registros persistentes`
-    - In the source this string quotes “Persist Logs”, which is exactly the value of `webconsole.console.settings.menu.item.enablePersistentLogs.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `SpeechRecognitionLangDefaultedToUserLanguageWarning` — `dom/chrome/dom/dom.properties` — Uses peninsular "usted" imperative form "Establezca" instead of the es-AR voseo/infinitive style used elsewhere.
-    - Current: `Establezca SpeechRecognition.lang o un atributo lang en el elemento raíz del documento.`
-    - Source: `SpeechRecognition.lang is unset and this document declares no language, so speech will be recognized in the user’s preferred language. Set SpeechRecognition.lang, or a lang attribute on the document’s root element.`
-    - Suggest: `Establecé SpeechRecognition.lang o un atributo lang en el elemento raíz del documento.`
-    - es-AR uses voseo imperatives ("Establecé") rather than "Establezca"; the rest of the locale addresses the user in Argentine form.
-- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — The label uses the plural "Políticas" where the source and every sibling string use the singular.
-    - Current: `(Políticas Report-Only)`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
-    - Suggest: `(Política Report-Only)`
-    - The source says "(Report-Only policy)" in the singular, and every other string renders it as "(Política Report-Only)".
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — "fullscreen" is left in English, while every other fullscreen message uses "pantalla completa".
-    - Current: `El pedido para fullscreen`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `El pedido de pantalla completa`
-    - The developer comment only protects "iframe" and "allowfullscreen". The other dom-fullscreen-denied strings all translate the term as "pantalla completa".
-- `dom-fullscreen-element-removed` — `dom/dom/dom.ftl` — 'fullscreen' is left in English, but the locale translates it as 'pantalla completa' everywhere else.
-    - Current: `el elemento fullscreen`
-    - Source: `Exited fullscreen because fullscreen element was removed from document.`
-    - Suggest: `el elemento en pantalla completa`
-    - Every other fullscreen string in this file uses 'pantalla completa'.
-- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — "member" left in English while other manifest strings use "miembro".
-    - Current: `El id member no resolvió`
-    - Source: `The id member did not resolve to a valid URL.`
-    - Suggest: `El miembro id no resolvió`
-    - Mixing English and Spanish breaks the grammar; sibling strings translate member as "miembro".
-- `dom-manifest-id-not-same-origin` — `dom/dom/manifest.ftl` — "member" left in English while other manifest strings use "miembro".
-    - Current: `El id member debe tener el mismo origen que start_url member.`
-    - Source: `The id member must have the same origin as the start_url member.`
-    - Suggest: `El miembro id debe tener el mismo origen que el miembro start_url.`
-    - Sibling strings translate member as "miembro"; the half-English phrase is ungrammatical.
-- `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — "item" rendered as "artículo" (article/product) instead of "elemento".
-    - Current: `El artículo { $memberName }`
-    - Source: `{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }`
-    - Suggest: `El elemento { $memberName }`
-    - "item" here means a list entry; the sibling manifest strings use "elemento".
-- `config-new-pref-string` — `mobile/android/mobile/android/aboutConfig.ftl` — Voseo (“Ingresá”) where the locale uses the usted form.
-    - Current: `Ingresá una cadena`
-    - Source: `placeholder: Enter a string`
-    - Suggest: `Ingrese una cadena`
-    - Inconsistent with the locale’s dominant usted register (config-new-pref-number has the same issue).
-- `APIDeprecationWarning` — `netwerk/necko.properties` — Tú-form imperative “usa” instead of the locale’s usted form.
-    - Current: `por favor usa ´%2$S´`
-    - Source: `Warning: ‘%1$S’ deprecated, please use ‘%2$S’`
-    - Suggest: `use ‘%2$S’`
-    - The locale uses usted throughout (“Use … en su lugar” in dom.properties); this string switches address form.
-- `client-auth-send-no-certificate` — `security/manager/security/pippki/pippki.ftl` — Tú/vos imperative “No envíes” in an otherwise usted-form dialog.
-    - Current: `No envíes un certificado`
-    - Source: `label: Don’t send a certificate`
-    - Suggest: `No enviar certificado`
-    - The rest of this dialog uses usted (“Autentíquese”, “Seleccionar…”), and certManager.ftl renders the same en-US string as “No enviar certificado de cliente”.
-- `privacy-spoof-english` — `toolkit/toolkit/global/resistFingerPrinting.ftl` — Language name capitalized as in English
-    - Current: `Cambiar la configuración de idioma a Inglés`
-    - Source: `Changing your language setting to English will make you more difficult to identify and enhance your privacy. Do you want to request English language versions of web pages?`
-    - Suggest: `Cambiar la configuración de idioma a inglés`
-    - Spanish writes language names in lowercase; the string capitalizes "Inglés" twice, following English convention.
-- `fp-neterror-vpn-error-description-1` — `toolkit/toolkit/neterror/netError.ftl` — Mixed form of address in one string: usted imperative "Intente conectarse" alongside voseo/tuteo possessive "tu ubicación".
-    - Current: `Intente conectarse de nuevo.`
-    - Source: `Try connecting again. Without VPN connected, { $hostname } can see your location.`
-    - Suggest: `Intentá conectarte de nuevo.`
-    - The same message addresses the user formally (Intente conectarse) and informally (tu ubicación); es-AR Firefox uses voseo, so the imperative should be "Intentá conectarte" to match "tu".
 
 ### E. Typography, punctuation & spacing
 
-- `smartwindow-tasks-chat-page-not-watchable` — `browser/browser/aiWindow.ftl` — There is a capital letter right after an em dash in the middle of a sentence.
-    - Current: `— El seguimiento`
-    - Source: `I can’t watch this page — watching works on regular web pages, not { -brand-short-name }’s own screens.<br/> Open the page you want checked and type { $command } there.`
-    - Suggest: `— el seguimiento`
-    - The dash joins two parts of one sentence, so the word after it should be lowercase, as in the en-US ('— watching works').
-- `smartwindow-tasks-history-error-request` — `browser/browser/aiWindow.ftl` — There are two spaces between "intentarlo" and "en".
-    - Current: `intentarlo  en`
-    - Source: `{ -smart-window-brand-name } couldn’t process this request. This task will try again at its next scheduled time.`
-    - Suggest: `intentarlo en`
-    - The extra space is in the text the user reads. Every sibling error string has a single space here.
 - `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — “Key” rendered as «clave» (password/cipher key) instead of «tecla», inconsistent with the rest of the file.
     - Current: `La clave no puede ser usada`
     - Source: `Key cannot be used`
@@ -1236,11 +1349,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `value: Connection Not Encrypted`
     - Suggest: `Conexión no cifrada`
     - The en-US label "Connection Not Encrypted" has no period, and the sibling labels ("Conexión parcialmente cifrada", "Conexión cifrada (…)") have none.
-- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — Spurious space before the colon.
-    - Current: `pantalla completa DOM :`
-    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
-    - Suggest: `pantalla completa DOM:`
-    - Spanish does not put a space before a colon. The rest of the locale doesn't either.
 - `policy-Windows10SSO` — `browser/browser/policies/policies-descriptions.ftl` — “single sign-on” rendered as “un solo inicio de sesión” (only one sign-in), inconsistent with the next policy.
     - Current: `Permitir un solo inicio de sesión de Windows`
     - Source: `Allow Windows single sign-on for Microsoft, work, and school accounts.`
@@ -1271,100 +1379,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: P label: Change Primary Password…`
     - Suggest: `Cambiar la contraseña primaria…`
     - forms-master-pw-change is the string that intentionally keeps the former “Master Password” name; forms-primary-pw-change is the current label and should match forms-primary-pw-set / forms-primary-pw-change-2, which use “contraseña primaria”.
-- `skip-troubleshoot-refresh-profile` — `browser/browser/safeMode.ftl` — Tuteo "puedes" in a file and tree that address the user with usted.
-    - Current: `También puedes omitir`
-    - Source: `You can also skip troubleshooting and refresh { -brand-short-name }, instead.`
-    - Suggest: `También puede omitir`
-    - The rest of the file uses usted ("Sus complementos", "Puede intentar"), and usted is overwhelmingly dominant across the locale.
-- `mui-text-welcome-info-title` — `browser/installer/mui.ftl` — There's a double space between "de" and "instalación" in the welcome title.
-    - Current: `asistente de  instalación`
-    - Source: `Welcome to the { $BrandFullNameDA } Setup Wizard`
-    - Suggest: `asistente de instalación`
-    - Users see this extra space in the welcome screen title. The en-US has a single space there.
-- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — There is a double space before "Mozilla Firefox".
-    - Current: `versión de  Mozilla Firefox`
-    - Source: `The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly r…`
-    - Suggest: `versión de Mozilla Firefox`
-    - The visible text contains two spaces between words.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Animación CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Animación CSS`
-    - The en-US uses an em dash, and the locale's established dash is the em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Transición CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Transición CSS`
-    - The en-US uses an em dash, and the locale's established dash is the em dash.
-- `animation-inspector-playback-rate` — `devtools/client/animation-inspector.ftl` — The letter x is used instead of the multiplication sign ×.
-    - Current: `{ $rate }x`
-    - Source: `{ $rate }×`
-    - Suggest: `{ $rate }×`
-    - The en-US uses the multiplication sign (U+00D7) for the rate multiplier.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen is used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Animación de script`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Animación de script`
-    - The en-US uses an em dash, and the locale's established dash is the em dash.
-- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — There is no space between the arrow and the URL.
-    - Current: `→{ $url }`
-    - Source: `View source in Style Editor → { $url }`
-    - Suggest: `→ { $url }`
-    - The en-US has a space after the arrow, and so does the matching Debugger string. Without it the URL runs straight into the arrow in the text the user sees.
-- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — There is no space between the colon and the error message.
-    - Current: `cadena:{ $error }`
-    - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
-    - Suggest: `cadena: { $error }`
-    - The en-US has a space after the colon. Without it, the error text runs straight into the colon.
-- `ImageMapPolyWrongNumberOfCoords` — `dom/chrome/layout/layout_errors.properties` — `ImageMapPolyWrongNumberOfCoords` uses three dots where this locale uses …
-    - Current: `El atributo "coords" del tag <area shape="poly"> no tiene el formato "x1,y1,x2,y2 ...".`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - The tree uses … 462 times against 2 ASCII runs.
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is a left single quotation mark instead of a right one.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `‘{ $directive }’`
-    - The source closes with ’, and a left quote (‘) used as a closing quote is wrong.
-- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method name.
-    - Current: `Document.releaseCapture ()`
-    - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Document.releaseCapture()`
-    - Code identifiers should match the source exactly.
-- `dom-deprecated-element-release-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method names.
-    - Current: `Element.releaseCapture () está en desuso. Utilice Element.releasePointerCapture ()`
-    - Source: `Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.releaseCapture() está en desuso. Utilice Element.releasePointerCapture()`
-    - Code identifiers should match the source exactly.
-- `dom-deprecated-element-set-capture` — `dom/dom/deprecations.ftl` — A space was added before the parentheses in the method names.
-    - Current: `Element.setCapture () está en desuso. Utilice Element.setPointerCapture ()`
-    - Source: `Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.setCapture() está en desuso. Utilice Element.setPointerCapture()`
-    - Code identifiers should match the source exactly, as Element.setCapture().
-- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — Uses an ASCII ellipsis instead of the ellipsis character.
-    - Current: `x1,y1,x2,y2 ...`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - Suggest: `x1,y1,x2,y2 …`
-    - The locale's convention is the single ellipsis character, and the source and the matching string next to it both use "…".
-- `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — Missing spaces before the variables, so words run together.
-    - Current: `El elemento{ $memberName } en el índice{ $index }`
-    - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
-    - Suggest: `El elemento { $memberName } en el índice { $index }`
-    - The output reads e.g. "El elementoicons en el índice2".
-- `dom-manifest-image-unusable` — `dom/dom/manifest.ftl` — Missing spaces before the variables, so words run together.
-    - Current: `El elemento{ $memberName } en el índice{ $index }`
-    - Source: `{ $memberName } item at index { $index } lacks a usable purpose. It will be ignored.`
-    - Suggest: `El elemento { $memberName } en el índice { $index }`
-    - The output reads e.g. "El elementoicons en el índice2".
-- `pipnss-user-cert-imported` — `security/manager/security/pipnss/pipnss.ftl` — There's a stray space before the period.
-    - Current: `personal .`
-    - Source: `Your personal certificate has been installed. You should keep a backup copy of this certificate.`
-    - Suggest: `personal.`
-    - Spanish doesn't put a space before a period, and the user sees this space in the text.
-- `content-uses-tiling` — `toolkit/toolkit/about/aboutSupport.ftl` — “Tiling” rendered as “baldosas” (floor tiles) here but as “mosaicos” in the adjacent uses-tiling row.
-    - Current: `content-uses-tiling = Utiliza baldosas (contenido)`
-    - Source: `Uses Tiling (Content)`
-    - Suggest: `Utiliza mosaicos (contenido)`
-    - Two consecutive rows for the same graphics feature use different terms, and “baldosas” is not used for graphics tiling anywhere else in the tree.
+- `APIDeprecationWarning` — `netwerk/necko.properties` — The acute accent character ´ is used as a quotation mark.
+    - Current: `´%1$S´ está obsoleto, por favor use ´%2$S´`
+    - Source: `Warning: ‘%1$S’ deprecated, please use ‘%2$S’`
+    - Suggest: `‘%1$S’ está obsoleto, por favor use ‘%2$S’`
+    - The source uses typographic single quotes. ´ is a spacing accent, not a quotation mark.
 - `certificate-viewer-subject-name` — `toolkit/toolkit/about/certviewer.ftl` — “Subject” rendered as “asunto” (email subject) here, but as “sujeto” in certificate-viewer-subject-alt-names.
     - Current: `certificate-viewer-subject-name = Nombre del asunto`
     - Source: `Subject Name`
@@ -1375,41 +1394,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `label: Purple`
     - Suggest: `user-context-color-purple =     .label = Púrpura`
     - These are two selectable swatches; identical labels make one colour unidentifiable, and user-context-color-violet already holds "Violeta".
-- `webext-perms-description-trialML` — `toolkit/toolkit/global/extensionPermissions.ftl` — Tuteo "tu dispositivo" among usted forms
-    - Current: `Descargar y ejecutar modelos de IA en tu dispositivo`
-    - Source: `Download and run AI models on your device`
-    - Suggest: `Descargar y ejecutar modelos de IA en su dispositivo`
-    - All other permission descriptions in the file use "su" (e.g. "Acceder a su ubicación").
-- `permission-dialog-unset-description` — `toolkit/toolkit/global/handlerDialog.ftl` — Tuteo "Tendrás" breaks the usted register
-    - Current: `Tendrás que elegir una aplicación.`
-    - Source: `You’ll need to choose an application.`
-    - Suggest: `Tendrá que elegir una aplicación.`
-    - Every other string in this file and the surrounding tree uses usted ("Elegir…", "se puede cambiar").
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — The source's em dash is rendered as a plain hyphen.
-    - Current: `' - Ruta:`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `' — Ruta:`
-    - The source uses an em dash as a separator, and the em dash is this locale's established house dash.
-- `certerror-expired-cert-what-can-you-do-about-it-clock` — `toolkit/toolkit/neterror/netError.ftl` — Mixes "su computadora" with tuteo "tu sistema"
-    - Current: `en la configuración de tu sistema`
-    - Source: `Your computer clock is set to { $now }. Make sure your computer is set to the correct date, time, and time zone in your system settings, and then refresh <b>{ $hostname }</b>.`
-    - Suggest: `en la configuración de su sistema`
-    - The same sentence uses usted ("su computadora", "Asegúrese"); "tu" breaks the register mid-string.
-- `pdfjs-editor-alt-text-settings-show-dialog-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — Mixes tuteo "Te" with usted "asegurarse"
-    - Current: `Te ayuda a asegurarse de que todas las imágenes tengan texto alternativo.`
-    - Source: `Helps you make sure all your images have alt text.`
-    - Suggest: `Ayuda a asegurarse de que todas las imágenes tengan texto alternativo.`
-    - The file and the whole tree address the user with "usted"; "Te" is inconsistent even within this one sentence.
-- `printui-error-invalid-start-overflow` — `toolkit/toolkit/printing/printUI.ftl` — Closing curly quote is an opening quote
-    - Current: `el número “hasta“.`
-    - Source: `The “from” page number must be smaller than the “to” page number.`
-    - Suggest: `el número “hasta”.`
-    - The pair should be “ … ”; the file (and tree) otherwise uses matched curly quotes.
-- `printui-two-sided-printing-long-edge` — `toolkit/toolkit/printing/printUI.ftl` — "edge" rendered as "margen" in one string, "borde" in the next
-    - Current: `Doblar por el margen largo`
-    - Source: `Flip on long edge`
-    - Suggest: `Doblar por el borde largo`
-    - The paired string printui-two-sided-printing-short-edge uses "borde"; "margen" means margin, a different print concept already used for printui-margins.
 
 ---
 
@@ -1421,23 +1405,35 @@ _Nothing dismissed._
 
 _One line each in `locales/es-AR/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (18)
+### Closed by the fixer (30)
 
+- `SpeechRecognitionLangDefaultedToUserLanguageWarning` — `dom/chrome/dom/dom.properties` — auto-suggest (2026-12-23, string fcc6984e): unreliable finding: Developer console messages in this locale commonly use the usted form (e.g. "Utilice", "Considere" in sibling strings), so the register here isn't shown to be wrong.
 - `about-private-browsing-pin-promo-title` — `browser/browser/aboutPrivateBrowsing.ftl` — auto-suggest (2026-11-30, string 9fe44ea5): unreliable finding: Register isn't in the measured es-AR conventions, and newer es-AR strings appear to use Argentine voseo; this string's voseo is internally consistent, so changing it to usted is a team policy decision, not a clear defect.
 - `aiwindow-firstrun-model-subtitle-v2` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-11-30, string b0057521): unreliable finding: «tus» is the voseo possessive too; register isn't in the measured conventions and the tree mixes voseo and usted.
+- `appmenu-new-tab-controlled-message` — `browser/browser/appMenuNotifications.ftl` — auto-suggest (2026-12-23, string 093a92d7): unreliable finding: Other findings in this same batch say es-AR uses voseo, and "ves" is a valid vos form. The locale's register is mixed, so the change can't be confirmed.
 - `appmenuitem-sign-in-account` — `browser/browser/appmenu.ftl` — auto-suggest (2026-11-30, string 52122575): unreliable finding: «tu cuenta» fits voseo; the tree mixes registers, so this can't be confirmed as an error.
+- `callout-pdfjs-draw-body-a` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-12-23, string ad969ee6): unreliable finding: The es-AR register is mixed: neighbouring strings use usted (e.g. appmenu-homepage-controlled-message), so changing to voseo can't be confirmed.
+- `client-auth-send-no-certificate` — `security/manager/security/pippki/pippki.ftl` — auto-suggest (2026-12-23, string 89360a30): unreliable finding: "No envíes" is also the correct voseo negative imperative, and the es-AR tree uses both usted and vos, so the register choice can't be confirmed as an error.
+- `config-new-pref-string` — `mobile/android/mobile/android/aboutConfig.ftl` — auto-suggest (2026-12-23, string b85fa77e): unreliable finding: Voseo is standard in Argentine Spanish and the recorded conventions do not establish usted as the locale's register.
 - `contextual-manager-passwords-no-passwords-get-started-message` — `browser/browser/contextual-manager.ftl` — auto-suggest (2026-11-30, string 4e7b65fd): unreliable finding: «Agregalas» is correct, unaccented voseo imperative in es-AR; the register mix across the locale makes this a preference, and the rationale's accent claim is wrong.
 - `contextual-manager-passwords-no-passwords-message` — `browser/browser/contextual-manager.ftl` — auto-suggest (2026-11-30, string d19b3f58): unreliable finding: «si te ves afectado» is also the valid voseo form (vos te ves), not tuteo; register choice is not a confirmed defect.
 - `crashed-subframe-message` — `browser/browser/contentCrash.ftl` — auto-suggest (2026-11-30, string 0b3367f1): unreliable finding: «enviá» is correct es-AR voseo; the locale mixes voseo and usted, so register alignment with the title is a style decision rather than a confirmed defect.
 - `identity-permissions-storage-access-hint` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string c2c2791d): unreliable finding: «estás» is also the voseo form; the tree mixes voseo and usted, so this can't be confirmed as a defect.
 - `newTabControlled.message2` — `toolkit/chrome/global/extensions.properties` — auto-suggest (2026-11-30, string 0987b662): unreliable finding: “ves” is also the correct vos form (“vos ves”), which es-AR uses, so it isn't clearly tú-form; this is a register-consistency preference.
 - `newtab-wallpaper-category-title-celestial` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-11-30, string 14ba03c0): unreliable finding: “Celeste” is a valid Spanish adjective for celestial (cuerpos celestes); the overlap with the color name is a stylistic concern.
+- `perm-midi-share-with-file` — `browser/browser/permissions.ftl` — auto-suggest (2026-12-23, string f8f1e075): unreliable finding: The register is mixed across the es-AR tree and 'tus' (voseo) is acceptable for es-AR, so the inconsistency claimed in the sibling strings cannot be confirmed as a defect.
+- `preferences-ai-controls-sidebar-chatbot-group-3` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string ec9c7aa9): unreliable finding: The same file uses usted imperatives (e.g. 'Pruebe'), so register is mixed and switching to voseo would be a stylistic rewording, not a clear defect.
 - `private-browsing-info-panel-title` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 7d5225d2): unreliable finding: «Estás» is correct voseo; the tree mixes registers and newer es-AR strings appear to use voseo, so this is a policy matter, not a confirmed error.
 - `profiler-popup-description` — `browser/browser/appmenu.ftl` — auto-suggest (2026-11-30, string 5f653e20): unreliable finding: «Colaborá… tu equipo» is consistent Argentine voseo; register isn't in the measured conventions.
 - `restart-required-intro` — `browser/browser/aboutRestartRequired.ftl` — auto-suggest (2026-11-30, string 010be51d): unreliable finding: «Tendrás» is also the correct voseo future form; register isn't in the measured conventions and the tree mixes voseo and usted, so this can't be confirmed as a defect.
 - `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — auto-suggest (2026-11-30, string 56b659e0): unreliable finding: «Elegí» is correct Argentine voseo; the tree mixes registers and newer es-AR strings appear to use voseo, so this isn't a confirmable error.
 - `sidebar-callout-survey-thank-you` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-11-30, string 3f9bafc1): unreliable finding: «tu» is the possessive used with voseo in es-AR, not tuteo; register choice is not a confirmed defect.
 - `smartwindow-assistant-error-capacity-header` — `browser/browser/aiWindowContent.ftl` — auto-suggest (2026-11-30, string 594291bd): unreliable finding: «Probá» is correct Argentine voseo; switching register is a team policy decision, not a clear defect.
+- `smartwindow-onboarding-memories-label` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string c900cff6): unreliable finding: Register is split in this file: the sibling Smart Window string smartwindow-tasks-chat-page-not-watchable uses usted ("Abra… quiere… escriba"), so the voseo claim can't be confirmed.
+- `smartwindow-onboarding-memories-none-description` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string c7b5ffce): unreliable finding: Register is split in this file: smartwindow-tasks-chat-page-not-watchable also uses usted, so the voseo claim can't be confirmed.
+- `smartwindow-onboarding-model-label` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string c9d4ea4a): unreliable finding: Register is split in this file: smartwindow-tasks-chat-page-not-watchable also uses usted, so the voseo claim can't be confirmed.
+- `smartwindow-onboarding-subtitle` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string 4694bbb0): unreliable finding: Register is split in this file: smartwindow-tasks-chat-page-not-watchable also uses usted, so the voseo claim can't be confirmed.
+- `smartwindow-onboarding-welcome-subtitle` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string 020a9222): unreliable finding: Register is split in this file: smartwindow-tasks-chat-page-not-watchable also uses usted, so the voseo claim can't be confirmed.
 - `start-page-callout-subtitle` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-11-30, string 51fc3ecc): unreliable finding: «Probá» is correct es-AR voseo, and the locale mixes registers; aligning it is a style decision.
 - `urlbar-trending-dismissal-acknowledgment` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 083f87a1): unreliable finding: «tu opinión… verás» is consistent voseo; register isn't in the measured conventions and the tree mixes registers.
 - `windows-10-eos-sync-tour-title-1` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-11-30, string 1ee752a3): unreliable finding: «Ordenalas» is correct voseo and needs no accent; the register mix is a locale-wide preference.
@@ -1455,45 +1451,45 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (147)
+### Fixed to date (197)
 
-- `perftools-intro-description` — `devtools/client/perftools.ftl` — fixed 2026-12-07
-- `url-classifier-trigger-update` — `toolkit/toolkit/about/url-classifier.ftl` — fixed 2026-12-07
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
-- `tab-context-move-tab-to-group` — `browser/browser/tabbrowser.ftl` — fixed 2026-11-08
-- `about-pdf-features-intro` — `toolkit/toolkit/about/aboutPDF.ftl` — fixed 2026-09-28
-- `tou-existing-user-spotlight-body` — `browser/browser/termsofuse.ftl` — fixed 2026-09-01
-- `inactive-css-not-grid-or-flex-or-absolutely-positioned-item-fix` — `devtools/client/tooltips.ftl` — fixed 2026-09-01
-- `inactive-css-not-grid-or-flex-or-absolutely-positioned-item-fix-1` — `devtools/client/tooltips.ftl` — fixed 2026-09-01
-- `share-panel-missing-device` — `browser/browser/sharePanel.ftl` — fixed 2026-08-31
-- `appmenu-nova-switch-device-promo` — `browser/browser/appmenu.ftl` — fixed 2026-08-27
-- `genai-prompts-quiz` — `browser/browser/genai.ftl` — fixed 2026-08-27
-- `link-preview-optin-message` — `browser/browser/genai.ftl` — fixed 2026-08-27
-- `about-logins-breach-alert-date` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-25
-- `about-logins-confirm-remove-all-dialog-message2` — `browser/browser/aboutLogins.ftl` — fixed 2026-08-25
-- `pocket-panel-saved-error-only-links` — `browser/browser/aboutPocket.ftl` — fixed 2026-08-25
-- `pocket-panel-signup-signup-cta` — `browser/browser/aboutPocket.ftl` — fixed 2026-08-25
-- `restore-page-show-tabs` — `browser/browser/aboutSessionRestore.ftl` — fixed 2026-08-25
-- `crashed-include-URL-2` — `browser/browser/aboutTabCrashed.ftl` — fixed 2026-08-25
-- `addon-install-error-corrupt-file` — `browser/browser/addonNotifications.ftl` — fixed 2026-08-25
-- `ai-window-open-sidebar` — `browser/browser/aiFeatures.ftl` — fixed 2026-08-25
-- `appmenu-homepage-controlled-changes` — `browser/browser/appMenuNotifications.ftl` — fixed 2026-08-25
-- `appmenu-remote-tabs-tabsnotsyncing` — `browser/browser/appmenu.ftl` — fixed 2026-08-25
-- `appmenuitem-vpn-description3` — `browser/browser/appmenu.ftl` — fixed 2026-08-25
-- `appmenuitem-vpn-description5` — `browser/browser/appmenu.ftl` — fixed 2026-08-25
-- `browser-tab-audio-blocked` — `browser/browser/browser.ftl` — fixed 2026-08-25
-- `data-reporting-notification-button` — `browser/browser/browser.ftl` — fixed 2026-08-25
-- `identity-description-insecure-login-forms` — `browser/browser/browser.ftl` — fixed 2026-08-25
-- `restore-session-startup-suggestion-button` — `browser/browser/browser.ftl` — fixed 2026-08-25
-- `toolbar-button-share-tab` — `browser/browser/browser.ftl` — fixed 2026-08-25
-- `trustpanel-clear-cookies-description` — `browser/browser/browser.ftl` — fixed 2026-08-25
-- `urlbar-tabtosearch-onboard` — `browser/browser/browser.ftl` — fixed 2026-08-25
-- `contextual-manager-passwords-remove-all-message` — `browser/browser/contextual-manager.ftl` — fixed 2026-08-25
-- `contextual-manager-passwords-vulnerable-password-heading-and-message` — `browser/browser/contextual-manager.ftl` — fixed 2026-08-25
-- `customkeys-description` — `browser/browser/customkeys.ftl` — fixed 2026-08-25
-- `bookmarks-toolbar-callout-2a-title` — `browser/browser/featureCallout.ftl` — fixed 2026-08-25
-- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — fixed 2026-08-25
-- `taskbar-tabs-value-prop-callout-subtitle-v3` — `browser/browser/featureCallout.ftl` — fixed 2026-08-25
-- `firefoxview-dont-remember-history-empty-header-2` — `browser/browser/firefoxView.ftl` — fixed 2026-08-25
-- `firefoxview-syncedtabs-adddevice-description-3` — `browser/browser/firefoxView.ftl` — fixed 2026-08-25
-- `genai-prompts-quiz` — `browser/browser/genai.ftl` — fixed 2026-08-25
+- `smartwindow-tasks-chat-page-not-watchable` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-history-error-request` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `genai-prompts-summarize-page` — `browser/browser/genai.ftl` — fixed 2026-12-28
+- `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — fixed 2026-12-28
+- `notifications-filter` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `skip-troubleshoot-refresh-profile` — `browser/browser/safeMode.ftl` — fixed 2026-12-28
+- `mui-text-welcome-info-title` — `browser/installer/mui.ftl` — fixed 2026-12-28
+- `nsis-click-uninstall` — `browser/installer/override.ftl` — fixed 2026-12-28
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — fixed 2026-12-28
+- `updater-maintenance-service-description` — `browser/updater/updater.ftl` — fixed 2026-12-28
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-playback-rate` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `boxmodel-info-label` — `devtools/client/boxmodel.ftl` — fixed 2026-12-28
+- `boxmodel-size-label` — `devtools/client/boxmodel.ftl` — fixed 2026-12-28
+- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — fixed 2026-12-28
+- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-28
+- `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-28
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — fixed 2026-12-28
+- `ImageMapPolyWrongNumberOfCoords` — `dom/chrome/layout/layout_errors.properties` — fixed 2026-12-28
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-event-handler-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — fixed 2026-12-28
+- `dom-deprecated-element-release-capture` — `dom/dom/deprecations.ftl` — fixed 2026-12-28
+- `dom-deprecated-element-set-capture` — `dom/dom/deprecations.ftl` — fixed 2026-12-28
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — fixed 2026-12-28
+- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — fixed 2026-12-28
+- `dom-fullscreen-element-removed` — `dom/dom/dom.ftl` — fixed 2026-12-28
+- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — fixed 2026-12-28
+- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — fixed 2026-12-28
+- `dom-manifest-id-not-same-origin` — `dom/dom/manifest.ftl` — fixed 2026-12-28
+- `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — fixed 2026-12-28
+- `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — fixed 2026-12-28
+- `dom-manifest-image-unusable` — `dom/dom/manifest.ftl` — fixed 2026-12-28
+- `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — fixed 2026-12-28
+- `APIDeprecationWarning` — `netwerk/necko.properties` — fixed 2026-12-28
+- `pipnss-user-cert-imported` — `security/manager/security/pipnss/pipnss.ftl` — fixed 2026-12-28

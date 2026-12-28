@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 93 of 19,032 |
+| **Strings reviewed this run** | 19 of 19,051 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,23 +18,9 @@ Also for en-GB: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (3)
+### 🆕 New findings (0)
 
-- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — The curly single quotes in the source have been replaced with straight ASCII quotes.
-    - Current: `'{ $value }' for '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ for ‘{ $attribute }’`
-    - The en-US uses typographic quotes (‘ ’), and en-GB uses typographic quotes elsewhere, so the straight quotes are a regression from the source.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — The curly single quotes in the source have been replaced with straight ASCII quotes.
-    - Current: `'{ $value }' for '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ for ‘{ $attribute }’`
-    - The en-US uses typographic quotes (‘ ’), and en-GB uses typographic quotes elsewhere, so the straight quotes are a regression from the source.
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — The curly single quotes in the source have been replaced with straight ASCII quotes.
-    - Current: `'{ $value }' as length`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ as length`
-    - The en-US uses typographic quotes (‘ ’), and en-GB uses typographic quotes elsewhere, so the straight quotes are a regression from the source.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -58,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 366 |
-| Strings | 19,032 |
-| Missing strings | 0 |
+| Files | 367 |
+| Strings | 19,051 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -77,7 +63,13 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**4 strings** are not translated yet, concentrated in:
+
+- `toolkit/toolkit/places/places.ftl` — 2
+- `browser/browser/browser.ftl` — 1
+- `browser/browser/genai.ftl` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -100,14 +92,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (62)
+## 3. Open findings (61)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 5 |
 | 2 | Wrong content (says something other than the English) | 7 |
-| 3 | Degraded language (grammar, spelling, terminology) | 7 |
+| 3 | Degraded language (grammar, spelling, terminology) | 6 |
 | 4 | Cosmetic (typography, spacing) | 43 |
 
 ### A. Functional, markup, variables & plurals
@@ -210,11 +202,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Right-click on your AI chatbot in the sidebar and choose “Summarize Page”.`
     - Suggest: `Summarise page`
     - In the source this string quotes “Summarize Page”, which is exactly the value of `genai-chatbot-summarize-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `accessibility-infobar-text-label-issue-dialog` — `devtools/shared/highlighters.ftl` — 'Dialogs' was changed to 'Dialogues', but in this devtools string it names the HTML/ARIA dialog element and role, which is a technical term.
-    - Current: `Dialogues should be labelled.`
-    - Source: `Dialogs should be labeled.`
-    - Suggest: `Dialogs should be labelled.`
-    - This accessibility audit message refers to the `dialog` element and role. In British computing usage the UI dialog is normally spelt 'dialog', and 'dialogue' means conversation, so the change over-corrects a technical term.
 - `recommended-theme-1` — `toolkit/toolkit/about/aboutAddons.ftl` — Product name "Firefox Color" was spelling-adapted to "Firefox Colour", against the explicit developer comment.
     - Current: `Build your own theme with Firefox Colour.`
     - Source: `Feeling creative? <a data-l10n-name="link">Build your own theme with Firefox Color.</a>`
@@ -444,9 +431,9 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 _One line each in `locales/en-GB/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `accessibility-infobar-text-label-issue-dialog` — `devtools/shared/highlighters.ftl` — auto-suggest (2026-12-23, string 044c5c2f): unreliable finding: "Dialogue" (as in "dialogue box") is an established British spelling for UI dialogs, so the current wording is plausibly acceptable.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/en-GB/dismissed.txt` brings the finding back now._
 

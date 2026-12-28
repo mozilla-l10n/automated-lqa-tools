@@ -21,3 +21,5 @@ security-privacy-issue-warning-ech @ browser/browser/preferences/preferences.ftl
 fonts-langgroup-khmer @ browser/browser/preferences/fonts.ftl — auto-suggest (2026-12-23, string f5ecd412): unreliable finding: “Cambodjano” is an older spelling, not clearly an error, and replacing the label with “Khmer” is a matter of preference.
 security-block-uncommon-software @ browser/browser/preferences/preferences.ftl — auto-suggest (2026-12-23, string b0e1841b): unreliable finding: “Avisar-lhe” is widely used in pt-PT and is gender-neutral, so it is plausibly acceptable here.
 webrtc-allow-share-screen-and-microphone-unsafe-delegation @ browser/browser/webrtcIndicator.ftl — auto-suggest (2026-12-23, string 59048027): unreliable finding: "Permite que …?" is a grammatical question addressed to the user; aligning with the sibling prompts is a stylistic choice.
+ai-smart-form-fill-error-description @ browser/browser/aiWindow.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+ai-smart-form-fill-no-changes-description @ browser/browser/aiWindow.ftl — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear

@@ -1,16 +1,16 @@
 {
  "_meta": {
   "locale": "sk",
-  "prose_chunks": 19869,
-  "strings": 18951
+  "prose_chunks": 19909,
+  "strings": 18989
  },
  "apostrophe": {
-  "straight": 69,
-  "typographic": 130
+  "straight": 68,
+  "typographic": 137
  },
  "dash": {
   "em": 32,
-  "en": 74
+  "en": 75
  },
  "ellipsis": {
   "ascii": 0,
@@ -30,9 +30,9 @@
   "total": 152
  },
  "quotes": {
-  "curly-double": 706,
-  "curly-single": 116,
+  "curly-double": 732,
+  "curly-single": 123,
   "german-double": 11,
-  "straight-double": 78
+  "straight-double": 55
  }
 }

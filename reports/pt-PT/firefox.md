@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 18,759 |
+| **Strings reviewed this run** | 466 of 19,055 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,32 +18,452 @@ Also for pt-PT: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (28)
 
-- `layout-compositor-animation-warning-opacity-frame-inactive` — `dom/dom/layout.ftl` — Straight single quotes used where the source and locale convention use typographic quotes.
-    - Current: `'opacity'`
-    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation`
-    - Suggest: `‘opacity’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes; the target uses straight apostrophes.
-- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
-    - Current: `'{ $value }' para o atributo '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
-    - Current: `'{ $value }' para o atributo '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
-    - Current: `'{ $value }'`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `‘{ $value }’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
+- `html-parser-error-no-table-row-to-close` — `dom/dom/htmlparser.ftl` — "Table row" is translated as "coluna" (column) instead of "linha" (row).
+    - Current: `Nenhuma coluna da tabela para fechar.`
+    - Source: `No table row to close.`
+    - Suggest: `Nenhuma linha da tabela para fechar.`
+    - en-US says "No table row to close"; a row is "linha", not "coluna".
+- `html-parser-error-end-tag-violates-nesting-rules` — `dom/dom/htmlparser.ftl` — The translation drops "nesting", so it says the tag violates the rules in general instead of the nesting rules.
+    - Current: `viola as regras.`
+    - Source: `End tag “{ $name }” violates nesting rules.`
+    - Suggest: `viola as regras de aninhamento.`
+    - en-US is "violates nesting rules"; the qualifier that makes the error message specific is missing.
+- `html-parser-error-frameset-start` — `dom/dom/htmlparser.ftl` — "Start" is missing from "start tag".
+    - Current: `Etiqueta “frameset” encontrada.`
+    - Source: `“frameset” start tag seen.`
+    - Suggest: `Etiqueta de início “frameset” encontrada.`
+    - en-US says "“frameset” start tag seen". Other strings in this file use "etiqueta de início" for "start tag".
+- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — "The Principal Writing Mode" is translated even though the developer comment says not to translate it.
+    - Current: `“O modo principal de escrita”`
+    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
+    - Suggest: `“The Principal Writing Mode”`
+    - The developer comment lists “The Principal Writing Mode” as a technical term that must not be translated. It is the name of a section in the specification.
+- `html-parser-error-self-closing` — `dom/dom/htmlparser.ftl` — "usado" should be feminine to agree with "Sintaxe".
+    - Current: `usado em elemento`
+    - Source: `Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.`
+    - Suggest: `usada em elemento`
+    - "Sintaxe" is a feminine noun, so the past participle must be "usada".
+- `html-parser-error-no-element-to-close-but-end-tag-seen` — `dom/dom/htmlparser.ftl` — "observado" should be feminine to agree with "uma etiqueta".
+    - Current: `observado uma etiqueta`
+    - Source: `No “{ $name }” element in scope but a “{ $name }” end tag seen.`
+    - Suggest: `observada uma etiqueta`
+    - "etiqueta" is feminine, so the participle must be "observada".
+- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — The verb should be plural "contêm" to agree with "conteúdos".
+    - Current: `conteúdos que contém`
+    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
+    - Suggest: `conteúdos que contêm`
+    - The subject "conteúdos" is plural, so the third-person plural of "conter" is "contêm".
+- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'transform'`
+    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
+    - Suggest: `‘transform’`
+    - The en-US uses ‘transform’, and pt-PT's convention is typographic quotes.
+- `layout-compositor-animation-warning-transform-frame-inactive` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'transform'`
+    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘transform’ animation`
+    - Suggest: `‘transform’`
+    - The en-US uses ‘transform’, and pt-PT's convention is typographic quotes.
+- `toolbox-onboarding-page-checkbox-label` — `devtools/client/toolbox.ftl` — Wrong verb mood: present indicative used in a conditional temporal clause where pt-PT requires the future subjunctive.
+    - Current: `quando eu tento abrir`
+    - Source: `Warn me when I attempt to open Developer Tools`
+    - Suggest: `quando eu tentar abrir`
+    - "Warn me when I attempt to open" refers to a future, hypothetical action; in Portuguese a 'quando' clause of this kind takes the future subjunctive ("tentar"), so "tento" is ungrammatical here.
+- `css-unknown-view-transition-descriptor` — `dom/dom/layout.ftl` — Straight single quotes used around the snippet where the source and locale convention use curly quotes.
+    - Current: `'{ $snippet }'`
+    - Source: `Unknown descriptor ‘{ $snippet }’ in @view-transition rule.`
+    - Suggest: `‘{ $snippet }’`
+    - The en-US uses typographic quotes ‘…’, and the pt-PT tree consistently uses curly quotes; the straight ASCII quotes deviate from the convention.
+- `ai-smart-form-fill-address-select-toggle` — `browser/browser/aiWindow.ftl` — Wrong agreement: “guardada” attaches to “seleção”, but it is the address that is saved.
+    - Current: `seleção de endereço guardada`
+    - Source: `aria-label: Toggle saved address selection for “{ $address }”`
+    - Suggest: `seleção de endereço guardado`
+    - The en-US says “saved address”. “guardada” agrees with “seleção”, so the text reads “saved selection of address”. It should be the masculine “guardado”, agreeing with “endereço”.
+- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — “partilha” renders “share” in the sense of the act of sharing, not a portion of CPU.
+    - Current: `mostram uma partilha estimada`
+    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
+    - Suggest: `mostram uma parte estimada`
+    - Here “estimated share” means an estimated portion of the CPU usage. “Partilha” means the act of sharing. The sibling RAM tooltip correctly uses “parte estimada”.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The verb "monitorizar" is transitive and takes no "a", so "a alteração a que pretende monitorizar" is ungrammatical.
+    - Current: `a alteração a que pretende monitorizar`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `a alteração que pretende monitorizar`
+    - "Monitorizar" takes a direct object ("monitorizar algo"), so the relative clause must be "que pretende monitorizar", without "a". The meaning stays the same as the en-US "the change you want to watch for"; only the grammar is wrong.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The headphone model name "JBL Tune 670NC" has been changed to "670CN", which is a product that does not exist.
+    - Current: `JBL Tune 670CN`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `JBL Tune 670NC`
+    - The source names the real product "JBL Tune 670NC". The comment allows swapping in a different local product, but keeping the JBL model while reordering its letters gives the wrong name. Product names should not be translated or changed.
+- `smartwindow-tasks-form-suggest-button` — `browser/browser/aiWindow.ftl` — Button uses the informal tu imperative "Escreve", breaking the locale's formal você register.
+    - Current: `Escreve-o para mim`
+    - Source: `Write it for me`
+    - Suggest: `Escreva-o por mim`
+    - All surrounding strings address the user formally (Introduza, Crie, Saiba mais, Adicione); "Escreve" is the tu-form imperative.
+- `smartwindow-tasks-page-group-active` — `browser/browser/aiWindow.ftl` — Heading for the group of active tasks is masculine singular instead of agreeing with "tarefas" (feminine plural).
+    - Current: `Ativo`
+    - Source: `Active`
+    - Suggest: `Ativas`
+    - Per the comment, this heads the group of active tasks; the adjective should agree with tarefas, as "Em pausa" for the paused group is neutral.
+- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — The singular [one] variant uses plural forms, so it does not agree with a count of one.
+    - Current: `[one] Tem { $count } tarefas de monitorização ativas`
+    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
+    - Suggest: `[one] Tem { $count } tarefa de monitorização ativa`
+    - The en-US [one] variant is singular ("active watch task"), but the pt-PT one copies the plural wording from the [other] variant.
+- `smartwindow-tasks-status-active` — `browser/browser/aiWindow.ftl` — The status label is masculine, but it describes a task (feminine) and its sibling status is "Pausada".
+    - Current: `Ativo`
+    - Source: `Active`
+    - Suggest: `Ativa`
+    - Both status strings describe a "tarefa". "Pausada" uses the feminine, so "Ativo" breaks gender agreement.
+- `smartwindow-tasks-history-error-content-extraction` — `browser/browser/aiWindow.ftl` — A spaced hyphen is used where the source and the locale convention use an em dash.
+    - Current: `lida - pode`
+    - Source: `This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.`
+    - Suggest: `lida — pode`
+    - The en-US uses an em dash (—) as a sentence break, and the pt-PT house dash is the em dash; a plain hyphen is typographically wrong here.
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — Wrong contraction: "da plantas" should be "das plantas" (number agreement).
+    - Current: `Um calendário de rega da plantas`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `Um calendário de rega das plantas`
+    - "plantas" is plural, so the contraction must be "das". The prompt in the same string correctly uses "das plantas".
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is mistranslated as rules of the user's own website instead of the user's per-website VPN rules.
+    - Current: `As regras do seu website são sempre aplicadas em primeiro lugar.`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `As suas regras de websites são sempre aplicadas em primeiro lugar.`
+    - In the source, "website rules" are the user's per-site VPN rules, as opposed to the browser rules this section sets. "regras do seu website" means the rules of the user's own website.
+- `newtab-widget-about-ai-note` — `browser/browser/newtab/newtab.ftl` — The verb “cometer” is misspelled as “cometar”.
+    - Current: `pode cometar erros`
+    - Source: `AI can make mistakes. Check that your widget works as expected.`
+    - Suggest: `pode cometer erros`
+    - The en-US says “AI can make mistakes”. The Portuguese verb for this is “cometer”; “cometar” is not a Portuguese word.
+- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — The tooltip drops "saved", so it says the option applies whenever you have credentials, not only when they are saved.
+    - Current: `quando tem credenciais para os mesmos`
+    - Source: `accesskey: i label: Do not prompt for authentication if password is saved tooltiptext: This option silently authenticates you to proxies when you have saved credentials for them. You will be prompted if authentication f…`
+    - Suggest: `quando tem credenciais guardadas para os mesmos`
+    - The en-US reads "when you have saved credentials for them". The point of this option is that it uses saved credentials, and the translation leaves that qualifier out.
+- `urlbar-result-explanation-last-visited-days` — `browser/browser/browser.ftl` — Redundant "há … atrás": "há" and "atrás" both mean "ago".
+    - Current: `há { $daysAgo } dias atrás`
+    - Source: `{$daysAgo ->} [one] You last visited { $daysAgo } day ago [other] You last visited { $daysAgo } days ago`
+    - Suggest: `há { $daysAgo } dias`
+    - "há X dias atrás" is a known redundancy in Portuguese and is normally corrected. The [one] variant "há { $daysAgo } dia atrás" has the same problem and should become "há { $daysAgo } dia".
+- `content-blocking-etp-standard-tcp-rollout-description` — `browser/browser/preferences/preferences.ftl` — "contém cookies para o site" uses the "includes" sense of *conter*, but the source means the cookies are isolated to the current site.
+    - Current: `contém cookies para o site em que estiver`
+    - Source: `Total Cookie Protection contains cookies to the site you’re on, so trackers can’t use them to follow you between sites.`
+    - Suggest: `isola os cookies no site em que estiver`
+    - The developer comment says "contains" means "isolates" or "limits". In Portuguese, "contém cookies para o site" reads as "includes cookies for the site", so the isolation that makes the feature work is lost.
+- `device-migration-fxa-spotlight-heavy-user-body` — `browser/browser/newtab/asrouter.ftl` — The aside uses en dashes where the locale uses em dashes.
+    - Current: `importante – tais como marcadores e palavras-passe – está`
+    - Source: `Make sure important info — like bookmarks and passwords — is updated and protected across all your devices.`
+    - Suggest: `importante — tais como marcadores e palavras-passe — está`
+    - The locale's house dash is the em dash (64 vs 8 uses), and the en-US also uses em dashes here.
+- `newtab-sports-widget-message-day-in-play-body` — `browser/browser/newtab/newtab.ftl` — There are two spaces between "tarefa," and "veja", and users will see them.
+    - Current: `tarefa,  veja`
+    - Source: `Follow the World Cup, stay on task, track time around the globe, and more.`
+    - Suggest: `tarefa, veja`
+    - The extra space is in the text users read. The en-US has a single space.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (132)
 
-_Nothing was fixed._
+- `about-private-browsing-nova-info-subheader2` — `browser/browser/aboutPrivateBrowsing.ftl` — Duplicated word “como como”.
+    - Current: `tais como como o bloqueio de rastreadores`
+    - Source: `We’ll erase every search and sign-in when you close all your Private Windows. { -brand-short-name }’s built-in protections are on here too, like blocking trackers.`
+    - Suggest: `tais como o bloqueio de rastreadores`
+    - Typo repeating “como” in a user-visible sentence.
+- `error-short-desc-text` — `browser/browser/aboutRobots.ftl` — “visitar-lhe” uses an indirect pronoun with a transitive verb.
+    - Current: `Viemos visitar-lhe em paz e de boa vontade!`
+    - Source: `We have come to visit you in peace and with goodwill!`
+    - Suggest: `Viemos visitar-vos em paz e de boa vontade!`
+    - “visitar” takes a direct object, so the clitic must be -o/-vos, not -lhe; the surrounding page addresses humans in the plural (“Bem-vindos, humanos!”).
+- `backup-service-error-unsupported-application` — `browser/browser/backupSettings.ftl` — Duplicated negation word “não não” in the backup error message.
+    - Current: `não não foi criado pelo`
+    - Source: `heading: This file isn’t working message: The file you chose was not created by { -brand-short-name }. Choose a different file and try again.`
+    - Suggest: `não foi criado pelo`
+    - Plain typo producing an ungrammatical double negation in a user-facing error message.
+- `settings-data-backup-header2` — `browser/browser/backupSettings.ftl` — Possessive without the definite article (“seus marcadores”), which is not pt-PT usage.
+    - Current: `Proteja automaticamente seus marcadores, histórico e outros dados.`
+    - Source: `description: Automatically protect your bookmarks, history, and other data. label: Backup`
+    - Suggest: `Proteja automaticamente os seus marcadores, histórico e outros dados.`
+    - The rest of the tree consistently uses “os seus …”; dropping the article is Brazilian usage.
+- `settings-data-backup-restore-scheduled-off` — `browser/browser/backupSettings.ftl` — Possessive without the definite article (“seus dados”), which is not pt-PT usage.
+    - Current: `para restaurar seus dados`
+    - Source: `description: Use a { -brand-product-name } backup from another device to restore your data. label: Restore your data`
+    - Suggest: `para restaurar os seus dados`
+    - The sibling description in the same file uses “os seus dados do { -brand-product-name }”; the article is required in pt-PT.
+- `data-reporting-notification-message` — `browser/browser/browser.ftl` — Stray preposition makes the clause ungrammatical: “possamos a melhorar”.
+    - Current: `para que possamos a melhorar a sua experiência`
+    - Source: `{ -brand-short-name } automatically sends some data to { -vendor-short-name } so that we can improve your experience.`
+    - Suggest: `para que possamos melhorar a sua experiência`
+    - “poder” takes a bare infinitive; the extra “a” is a grammar error.
+- `reader-view-enter-button` — `browser/browser/browser.ftl` — “Enter Reader View” rendered without the required preposition: “Entrar Visualização de Leitura”.
+    - Current: `Entrar Visualização de Leitura`
+    - Source: `aria-label: Enter Reader View`
+    - Suggest: `Entrar na Visualização de Leitura`
+    - “Entrar” requires “em/na” before its complement; the current accessible name is ungrammatical.
+- `urlbar-autoplay-notification-anchor` — `browser/browser/browser.ftl` — “Abrir” misspelled as “Abri” in the autoplay panel tooltip.
+    - Current: `Abri painel de reprodução automática`
+    - Source: `tooltiptext: Open autoplay panel`
+    - Suggest: `Abrir painel de reprodução automática`
+    - Missing final “r”; all sibling anchor tooltips use “Abrir painel…”.
+- `pending-crash-reports-message-new` — `browser/browser/contentCrash.ftl` — Number agreement error in the singular variant: “um relatórios”.
+    - Current: `Tem um relatórios de falha não enviado`
+    - Source: `{$reportCount ->} [one] You have a recent unsent crash report [other] You have { $reportCount } recent unsent crash reports`
+    - Suggest: `Tem um relatório de falha não enviado`
+    - Singular determiner with a plural noun; the rest of the variant is singular.
+- `customize-mode-uidensity-menu-normal` — `browser/browser/customizeMode.ftl` — Stray ampersand left in the visible tooltip text: “&Normal”.
+    - Current: `&Normal`
+    - Source: `accesskey: N label: Normal tooltiptext: Normal`
+    - Suggest: `Normal`
+    - The “&” is a leftover accesskey marker that renders literally in the tooltip; the label of the same item is plain “Normal”.
+- `callout-firefox-view-recently-closed-title` — `browser/browser/featureCallout.ftl` — “em um piscar de olhos” uses a non-pt-PT contraction-free form.
+    - Current: `em um piscar de olhos`
+    - Source: `Get back your closed tabs in a snap`
+    - Suggest: `num piscar de olhos`
+    - pt-PT contracts em + um to “num”; “em um” is Brazilian usage.
+- `firefoxview-tabpickup-signed-out-description2` — `browser/browser/firefoxView.ftl` — Ungrammatical “obter aos seus separadores”.
+    - Current: `Para reassociar e obter aos seus separadores, inicie sessão na sua conta`
+    - Source: `To reconnect and grab your tabs, sign in to your account.`
+    - Suggest: `Para reassociar e obter os seus separadores, inicie sessão na sua conta`
+    - “obter” takes a direct object; the preposition “a” is a leftover that makes the sentence ungrammatical.
+- `ipprotection-feature-introduction-text-summer-promo-1` — `browser/browser/ipProtection.ftl` — Month name capitalized (“Agosto”), inconsistent with lowercase months used elsewhere in the same file.
+    - Current: `31 de Agosto`
+    - Source: `Turn it on to keep your browsing more private. <a data-l10n-name="summer-promo-link">Get unlimited bandwidth</a> and more locations to browse from. Now until August 31.`
+    - Suggest: `31 de agosto`
+    - Portuguese writes month names in lowercase, and the same file already uses “1 de setembro”; the capitalized form recurs in the summer-promo strings.
+- `ipprotection-locations-subview-set-default-promo` — `browser/browser/ipProtection.ftl` — Feminine article used before the brand name, inconsistent with the masculine "o { -brand-short-name }" used in the same file.
+    - Current: `Predefina a { -brand-short-name }`
+    - Source: `heading: More locations. More protection. message: {$count ->} [one] Make { -brand-short-name } your default and get { $count } more location. Your links open here, where VPN is built in. [other] Make { -brand-short-nam…`
+    - Suggest: `Predefina o { -brand-short-name }`
+    - pt-PT treats Firefox as masculine ("com o { -brand-short-name }" in the button string right next to this one); "a" is an agreement error.
+- `device-migration-fxa-spotlight-heavy-user-body` — `browser/browser/newtab/asrouter.ftl` — Agreement error: singular subject with plural verb and adjective.
+    - Current: `Certifique-se que a informação importante – tais como, marcadores e palavras-passe – estão atualizadas e protegidas`
+    - Source: `Make sure important info — like bookmarks and passwords — is updated and protected across all your devices.`
+    - Suggest: `Certifique-se de que a informação importante — como marcadores e palavras-passe — está atualizada e protegida`
+    - The subject “a informação importante” is singular, so “estão atualizadas e protegidas” does not agree; “tais como,” also carries a spurious comma.
+- `pdf-default-notification-message` — `browser/browser/newtab/asrouter.ftl` — Misspelling of “predefinido” in a visible infobar heading.
+    - Current: `predefindo`
+    - Source: `<strong>Make { -brand-short-name } your default PDF reader?</strong> Use { -brand-short-name } to read and edit PDFs saved to your computer.`
+    - Suggest: `predefinido`
+    - “predefindo” is not a word; the correct spelling is used everywhere else in the same file (e.g. annotations-make-default-pdf-handler-title).
+- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — Subject-verb agreement error: “nada … devem”.
+    - Current: `Porque nada, especialmente empecilhos de privacidade como os rastreadores, devem ficar entre si`
+    - Source: `Every month, { -brand-short-name } blocks an average of over 3,000 trackers per user. Because nothing, especially privacy nuisances like trackers, should stand between you and the good internet.`
+    - Suggest: `Porque nada, especialmente empecilhos de privacidade como os rastreadores, deve ficar entre si`
+    - The subject is the singular “nada”; the verb must be “deve”.
+- `newtab-custom-stories-toggle` — `browser/browser/newtab/newtab.ftl` — Pre-AO90 spelling “excepcional” where the tree uses “excecional”.
+    - Current: `Conteúdo excepcional com curadoria da família { -brand-product-name }`
+    - Source: `description: Exceptional content curated by the { -brand-product-name } family label: Recommended stories`
+    - Suggest: `Conteúdo excecional com curadoria da família { -brand-product-name }`
+    - The parallel string home-prefs-stories-header2 in the same file uses the current European Portuguese spelling “excecional”.
+- `newtab-discovery-empty-section-topstories-unavailable-header` — `browser/browser/newtab/newtab.ftl` — The generic noun "stories" is left in English as "Stories" instead of being translated.
+    - Current: `As Stories não estão disponíveis neste momento`
+    - Source: `Stories aren’t available right now`
+    - Suggest: `As histórias não estão disponíveis neste momento`
+    - In the en-US source "stories" is a common lowercase noun, not a brand or feature name. pt-PT translates stories on New Tab as "histórias", so leaving it in English is inconsistent.
+- `newtab-sports-widget-message-day-in-play-body` — `browser/browser/newtab/newtab.ftl` — Verb form typo “vejas” in a list of imperatives.
+    - Current: `foque-se na tarefa,  vejas as horas à volta do globo`
+    - Source: `Follow the World Cup, stay on task, track time around the globe, and more.`
+    - Suggest: `foque-se na tarefa, veja as horas à volta do globo`
+    - The surrounding verbs use the polite imperative (“Siga”, “foque-se”); “vejas” is the second-person subjunctive and does not agree.
+- `newtab-topic-selection-title` — `browser/browser/newtab/newtab.ftl` — Wrong article/gender in “a seu feed”.
+    - Current: `personalizar a seu feed`
+    - Source: `Select topics to fine-tune your feed`
+    - Suggest: `personalizar o seu feed`
+    - “feed” is treated as masculine elsewhere in the file (“no seu feed” in newtab-section-confirm-block-topic-p2); “a seu” is ungrammatical in any case.
+- `newtab-wallpaper-firefox-seasonal-new-year-dark` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"língua da sogra"`
+    - Source: `Kit blowing a party horn as fireworks light up a night sky over a city skyline`
+    - Suggest: `“língua da sogra”`
+    - The pt-PT convention is curly double quotes.
+- `newtab-wallpaper-firefox-seasonal-new-year-light` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
+    - Current: `"língua da sogra"`
+    - Source: `Kit blowing a party horn as fireworks go off over a city skyline in a bright sky`
+    - Suggest: `“língua da sogra”`
+    - The pt-PT convention is curly double quotes.
+- `create-backup-screen-3-location` — `browser/browser/newtab/onboarding.ftl` — Missing conjunction makes the question ungrammatical.
+    - Current: `Onde quer a sua cópia de segurança seja guardada?`
+    - Source: `Where do you want your backup saved?`
+    - Suggest: `Onde quer que a sua cópia de segurança seja guardada?`
+    - “querer” with a subjunctive clause requires “que”; as written the sentence does not parse in Portuguese.
+- `mr2-onboarding-thank-you-text` — `browser/browser/newtab/onboarding.ftl` — Missing preposition in the progressive construction “estamos a tornar”.
+    - Current: `estamos tornar a Internet mais segura`
+    - Source: `{ -brand-short-name } is an independent browser backed by a non-profit. Together, we’re making the web safer, healthier, and more private.`
+    - Suggest: `estamos a tornar a Internet mais segura`
+    - European Portuguese requires “estar a + infinitivo”; “estamos tornar” is ungrammatical.
+- `mr2022-onboarding-existing-pin-subtitle` — `browser/browser/newtab/onboarding.ftl` — Misspelled imperative “Começe”.
+    - Current: `Começe uma Internet mais saudável`
+    - Source: `Launch a healthier internet from anywhere with a single click. Our latest update is packed with new things we think you’ll adore.`
+    - Suggest: `Comece uma Internet mais saudável`
+    - The imperative of “começar” is “comece”; “começe” is a spelling error in a prominent onboarding headline.
+- `onboarding-existing-tabs-title` — `browser/browser/newtab/onboarding.ftl` — Number agreement error: “separadores vertical”.
+    - Current: `Os separadores vertical estão aqui`
+    - Source: `Vertical tabs are here`
+    - Suggest: `Os separadores verticais estão aqui`
+    - The adjective must agree in number with the plural noun; the sibling string onboarding-existing-tabs-title2 correctly uses “separadores verticais”.
+- `welcome-back-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — Missing accent in “construídas”.
+    - Current: `Novas funcionalidades construidas para o ajudar`
+    - Source: `New features built to help you do more`
+    - Suggest: `Novas funcionalidades construídas para o ajudar`
+    - The participle of “construir” carries an acute accent on the i: “construídas”.
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — Stray clitic pronoun makes the final clause ungrammatical.
+    - Current: `quando este não o foi utilizado durante algum tempo`
+    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
+    - Suggest: `quando este não foi utilizado durante algum tempo`
+    - The passive “foi utilizado” already has its subject in “este”; the extra “o” is a leftover object pronoun.
+- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — Wrong clitic: “autentica-lhe” instead of the direct-object “autentica-o”.
+    - Current: `Esta opção autentica-lhe silenciosamente nos proxies`
+    - Source: `accesskey: i label: Do not prompt for authentication if password is saved tooltiptext: This option silently authenticates you to proxies when you have saved credentials for them. You will be prompted if authentication f…`
+    - Suggest: `Esta opção autentica-o silenciosamente nos proxies`
+    - “Autenticar” takes a direct object, so the dative clitic “lhe” is ungrammatical here.
+- `permissions-exceptions-popup-window3` — `browser/browser/preferences/permissions.ftl` — Typo: “Popus” for “Pop-ups”.
+    - Current: `Sites permitidos - Popus e redirecionamentos de terceiros`
+    - Source: `style: { permissions-window2.style } title: Allowed Websites - Pop-ups and Third-Party Redirects`
+    - Suggest: `Sites permitidos - Pop-ups e redirecionamentos de terceiros`
+    - The window title misspells pop-ups, which is written correctly in permissions-exceptions-popup-desc2 and in preferences.ftl.
+- `permissions-site-xr-disable-desc` — `browser/browser/preferences/permissions.ftl` — Second sentence has no finite verb, leaving it ungrammatical.
+    - Current: `O bloqueio de acesso aos seus dispositivos de realidade virtual impedir algumas funcionalidades dos sites.`
+    - Source: `This will prevent any websites not listed above from requesting permission to access your virtual reality devices. Blocking access to your virtual reality devices may break some website features.`
+    - Suggest: `O bloqueio de acesso aos seus dispositivos de realidade virtual pode quebrar algumas funcionalidades dos sites.`
+    - en-US “Blocking access … may break some website features.”; “impedir” is an infinitive with no auxiliary and the modal “may” is lost, so the sentence does not parse.
+- `autofill-reauth-payment-methods-checkbox-2` — `browser/browser/preferences/preferences.ftl` — Checkbox label is ungrammatical (“para o preenchimento automaticamente e gerir”).
+    - Current: `Exigir início de sessão do dispositivo para o preenchimento automaticamente e gerir métodos de pagamento`
+    - Source: `accesskey: o label: Require device sign in to autofill and manage payment methods`
+    - Suggest: `Exigir início de sessão do dispositivo para preencher automaticamente e gerir métodos de pagamento`
+    - en-US “Require device sign in to autofill and manage payment methods”; the coordination mixes a noun phrase with an adverb and then an infinitive, so the label does not read as Portuguese.
+- `browsing-media-control` — `browser/browser/preferences/preferences.ftl` — Typo: “ausculatores”.
+    - Current: `Controlar media via teclado, ausculatores ou interface virtual`
+    - Source: `accesskey: v label: Control media via keyboard, headset, or virtual interface`
+    - Suggest: `Controlar media via teclado, auscultadores ou interface virtual`
+    - Misspelling of “auscultadores”.
+- `content-blocking-etp-standard-tcp-rollout-description` — `browser/browser/preferences/preferences.ftl` — Gender disagreement (“as mesmas” for “os cookies”) plus Brazilian-style “você”.
+    - Current: `contém cookies para o site em que você estiver, portanto, os rastreadores não podem utilizar as mesmas para o monitorizar`
+    - Source: `Total Cookie Protection contains cookies to the site you’re on, so trackers can’t use them to follow you between sites.`
+    - Suggest: `contém os cookies no site em que está, pelo que os rastreadores não os podem utilizar para o monitorizar`
+    - “Cookies” is masculine in this tree (“os cookies”), so “as mesmas” disagrees; the rest of the tree also uses the null subject instead of “você”.
+- `history-custom-section-header` — `browser/browser/preferences/preferences.ftl` — Missing relative pronoun “que” makes the sentence ungrammatical.
+    - Current: `Personalize o pretende que o { -brand-short-name } memorize quando fecha o navegador.`
+    - Source: `description: Customize what you want { -brand-short-name } to remember when you close the browser. label: Advanced settings`
+    - Suggest: `Personalize o que pretende que o { -brand-short-name } memorize quando fecha o navegador.`
+    - Same defect as history-section-header: “Personalize o pretende” is missing “que”.
+- `history-section-header` — `browser/browser/preferences/preferences.ftl` — Missing relative pronoun “que” makes the sentence ungrammatical.
+    - Current: `Escolha o pretende que o { -brand-short-name } memorize quando fecha o navegador.`
+    - Source: `description: Choose what you want { -brand-short-name } to remember when you close the browser. label: History`
+    - Suggest: `Escolha o que pretende que o { -brand-short-name } memorize quando fecha o navegador.`
+    - en-US “Choose what you want { -brand-short-name } to remember…”; “Escolha o pretende” lacks the object pronoun “que”.
+- `permissions-allow-app-links` — `browser/browser/preferences/preferences.ftl` — "app links" is rendered as "ligações da aplicação" (the application's links), which changes the meaning and conflicts with the other renderings of the term.
+    - Current: `ligações da aplicação`
+    - Source: `accesskey: A label: Allow sites to ask to open app links.`
+    - Suggest: `ligações em aplicações`
+    - The developer comment says app links are links a website asks to open in an app, like mailto: links. They are not links belonging to the application. Related strings use "ligações de aplicações" and "ligações em aplicações".
+- `preferences-doh-default-detailed-desc-3` — `browser/browser/preferences/preferences.ftl` — Typo: “forncedor”.
+    - Current: `Utilizar um forncedor local, se possível`
+    - Source: `Use a local provider, if possible`
+    - Suggest: `Utilizar um fornecedor local, se possível`
+    - Misspelling of “fornecedor”, which is spelled correctly in every neighbouring DoH string.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corrigir problema no site” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”
+    - Current: `heading: Atenção! Alguns sites podem não funcionar de acordo com o esperado. message: Alguns sites integram rastreadores nas suas funcionalidades ou conteúdos. Quando o { -brand-short-name } os bloqueia, o site pode não…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Corrigir problema do site`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `sitedata-cookies-exceptions2` — `browser/browser/preferences/preferences.ftl` — Duplicated “que” in the description.
+    - Current: `Pode especificar que sites que estão, sempre ou nunca, autorizados`
+    - Source: `accesskey: x description: You can specify which websites are always or never allowed to use cookies and site data. label: Manage exceptions`
+    - Suggest: `Pode especificar que sites estão, sempre ou nunca, autorizados`
+    - The second “que” is a leftover and makes the relative clause ungrammatical.
+- `site-data-removing-single-desc` — `browser/browser/preferences/siteDataSettings.ftl` — Missing “que” in “fazer com que”.
+    - Current: `pode fazer com a sua sessão nos sites seja terminada`
+    - Source: `Removing cookies and site data may log you out of websites. Are you sure you want to remove cookies and site data for <strong>{ $baseDomain }</strong>?`
+    - Suggest: `pode fazer com que a sua sessão nos sites seja terminada`
+    - The subordinating conjunction is incomplete, leaving the clause ungrammatical.
+- `monitor-emails-tooltip` — `browser/browser/protections.ftl` — "monitorados" is a Brazilian form; pt-PT uses "monitorizados".
+    - Current: `Ver os endereços de e-mail monitorados no { -monitor-brand-short-name }`
+    - Source: `title: View monitored email addresses on { -monitor-brand-short-name }`
+    - Suggest: `Ver os endereços de e-mail monitorizados no { -monitor-brand-short-name }`
+    - The rest of the file consistently uses "monitorizar/monitorização"; "monitorado" is not the pt-PT form.
+- `protection-report-page-summary` — `browser/browser/protections.ftl` — Brazilian spelling "controle" used instead of European Portuguese "controlo".
+    - Current: `assumir o controle da sua segurança`
+    - Source: `{ -brand-short-name } can protect your privacy behind the scenes while you browse. This is a personalized summary of those protections, including tools to take control of your online security.`
+    - Suggest: `assumir o controlo da sua segurança`
+    - pt-PT uses "controlo"; the parallel string protection-report-page-summary-default avoids the form entirely, so this is an isolated BR spelling.
+- `auto-safe-mode-description` — `browser/browser/safeMode.ftl` — Verb typo: "poder" instead of "pode".
+    - Current: `Isto poder ter sido causado por complementos`
+    - Source: `{ -brand-short-name } closed unexpectedly while starting. This might be caused by add-ons or other problems. You can try to resolve the problem by troubleshooting in Safe Mode.`
+    - Suggest: `Isto pode ter sido causado por complementos`
+    - The infinitive leaves the sentence ungrammatical; en-US is "This might be caused by…".
+- `site-permissions-name-speaker` — `browser/browser/sitePermissions.ftl` — This permission name uses the imperative "Selecione", but all the other permission names use the infinitive.
+    - Current: `Selecione os altifalantes`
+    - Source: `Select speakers`
+    - Suggest: `Selecionar os altifalantes`
+    - The developer comment calls this a short form of the permission to choose audio devices. The sibling permission names use the infinitive (Utilizar, Partilhar, Aceder), so the imperative reads as an instruction to the user.
+- `protections-blocking-cookies-third-party` — `browser/browser/siteProtections.ftl` — Feminine agreement "bloqueadas" with the masculine noun "cookies".
+    - Current: `Cookies de terceiros bloqueadas`
+    - Source: `title: Third-Party Cookies Blocked`
+    - Suggest: `Cookies de terceiros bloqueados`
+    - Same agreement error as protections-blocking-cookies-trackers; neighbouring strings in the file use the masculine "bloqueados".
+- `protections-blocking-cookies-trackers` — `browser/browser/siteProtections.ftl` — Feminine agreement "bloqueadas" with the masculine noun "cookies".
+    - Current: `Cookies de monitorização entre sites bloqueadas`
+    - Source: `title: Cross-Site Tracking Cookies Blocked`
+    - Suggest: `Cookies de monitorização entre sites bloqueados`
+    - The locale treats "cookie" as masculine ("Todos os cookies bloqueados", "Cookies de sites não visitados bloqueados" in the same file), so the feminine participle is an agreement error.
+- `tabbrowser-allow-dialogs-to-get-focus` — `browser/browser/tabbrowser.ftl` — Wrong verb form "encaminhei" (first-person past) where a third-person plural subjunctive is required.
+    - Current: `o encaminhei para o respetivo separador`
+    - Source: `label: Allow notifications like this from { $domain } to take you to their tab`
+    - Suggest: `o encaminhem para o respetivo separador`
+    - The subject is "notificações"; "encaminhei" means "I forwarded", leaving the permission checkbox ungrammatical and confusing.
+- `webrtc-indicator-menuitem-sharing-microphone-with-n-tabs` — `browser/browser/webrtcIndicator.ftl` — Missing space between the count and the word "separadores" in the plural variant.
+    - Current: `A partilhar microfone com { $tabCount }separadores`
+    - Source: `label: {$tabCount ->} [one] Sharing Microphone with { $tabCount } tab [other] Sharing Microphone with { $tabCount } tabs`
+    - Suggest: `A partilhar microfone com { $tabCount } separadores`
+    - All sibling variants include the space; rendered output reads "com 3separadores".
+- `webrtc-reason-for-no-permanent-allow-insecure` — `browser/browser/webrtcIndicator.ftl` — Wrong pronoun case: "Para lhe proteger" instead of "Para o proteger".
+    - Current: `Para lhe proteger`
+    - Source: `Your connection to this site is not secure. To protect you, { -brand-short-name } will only allow access for this session.`
+    - Suggest: `Para o proteger`
+    - "Proteger" takes a direct object in pt-PT, so the indirect-object clitic "lhe" is ungrammatical.
+- `unblockInsecure2` — `browser/chrome/browser/downloads/downloads.properties` — "conexão" used where the tree consistently uses "ligação"
+    - Current: `entregue através de uma conexão HTTPS segura`
+    - Source: `The download is offered over HTTP even though the current document was delivered over a secure HTTPS connection. If you proceed, the download may be corrupted or tampered with during the download process.`
+    - Suggest: `entregue através de uma ligação HTTPS segura`
+    - "connection" is rendered "ligação" everywhere else in this partition (identity.notSecure.tooltip, connectionFailure, netInterrupt, netReset, proxyConnectFailure). "conexão" is the pt-BR term.
+- `mui-text-finish-info-title` — `browser/installer/mui.ftl` — The gerund "Concluindo" is Brazilian; pt-PT uses "A concluir".
+    - Current: `Concluindo o assistente`
+    - Source: `Completing the { $BrandFullNameDA } Setup Wizard`
+    - Suggest: `A concluir o assistente`
+    - pt-PT writes progressive forms as "a + infinitive", as this locale already does in "A instalar" and "A desinstalar".
+- `mui-untext-finish-info-title` — `browser/installer/mui.ftl` — Gerund "Concluindo" is Brazilian usage; pt-PT uses "a + infinitive".
+    - Current: `Concluindo o assistente`
+    - Source: `Completing the { $BrandFullNameDA } Uninstall Wizard`
+    - Suggest: `A concluir o assistente`
+    - European Portuguese uses the progressive "a concluir" rather than the gerund, as this locale does elsewhere (e.g. "A instalar agora…").
+- `nsis-dir-text` — `browser/installer/override.ftl` — The text tells the user to click "Procurar", but the button is labelled "Explorar…".
+    - Current: `clique em Procurar`
+    - Source: `Setup will install { $BrandFullNameDA } in the following folder. To install in a different folder, click Browse and select another folder. { $ClickInstructions }`
+    - Suggest: `clique em Explorar`
+    - The en-US says "click Browse", which names the button in nsis-browse-btn. That button is translated "Explorar…", so the user is told to click a button that doesn't exist. The instruction and the button label should use the same word.
+- `accessibility.enable.enabledTitle` — `devtools/client/accessibility.properties` — Number agreement error: singular subject with plural verb and participle.
+    - Current: `O serviço de acessibilidade serão ligados`
+    - Source: `Accessibility service will be turned on for all tabs and windows.`
+    - Suggest: `O serviço de acessibilidade será ligado`
+    - “O serviço” is singular; the parallel string accessibility.disable.enabledTitle correctly uses “será desligado”.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animação CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — Animação CSS`
+    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Transição CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — Transição CSS`
+    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
+    - Current: `{ $name } - Animação do script`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Animação do script`
+    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
+- `animation-inspector-tooltip-fill` — `devtools/client/animation-inspector.ftl` — 'Fill' (CSS animation fill mode) is rendered with the verb 'Encher', the wrong sense.
+    - Current: `Encher:`
+    - Source: `Fill: { $fill }`
+    - Suggest: `Preenchimento:`
+    - The comment says $fill is the CSS fill mode (e.g. forwards). 'Encher' means filling a container. The label needs a noun naming the property, such as 'Preenchimento'.
+- _…and 72 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -63,45 +483,26 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,759 |
-| Missing strings | 273 |
+| Files | 367 |
+| Strings | 19,055 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 28 |
 | Markup & `data-l10n-name` defects | 3 |
-| Typography deviations from this locale's own norm | 39 |
+| Typography deviations from this locale's own norm | 36 |
 
 ### Completeness
 
-**273 strings** are not translated yet, concentrated in:
-
-- `browser/browser/aiWindow.ftl` — 133
-- `browser/browser/customWidgets.ftl` — 45
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 38
-- `browser/browser/newtab/newtab.ftl` — 14
-- `browser/browser/ipProtection.ftl` — 6
-- `browser/browser/sidebar.ftl` — 5
-- `devtools/client/toolbox.ftl` — 4
-- `toolkit/toolkit/about/aboutProcesses.ftl` — 4
-- `browser/browser/aiFeatures.ftl` — 4
-- `browser/browser/menubar.ftl` — 4
-- `devtools/client/netmonitor.ftl` — 3
-- `dom/dom/layout.ftl` — 2
-
-**Files absent from the locale:**
-
-- `browser/browser/customWidgets.ftl`
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -109,10 +510,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 751, `curly-single` 149, `straight-double` 43 | **curly-double** |
-| apostrophe | `typographic` 163, `straight` 40 | **typographic** |
-| ellipsis | `char` 433, `ascii` 23 | **char** |
-| dash | `em` 70, `en` 8 | **em** |
+| quotes | `curly-double` 760, `curly-single` 177, `straight-double` 40 | **curly-double** |
+| apostrophe | `typographic` 191, `straight` 39 | **typographic** |
+| ellipsis | `char` 435, `ascii` 23 | **char** |
+| dash | `em` 74, `en` 8 | **em** |
 | nbsp | `total` 51, `before-punctuation` 2, `space-before-punctuation` 6 | **total** |
 
 ---
@@ -121,20 +522,20 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 - **accesskey — 28 strings** — 28 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
     - Affected: `addressbar-locbar-quickactions-option`, `containers-sites-add-button`, `debugger-editor-jump-to-generated-location`, `debugger-editor-jump-to-original-location`, `item-history-downloads-and-chat`, `launch-on-login-autostart-infobar-keep-button`, `launch-on-login-autostart-infobar-turn-off-button`, `mailto-handler-picker-set-default`, `main-context-menu-bookmark-link-2`, `media-save-image-as`, `menu-edit-find-again`, `neterror-search-cta-search-button` …and 16 more
-- **typography — 39 strings** — 39 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 27 more
+- **typography — 36 strings** — 36 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `LenientThisWarning`, `PushMessageBadSenderKey`, `SSL_ERROR_SYM_KEY_UNWRAP_FAILURE`, `about-debugging-setup-usb-status-updating`, `about-debugging-sidebar-runtime-item-waiting-for-browser`, `about-logins-import-dialog-error-try-import-again`, `accessibility-text-label-issue-optgroup-label2`, `appmenu-fxa-setup-sync`, `browser-languages-downloading`, `browser-languages-search`, `browser-languages-searching`, `cfr-doorhanger-bookmark-fxa-link-text` …and 24 more
 
 ---
 
-## 3. Open findings (480)
+## 3. Open findings (371)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 165 |
-| 2 | Wrong content (says something other than the English) | 184 |
-| 3 | Degraded language (grammar, spelling, terminology) | 90 |
-| 4 | Cosmetic (typography, spacing) | 41 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 99 |
+| 2 | Wrong content (says something other than the English) | 177 |
+| 3 | Degraded language (grammar, spelling, terminology) | 81 |
+| 4 | Cosmetic (typography, spacing) | 14 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -425,6 +826,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `description: Quick answers when you’re moving fast. Full name: { $model } by { $ownerName } label: { $shortName }`
     - Suggest: `quando está com pressa`
     - "Moving fast" here means being in a hurry. The same source text is rendered "quando está com pressa" / "quando tem pressa" elsewhere in this batch, but this literal version suggests the user is physically moving.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The headphone model name "JBL Tune 670NC" has been changed to "670CN", which is a product that does not exist.
+    - Current: `JBL Tune 670CN`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `JBL Tune 670NC`
+    - The source names the real product "JBL Tune 670NC". The comment allows swapping in a different local product, but keeping the JBL model while reordering its letters gives the wrong name. Product names should not be translated or changed.
 - `trustpanel-connection-info-header` — `browser/browser/browser.ftl` — The title says "connection protections" but the source says "connection info".
     - Current: `Proteções da ligação para`
     - Source: `title: Connection info for { $host }`
@@ -445,6 +851,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `By choosing ChatGPT, you agree to the OpenAI <a data-l10n-name="link1">Terms of Use</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
     - Suggest: `OpenAI`
     - OpenAI is a brand name that must not be altered, and this string is the consent text pointing to that company's terms and privacy policy.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is mistranslated as rules of the user's own website instead of the user's per-website VPN rules.
+    - Current: `As regras do seu website são sempre aplicadas em primeiro lugar.`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `As suas regras de websites são sempre aplicadas em primeiro lugar.`
+    - In the source, "website rules" are the user's per-site VPN rules, as opposed to the browser rules this section sets. "regras do seu website" means the rules of the user's own website.
 - `newtab-wallpaper-firefox-seasonal-summer-dark` — `browser/browser/newtab/newtab.ftl` — The description says Kit is sailing on a tyre inner tube and leaves out the pool, instead of floating on an inner tube in a pool.
     - Current: `Kit a navegar numa câmara de ar à noite`
     - Source: `Kit floating on an inner tube in a pool at night, wearing sunglasses`
@@ -460,6 +871,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `This website complies with the Certificate Transparency policy.`
     - Suggest: `política de Transparência de Certificados`
     - Certificate Transparency is the name of a framework for certificates. It is not a certificate called "transparency".
+- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — The tooltip drops "saved", so it says the option applies whenever you have credentials, not only when they are saved.
+    - Current: `quando tem credenciais para os mesmos`
+    - Source: `accesskey: i label: Do not prompt for authentication if password is saved tooltiptext: This option silently authenticates you to proxies when you have saved credentials for them. You will be prompted if authentication f…`
+    - Suggest: `quando tem credenciais guardadas para os mesmos`
+    - The en-US reads "when you have saved credentials for them". The point of this option is that it uses saved credentials, and the translation leaves that qualifier out.
 - `containers-site-include-subdomains` — `browser/browser/preferences/containers.ftl` — The real hostname blog.mozilla.org was translated into blogue.mozilla.org, which does not exist.
     - Current: `blogue.mozilla.org`
     - Source: `description: Example: blog.mozilla.org label: Include subdomains`
@@ -480,6 +896,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Including subdomains`
     - Suggest: `Inclui subdomínios`
     - The developer comment says this text appears below a site to show that the association already applies to its subdomains. "Incluir subdomínios" reads like an action for the user to take, not a description.
+- `content-blocking-etp-standard-tcp-rollout-description` — `browser/browser/preferences/preferences.ftl` — "contém cookies para o site" uses the "includes" sense of *conter*, but the source means the cookies are isolated to the current site.
+    - Current: `contém cookies para o site em que estiver`
+    - Source: `Total Cookie Protection contains cookies to the site you’re on, so trackers can’t use them to follow you between sites.`
+    - Suggest: `isola os cookies no site em que estiver`
+    - The developer comment says "contains" means "isolates" or "limits". In Portuguese, "contém cookies para o site" reads as "includes cookies for the site", so the isolation that makes the feature work is lost.
 - `sync-engine-tabs2` — `browser/browser/preferences/preferences.ftl` — "Open tabs" is translated as a verb instead of a noun in both the label and the tooltip.
     - Current: `Abrir separadores`
     - Source: `accesskey: t label: Open tabs tooltiptext: Open tabs from your other devices`
@@ -680,6 +1101,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.`
     - Suggest: `Os destinos de instrução de processamento “xml” e “xml-stylesheet” não são permitidos.`
     - The source refers to the targets of processing instructions. The singular subject "O processamento" also clashes with the plural verb "são".
+- `html-parser-error-end-tag-violates-nesting-rules` — `dom/dom/htmlparser.ftl` — The translation drops "nesting", so it says the tag violates the rules in general instead of the nesting rules.
+    - Current: `viola as regras.`
+    - Source: `End tag “{ $name }” violates nesting rules.`
+    - Suggest: `viola as regras de aninhamento.`
+    - en-US is "violates nesting rules"; the qualifier that makes the error message specific is missing.
 - `html-parser-error-eof-in-attribute-value` — `dom/dom/htmlparser.ftl` — "Attribute value" is inverted to "atributo do valor".
     - Current: `dentro do atributo do valor`
     - Source: `End of file reached when inside an attribute value. Ignoring tag.`
@@ -690,37 +1116,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Saw end of file without the previous tag ending with “>”. Ignoring tag.`
     - Suggest: `sem que a etiqueta anterior terminasse com “>”`
     - Source: 'without the previous tag ending with “>”'. "Previsto" means 'expected', not 'previous'.
-- `html-parser-error-ncr-unassigned` — `dom/dom/htmlparser.ftl` — 'Permanently unassigned code point' is translated as 'permanent unsigned point'.
-    - Current: `um ponto permanente não assinado`
-    - Source: `Character reference expands to a permanently unassigned code point.`
-    - Suggest: `um ponto de código permanentemente não atribuído`
-    - 'Não assinado' means unsigned, not unassigned. Also, 'permanently' is wrongly turned into an adjective on 'ponto', and 'code' is dropped.
-- `html-parser-error-no-space-between-public-and-system-ids` — `dom/dom/htmlparser.ftl` — The source is misread as 'between the public doctype and the system identifiers'.
-    - Current: `entre o doctype público e os identificadores do sistema`
-    - Source: `No space between the doctype public and system identifiers.`
-    - Suggest: `entre os identificadores público e de sistema do doctype`
-    - The en-US means the space between the doctype's public identifier and its system identifier. It does not mean a space between a 'public doctype' and the system identifiers.
-- `html-parser-error-non-space-after-frameset` — `dom/dom/htmlparser.ftl` — 'Non-space' (a character that isn't whitespace) is translated as 'no space'.
-    - Current: `Sem espaço depois de “frameset”.`
-    - Source: `Non-space after “frameset”.`
-    - Suggest: `Caractere que não é espaço depois de “frameset”.`
-    - The error is about a character other than whitespace appearing. It is not about a missing space.
-- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — 'Non-space' (a character that isn't whitespace) is translated as 'no space'.
-    - Current: `Sem espaço em “frameset”.`
-    - Source: `Non-space in “frameset”.`
-    - Suggest: `Caractere que não é espaço em “frameset”.`
-    - The error is about a character other than whitespace appearing. It is not about a missing space.
-- `html-parser-error-non-space-in-noscript-in-head` — `dom/dom/htmlparser.ftl` — 'Non-space character' is translated as 'no space'.
-    - Current: `Sem espaço dentro de “noscript”`
-    - Source: `Non-space character inside “noscript” inside “head”.`
-    - Suggest: `Caractere que não é espaço dentro de “noscript”`
-    - The error is about a character other than whitespace appearing. It is not about a missing space.
-- `html-parser-error-non-space-in-trailer` — `dom/dom/htmlparser.ftl` — 'Non-space character' is translated as 'no space', and the preposition before 'página' is missing.
-    - Current: `Sem espaço no trailer página.`
-    - Source: `Non-space character in page trailer.`
-    - Suggest: `Caractere que não é espaço no trailer da página.`
-    - The en-US means a character that isn't whitespace. 'Sem espaço' says a space is missing. Also, 'trailer página' is ungrammatical and needs 'da'.
-- _…and 34 more; see `state/` for the full list._
+- `html-parser-error-frameset-start` — `dom/dom/htmlparser.ftl` — "Start" is missing from "start tag".
+    - Current: `Etiqueta “frameset” encontrada.`
+    - Source: `“frameset” start tag seen.`
+    - Suggest: `Etiqueta de início “frameset” encontrada.`
+    - en-US says "“frameset” start tag seen". Other strings in this file use "etiqueta de início" for "start tag".
+- _…and 42 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -734,6 +1135,31 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `description: { -brand-short-name } can learn from your activity to create memories. They’re used to help tailor your experience and are stored locally on your device. label: Memories`
     - Suggest: `são guardadas localmente`
     - The subject is "memórias" (feminine plural), as the earlier "São utilizadas" in the same sentence shows. The participle must be "guardadas".
+- `ai-smart-form-fill-address-select-toggle` — `browser/browser/aiWindow.ftl` — Wrong agreement: “guardada” attaches to “seleção”, but it is the address that is saved.
+    - Current: `seleção de endereço guardada`
+    - Source: `aria-label: Toggle saved address selection for “{ $address }”`
+    - Suggest: `seleção de endereço guardado`
+    - The en-US says “saved address”. “guardada” agrees with “seleção”, so the text reads “saved selection of address”. It should be the masculine “guardado”, agreeing with “endereço”.
+- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — The singular [one] variant uses plural forms, so it does not agree with a count of one.
+    - Current: `[one] Tem { $count } tarefas de monitorização ativas`
+    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
+    - Suggest: `[one] Tem { $count } tarefa de monitorização ativa`
+    - The en-US [one] variant is singular ("active watch task"), but the pt-PT one copies the plural wording from the [other] variant.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The verb "monitorizar" is transitive and takes no "a", so "a alteração a que pretende monitorizar" is ungrammatical.
+    - Current: `a alteração a que pretende monitorizar`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `a alteração que pretende monitorizar`
+    - "Monitorizar" takes a direct object ("monitorizar algo"), so the relative clause must be "que pretende monitorizar", without "a". The meaning stays the same as the en-US "the change you want to watch for"; only the grammar is wrong.
+- `smartwindow-tasks-page-group-active` — `browser/browser/aiWindow.ftl` — Heading for the group of active tasks is masculine singular instead of agreeing with "tarefas" (feminine plural).
+    - Current: `Ativo`
+    - Source: `Active`
+    - Suggest: `Ativas`
+    - Per the comment, this heads the group of active tasks; the adjective should agree with tarefas, as "Em pausa" for the paused group is neutral.
+- `smartwindow-tasks-status-active` — `browser/browser/aiWindow.ftl` — The status label is masculine, but it describes a task (feminine) and its sibling status is "Pausada".
+    - Current: `Ativo`
+    - Source: `Active`
+    - Suggest: `Ativa`
+    - Both status strings describe a "tarefa". "Pausada" uses the feminine, so "Ativo" breaks gender agreement.
 - `appmenu-addon-post-install-message3` — `browser/browser/appMenuNotifications.ftl` — “add-ons” rendered as “extensões”, narrowing the term the tree renders as “complementos”.
     - Current: `Controle as suas extensões e temas através do menu da aplicação.`
     - Source: `Manage your add-ons and themes through the application menu.`
@@ -764,16 +1190,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{$count ->} [one] { $count } Fingerprinters [other] { $count } Fingerprinters`
     - Suggest: `{ $count } identificador digital`
     - trustpanel-fingerprinter-blocking-tab-header in the same file renders fingerprinter as “identificador digital”; “identificador conhecido” names something else entirely in the blocked-items list.
+- `urlbar-result-explanation-last-visited-days` — `browser/browser/browser.ftl` — Redundant "há … atrás": "há" and "atrás" both mean "ago".
+    - Current: `há { $daysAgo } dias atrás`
+    - Source: `{$daysAgo ->} [one] You last visited { $daysAgo } day ago [other] You last visited { $daysAgo } days ago`
+    - Suggest: `há { $daysAgo } dias`
+    - "há X dias atrás" is a known redundancy in Portuguese and is normally corrected. The [one] variant "há { $daysAgo } dia atrás" has the same problem and should become "há { $daysAgo } dia".
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — Wrong contraction: "da plantas" should be "das plantas" (number agreement).
+    - Current: `Um calendário de rega da plantas`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `Um calendário de rega das plantas`
+    - "plantas" is plural, so the contraction must be "das". The prompt in the same string correctly uses "das plantas".
 - `genai-shortcuts-selected-warning-generic` — `browser/browser/genai.ftl` — English “AI” left untranslated in the message body while the heading of the same warning uses “IA”.
     - Current: `chatbot AI`
     - Source: `heading: AI chatbot won’t get your full selection message: {$selectionLength ->} [other] You’ve selected about { $selectionLength } characters. The number of characters we can send to the AI chatbot is about { $maxLengt…`
     - Suggest: `chatbot de IA`
     - The heading of the same message says “O chatbot de IA…”; the body switches to the English abbreviation.
-- `ipprotection-locations-subview-set-default-promo` — `browser/browser/ipProtection.ftl` — Feminine article used before the brand name, inconsistent with the masculine "o { -brand-short-name }" used in the same file.
-    - Current: `Predefina a { -brand-short-name }`
-    - Source: `heading: More locations. More protection. message: {$count ->} [one] Make { -brand-short-name } your default and get { $count } more location. Your links open here, where VPN is built in. [other] Make { -brand-short-nam…`
-    - Suggest: `Predefina o { -brand-short-name }`
-    - pt-PT treats Firefox as masculine ("com o { -brand-short-name }" in the button string right next to this one); "a" is an agreement error.
 - `ipprotection-message-default-browser-confirmation` — `browser/browser/ipProtection.ftl` — Feminine article used before the brand name, inconsistent with the masculine form used elsewhere.
     - Current: `Obrigado por predefinir a { -brand-short-name }`
     - Source: `heading: {$additionalLocationsCount ->} [one] You’ve got { $additionalLocationsCount } more VPN location [other] You’ve got { $additionalLocationsCount } more VPN locations message: Thanks for making { -brand-short-name…`
@@ -794,6 +1225,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
     - Suggest: `Falta { $count } carácter`
     - In European Portuguese the singular of 'caracteres' is 'carácter'; 'caractere' is pt-BR.
+- `newtab-widget-about-ai-note` — `browser/browser/newtab/newtab.ftl` — The verb “cometer” is misspelled as “cometar”.
+    - Current: `pode cometar erros`
+    - Source: `AI can make mistakes. Check that your widget works as expected.`
+    - Suggest: `pode cometer erros`
+    - The en-US says “AI can make mistakes”. The Portuguese verb for this is “cometer”; “cometar” is not a Portuguese word.
 - `fx-backup-opt-in-filepath-label` — `browser/browser/newtab/onboarding.ftl` — Microsoft brand name miscapitalized as “Onedrive”.
     - Current: `tal como o Onedrive`
     - Source: `Pick a place you plan to transfer to a new device, like OneDrive.`
@@ -989,140 +1425,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `title: Label objects by the broad categories they fit in`
     - Suggest: `nas quais se inserem`
     - "categorias" is feminine plural, so the relative must be "nas quais" (and "eles" should be "elas" or dropped).
-- `netmonitor.headers.raw` — `devtools/client/netmonitor.properties` — “Raw” is rendered “Original” here but “Em bruto” on the request/response raw toggles in the same panel.
-    - Current: `Original`
-    - Source: `Raw`
-    - Suggest: `Em bruto`
-    - netmonitor.request.raw and netmonitor.response.raw both render the same en-US “Raw” as “Em bruto”; “Original” also collides with the originalFileURL tooltip wording.
-- `requestCookies` — `devtools/client/netmonitor.properties` — “Request” is rendered “solicitação” here while every neighbouring label uses “pedido”.
-    - Current: `Cookies de solicitação`
-    - Source: `Request Cookies`
-    - Suggest: `Cookies do pedido`
-    - requestHeaders, paramsNoPayloadText, netmonitor.tab.request and the rest of the panel all use “pedido” for request; this single label breaks the panel's terminology.
-- `browserconsole-multiprocess-title` — `devtools/shared/webconsole.ftl` — "multi-processo" is misspelled; under the 1990 Spelling Agreement the prefix joins directly: "multiprocesso".
-    - Current: `multi-processo`
-    - Source: `Multiprocess Browser Console`
-    - Suggest: `multiprocesso`
-    - The prefix "multi-" is written without a hyphen when the next word starts with a consonant other than h or i.
-- `webconsole-disabled-icon-title` — `devtools/shared/webconsole.ftl` — "não está mais ativa" is a Brazilian construction; European Portuguese uses "já não está ativa".
-    - Current: `não está mais ativa`
-    - Source: `This message is no longer active, message details are not available`
-    - Suggest: `já não está ativa`
-    - In pt-PT, "no longer" is normally "já não". "Não … mais" in this sense is Brazilian usage.
-- `netTimeout` — `dom/chrome/appstrings.properties` — Missing accent: “operaçao”.
-    - Current: `A operaçao expirou ao tentar contactar %S.`
-    - Source: `The operation timed out when attempting to contact %S.`
-    - Suggest: `A operação expirou ao tentar contactar %S.`
-    - Spelling error in a user-facing network error page.
-- `PluginHangUIMessage` — `dom/chrome/dom/dom.properties` — Truncated verb: “deixado de responde”.
-    - Current: `pode ter deixado de responde`
-    - Source: `%S may be busy, or it may have stopped responding. You can stop the plugin now, or you can continue to see if the plugin will complete.`
-    - Suggest: `pode ter deixado de responder`
-    - The infinitive is “responder”; the final “r” is missing.
-- `RequestStorageAccessNullPrincipal` — `dom/chrome/dom/dom.properties` — Gender disagreement: “um iframe isolada”.
-    - Current: `como um iframe isolada sem o valor allow-same-origin`
-    - Source: `document.requestStorageAccess() may not be called on a document with an opaque origin, such as a sandboxed iframe without allow-same-origin in its sandbox attribute.`
-    - Suggest: `como uma iframe isolada sem o valor allow-same-origin`
-    - “um … isolada” mixes masculine article with feminine adjective; the neighbouring string RequestStorageAccessSandboxed uses “numa iframe isolada”.
-- _…and 66 more; see `state/` for the full list._
+- _…and 76 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `about-private-browsing-nova-info-subheader2` — `browser/browser/aboutPrivateBrowsing.ftl` — Duplicated word “como como”.
-    - Current: `tais como como o bloqueio de rastreadores`
-    - Source: `We’ll erase every search and sign-in when you close all your Private Windows. { -brand-short-name }’s built-in protections are on here too, like blocking trackers.`
-    - Suggest: `tais como o bloqueio de rastreadores`
-    - Typo repeating “como” in a user-visible sentence.
-- `error-short-desc-text` — `browser/browser/aboutRobots.ftl` — “visitar-lhe” uses an indirect pronoun with a transitive verb.
-    - Current: `Viemos visitar-lhe em paz e de boa vontade!`
-    - Source: `We have come to visit you in peace and with goodwill!`
-    - Suggest: `Viemos visitar-vos em paz e de boa vontade!`
-    - “visitar” takes a direct object, so the clitic must be -o/-vos, not -lhe; the surrounding page addresses humans in the plural (“Bem-vindos, humanos!”).
-- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
-    - Current: `escolha Preencher a partir das fontes`
-    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
-    - Suggest: `escolha Preencher a partir de fontes`
-    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
-- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — The instruction refers to the "Fill from sources" button as "Preencher a partir das fontes", but the button's actual label is "Preencher a partir de fontes".
-    - Current: `escolha Preencher a partir das fontes`
-    - Source: `Some fields may have changed or were already filled in. To try again, clear a field, select it, and then choose Fill from sources.`
-    - Suggest: `escolha Preencher a partir de fontes`
-    - The en-US names a UI element ("Fill from sources"). Its pt-PT label in ai-smart-form-fill-autocomplete-sources-label is "Preencher a partir de fontes", so the instruction should quote that exact label.
-- `backup-service-error-unsupported-application` — `browser/browser/backupSettings.ftl` — Duplicated negation word “não não” in the backup error message.
-    - Current: `não não foi criado pelo`
-    - Source: `heading: This file isn’t working message: The file you chose was not created by { -brand-short-name }. Choose a different file and try again.`
-    - Suggest: `não foi criado pelo`
-    - Plain typo producing an ungrammatical double negation in a user-facing error message.
-- `settings-data-backup-header2` — `browser/browser/backupSettings.ftl` — Possessive without the definite article (“seus marcadores”), which is not pt-PT usage.
-    - Current: `Proteja automaticamente seus marcadores, histórico e outros dados.`
-    - Source: `description: Automatically protect your bookmarks, history, and other data. label: Backup`
-    - Suggest: `Proteja automaticamente os seus marcadores, histórico e outros dados.`
-    - The rest of the tree consistently uses “os seus …”; dropping the article is Brazilian usage.
-- `settings-data-backup-restore-scheduled-off` — `browser/browser/backupSettings.ftl` — Possessive without the definite article (“seus dados”), which is not pt-PT usage.
-    - Current: `para restaurar seus dados`
-    - Source: `description: Use a { -brand-product-name } backup from another device to restore your data. label: Restore your data`
-    - Suggest: `para restaurar os seus dados`
-    - The sibling description in the same file uses “os seus dados do { -brand-product-name }”; the article is required in pt-PT.
-- `data-reporting-notification-message` — `browser/browser/browser.ftl` — Stray preposition makes the clause ungrammatical: “possamos a melhorar”.
-    - Current: `para que possamos a melhorar a sua experiência`
-    - Source: `{ -brand-short-name } automatically sends some data to { -vendor-short-name } so that we can improve your experience.`
-    - Suggest: `para que possamos melhorar a sua experiência`
-    - “poder” takes a bare infinitive; the extra “a” is a grammar error.
-- `reader-view-enter-button` — `browser/browser/browser.ftl` — “Enter Reader View” rendered without the required preposition: “Entrar Visualização de Leitura”.
-    - Current: `Entrar Visualização de Leitura`
-    - Source: `aria-label: Enter Reader View`
-    - Suggest: `Entrar na Visualização de Leitura`
-    - “Entrar” requires “em/na” before its complement; the current accessible name is ungrammatical.
-- `urlbar-autoplay-notification-anchor` — `browser/browser/browser.ftl` — “Abrir” misspelled as “Abri” in the autoplay panel tooltip.
-    - Current: `Abri painel de reprodução automática`
-    - Source: `tooltiptext: Open autoplay panel`
-    - Suggest: `Abrir painel de reprodução automática`
-    - Missing final “r”; all sibling anchor tooltips use “Abrir painel…”.
-- `urlbar-result-explanation-last-visited-days` — `browser/browser/browser.ftl` — Pleonastic “há … atrás” (and a stray double space in the plural variant).
-    - Current: `Visitou pela última vez há { $daysAgo } dia atrás`
-    - Source: `{$daysAgo ->} [one] You last visited { $daysAgo } day ago [other] You last visited { $daysAgo } days ago`
-    - Suggest: `Visitou pela última vez há { $daysAgo } dia`
-    - “há” and “atrás” both express past time; combining them is a recognised grammar error, repeated in the weeks and months variants. The plural variant also has two spaces before the number.
-- `pending-crash-reports-message-new` — `browser/browser/contentCrash.ftl` — Number agreement error in the singular variant: “um relatórios”.
-    - Current: `Tem um relatórios de falha não enviado`
-    - Source: `{$reportCount ->} [one] You have a recent unsent crash report [other] You have { $reportCount } recent unsent crash reports`
-    - Suggest: `Tem um relatório de falha não enviado`
-    - Singular determiner with a plural noun; the rest of the variant is singular.
-- `customize-mode-uidensity-menu-normal` — `browser/browser/customizeMode.ftl` — Stray ampersand left in the visible tooltip text: “&Normal”.
-    - Current: `&Normal`
-    - Source: `accesskey: N label: Normal tooltiptext: Normal`
-    - Suggest: `Normal`
-    - The “&” is a leftover accesskey marker that renders literally in the tooltip; the label of the same item is plain “Normal”.
-- `callout-firefox-view-recently-closed-title` — `browser/browser/featureCallout.ftl` — “em um piscar de olhos” uses a non-pt-PT contraction-free form.
-    - Current: `em um piscar de olhos`
-    - Source: `Get back your closed tabs in a snap`
-    - Suggest: `num piscar de olhos`
-    - pt-PT contracts em + um to “num”; “em um” is Brazilian usage.
-- `firefoxview-tabpickup-signed-out-description2` — `browser/browser/firefoxView.ftl` — Ungrammatical “obter aos seus separadores”.
-    - Current: `Para reassociar e obter aos seus separadores, inicie sessão na sua conta`
-    - Source: `To reconnect and grab your tabs, sign in to your account.`
-    - Suggest: `Para reassociar e obter os seus separadores, inicie sessão na sua conta`
-    - “obter” takes a direct object; the preposition “a” is a leftover that makes the sentence ungrammatical.
-- `ipprotection-feature-introduction-text-summer-promo-1` — `browser/browser/ipProtection.ftl` — Month name capitalized (“Agosto”), inconsistent with lowercase months used elsewhere in the same file.
-    - Current: `31 de Agosto`
-    - Source: `Turn it on to keep your browsing more private. <a data-l10n-name="summer-promo-link">Get unlimited bandwidth</a> and more locations to browse from. Now until August 31.`
-    - Suggest: `31 de agosto`
-    - Portuguese writes month names in lowercase, and the same file already uses “1 de setembro”; the capitalized form recurs in the summer-promo strings.
-- `device-migration-fxa-spotlight-heavy-user-body` — `browser/browser/newtab/asrouter.ftl` — Agreement error: singular subject with plural verb and adjective.
-    - Current: `Certifique-se que a informação importante – tais como, marcadores e palavras-passe – estão atualizadas e protegidas`
-    - Source: `Make sure important info — like bookmarks and passwords — is updated and protected across all your devices.`
-    - Suggest: `Certifique-se de que a informação importante — como marcadores e palavras-passe — está atualizada e protegida`
-    - The subject “a informação importante” is singular, so “estão atualizadas e protegidas” does not agree; “tais como,” also carries a spurious comma.
-- `pdf-default-notification-message` — `browser/browser/newtab/asrouter.ftl` — Misspelling of “predefinido” in a visible infobar heading.
-    - Current: `predefindo`
-    - Source: `<strong>Make { -brand-short-name } your default PDF reader?</strong> Use { -brand-short-name } to read and edit PDFs saved to your computer.`
-    - Suggest: `predefinido`
-    - “predefindo” is not a word; the correct spelling is used everywhere else in the same file (e.g. annotations-make-default-pdf-handler-title).
-- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — Subject-verb agreement error: “nada … devem”.
-    - Current: `Porque nada, especialmente empecilhos de privacidade como os rastreadores, devem ficar entre si`
-    - Source: `Every month, { -brand-short-name } blocks an average of over 3,000 trackers per user. Because nothing, especially privacy nuisances like trackers, should stand between you and the good internet.`
-    - Suggest: `Porque nada, especialmente empecilhos de privacidade como os rastreadores, deve ficar entre si`
-    - The subject is the singular “nada”; the verb must be “deve”.
+- `smartwindow-tasks-form-suggest-button` — `browser/browser/aiWindow.ftl` — Button uses the informal tu imperative "Escreve", breaking the locale's formal você register.
+    - Current: `Escreve-o para mim`
+    - Source: `Write it for me`
+    - Suggest: `Escreva-o por mim`
+    - All surrounding strings address the user formally (Introduza, Crie, Saiba mais, Adicione); "Escreve" is the tu-form imperative.
 - `newtab-clock-widget-input-nickname2` — `browser/browser/newtab/newtab.ftl` — English word 'nickname' left untranslated in placeholder.
     - Current: `Adicionar um nickname`
     - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
@@ -1133,245 +1444,34 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `aria-label: Nickname (optional) description: {$count ->} [one] { $count } character left [other] { $count } characters left label: Nickname (optional) placeholder: Add a nickname`
     - Suggest: `Nome personalizado (opcional)`
     - The comment describes a user-defined label for a saved location; pt-PT would translate this (e.g. 'Nome personalizado' or 'Alcunha') rather than keep the English word mixed into a translated string.
-- `newtab-custom-stories-toggle` — `browser/browser/newtab/newtab.ftl` — Pre-AO90 spelling “excepcional” where the tree uses “excecional”.
-    - Current: `Conteúdo excepcional com curadoria da família { -brand-product-name }`
-    - Source: `description: Exceptional content curated by the { -brand-product-name } family label: Recommended stories`
-    - Suggest: `Conteúdo excecional com curadoria da família { -brand-product-name }`
-    - The parallel string home-prefs-stories-header2 in the same file uses the current European Portuguese spelling “excecional”.
-- `newtab-discovery-empty-section-topstories-unavailable-header` — `browser/browser/newtab/newtab.ftl` — The generic noun "stories" is left in English as "Stories" instead of being translated.
-    - Current: `As Stories não estão disponíveis neste momento`
-    - Source: `Stories aren’t available right now`
-    - Suggest: `As histórias não estão disponíveis neste momento`
-    - In the en-US source "stories" is a common lowercase noun, not a brand or feature name. pt-PT translates stories on New Tab as "histórias", so leaving it in English is inconsistent.
-- `newtab-sports-widget-message-day-in-play-body` — `browser/browser/newtab/newtab.ftl` — Verb form typo “vejas” in a list of imperatives.
-    - Current: `foque-se na tarefa,  vejas as horas à volta do globo`
-    - Source: `Follow the World Cup, stay on task, track time around the globe, and more.`
-    - Suggest: `foque-se na tarefa, veja as horas à volta do globo`
-    - The surrounding verbs use the polite imperative (“Siga”, “foque-se”); “vejas” is the second-person subjunctive and does not agree.
-- `newtab-topic-selection-title` — `browser/browser/newtab/newtab.ftl` — Wrong article/gender in “a seu feed”.
-    - Current: `personalizar a seu feed`
-    - Source: `Select topics to fine-tune your feed`
-    - Suggest: `personalizar o seu feed`
-    - “feed” is treated as masculine elsewhere in the file (“no seu feed” in newtab-section-confirm-block-topic-p2); “a seu” is ungrammatical in any case.
-- `create-backup-screen-3-location` — `browser/browser/newtab/onboarding.ftl` — Missing conjunction makes the question ungrammatical.
-    - Current: `Onde quer a sua cópia de segurança seja guardada?`
-    - Source: `Where do you want your backup saved?`
-    - Suggest: `Onde quer que a sua cópia de segurança seja guardada?`
-    - “querer” with a subjunctive clause requires “que”; as written the sentence does not parse in Portuguese.
-- `mr2-onboarding-thank-you-text` — `browser/browser/newtab/onboarding.ftl` — Missing preposition in the progressive construction “estamos a tornar”.
-    - Current: `estamos tornar a Internet mais segura`
-    - Source: `{ -brand-short-name } is an independent browser backed by a non-profit. Together, we’re making the web safer, healthier, and more private.`
-    - Suggest: `estamos a tornar a Internet mais segura`
-    - European Portuguese requires “estar a + infinitivo”; “estamos tornar” is ungrammatical.
-- `mr2022-onboarding-existing-pin-subtitle` — `browser/browser/newtab/onboarding.ftl` — Misspelled imperative “Começe”.
-    - Current: `Começe uma Internet mais saudável`
-    - Source: `Launch a healthier internet from anywhere with a single click. Our latest update is packed with new things we think you’ll adore.`
-    - Suggest: `Comece uma Internet mais saudável`
-    - The imperative of “começar” is “comece”; “começe” is a spelling error in a prominent onboarding headline.
-- `onboarding-existing-tabs-title` — `browser/browser/newtab/onboarding.ftl` — Number agreement error: “separadores vertical”.
-    - Current: `Os separadores vertical estão aqui`
-    - Source: `Vertical tabs are here`
-    - Suggest: `Os separadores verticais estão aqui`
-    - The adjective must agree in number with the plural noun; the sibling string onboarding-existing-tabs-title2 correctly uses “separadores verticais”.
-- `welcome-back-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — Missing accent in “construídas”.
-    - Current: `Novas funcionalidades construidas para o ajudar`
-    - Source: `New features built to help you do more`
-    - Suggest: `Novas funcionalidades construídas para o ajudar`
-    - The participle of “construir” carries an acute accent on the i: “construídas”.
-- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — Stray clitic pronoun makes the final clause ungrammatical.
-    - Current: `quando este não o foi utilizado durante algum tempo`
-    - Source: `Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a…`
-    - Suggest: `quando este não foi utilizado durante algum tempo`
-    - The passive “foi utilizado” already has its subject in “este”; the extra “o” is a leftover object pronoun.
-- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — Wrong clitic: “autentica-lhe” instead of the direct-object “autentica-o”.
-    - Current: `Esta opção autentica-lhe silenciosamente nos proxies`
-    - Source: `accesskey: i label: Do not prompt for authentication if password is saved tooltiptext: This option silently authenticates you to proxies when you have saved credentials for them. You will be prompted if authentication f…`
-    - Suggest: `Esta opção autentica-o silenciosamente nos proxies`
-    - “Autenticar” takes a direct object, so the dative clitic “lhe” is ungrammatical here.
-- `fonts-langgroup-khmer` — `browser/browser/preferences/fonts.ftl` — Misspelled demonym “Cambodjano”.
-    - Current: `Cambodjano`
-    - Source: `label: Khmer`
-    - Suggest: `Khmer`
-    - Current pt-PT orthography is “cambojano” (no “d”); the script name “Khmer” is also the more accurate label for this font group.
-- `permissions-exceptions-popup-window3` — `browser/browser/preferences/permissions.ftl` — Typo: “Popus” for “Pop-ups”.
-    - Current: `Sites permitidos - Popus e redirecionamentos de terceiros`
-    - Source: `style: { permissions-window2.style } title: Allowed Websites - Pop-ups and Third-Party Redirects`
-    - Suggest: `Sites permitidos - Pop-ups e redirecionamentos de terceiros`
-    - The window title misspells pop-ups, which is written correctly in permissions-exceptions-popup-desc2 and in preferences.ftl.
-- `permissions-site-xr-disable-desc` — `browser/browser/preferences/permissions.ftl` — Second sentence has no finite verb, leaving it ungrammatical.
-    - Current: `O bloqueio de acesso aos seus dispositivos de realidade virtual impedir algumas funcionalidades dos sites.`
-    - Source: `This will prevent any websites not listed above from requesting permission to access your virtual reality devices. Blocking access to your virtual reality devices may break some website features.`
-    - Suggest: `O bloqueio de acesso aos seus dispositivos de realidade virtual pode quebrar algumas funcionalidades dos sites.`
-    - en-US “Blocking access … may break some website features.”; “impedir” is an infinitive with no auxiliary and the modal “may” is lost, so the sentence does not parse.
-- `autofill-reauth-payment-methods-checkbox-2` — `browser/browser/preferences/preferences.ftl` — Checkbox label is ungrammatical (“para o preenchimento automaticamente e gerir”).
-    - Current: `Exigir início de sessão do dispositivo para o preenchimento automaticamente e gerir métodos de pagamento`
-    - Source: `accesskey: o label: Require device sign in to autofill and manage payment methods`
-    - Suggest: `Exigir início de sessão do dispositivo para preencher automaticamente e gerir métodos de pagamento`
-    - en-US “Require device sign in to autofill and manage payment methods”; the coordination mixes a noun phrase with an adverb and then an infinitive, so the label does not read as Portuguese.
-- `browsing-media-control` — `browser/browser/preferences/preferences.ftl` — Typo: “ausculatores”.
-    - Current: `Controlar media via teclado, ausculatores ou interface virtual`
-    - Source: `accesskey: v label: Control media via keyboard, headset, or virtual interface`
-    - Suggest: `Controlar media via teclado, auscultadores ou interface virtual`
-    - Misspelling of “auscultadores”.
-- `content-blocking-etp-standard-tcp-rollout-description` — `browser/browser/preferences/preferences.ftl` — Gender disagreement (“as mesmas” for “os cookies”) plus Brazilian-style “você”.
-    - Current: `contém cookies para o site em que você estiver, portanto, os rastreadores não podem utilizar as mesmas para o monitorizar`
-    - Source: `Total Cookie Protection contains cookies to the site you’re on, so trackers can’t use them to follow you between sites.`
-    - Suggest: `contém os cookies no site em que está, pelo que os rastreadores não os podem utilizar para o monitorizar`
-    - “Cookies” is masculine in this tree (“os cookies”), so “as mesmas” disagrees; the rest of the tree also uses the null subject instead of “você”.
-- `history-custom-section-header` — `browser/browser/preferences/preferences.ftl` — Missing relative pronoun “que” makes the sentence ungrammatical.
-    - Current: `Personalize o pretende que o { -brand-short-name } memorize quando fecha o navegador.`
-    - Source: `description: Customize what you want { -brand-short-name } to remember when you close the browser. label: Advanced settings`
-    - Suggest: `Personalize o que pretende que o { -brand-short-name } memorize quando fecha o navegador.`
-    - Same defect as history-section-header: “Personalize o pretende” is missing “que”.
-- `history-section-header` — `browser/browser/preferences/preferences.ftl` — Missing relative pronoun “que” makes the sentence ungrammatical.
-    - Current: `Escolha o pretende que o { -brand-short-name } memorize quando fecha o navegador.`
-    - Source: `description: Choose what you want { -brand-short-name } to remember when you close the browser. label: History`
-    - Suggest: `Escolha o que pretende que o { -brand-short-name } memorize quando fecha o navegador.`
-    - en-US “Choose what you want { -brand-short-name } to remember…”; “Escolha o pretende” lacks the object pronoun “que”.
-- `permissions-allow-app-links` — `browser/browser/preferences/preferences.ftl` — "app links" is rendered as "ligações da aplicação" (the application's links), which changes the meaning and conflicts with the other renderings of the term.
-    - Current: `ligações da aplicação`
-    - Source: `accesskey: A label: Allow sites to ask to open app links.`
-    - Suggest: `ligações em aplicações`
-    - The developer comment says app links are links a website asks to open in an app, like mailto: links. They are not links belonging to the application. Related strings use "ligações de aplicações" and "ligações em aplicações".
-- `preferences-doh-default-detailed-desc-3` — `browser/browser/preferences/preferences.ftl` — Typo: “forncedor”.
-    - Current: `Utilizar um forncedor local, se possível`
-    - Source: `Use a local provider, if possible`
-    - Suggest: `Utilizar um fornecedor local, se possível`
-    - Misspelling of “fornecedor”, which is spelled correctly in every neighbouring DoH string.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corrigir problema no site” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”
-    - Current: `heading: Atenção! Alguns sites podem não funcionar de acordo com o esperado. message: Alguns sites integram rastreadores nas suas funcionalidades ou conteúdos. Quando o { -brand-short-name } os bloqueia, o site pode não…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Corrigir problema do site`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `security-block-uncommon-software` — `browser/browser/preferences/preferences.ftl` — Wrong clitic: “Avisar-lhe” instead of “Avisá-lo”.
-    - Current: `Avisar-lhe acerca de software não-solicitado e incomum`
-    - Source: `accesskey: c label: Warn you about unwanted and uncommon software`
-    - Suggest: `Avisá-lo acerca de software não-solicitado e incomum`
-    - “Avisar” takes a direct object in Portuguese, so the dative “lhe” is ungrammatical.
-- `sitedata-cookies-exceptions2` — `browser/browser/preferences/preferences.ftl` — Duplicated “que” in the description.
-    - Current: `Pode especificar que sites que estão, sempre ou nunca, autorizados`
-    - Source: `accesskey: x description: You can specify which websites are always or never allowed to use cookies and site data. label: Manage exceptions`
-    - Suggest: `Pode especificar que sites estão, sempre ou nunca, autorizados`
-    - The second “que” is a leftover and makes the relative clause ungrammatical.
-- `site-data-removing-single-desc` — `browser/browser/preferences/siteDataSettings.ftl` — Missing “que” in “fazer com que”.
-    - Current: `pode fazer com a sua sessão nos sites seja terminada`
-    - Source: `Removing cookies and site data may log you out of websites. Are you sure you want to remove cookies and site data for <strong>{ $baseDomain }</strong>?`
-    - Suggest: `pode fazer com que a sua sessão nos sites seja terminada`
-    - The subordinating conjunction is incomplete, leaving the clause ungrammatical.
-- `monitor-emails-tooltip` — `browser/browser/protections.ftl` — "monitorados" is a Brazilian form; pt-PT uses "monitorizados".
-    - Current: `Ver os endereços de e-mail monitorados no { -monitor-brand-short-name }`
-    - Source: `title: View monitored email addresses on { -monitor-brand-short-name }`
-    - Suggest: `Ver os endereços de e-mail monitorizados no { -monitor-brand-short-name }`
-    - The rest of the file consistently uses "monitorizar/monitorização"; "monitorado" is not the pt-PT form.
-- `protection-report-page-summary` — `browser/browser/protections.ftl` — Brazilian spelling "controle" used instead of European Portuguese "controlo".
-    - Current: `assumir o controle da sua segurança`
-    - Source: `{ -brand-short-name } can protect your privacy behind the scenes while you browse. This is a personalized summary of those protections, including tools to take control of your online security.`
-    - Suggest: `assumir o controlo da sua segurança`
-    - pt-PT uses "controlo"; the parallel string protection-report-page-summary-default avoids the form entirely, so this is an isolated BR spelling.
-- `auto-safe-mode-description` — `browser/browser/safeMode.ftl` — Verb typo: "poder" instead of "pode".
-    - Current: `Isto poder ter sido causado por complementos`
-    - Source: `{ -brand-short-name } closed unexpectedly while starting. This might be caused by add-ons or other problems. You can try to resolve the problem by troubleshooting in Safe Mode.`
-    - Suggest: `Isto pode ter sido causado por complementos`
-    - The infinitive leaves the sentence ungrammatical; en-US is "This might be caused by…".
-- `site-permissions-name-speaker` — `browser/browser/sitePermissions.ftl` — This permission name uses the imperative "Selecione", but all the other permission names use the infinitive.
-    - Current: `Selecione os altifalantes`
-    - Source: `Select speakers`
-    - Suggest: `Selecionar os altifalantes`
-    - The developer comment calls this a short form of the permission to choose audio devices. The sibling permission names use the infinitive (Utilizar, Partilhar, Aceder), so the imperative reads as an instruction to the user.
-- `protections-blocking-cookies-third-party` — `browser/browser/siteProtections.ftl` — Feminine agreement "bloqueadas" with the masculine noun "cookies".
-    - Current: `Cookies de terceiros bloqueadas`
-    - Source: `title: Third-Party Cookies Blocked`
-    - Suggest: `Cookies de terceiros bloqueados`
-    - Same agreement error as protections-blocking-cookies-trackers; neighbouring strings in the file use the masculine "bloqueados".
-- `protections-blocking-cookies-trackers` — `browser/browser/siteProtections.ftl` — Feminine agreement "bloqueadas" with the masculine noun "cookies".
-    - Current: `Cookies de monitorização entre sites bloqueadas`
-    - Source: `title: Cross-Site Tracking Cookies Blocked`
-    - Suggest: `Cookies de monitorização entre sites bloqueados`
-    - The locale treats "cookie" as masculine ("Todos os cookies bloqueados", "Cookies de sites não visitados bloqueados" in the same file), so the feminine participle is an agreement error.
-- `tabbrowser-allow-dialogs-to-get-focus` — `browser/browser/tabbrowser.ftl` — Wrong verb form "encaminhei" (first-person past) where a third-person plural subjunctive is required.
-    - Current: `o encaminhei para o respetivo separador`
-    - Source: `label: Allow notifications like this from { $domain } to take you to their tab`
-    - Suggest: `o encaminhem para o respetivo separador`
-    - The subject is "notificações"; "encaminhei" means "I forwarded", leaving the permission checkbox ungrammatical and confusing.
-- `webrtc-allow-share-screen-and-microphone-unsafe-delegation` — `browser/browser/webrtcIndicator.ftl` — Starts with the indicative "Permite que" where every sibling prompt uses the infinitive "Permitir que".
-    - Current: `Permite que { $origin } forneça acesso`
-    - Source: `Allow { $origin } to give { $thirdParty } access to your microphone and see your screen?`
-    - Suggest: `Permitir que { $origin } forneça acesso`
-    - All other webrtc-allow-share-* prompts begin "Permitir que…"; the indicative turns the permission question into a statement.
-- `webrtc-indicator-menuitem-sharing-microphone-with-n-tabs` — `browser/browser/webrtcIndicator.ftl` — Missing space between the count and the word "separadores" in the plural variant.
-    - Current: `A partilhar microfone com { $tabCount }separadores`
-    - Source: `label: {$tabCount ->} [one] Sharing Microphone with { $tabCount } tab [other] Sharing Microphone with { $tabCount } tabs`
-    - Suggest: `A partilhar microfone com { $tabCount } separadores`
-    - All sibling variants include the space; rendered output reads "com 3separadores".
-- `webrtc-reason-for-no-permanent-allow-insecure` — `browser/browser/webrtcIndicator.ftl` — Wrong pronoun case: "Para lhe proteger" instead of "Para o proteger".
-    - Current: `Para lhe proteger`
-    - Source: `Your connection to this site is not secure. To protect you, { -brand-short-name } will only allow access for this session.`
-    - Suggest: `Para o proteger`
-    - "Proteger" takes a direct object in pt-PT, so the indirect-object clitic "lhe" is ungrammatical.
-- `unblockInsecure2` — `browser/chrome/browser/downloads/downloads.properties` — "conexão" used where the tree consistently uses "ligação"
-    - Current: `entregue através de uma conexão HTTPS segura`
-    - Source: `The download is offered over HTTP even though the current document was delivered over a secure HTTPS connection. If you proceed, the download may be corrupted or tampered with during the download process.`
-    - Suggest: `entregue através de uma ligação HTTPS segura`
-    - "connection" is rendered "ligação" everywhere else in this partition (identity.notSecure.tooltip, connectionFailure, netInterrupt, netReset, proxyConnectFailure). "conexão" is the pt-BR term.
-- `mui-text-finish-info-title` — `browser/installer/mui.ftl` — The gerund "Concluindo" is Brazilian; pt-PT uses "A concluir".
-    - Current: `Concluindo o assistente`
-    - Source: `Completing the { $BrandFullNameDA } Setup Wizard`
-    - Suggest: `A concluir o assistente`
-    - pt-PT writes progressive forms as "a + infinitive", as this locale already does in "A instalar" and "A desinstalar".
-- `mui-untext-finish-info-title` — `browser/installer/mui.ftl` — Gerund "Concluindo" is Brazilian usage; pt-PT uses "a + infinitive".
-    - Current: `Concluindo o assistente`
-    - Source: `Completing the { $BrandFullNameDA } Uninstall Wizard`
-    - Suggest: `A concluir o assistente`
-    - European Portuguese uses the progressive "a concluir" rather than the gerund, as this locale does elsewhere (e.g. "A instalar agora…").
 - `MUI_TEXT_WELCOME_INFO_TEXT` — `browser/installer/mui.properties` — Wrong pronoun form: “guiar-lhe” instead of “guiá-lo”.
     - Current: `Este assistente irá guiar-lhe na instalação`
     - Source: `This wizard will guide you through the installation of $BrandFullNameDA.  It is recommended that you close all other applications before starting Setup. This will make it possible to update relevant system files without…`
     - Suggest: `Este assistente irá guiá-lo na instalação`
     - “guiar” takes a direct object, so the clitic must be “-lo”, not the indirect “-lhe”; the same error appears in MUI_UNTEXT_WELCOME_INFO_TEXT.
-- _…and 44 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `newtab-wallpaper-firefox-seasonal-new-year-dark` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
-    - Current: `"língua da sogra"`
-    - Source: `Kit blowing a party horn as fireworks light up a night sky over a city skyline`
-    - Suggest: `“língua da sogra”`
-    - The pt-PT convention is curly double quotes.
-- `newtab-wallpaper-firefox-seasonal-new-year-light` — `browser/browser/newtab/newtab.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
-    - Current: `"língua da sogra"`
-    - Source: `Kit blowing a party horn as fireworks go off over a city skyline in a bright sky`
-    - Suggest: `“língua da sogra”`
-    - The pt-PT convention is curly double quotes.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Animação CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — Animação CSS`
-    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Transição CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — Transição CSS`
-    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and the locale convention use an em dash.
-    - Current: `{ $name } - Animação do script`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Animação do script`
-    - en-US uses an em dash as separator, and the locale's house dash is the em dash.
+- `smartwindow-tasks-history-error-content-extraction` — `browser/browser/aiWindow.ftl` — A spaced hyphen is used where the source and the locale convention use an em dash.
+    - Current: `lida - pode`
+    - Source: `This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.`
+    - Suggest: `lida — pode`
+    - The en-US uses an em dash (—) as a sentence break, and the pt-PT house dash is the em dash; a plain hyphen is typographically wrong here.
+- `device-migration-fxa-spotlight-heavy-user-body` — `browser/browser/newtab/asrouter.ftl` — The aside uses en dashes where the locale uses em dashes.
+    - Current: `importante – tais como marcadores e palavras-passe – está`
+    - Source: `Make sure important info — like bookmarks and passwords — is updated and protected across all your devices.`
+    - Suggest: `importante — tais como marcadores e palavras-passe — está`
+    - The locale's house dash is the em dash (64 vs 8 uses), and the en-US also uses em dashes here.
+- `newtab-sports-widget-message-day-in-play-body` — `browser/browser/newtab/newtab.ftl` — There are two spaces between "tarefa," and "veja", and users will see them.
+    - Current: `tarefa,  veja`
+    - Source: `Follow the World Cup, stay on task, track time around the globe, and more.`
+    - Suggest: `tarefa, veja`
+    - The extra space is in the text users read. The en-US has a single space.
 - `accessibility-infobar-keyboard-issue-semantics` — `devtools/shared/highlighters.ftl` — Invisible zero-width characters appear between "focáveis" and "deverão".
     - Current: `focáveis ​​deverão`
     - Source: `Focusable elements should have interactive semantics.`
     - Suggest: `focáveis deverão`
     - Stray zero-width spaces, probably pasted from a machine-translation tool, sit next to the normal space between the words.
-- `csp-ignoring-directive-from-meta` — `dom/dom/csp.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $directive }'`
-    - Source: `Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).`
-    - Suggest: `‘{ $directive }’`
-    - The source uses ‘’ and the locale's convention is curly quotes.
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is an opening single quote.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `‘{ $directive }’`
-    - The quote pair is mismatched. It should close with ’, as the source does.
 - `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Straight quotes are used instead of curly quotes.
     - Current: `'{ $directive }'`
     - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
@@ -1382,136 +1482,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Content-Security-Policy: Couldn’t process unknown directive ‘{ $directive }’`
     - Suggest: `‘{ $directive }’`
     - The source uses ‘’ and the locale's convention is curly quotes.
-- `csp-unsupported-directive` — `dom/dom/csp.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $directive }'`
-    - Source: `Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.`
-    - Suggest: `‘{ $directive }’`
-    - The source uses ‘’ and the locale's convention is curly quotes.
-- `dom-deprecated-document-release-capture` — `dom/dom/deprecations.ftl` — Space inserted inside the code identifier Document.releaseCapture().
-    - Current: `Document.releaseCapture ()`
-    - Source: `Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Document.releaseCapture()`
-    - Method names are code and should match the en-US exactly.
-- `dom-deprecated-element-release-capture` — `dom/dom/deprecations.ftl` — Space inserted inside the code identifier Element.releaseCapture().
-    - Current: `Element.releaseCapture ()`
-    - Source: `Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.releaseCapture()`
-    - Method names are code and should match the en-US exactly.
-- `dom-deprecated-element-set-capture` — `dom/dom/deprecations.ftl` — Space inserted inside the code identifier Element.setCapture().
-    - Current: `Element.setCapture ()`
-    - Source: `Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }`
-    - Suggest: `Element.setCapture()`
-    - Method names are code and should match the en-US exactly.
-- `dom-deprecated-lenient-this` — `dom/dom/deprecations.ftl` — Uses straight double quotes instead of the locale's curly double quotes.
-    - Current: `"this"`
-    - Source: `Ignoring get or set of property that has [LenientThis] because the “this” object is incorrect.`
-    - Suggest: `“this”`
-    - The source uses curly quotes, and pt-PT convention is curly double quotes.
-- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
+- `css-unknown-view-transition-descriptor` — `dom/dom/layout.ftl` — Straight single quotes used around the snippet where the source and locale convention use curly quotes.
     - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
+    - Source: `Unknown descriptor ‘{ $snippet }’ in @view-transition rule.`
     - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-attribute-name-or-namespace-expected` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected attribute name or namespace but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-attribute-selector-bad-value` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-attribute-selector-no-bar` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'\|' mas foi encontrado '{ $snippet }'`
-    - Source: `Expected ‘\|’ but found ‘{ $snippet }’.`
-    - Suggest: `‘\|’ mas foi encontrado ‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-attribute-selector-unexpected-token` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unexpected token in attribute selector: ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-declaration-expected` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected declaration but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — Straight single quotes used instead of the curly quotes used in the source and sibling strings.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected media feature name but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source and the neighbouring strings use ‘ ’, and the locale's convention is typographic quotes.
-- `css-namespace-unexpected-token` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unexpected token within @namespace: ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-type-selector-not-type` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'*' mas foi encontrado '{ $snippet }'`
-    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
-    - Suggest: `‘*’ mas foi encontrado ‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-unknown-at-rule` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-unknown-font-face-descriptor` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown descriptor ‘{ $snippet }’ in @font-face rule.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `css-unknown-namespace-prefix` — `dom/dom/layout.ftl` — Straight quotes are used instead of curly quotes.
-    - Current: `'{ $snippet }'`
-    - Source: `Unknown namespace prefix ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - Both the source and the locale convention use curly quotes.
-- `layout-compositor-animation-warning-opacity-frame-inactive` — `dom/dom/layout.ftl` — Straight single quotes used where the source and locale convention use typographic quotes.
-    - Current: `'opacity'`
-    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation`
-    - Suggest: `‘opacity’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes; the target uses straight apostrophes.
-- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
-    - Current: `'{ $value }' para o atributo '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
-    - Current: `'{ $value }' para o atributo '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ para o atributo ‘{ $attribute }’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used instead of typographic quotes.
-    - Current: `'{ $value }'`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `‘{ $value }’`
-    - en-US uses curly ‘…’ and the pt-PT convention is typographic quotes.
+    - The en-US uses typographic quotes ‘…’, and the pt-PT tree consistently uses curly quotes; the straight ASCII quotes deviate from the convention.
+- `layout-compositor-animation-warning-transform-frame-inactive` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'transform'`
+    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘transform’ animation`
+    - Suggest: `‘transform’`
+    - The en-US uses ‘transform’, and pt-PT's convention is typographic quotes.
+- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — Straight quotes are used where the source and the locale use curly quotes.
+    - Current: `'transform'`
+    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
+    - Suggest: `‘transform’`
+    - The en-US uses ‘transform’, and pt-PT's convention is typographic quotes.
 - `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — Straight single quotes and hyphen used instead of typographic quotes and em dash.
     - Current: `Perfil: '{ $name }' - Caminho: '{ $path }'`
     - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
@@ -1522,16 +1507,21 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ## 4. Appendix
 
-### Dismissed by hand (1)
+### Dismissed by hand (3)
 
+- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — pontoon-rejected (2026-12-26): rejected in Pontoon without comment; reason unclear
 - `security-privacy-issue-warning-ech` — `browser/browser/preferences/preferences.ftl` — pontoon-rejected (2026-11-30): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/pt-PT/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (5)
 
+- `fonts-langgroup-khmer` — `browser/browser/preferences/fonts.ftl` — auto-suggest (2026-12-23, string f5ecd412): unreliable finding: “Cambodjano” is an older spelling, not clearly an error, and replacing the label with “Khmer” is a matter of preference.
+- `security-block-uncommon-software` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string b0e1841b): unreliable finding: “Avisar-lhe” is widely used in pt-PT and is gender-neutral, so it is plausibly acceptable here.
 - `theme-picker-default-aria-label` — `toolkit/toolkit/global/theme-picker.ftl` — auto-suggest (2026-11-30, string 5974ac52): unreliable finding: This is about word choice, not typography; I can't see the visible label, and 'Padrão' is a valid word for 'Default'.
 - `webauthn-related-origin-create-header` — `toolkit/toolkit/webauthnDialog.ftl` — auto-suggest (2026-11-30, string 3120ddb2): unreliable finding: This is about which term to use, not typography or grammar; I can't see the other strings, and 'chave-passe' is a plausible term.
+- `webrtc-allow-share-screen-and-microphone-unsafe-delegation` — `browser/browser/webrtcIndicator.ftl` — auto-suggest (2026-12-23, string 59048027): unreliable finding: "Permite que …?" is a grammatical question addressed to the user; aligning with the sibling prompts is a stylistic choice.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pt-PT/dismissed.txt` brings the finding back now._
 
@@ -1545,33 +1535,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (28)
+### Fixed to date (160)
 
-- `menu-places-show-more-in-sidebar` — `browser/browser/menubar.ftl` — fixed 2026-12-07
-- `hnt-card-import-body` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-07
-- `forms-primary-pw-on-2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-07
-- `newsletter-settings-heading` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-07
-- `newsletter-settings-heading` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-07
-- `item-formdata-description2` — `browser/browser/sanitize.ftl` — fixed 2026-12-07
-- `translations-manage-settings-button` — `browser/browser/translations.ftl` — fixed 2026-12-07
-- `browserconsole-settings-network-monitoring` — `devtools/shared/webconsole.ftl` — fixed 2026-12-07
-- `third-party-loading-data` — `toolkit/toolkit/about/aboutThirdParty.ftl` — fixed 2026-12-07
-- `about-logins-menu-menuitem-import-from-a-file` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-02
-- `fire-button-panel-choose-link` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `main-context-menu-edit-bookmark-with-shortcut-2` — `browser/browser/browserContext.ftl` — fixed 2026-12-02
-- `contextual-manager-passwords-command-import` — `browser/browser/contextual-manager.ftl` — fixed 2026-12-02
-- `move-to-mini-window-alt` — `browser/browser/miniWindow.ftl` — fixed 2026-12-02
-- `newtab-custom-widget-wrexhamafc` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
-- `connection-dns-over-https-url-custom` — `browser/browser/preferences/connection.ftl` — fixed 2026-12-02
-- `connection-dns-over-https-url-item-default` — `browser/browser/preferences/connection.ftl` — fixed 2026-12-02
-- `more-from-moz-new-products-card2` — `browser/browser/preferences/moreFromMozilla.ftl` — fixed 2026-12-02
-- `permissions-site-speaker-desc` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-02
-- `containers-settings-button2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `preferences-ai-controls-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `preferences-text-zoom-override-warning2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `monitor-no-breaches-description` — `browser/browser/protections.ftl` — fixed 2026-12-02
-- `webconsole-commands-unblocked-url` — `devtools/shared/webconsole-commands.ftl` — fixed 2026-12-02
-- `webconsole-selfxss-message` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `CSPReportOnlyMetaIgnored` — `dom/chrome/security/csp.properties` — fixed 2026-12-02
-- `clear-startup-cache-label` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
-- `splitview-onboarding-callout-subtitle-1` — `browser/browser/featureCallout.ftl` — fixed 2026-11-23
+- `about-private-browsing-nova-info-subheader2` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-28
+- `error-short-desc-text` — `browser/browser/aboutRobots.ftl` — fixed 2026-12-28
+- `backup-service-error-unsupported-application` — `browser/browser/backupSettings.ftl` — fixed 2026-12-28
+- `settings-data-backup-header2` — `browser/browser/backupSettings.ftl` — fixed 2026-12-28
+- `settings-data-backup-restore-scheduled-off` — `browser/browser/backupSettings.ftl` — fixed 2026-12-28
+- `data-reporting-notification-message` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `reader-view-enter-button` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `urlbar-autoplay-notification-anchor` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `urlbar-result-explanation-last-visited-days` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `pending-crash-reports-message-new` — `browser/browser/contentCrash.ftl` — fixed 2026-12-28
+- `customize-mode-uidensity-menu-normal` — `browser/browser/customizeMode.ftl` — fixed 2026-12-28
+- `callout-firefox-view-recently-closed-title` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `firefoxview-tabpickup-signed-out-description2` — `browser/browser/firefoxView.ftl` — fixed 2026-12-28
+- `ipprotection-feature-introduction-text-summer-promo-1` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `ipprotection-locations-subview-set-default-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `device-migration-fxa-spotlight-heavy-user-body` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `pdf-default-notification-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `newtab-custom-stories-toggle` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-discovery-empty-section-topstories-unavailable-header` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-sports-widget-message-day-in-play-body` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-topic-selection-title` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-wallpaper-firefox-seasonal-new-year-dark` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-wallpaper-firefox-seasonal-new-year-light` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `create-backup-screen-3-location` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `mr2-onboarding-thank-you-text` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `mr2022-onboarding-existing-pin-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-existing-tabs-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `welcome-back-onboarding-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `connection-proxy-autologin-checkbox` — `browser/browser/preferences/connection.ftl` — fixed 2026-12-28
+- `permissions-exceptions-popup-window3` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-28
+- `permissions-site-xr-disable-desc` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-28
+- `autofill-reauth-payment-methods-checkbox-2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `browsing-media-control` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `content-blocking-etp-standard-tcp-rollout-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `history-custom-section-header` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `history-section-header` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `permissions-allow-app-links` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-doh-default-detailed-desc-3` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28

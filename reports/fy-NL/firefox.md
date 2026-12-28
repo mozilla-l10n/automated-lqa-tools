@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 18,931 |
+| **Strings reviewed this run** | 19 of 18,950 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,18 +18,9 @@ Also for fy-NL: [Firefox for Android](android.md) · [Focus for Android](focus_a
 
 ## Changes in this run
 
-### 🆕 New findings (2)
+### 🆕 New findings (0)
 
-- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — 'attribuut' is the Dutch spelling; the Frisian word is 'attribút'.
-    - Current: `attribuut`
-    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
-    - Suggest: `attribút`
-    - In Frisian the word is spelled 'attribút', which is also how the locale writes it in the MathML layout strings. 'attribuut' is Dutch.
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — The preposition 'fan' is missing between 'ferwurkjen' and its object.
-    - Current: `Flater yn ferwurkjen MathML-attribútwearde`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `Flater yn ferwurkjen fan MathML-attribútwearde`
-    - 'Error in parsing MathML attribute value' needs 'fan' to be grammatical, as in the sibling strings ('Flater yn ferwurkjen fan de wearde …').
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -53,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,931 |
-| Missing strings | 101 |
+| Files | 366 |
+| Strings | 18,950 |
+| Missing strings | 105 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -72,7 +63,7 @@ _Nothing retired._
 
 ### Completeness
 
-**101 strings** are not translated yet, concentrated in:
+**105 strings** are not translated yet, concentrated in:
 
 - `browser/browser/customWidgets.ftl` — 45
 - `browser/browser/aiWindow.ftl` — 16
@@ -83,9 +74,9 @@ _Nothing retired._
 - `browser/browser/aiFeatures.ftl` — 4
 - `dom/dom/layout.ftl` — 2
 - `toolkit/toolkit/firefoxlabs/features.ftl` — 2
+- `toolkit/toolkit/places/places.ftl` — 2
 - `devtools/client/debugger.ftl` — 1
 - `toolkit/toolkit/about/aboutLogging.ftl` — 1
-- `browser/browser/aiWindowContent.ftl` — 1
 
 **Files absent from the locale:**
 
@@ -113,14 +104,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (86)
+## 3. Open findings (84)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 1 |
 | 2 | Wrong content (says something other than the English) | 28 |
-| 3 | Degraded language (grammar, spelling, terminology) | 44 |
+| 3 | Degraded language (grammar, spelling, terminology) | 42 |
 | 4 | Cosmetic (typography, spacing) | 13 |
 
 ### A. Functional, markup, variables & plurals
@@ -293,11 +284,6 @@ _Nothing reported._
     - Source: `One click launches your most used sites in a streamlined window with all of { -brand-short-name }’s protections.`
     - Suggest: `in ferienfâldich finster`
     - In Frisian, 'finster' takes the article 'it', which makes it neuter. When a neuter noun follows the indefinite article 'in', the adjective before it has no -e ending (for example 'in grut finster'). So 'ferienfâldige' should be 'ferienfâldich'.
-- `newtab-picture-widget-open-menu-button` — `browser/browser/newtab/newtab.ftl` — Mistranslated/misparsed compound: "Ofbylding fan it dei-menu" means "the day menu's picture" instead of "picture of the day menu"; also missing diacritic on "Ôfbylding".
-    - Current: `aria-label: Ofbylding fan it dei-menu iepenje`
-    - Source: `aria-label: Open picture of the day menu title: Open picture of the day menu`
-    - Suggest: `aria-label: Menu Ôfbylding fan de dei iepenje`
-    - Source means the menu of the "picture of the day" widget; the Frisian attaches "menu" to "dei", and the Frisian word is spelled "Ôfbylding".
 - `sync-signedin-login-failure` — `browser/browser/preferences/preferences.ftl` — om wer te ferbinen { $email } → om { $email } wer te ferbinen
     - Current: `om wer te ferbinen { $email }`
     - Source: `Please sign in to reconnect { $email }`
@@ -464,11 +450,6 @@ _Nothing reported._
     - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
     - Suggest: `kin net laden wurde`
     - After the modal verb "kin", Frisian needs the infinitive "wurde". "wurden" is a plural or past form and is wrong here.
-- `profile-not-encrypted-but-pref-on-message` — `toolkit/toolkit/global/profileStartup.ftl` — "fersiferingsfereaske" uses the participle "fereaske" where a noun ("eask") is needed.
-    - Current: `Skeakelje de fersiferingsfereaske út`
-    - Source: `Your { -brand-product-name } profile contains unencrypted databases, but this build of { -brand-product-name } is configured to require encryption. { -brand-product-name } cannot migrate existing data automatically. Dis…`
-    - Suggest: `Skeakelje de fersiferingseask út`
-    - The source means "Disable the encryption requirement", which needs a noun. "fereaske" means "required", not "requirement", so the compound is ungrammatical.
 
 ### D. Terminology, register & consistency
 
@@ -595,7 +576,7 @@ _Nothing reported._
 
 _One line each in `locales/fy-NL/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (106)
+### Closed by the fixer (108)
 
 - `PermissionsPolicyUnsupportedFeatureName` — `dom/chrome/security/security.properties` — auto-suggest (2026-11-13, string e4a3977e): unreliable finding: The inconsistency is with another file I can't see, and 'Machtigingenbelied' is a valid compound in itself.
 - `about-about-note` — `toolkit/toolkit/about/aboutAbout.ftl` — auto-suggest (2026-11-13, string a2d1b9ac): unreliable finding: 'se wearden nedich hawwe' (they need values) is a loose but acceptable rendering of requiring query strings; the change is stylistic.

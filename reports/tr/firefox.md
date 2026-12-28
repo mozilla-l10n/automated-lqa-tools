@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 15 of 18,869 |
+| **Strings reviewed this run** | 139 of 18,968 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,135 @@ Also for tr: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (4)
 
-- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The Turkish says the value is the thing parsing the attribute, when it was found while the attribute was being parsed.
-    - Current: `{ $attribute } özniteliğini ayrıştıran beklenmedik { $value } değeri.`
-    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
-    - Suggest: `{ $attribute } özniteliği ayrıştırılırken beklenmedik { $value } değeri.`
-    - en-US says 'Unexpected value X parsing Y attribute', meaning X was found while Y was being parsed. 'özniteliğini ayrıştıran ... değeri' means 'the value that parses the attribute', which makes the value the subject doing the parsing.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — `smartwindow-tasks-form-condition` uses a straight apostrophe
+    - Current: `Örnek: 3500 TL'nin altında sıfır JBL Tunes 670NC kulaklık (yenilenmiş olmasın). Blog ana sayfasında yeni lazanya tarifi.`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - The tree uses ’ 1102 times against 31 straight.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — A straight apostrophe is used in “TL'nin” where the locale uses the typographic apostrophe.
+    - Current: `3500 TL'nin`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `3500 TL’nin`
+    - The tr conventions call for the typographic apostrophe ’ (U+2019), not the straight '.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The product name is misspelled: the en-US says “JBL Tune 670NC”, but the Turkish has “JBL Tunes 670NC”.
+    - Current: `JBL Tunes 670NC`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `JBL Tune 670NC`
+    - The source names the model “JBL Tune 670NC”. The extra “s” changes the product name, and the comment's request to adapt the examples does not cover misspelling a model name that was kept.
+- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The status label "Creating your widget" is translated as an imperative ("Create your widget") instead of a progress state.
+    - Current: `Aracınızı oluşturun`
+    - Source: `aria-label: Creating your widget`
+    - Suggest: `Aracınız oluşturuluyor`
+    - The developer comment says this labels the placeholder of a widget while it is being made, so it describes an ongoing process. "Aracınızı oluşturun" tells the user to create the widget, which says something different from the English.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (27)
 
-_Nothing was fixed._
+- `newtab-clock-widget-custom-timezone-input` — `browser/browser/newtab/newtab.ftl` — "UTC offset" translated as "UTC farklılığına" instead of the standard "UTC farkı/kayması".
+    - Current: `Şehre, saat dilimine veya UTC farklılığına göre ara`
+    - Source: `aria-label: Time zone label: Time zone placeholder: Search by city, time zone, or UTC offset`
+    - Suggest: `Şehre, saat dilimine veya UTC farkına göre ara`
+    - "farklılık" means dissimilarity/diversity, not a numeric time offset; the standard Turkish term for UTC offset is "UTC farkı".
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Mobil cihazla eşitle” but the string it names, `sync-to-mobile-button-label`, reads “Mobil cihazla eşitleyin”
+    - Current: `{ -brand-product-name } uygulamasını mobil cihazınıza indirmek için QR kodunu okutun. İndirdikten sonra parolalarınıza, yer imlerinize ve diğer bilgilerinize erişmek için “Mobil cihazla eşitle” seçeneğini seçin.`
+    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
+    - Suggest: `Mobil cihazla eşitleyin`
+    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Site sorununu düzelt” but the string it names, `trustpanel-fix-site-issue-button`, reads “Site sorununu gider”
+    - Current: `heading: Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir. message: Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Site sorununu gider`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `summary-upgrade-click` — `browser/installer/custom.ftl` — The instruction names a "Güncelle" button, but the button it refers to is labelled "Yükselt".
+    - Current: `Güncelle düğmesine`
+    - Source: `Click Upgrade to continue.`
+    - Suggest: `Yükselt düğmesine`
+    - upgrade-button, which replaces the Install button on the summary page, is translated "Yükselt". The instruction should use the button's actual label so the user can find it.
+- `nsis-click-install` — `browser/installer/override.ftl` — The instruction tells users to press a "Kur" button, but the Install button is labelled "Yükle".
+    - Current: `Kur düğmesine basın`
+    - Source: `Click Install to start the installation.`
+    - Suggest: `Yükle düğmesine basın`
+    - nsis-install-btn is translated "Yükle", so a button called "Kur" does not exist. The instruction points users at a button they cannot find.
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The label starts with a lowercase letter, unlike the other menu labels.
+    - Current: `orijinal konumuna git`
+    - Source: `accesskey: m label: Jump to original location`
+    - Suggest: `Orijinal konuma git`
+    - Every other context-menu label starts with a capital letter. The extra possessive in "konumuna" is also unnecessary.
+- `BadOpaqueRedirectInterceptionWithURL` — `dom/chrome/dom/dom.properties` — `BadOpaqueRedirectInterceptionWithURL` uses a straight apostrophe
+    - Current: `'%S' yüklenemedi. Bir ServiceWorker, navigasyon dışı bir FetchEvent'i işlerken FetchEvent.respondWith()'e bir opaqueredirect Response aktardı.`
+    - Source: `Failed to load ‘%S’. A ServiceWorker passed an opaqueredirect Response to FetchEvent.respondWith() while handling a non-navigation FetchEvent.`
+    - The tree uses ’ 1095 times against 36 straight.
+- `InterceptedErrorResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedErrorResponseWithURL` uses a straight apostrophe
+    - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e bir Error Response aktardı. Bu genellikle ServiceWorker'ın geçersiz bir fetch() çağrısı yaptığını gösterir.`
+    - Source: `Failed to load ‘%S’. A ServiceWorker passed an Error Response to FetchEvent.respondWith(). This typically means the ServiceWorker performed an invalid fetch() call.`
+    - The tree uses ’ 1095 times against 36 straight.
+- `InterceptedUsedResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedUsedResponseWithURL` uses a straight apostrophe
+    - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e kullanılmış bir Response aktardı. Bir Response'un gövdesi yalnızca bir kez okunabilir. Gövdeye birden fazla kez ulaşmak için Response.clone() kullanın.`
+    - Source: `Failed to load ‘%S’. A ServiceWorker passed a used Response to FetchEvent.respondWith(). The body of a Response may only be read once. Use Response.clone() to access the body multiple times.`
+    - The tree uses ’ 1095 times against 36 straight.
+- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Uses straight single quotes around the snippet instead of typographic ‘…’.
+    - Current: `'{ $snippet }'`
+    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source and every sibling string use ‘…’. This string alone uses straight ASCII quotes.
+- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
+    - Current: `’{ $snippet }’`
+    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘…’. Here U+2019 is used as the opening quote.
+- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
+    - Current: `’{ $snippet }’`
+    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘…’. Here U+2019 is used as the opening quote.
+- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
+    - Current: `’{ $snippet }’`
+    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘…’. Here U+2019 is used as the opening quote.
+- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
+    - Current: `’{ $snippet }’`
+    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
+    - Suggest: `‘{ $snippet }’`
+    - The source uses ‘…’. Here U+2019 is used as the opening quote.
+- `add-exception-valid-long` — `security/manager/security/certificates/certManager.ftl` — "identification" translated as "tanımlama bilgisi", which is the established Turkish term for "cookie".
+    - Current: `geçerli ve doğrulanmış tanımlama bilgisi sunuyor`
+    - Source: `This site provides valid, verified identification.  There is no need to add an exception.`
+    - Suggest: `geçerli ve doğrulanmış kimlik bilgileri sunuyor`
+    - "tanımlama bilgisi" means cookie in Mozilla Turkish terminology; the source refers to site identification/identity information.
+- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — The [other] variant is missing the postposition "için", so the purpose clause is ungrammatical.
+    - Current: `oluşturmayı bitirmek Bitir düğmesine`
+    - Source: `{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.`
+    - Suggest: `oluşturmayı bitirmek için Bitir düğmesine`
+    - "X yapmak Bitir düğmesine tıklayın" needs "için" to say "in order to"; without it the sentence is broken Turkish.
+- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — The macOS variant calls a profile "kimlik" (identity), while the other variant and the rest of the wizard use "profil".
+    - Current: `Bu yeni kimliği oluşturmak`
+    - Source: `{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.`
+    - Suggest: `Bu yeni profili oluşturmak`
+    - The en-US says "profile" in both variants and the wizard consistently uses "profil". "kimlik" means identity and is inconsistent with that.
+- `autocomplete-delete-payment-method-entry` — `toolkit/toolkit/main-window/autocomplete.ftl` — "Delete" is rendered as "kaldır" (remove) here while the parallel address and generic delete strings use "sil".
+    - Current: `{ $entry } ödeme yöntemini kaldır`
+    - Source: `Delete payment method { $entry }`
+    - Suggest: `{ $entry } ödeme yöntemini sil`
+    - autocomplete-delete-address-entry and autocomplete-delete-entry both translate "Delete" as "sil"; the same en-US verb on the same surface should be consistent.
+- `remove-engine-remove` — `browser/browser/preferences/preferences.ftl` — "Sil" vs the triggering control search-remove-engine "Kaldır".
+    - Source: `Remove`
+- `styleeditor-stylesheet-all-filtered` — `devtools/client/styleeditor.ftl` — "stil dosyası" vs "stil sayfası" for stylesheet in adjacent strings.
+    - Source: `No matching style sheet has been found.`
+- `about-telemetry-slow-sql-main` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "(işlem) parçacığı" for thread; bare "parçacık" means particle. The locale's term elsewhere (aboutProcesses.ftl) is "iş parçacığı".
+    - Source: `Slow SQL Statements on Main Thread`
+- `about-telemetry-slow-sql-other` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "(işlem) parçacığı" for thread; bare "parçacık" means particle. The locale's term elsewhere (aboutProcesses.ftl) is "iş parçacığı".
+    - Source: `Slow SQL Statements on Helper Threads`
+- `pdfjs-editor-alt-text-settings-create-model-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Görme engelli kişilere" narrows en "people who can't see the image"; pdfjs-editor-alt-text-dialog-description renders the same source correctly.
+    - Source: `Suggests descriptions to help people who can’t see the image or when the image doesn’t load.`
+- `pdfjs-editor-new-alt-text-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Görme engelli kişilere" narrows en "people who can't see the image"; pdfjs-editor-alt-text-dialog-description renders the same source correctly.
+    - Source: `Short description for people who can’t see the image or when the image doesn’t load.`
+- `margin-group-label-inches` — `toolkit/toolkit/printing/printDialogs.ftl` — "Kenarlar" (edges) vs printui-margins "Kenar boşlukları".
+    - Source: `value: Margins (inches)`
+- `margin-group-label-metric` — `toolkit/toolkit/printing/printDialogs.ftl` — "Kenarlar" (edges) vs printui-margins "Kenar boşlukları".
+    - Source: `value: Margins (millimeters)`
+- `printui-sheets-count` — `toolkit/toolkit/printing/printUI.ftl` — "{ $sheetCount } sayfa" for en "sheets of paper", while "sayfa" is already page; printui-pages-per-sheet uses "yaprak".
+    - Source: `{$sheetCount ->} [one] { $sheetCount } sheet of paper [other] { $sheetCount } sheets of paper`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,43 +166,39 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,869 |
-| Missing strings | 163 |
+| Files | 367 |
+| Strings | 18,968 |
+| Missing strings | 87 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 4 |
+| Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 3 |
+| Typography deviations from this locale's own norm | 1 |
 
 ### Completeness
 
-**163 strings** are not translated yet, concentrated in:
+**87 strings** are not translated yet, concentrated in:
 
-- `browser/browser/aiWindow.ftl` — 50
-- `browser/browser/customWidgets.ftl` — 45
-- `browser/browser/newtab/newtab.ftl` — 17
+- `browser/browser/aiWindow.ftl` — 39
+- `browser/browser/customWidgets.ftl` — 8
 - `browser/browser/preferences/preferences.ftl` — 8
-- `browser/browser/ipProtection.ftl` — 6
-- `browser/browser/sidebar.ftl` — 5
-- `devtools/client/toolbox.ftl` — 4
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 4
-- `browser/browser/aiFeatures.ftl` — 4
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 3
+- `browser/browser/newtab/newtab.ftl` — 6
+- `browser/browser/ipProtection.ftl` — 4
+- `toolkit/toolkit/about/aboutNetworking.ftl` — 3
 - `toolkit/toolkit/about/certviewer.ftl` — 3
 - `browser/browser/policies/policies-descriptions.ftl` — 3
-
-**Files absent from the locale:**
-
-- `browser/browser/customWidgets.ftl`
+- `dom/chrome/dom/dom.properties` — 2
+- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
+- `dom/dom/deprecations.ftl` — 1
+- `dom/dom/layout.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -94,12 +208,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 810, `curly-single` 227, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 1095, `straight` 36 | **typographic** |
-| ellipsis | `char` 453 | **char** |
+| quotes | `curly-double` 814, `curly-single` 235, `straight-double` 25 | **curly-double** |
+| apostrophe | `typographic` 1102, `straight` 31 | **typographic** |
+| ellipsis | `char` 454 | **char** |
 | dash | `em` 54, `en` 2 | **em** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 5 | _mixed_ |
-| register | `informal` 2, `formal` 49 | **formal** |
+| register | `informal` 2, `formal` 50 | **formal** |
 
 ---
 
@@ -109,7 +223,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (208)
+## 3. Open findings (158)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -129,9 +243,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 3 |
-| 2 | Wrong content (says something other than the English) | 107 |
-| 3 | Degraded language (grammar, spelling, terminology) | 88 |
-| 4 | Cosmetic (typography, spacing) | 10 |
+| 2 | Wrong content (says something other than the English) | 105 |
+| 3 | Degraded language (grammar, spelling, terminology) | 47 |
+| 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -175,6 +289,11 @@ _Also listed under their own category below._
     - Source: `description: { -brand-short-name } can learn from your activity to create memories. They’re used to help tailor your experience and are stored locally on your device. label: Memories`
     - Suggest: `cihazınızda yerel olarak depolanır`
     - The source only says memories are stored locally. "Dışarı çıkmaz" promises the data never leaves the device, a privacy guarantee the source does not make.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The product name is misspelled: the en-US says “JBL Tune 670NC”, but the Turkish has “JBL Tunes 670NC”.
+    - Current: `JBL Tunes 670NC`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `JBL Tune 670NC`
+    - The source names the model “JBL Tune 670NC”. The extra “s” changes the product name, and the comment's request to adapt the examples does not cover misspelling a model name that was kept.
 - `extension-nova-dusk-name` — `browser/browser/appExtensionFields.ftl` — "Dusk" (just after sunset) is translated as "Şafak" (dawn), the opposite time of day.
     - Current: `Şafak`
     - Source: `Dusk`
@@ -184,6 +303,11 @@ _Also listed under their own category below._
     - Current: `{ $region }, { $city }`
     - Source: `<strong>{ $temperature }°{ $unit }</strong> in { $city }, { $region }`
     - Suggest: `{ $city }, { $region }`
+- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The status label "Creating your widget" is translated as an imperative ("Create your widget") instead of a progress state.
+    - Current: `Aracınızı oluşturun`
+    - Source: `aria-label: Creating your widget`
+    - Suggest: `Aracınız oluşturuluyor`
+    - The developer comment says this labels the placeholder of a widget while it is being made, so it describes an ongoing process. "Aracınızı oluşturun" tells the user to create the widget, which says something different from the English.
 - `taskbar-tabs-email-callout-subtitle-v3` — `browser/browser/featureCallout.ftl` — "protected by { -brand-short-name }" is rendered as "{ -brand-short-name } güvencesiyle korunan" ("protected under the guarantee of"), adding a claim of assurance not in the source.
     - Current: `{ -brand-short-name } güvencesiyle korunan yalın bir pencerede`
     - Source: `Launch your email sites like an app in a streamlined window protected by { -brand-short-name }.`
@@ -421,17 +545,7 @@ _Also listed under their own category below._
     - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
     - Suggest: `CSSContainerRule.containerQuery`
     - JavaScript property names are case-sensitive. With the changed capitalization, the message names an API that does not exist.
-- `dom-deprecated-idb-index-moz-get-all` — `dom/dom/deprecations.ftl` — The code identifier IDBIndex is written as IDBindex, with the wrong capitalisation, in both places.
-    - Current: `IDBindex.mozGetAll() kullanımdan kaldırılmıştır. Onun yerine IDBindex.getAll() kullanın.`
-    - Source: `IDBIndex.mozGetAll() is deprecated. Use IDBIndex.getAll() instead.`
-    - Suggest: `IDBIndex.mozGetAll() kullanımdan kaldırılmıştır. Onun yerine IDBIndex.getAll() kullanın.`
-    - API names are case-sensitive and must not be changed. The en-US says IDBIndex, and IDBindex does not exist.
-- `dom-deprecated-idb-index-moz-get-all-keys` — `dom/dom/deprecations.ftl` — The code identifier IDBIndex is written as IDBindex, with the wrong capitalisation, in both places.
-    - Current: `IDBindex.mozGetAllKeys() kullanımdan kaldırılmıştır. Onun yerine IDBindex.getAllKeys() kullanın.`
-    - Source: `IDBIndex.mozGetAllKeys() is deprecated. Use IDBIndex.getAllKeys() instead.`
-    - Suggest: `IDBIndex.mozGetAllKeys() kullanımdan kaldırılmıştır. Onun yerine IDBIndex.getAllKeys() kullanın.`
-    - API names are case-sensitive and must not be changed. The en-US says IDBIndex, and IDBindex does not exist.
-- _…and 51 more; see `state/` for the full list._
+- _…and 53 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -541,11 +655,6 @@ _Also listed under their own category below._
     - Source: `{ $agent } is reviewing what you copied against your organization’s data policies. This may take a moment.`
     - Suggest: `kopyaladığınız içeriği`
     - The source says “what you copied”; the Turkish relative clause is malformed and does not parse as “the content you copied”.
-- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — The [other] variant is missing the postposition "için", so the purpose clause is ungrammatical.
-    - Current: `oluşturmayı bitirmek Bitir düğmesine`
-    - Source: `{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.`
-    - Suggest: `oluşturmayı bitirmek için Bitir düğmesine`
-    - "X yapmak Bitir düğmesine tıklayın" needs "için" to say "in order to"; without it the sentence is broken Turkish.
 - `ssl-error-cert-kea-mismatch` — `toolkit/toolkit/neterror/nsserrors.ftl` — anahtar değiş algoritması — anahtar değişim algoritması
     - Source: `The certificate provided cannot be used with the selected key exchange algorithm.`
 
@@ -589,200 +698,64 @@ _Also listed under their own category below._
     - Source: `To import Safari bookmarks and browsing history:`
 - `set-default-menu-message-split-layout-subtitle` — `browser/browser/newtab/asrouter.ftl` — "saptanmış tarayıcı"; every other string in the locale uses "varsayılan".
     - Source: `{$sel_1 ->} [macos] Make it your default and keep it in your Dock. [other] Get faster browsing and automatic privacy protection.`
-- `newtab-clock-widget-custom-timezone-input` — `browser/browser/newtab/newtab.ftl` — "UTC offset" translated as "UTC farklılığına" instead of the standard "UTC farkı/kayması".
-    - Current: `Şehre, saat dilimine veya UTC farklılığına göre ara`
-    - Source: `aria-label: Time zone label: Time zone placeholder: Search by city, time zone, or UTC offset`
-    - Suggest: `Şehre, saat dilimine veya UTC farkına göre ara`
-    - "farklılık" means dissimilarity/diversity, not a numeric time offset; the standard Turkish term for UTC offset is "UTC farkı".
-- `newtab-clock-widget-input-nickname` — `browser/browser/newtab/newtab.ftl` — ".label = Ad" for en "Nickname"; newtab-clock-widget-edit-item-with-nickname uses "takma adı", and plain "Ad" collides with a real name field (the dev comment warns about this).
-    - Source: `aria-label: Nickname (optional) label: Nickname (optional) placeholder: Add a nickname`
-- `newtab-spaces-tab-widgets` — `browser/browser/newtab/newtab.ftl` — "Widgets" rendered as "Araçlar" (tools) instead of the established Turkish term for widgets.
-    - Current: `Araçlar`
-    - Source: `Widgets`
-    - Suggest: `Widget’lar`
-    - en-US "Widgets" refers to UI widgets; "Araçlar" means "Tools" and is used elsewhere for Tools menus, causing terminology confusion.
-- `newtab-sports-widget-match-aria-label-upcoming-suspended` — `browser/browser/newtab/newtab.ftl` — "ara verildi" vs the status string newtab-sports-widget-suspended "Askıya alındı".
-    - Source: `aria-label: { $homeTeam } vs. { $awayTeam }, suspended`
-- `newtab-widget-section-show-widgets` — `browser/browser/newtab/newtab.ftl` — "widgets" rendered as "Araçlar" (tools) rather than the established Turkish term for widgets.
-    - Current: `aria-label: Araçlar bölümünü göster`
-    - Source: `aria-label: Show the widgets section title: Show widgets`
-    - Suggest: `aria-label: Widget’lar bölümünü göster`
-    - en-US "widgets" is a specific UI term; "araç" is the standard translation for "tool", which is a different concept used elsewhere in the UI.
-- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Mobil cihazla eşitle” but the string it names, `sync-to-mobile-button-label`, reads “Mobil cihazla eşitleyin”
-    - Current: `{ -brand-product-name } uygulamasını mobil cihazınıza indirmek için QR kodunu okutun. İndirdikten sonra parolalarınıza, yer imlerinize ve diğer bilgilerinize erişmek için “Mobil cihazla eşitle” seçeneğini seçin.`
-    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
-    - Suggest: `Mobil cihazla eşitleyin`
-    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `autofill-addresses-add-button` — `browser/browser/preferences/preferences.ftl` — see also S4.
-    - Source: `Add new address`
-- `preferences-ai-controls-translations-control` — `browser/browser/preferences/preferences.ftl` — "Çeviri" vs "Çeviriler" everywhere else.
-    - Source: `description: Seamlessly browse the web in your preferred language. label: Translations`
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Site sorununu düzelt” but the string it names, `trustpanel-fix-site-issue-button`, reads “Site sorununu gider”
-    - Current: `heading: Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir. message: Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Site sorununu gider`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `remove-engine-remove` — `browser/browser/preferences/preferences.ftl` — "Sil" vs the triggering control search-remove-engine "Kaldır".
-    - Source: `Remove`
-- `security-privacy-issue-warning-safe-browsing` — `browser/browser/preferences/preferences.ftl` — "yanıltıcı" vs "aldatıcı" used for en "deceptive" in security-enable-safe-browsing, security-browsing-protection, browsing-protection-group2.
-    - Source: `description: Your exposure to scams and malware from websites is increased. label: Dangerous and deceptive content is not blocked`
-- `safeb-blocked-unwanted-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — "kötü amaçlı yazılım" vs "zararlı yazılım" in the three sibling strings.
-    - Source: `Learn more about harmful and unwanted software at <a data-l10n-name='learn_more_link'>Unwanted Software Policy</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_…`
-- `add-engine-dialog2` — `browser/browser/search.ftl` — see also S4.
-    - Source: `buttonaccesskeyaccept: A buttonlabelaccept: Add Engine buttonlabelextra1: Advanced`
-- `summary-upgrade-click` — `browser/installer/custom.ftl` — The instruction names a "Güncelle" button, but the button it refers to is labelled "Yükselt".
-    - Current: `Güncelle düğmesine`
-    - Source: `Click Upgrade to continue.`
-    - Suggest: `Yükselt düğmesine`
-    - upgrade-button, which replaces the Install button on the summary page, is translated "Yükselt". The instruction should use the button's actual label so the user can find it.
-- `nsis-click-install` — `browser/installer/override.ftl` — The instruction tells users to press a "Kur" button, but the Install button is labelled "Yükle".
-    - Current: `Kur düğmesine basın`
-    - Source: `Click Install to start the installation.`
-    - Suggest: `Yükle düğmesine basın`
-    - nsis-install-btn is translated "Yükle", so a button called "Kur" does not exist. The instruction points users at a button they cannot find.
-- `styleeditor-new-button` — `devtools/client/styleeditor.ftl` — "stil dosyası" vs "stil sayfası" for stylesheet in adjacent strings.
-    - Source: `accesskey: N tooltiptext: Create and append a new style sheet to the document`
-- `styleeditor-save-button` — `devtools/client/styleeditor.ftl` — "stil dosyası" vs "stil sayfası" for stylesheet in adjacent strings.
-    - Source: `(value): Save accesskey: S tooltiptext: Save this style sheet to a file`
-- `styleeditor-stylesheet-all-filtered` — `devtools/client/styleeditor.ftl` — "stil dosyası" vs "stil sayfası" for stylesheet in adjacent strings.
-    - Source: `No matching style sheet has been found.`
-- `styleeditor-visibility-toggle` — `devtools/client/styleeditor.ftl` — "stil dosyası" vs "stil sayfası" for stylesheet in adjacent strings.
-    - Source: `accesskey: S tooltiptext: Toggle style sheet visibility`
-- `styleeditor-visibility-toggle-system` — `devtools/client/styleeditor.ftl` — "stil dosyası" vs "stil sayfası" for stylesheet in adjacent strings.
-    - Source: `tooltiptext: System style sheets can’t be disabled`
-- `options-context-triggers-page-refresh-persists` — `devtools/client/toolbox-options.ftl` — "(sayfayı tazeler)" vs "sayfayı yeniden yükler" in the two sibling strings.
-    - Source: `(reloads the page)`
-- `options-stylesheets-in-the-debugger-label` — `devtools/client/toolbox-options.ftl` — "stil dosyası" vs "stil sayfası" for stylesheet in adjacent strings.
-    - Source: `Show stylesheets in the debugger`
-- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “yerel modu” but the string it names, `options-local-mode-label`, reads “Yerel mod”
-    - Current: `Bu belgeyi ayarlar panelinden etkinleştirebileceğiniz geliştirici araçları “yerel modu”nu kullanarak “{ $url }” adresinden de açabilirsiniz.`
-    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
-    - Suggest: `Yerel mod`
-    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `add-exception-valid-long` — `security/manager/security/certificates/certManager.ftl` — "identification" translated as "tanımlama bilgisi", which is the established Turkish term for "cookie".
-    - Current: `geçerli ve doğrulanmış tanımlama bilgisi sunuyor`
-    - Source: `This site provides valid, verified identification.  There is no need to add an exception.`
-    - Suggest: `geçerli ve doğrulanmış kimlik bilgileri sunuyor`
-    - "tanımlama bilgisi" means cookie in Mozilla Turkish terminology; the source refers to site identification/identity information.
-- `protected-auth-prompt` — `security/manager/security/pippki/pippki.ftl` — "güvenlik cihazı" vs "güvenlik aygıtı" used in devmgr-window, unable-to-toggle-fips, pkcs12-dup-data, certmgr-token-name, change-password-token.
-    - Source: `Please authenticate to the security device ({ $tokenName }). How to do so depends on the device (for example, using a fingerprint reader or entering a code with a keypad).`
-- `about-glean-about-data-header` — `toolkit/toolkit/about/aboutGlean.ftl` — see also S4.
-    - Source: `About Data`
-- `about-glean-category-about-data` — `toolkit/toolkit/about/aboutGlean.ftl` — see also S4.
-    - Source: `About Data`
-- `main-thread-no-omtc` — `toolkit/toolkit/about/aboutSupport.ftl` — "(işlem) parçacığı" for thread; bare "parçacık" means particle. The locale's term elsewhere (aboutProcesses.ftl) is "iş parçacığı".
-    - Source: `main thread, no OMTC`
-- `about-telemetry-slow-sql-main` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "(işlem) parçacığı" for thread; bare "parçacık" means particle. The locale's term elsewhere (aboutProcesses.ftl) is "iş parçacığı".
-    - Source: `Slow SQL Statements on Main Thread`
-- `about-telemetry-slow-sql-other` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "(işlem) parçacığı" for thread; bare "parçacık" means particle. The locale's term elsewhere (aboutProcesses.ftl) is "iş parçacığı".
-    - Source: `Slow SQL Statements on Helper Threads`
-- `about-telemetry-slow-sql-statement` — `toolkit/toolkit/about/aboutTelemetry.ftl` — "İfade" vs the section heading about-telemetry-slow-sql-section "Deyimleri".
-    - Source: `Statement`
-- `certificate-viewer-given-name` — `toolkit/toolkit/about/certviewer.ftl` — "Adı", identical to certificate-viewer-name; the two certificate fields become indistinguishable → "Ön adı".
-    - Source: `Given Name`
-    - Suggest: `"Ön adı".`
-- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — The macOS variant calls a profile "kimlik" (identity), while the other variant and the rest of the wizard use "profil".
-    - Current: `Bu yeni kimliği oluşturmak`
-    - Source: `{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.`
-    - Suggest: `Bu yeni profili oluşturmak`
-    - The en-US says "profile" in both variants and the wizard consistently uses "profil". "kimlik" means identity and is inconsistent with that.
 - `wizard-macos-button-next` — `toolkit/toolkit/global/wizard.ftl` — "İleri" for the macOS "Continue" variant, while profile-creation-explanation-4 tells macOS users to press "Devam düğmesine".
     - Source: `accesskey: C label: Continue`
-- `autocomplete-delete-payment-method-entry` — `toolkit/toolkit/main-window/autocomplete.ftl` — "Delete" is rendered as "kaldır" (remove) here while the parallel address and generic delete strings use "sil".
-    - Current: `{ $entry } ödeme yöntemini kaldır`
-    - Source: `Delete payment method { $entry }`
-    - Suggest: `{ $entry } ödeme yöntemini sil`
-    - autocomplete-delete-address-entry and autocomplete-delete-entry both translate "Delete" as "sil"; the same en-US verb on the same surface should be consistent.
-- `neterror-search-cta-learn-more` — `toolkit/toolkit/neterror/netError.ftl` — "Learn more" rendered in informal imperative ("al") instead of the formal "Daha fazla bilgi alın".
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn more`
-    - Suggest: `Daha fazla bilgi alın`
-    - The locale convention is formal siz; other UI strings in this batch use formal imperatives ("deneyin", "kabul edin").
-- `neterror-search-cta-reload-button` — `toolkit/toolkit/neterror/netError.ftl` — "Reload" is rendered as "Tazele" instead of the established Firefox tr term "Yeniden yükle".
-    - Current: `label: Tazele`
-    - Source: `accesskey: R label: Reload`
-    - Suggest: `label: Yeniden yükle`
-    - In Firefox tr, "Reload" is consistently translated as "Yeniden yükle"; "Tazele" is not the product's terminology and is inconsistent with other reload controls.
-- `pdfjs-editor-alt-text-button-label` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Alternatif metin" in 4 strings vs "Alt metin" in ~20.
-    - Source: `Alt text`
-- `pdfjs-editor-alt-text-settings-create-model-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Görme engelli kişilere" narrows en "people who can't see the image"; pdfjs-editor-alt-text-dialog-description renders the same source correctly.
-    - Source: `Suggests descriptions to help people who can’t see the image or when the image doesn’t load.`
-- `pdfjs-editor-new-alt-text-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Görme engelli kişilere" narrows en "people who can't see the image"; pdfjs-editor-alt-text-dialog-description renders the same source correctly.
-    - Source: `Short description for people who can’t see the image or when the image doesn’t load.`
-- `pdfjs-editor-undo-bar-message-stamp` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Görsel silindi" vs "Resim" used in every other image string.
-    - Source: `Image removed`
-- `margin-group-label-inches` — `toolkit/toolkit/printing/printDialogs.ftl` — "Kenarlar" (edges) vs printui-margins "Kenar boşlukları".
-    - Source: `value: Margins (inches)`
-- `margin-group-label-metric` — `toolkit/toolkit/printing/printDialogs.ftl` — "Kenarlar" (edges) vs printui-margins "Kenar boşlukları".
-    - Source: `value: Margins (millimeters)`
-- `print-setup` — `toolkit/toolkit/printing/printDialogs.ftl` — "Sayfa Yapısı" vs the menu item that opens it, printpreview-page-setup "Sayfa düzeni…".
-    - Source: `title: Page Setup`
-- `printui-sheets-count` — `toolkit/toolkit/printing/printUI.ftl` — "{ $sheetCount } sayfa" for en "sheets of paper", while "sayfa" is already page; printui-pages-per-sheet uses "yaprak".
-    - Source: `{$sheetCount ->} [one] { $sheetCount } sheet of paper [other] { $sheetCount } sheets of paper`
 
 ### E. Typography, punctuation & spacing
 
-- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — The label starts with a lowercase letter, unlike the other menu labels.
-    - Current: `orijinal konumuna git`
-    - Source: `accesskey: m label: Jump to original location`
-    - Suggest: `Orijinal konuma git`
-    - Every other context-menu label starts with a capital letter. The extra possessive in "konumuna" is also unnecessary.
-- `BadOpaqueRedirectInterceptionWithURL` — `dom/chrome/dom/dom.properties` — `BadOpaqueRedirectInterceptionWithURL` uses a straight apostrophe
-    - Current: `'%S' yüklenemedi. Bir ServiceWorker, navigasyon dışı bir FetchEvent'i işlerken FetchEvent.respondWith()'e bir opaqueredirect Response aktardı.`
-    - Source: `Failed to load ‘%S’. A ServiceWorker passed an opaqueredirect Response to FetchEvent.respondWith() while handling a non-navigation FetchEvent.`
-    - The tree uses ’ 1095 times against 36 straight.
-- `InterceptedErrorResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedErrorResponseWithURL` uses a straight apostrophe
-    - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e bir Error Response aktardı. Bu genellikle ServiceWorker'ın geçersiz bir fetch() çağrısı yaptığını gösterir.`
-    - Source: `Failed to load ‘%S’. A ServiceWorker passed an Error Response to FetchEvent.respondWith(). This typically means the ServiceWorker performed an invalid fetch() call.`
-    - The tree uses ’ 1095 times against 36 straight.
-- `InterceptedUsedResponseWithURL` — `dom/chrome/dom/dom.properties` — `InterceptedUsedResponseWithURL` uses a straight apostrophe
-    - Current: `'%S' yüklenemedi. Bir ServiceWorker, FetchEvent.respondWith()'e kullanılmış bir Response aktardı. Bir Response'un gövdesi yalnızca bir kez okunabilir. Gövdeye birden fazla kez ulaşmak için Response.clone() kullanın.`
-    - Source: `Failed to load ‘%S’. A ServiceWorker passed a used Response to FetchEvent.respondWith(). The body of a Response may only be read once. Use Response.clone() to access the body multiple times.`
-    - The tree uses ’ 1095 times against 36 straight.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — `smartwindow-tasks-form-condition` uses a straight apostrophe
+    - Current: `Örnek: 3500 TL'nin altında sıfır JBL Tunes 670NC kulaklık (yenilenmiş olmasın). Blog ana sayfasında yeni lazanya tarifi.`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - The tree uses ’ 1102 times against 31 straight.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — A straight apostrophe is used in “TL'nin” where the locale uses the typographic apostrophe.
+    - Current: `3500 TL'nin`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `3500 TL’nin`
+    - The tr conventions call for the typographic apostrophe ’ (U+2019), not the straight '.
 - `PushMessageBadCryptoError` — `dom/chrome/dom/dom.properties` — Straight apostrophes are used around the scope placeholder instead of the typographic single quotes used in the source and the sibling strings.
     - Current: `'%1$S'`
     - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. For help with encryption, please see https://developer.mozilla.org/docs/Web/API/Push_API/Using_the_Push_API#Encryption`
     - Suggest: `‘%1$S’`
     - The source and the other push messages use ‘…’. The locale's convention is typographic quotes.
-- `css-attribute-name-expected` — `dom/dom/layout.ftl` — Uses straight single quotes around the snippet instead of typographic ‘…’.
-    - Current: `'{ $snippet }'`
-    - Source: `Expected identifier for attribute name but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source and every sibling string use ‘…’. This string alone uses straight ASCII quotes.
-- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
-- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
-- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
-- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — The quote before the snippet is a closing mark (’) where an opening mark (‘) belongs.
-    - Current: `’{ $snippet }’`
-    - Source: `Unknown pseudo-class or pseudo-element ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The source uses ‘…’. Here U+2019 is used as the opening quote.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (5)
 
-_Nothing dismissed._
+- `about-telemetry-slow-sql-statement` — `toolkit/toolkit/about/aboutTelemetry.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `newtab-clock-widget-input-nickname` — `browser/browser/newtab/newtab.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `newtab-sports-widget-match-aria-label-upcoming-suspended` — `browser/browser/newtab/newtab.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+- `pdfjs-editor-alt-text-button-label` — `toolkit/toolkit/pdfviewer/viewer.ftl` — pontoon-rejected (2026-12-24): rejected in Pontoon: U34abrLq06f2c9x-pVR_mw7UoiM: <p>"Alternatif metin" is the correct translation. "Alt metin" means "subtext"</p>
+- `protected-auth-prompt` — `security/manager/security/pippki/pippki.ftl` — pontoon-rejected (2026-12-24): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/tr/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (22)
 
-_Nothing closed by the fixer._
+- `about-glean-about-data-header` — `toolkit/toolkit/about/aboutGlean.ftl` — auto-suggest (2026-12-23, string e803a5a6): unreliable finding: The finding names no concrete defect; "Veriler Hakkında" is a correct translation of the header.
+- `about-glean-category-about-data` — `toolkit/toolkit/about/aboutGlean.ftl` — auto-suggest (2026-12-23, string 0f507443): unreliable finding: The finding names no concrete defect; "Veriler hakkında" is a correct translation and the casing may differ deliberately for a category label.
+- `add-engine-dialog2` — `browser/browser/search.ftl` — auto-suggest (2026-12-23, string 205f7a64): unreliable finding: The finding names no defect. It only says "see also S4", and the translation looks correct.
+- `autofill-addresses-add-button` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string d5c55466): unreliable finding: The finding gives no defect, only a cross-reference, and "Yeni adres ekle" is a correct translation.
+- `certificate-viewer-given-name` — `toolkit/toolkit/about/certviewer.ftl` — auto-suggest (2026-12-23, string bd1e9b9f): unreliable finding: "Adı" is the normal Turkish word for a given name, and the suggested "Ön adı" is not clearly an established alternative, so the right fix is unclear.
+- `main-thread-no-omtc` — `toolkit/toolkit/about/aboutSupport.ftl` — auto-suggest (2026-12-23, string 9c465c2e): unreliable finding: The string already uses the qualified "işlem parçacığı", an accepted Turkish term for thread; switching to "iş parçacığı" is a preference.
+- `neterror-search-cta-learn-more` — `toolkit/toolkit/neterror/netError.ftl` — auto-suggest (2026-12-23, string ee0db254): unreliable finding: "Daha fazla bilgi al" is a common short form for link labels, not clearly a register error.
+- `neterror-search-cta-reload-button` — `toolkit/toolkit/neterror/netError.ftl` — auto-suggest (2026-12-23, string aba734ac): unreliable finding: There is no evidence that "Yeniden yükle" is the established term, and "Tazele" is a plausible translation of Reload.
+- `newtab-spaces-tab-widgets` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string f9756b5a): unreliable finding: "Araçlar" for widgets may be a deliberate locale choice, and nothing shows an established Turkish alternative term.
+- `newtab-widget-section-show-widgets` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string 3b46f6a5): unreliable finding: "Araçlar" for widgets may be a deliberate locale choice, and nothing shows an established Turkish alternative term.
+- `options-context-triggers-page-refresh-persists` — `devtools/client/toolbox-options.ftl` — auto-suggest (2026-12-23, string ba7cdabf): unreliable finding: "sayfayı tazeler" is a correct rendering of "reloads the page"; aligning it with the siblings would be stylistic.
+- `options-stylesheets-in-the-debugger-label` — `devtools/client/toolbox-options.ftl` — auto-suggest (2026-12-23, string f398b3bd): unreliable finding: The adjacent strings aren't visible, so it can't be confirmed which stylesheet term is the established one.
+- `pdfjs-editor-undo-bar-message-stamp` — `toolkit/toolkit/pdfviewer/viewer.ftl` — auto-suggest (2026-12-23, string 3fff0369): unreliable finding: "Görsel" is a correct, common Turkish word for image, and I can't check the claim that every other image string uses "Resim".
+- `preferences-ai-controls-translations-control` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string 3a1dccf4): unreliable finding: The singular "Çeviri" is an acceptable feature label, and the claimed inconsistency cannot be verified here.
+- `print-setup` — `toolkit/toolkit/printing/printDialogs.ftl` — auto-suggest (2026-12-23, string 86506d0c): unreliable finding: "Sayfa Yapısı" is the usual Turkish name for a Page Setup dialog, and it's unclear which of the two terms should change, so this is a preference call.
+- `safeb-blocked-unwanted-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — auto-suggest (2026-12-23, string 36bf4f1f): unreliable finding: "Kötü amaçlı yazılım" is the standard Turkish term for malware, and the finding shows no inconsistency that would need a change here.
+- `security-privacy-issue-warning-safe-browsing` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string f8c4d03d): unreliable finding: The finding gives no evidence for which term the tree prefers for "deceptive". "Yanıltıcı" is a valid translation here.
+- `styleeditor-new-button` — `devtools/client/styleeditor.ftl` — auto-suggest (2026-12-23, string c96f2454): This string already uses "stil sayfası", the term most of the style editor strings use.
+- `styleeditor-save-button` — `devtools/client/styleeditor.ftl` — auto-suggest (2026-12-23, string 23f0d110): This string already uses "stil sayfası", the term most of the style editor strings use.
+- `styleeditor-visibility-toggle` — `devtools/client/styleeditor.ftl` — auto-suggest (2026-12-23, string 5f065071): This string already uses "stil sayfası", the term most of the style editor strings use.
+- `styleeditor-visibility-toggle-system` — `devtools/client/styleeditor.ftl` — auto-suggest (2026-12-23, string 9a0ef44b): unreliable finding: The adjacent strings aren't visible, so it can't be confirmed which of "stil dosyası" and "stil sayfası" the locale has settled on; both are used for stylesheet.
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — auto-suggest (2026-12-23, string 61a9609c): unreliable finding: “yerel modu”nu is the label "Yerel mod" with the possessive/accusative suffixes that Turkish grammar requires, so the user can still recognise it; the change would be stylistic.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/tr/dismissed.txt` brings the finding back now._
 
@@ -796,8 +769,35 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (234)
+### Fixed to date (261)
 
+- `newtab-clock-widget-custom-timezone-input` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `remove-engine-remove` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `summary-upgrade-click` — `browser/installer/custom.ftl` — fixed 2026-12-28
+- `nsis-click-install` — `browser/installer/override.ftl` — fixed 2026-12-28
+- `debugger-editor-jump-to-original-location` — `devtools/client/debugger.ftl` — fixed 2026-12-28
+- `styleeditor-stylesheet-all-filtered` — `devtools/client/styleeditor.ftl` — fixed 2026-12-28
+- `BadOpaqueRedirectInterceptionWithURL` — `dom/chrome/dom/dom.properties` — fixed 2026-12-28
+- `InterceptedErrorResponseWithURL` — `dom/chrome/dom/dom.properties` — fixed 2026-12-28
+- `InterceptedUsedResponseWithURL` — `dom/chrome/dom/dom.properties` — fixed 2026-12-28
+- `css-attribute-name-expected` — `dom/dom/layout.ftl` — fixed 2026-12-28
+- `css-pseudo-class-argument-not-identifier` — `dom/dom/layout.ftl` — fixed 2026-12-28
+- `css-pseudo-selector-bad-name` — `dom/dom/layout.ftl` — fixed 2026-12-28
+- `css-pseudo-selector-end-or-user-action` — `dom/dom/layout.ftl` — fixed 2026-12-28
+- `css-pseudo-selector-unknown` — `dom/dom/layout.ftl` — fixed 2026-12-28
+- `add-exception-valid-long` — `security/manager/security/certificates/certManager.ftl` — fixed 2026-12-28
+- `about-telemetry-slow-sql-main` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-12-28
+- `about-telemetry-slow-sql-other` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-12-28
+- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — fixed 2026-12-28
+- `create-profile-finish-text` — `toolkit/toolkit/global/createProfileWizard.ftl` — fixed 2026-12-28
+- `autocomplete-delete-payment-method-entry` — `toolkit/toolkit/main-window/autocomplete.ftl` — fixed 2026-12-28
+- `pdfjs-editor-alt-text-settings-create-model-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — fixed 2026-12-28
+- `pdfjs-editor-new-alt-text-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — fixed 2026-12-28
+- `margin-group-label-inches` — `toolkit/toolkit/printing/printDialogs.ftl` — fixed 2026-12-28
+- `margin-group-label-metric` — `toolkit/toolkit/printing/printDialogs.ftl` — fixed 2026-12-28
+- `printui-sheets-count` — `toolkit/toolkit/printing/printUI.ftl` — fixed 2026-12-28
 - `reader-view-enter-button` — `browser/browser/browser.ftl` — fixed 2026-12-02
 - `reader-view-enter-button` — `browser/browser/browser.ftl` — fixed 2026-12-02
 - `menu-view-enter-readerview` — `browser/browser/menubar.ftl` — fixed 2026-12-02
@@ -811,30 +811,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `BlockAutoplayWebAudioStartError` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
 - `LenientThisWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
 - `ManifestIdIsInvalid` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `MediaEMENoCodecsDeprecatedWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `NavigatorGetUserMediaWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `PushMessageBadCryptoError` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `PushMessageBadSalt` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `PushMessageBadSenderKey` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `RewriteYouTubeEmbedPathParams` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `SVGDeselectAllWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `SVGRefLoopWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `ScriptSourceMalformed` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `TargetPrincipalDoesNotMatch` — `dom/chrome/dom/dom.properties` — fixed 2026-12-02
-- `PEDisallowedImportRule` — `dom/chrome/layout/css.properties` — fixed 2026-12-02
-- `errProcessingInstruction` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-02
-- `dom-svg-reference-loop` — `dom/dom/dom.ftl` — fixed 2026-12-02
-- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — fixed 2026-12-02
-- `about-glean-label-for-tag-pings-with-requirements` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-02
-- `profiles-opendir` — `toolkit/toolkit/about/aboutProfiles.ftl` — fixed 2026-12-02
-- `profiles-opendir` — `toolkit/toolkit/about/aboutProfiles.ftl` — fixed 2026-12-02
-- `show-dir-label` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
-- `show-dir-label` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
-- `about-webrtc-save-page-dialog-title` — `toolkit/toolkit/about/aboutWebrtc.ftl` — fixed 2026-12-02
-- `experimental-features-media-jxl-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — fixed 2026-12-02
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
-- `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
-- `urlbar-result-menu-remove-top-site` — `browser/browser/browser.ftl` — fixed 2026-11-23
-- `newtab-recent-searches-menu-learn-more` — `browser/browser/newtab/newtab.ftl` — fixed 2026-11-23
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-11-23
-- `dom-manifest-image-unsupported-purposes` — `dom/dom/manifest.ftl` — fixed 2026-11-09

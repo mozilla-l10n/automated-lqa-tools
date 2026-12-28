@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 93 of 19,210 |
+| **Strings reviewed this run** | 59 of 19,233 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,47 +18,236 @@ Also for de: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (7)
+### 🆕 New findings (2)
 
-- `mathml-no-base` — `dom/dom/layout.ftl` — Double space between "Base-Element" and "in" in visible text.
-    - Current: `Base-Element  in`
-    - Source: `Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.`
-    - Suggest: `Base-Element in`
-    - A stray double space sits mid-sentence in the user-visible message; the en-US has no space issue at this position.
+- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "assigning to an injection sink" is rendered as assigning the sink itself rather than assigning a value to it.
+    - Current: `das Zuweisen einer Injektions-Senke`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
+    - Suggest: `das Zuweisen an eine Injektions-Senke`
+    - The en-US describes writing a value into an injection sink. The German genitive "das Zuweisen einer Injektions-Senke" means assigning the sink itself, which changes the technical meaning of the console message.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — "Make a book reading log" is rendered as "Schreiben Sie" (write), not "create/build", unlike the plant example.
+    - Current: `Schreiben Sie ein Buchlese-Protokoll`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `Erstellen Sie ein Buchlese-Protokoll`
+    - The prompt asks the widget builder to make an interactive log widget. "Schreiben" means writing a text, which shifts the request. The plant example in the same file correctly uses "Erstellen Sie" for "Make".
+
+### ✅ Fixed since the last run (43)
+
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — "share Firefox" is rendered as "Teilen Sie Firefox" here but as "Firefox empfehlen" in all other referral strings of this batch.
+    - Current: `Teilen Sie { -brand-product-name }`
+    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
+    - Suggest: `empfehlen Sie { -brand-product-name }`
+    - The developer comments for the parallel referral strings state that "Share" means recommending/referring the browser; the de tree consistently uses "empfehlen", so "Teilen" (file sharing sense) is inconsistent and misleading.
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — Superfluous comma before "oder" in the enumeration.
+    - Current: `Teilen Sie { -brand-product-name }</label>, oder`
+    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
+    - Suggest: `Teilen Sie { -brand-product-name }</label> oder`
+    - German does not use a comma before "oder" joining the last item of a simple enumeration; the comma is a direct carry-over of the English serial comma.
 - `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — "Widgets" is rendered as the vague "Elemente" here, while the next sentence and every other string in the feature use "Widgets".
     - Current: `Erstellen Sie Elemente, die`
     - Source: `description: Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets. label: Custom widgets`
     - Suggest: `Erstellen Sie Widgets, die`
     - The en-US says "Create widgets", and the feature is consistently called "Benutzerdefinierte Widgets" elsewhere. "Elemente" breaks that terminology inside the same description.
-- `experimental-features-custom-widgets-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The examples after "z. B." refer to the accusative object of "was Sie möchten" and should be in the accusative.
-    - Current: `z. B. ein Gewohnheitstracker oder ein Wortzähler`
-    - Source: `Build widgets for your homepage or sidebar by simply describing what you want, like a habit tracker or word counter. For your privacy, Mozilla can’t access your widgets.<br/><a data-l10n-name="learn-more">Learn more</a>…`
-    - Suggest: `z. B. einen Gewohnheitstracker oder einen Wortzähler`
-    - The examples stand in apposition to the object of "beschreiben, was Sie möchten" and should take the accusative "einen".
-- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — "The Hobbit finished with 5 stars" is rendered as the log ending with The Hobbit, and the clause has the wrong word order.
-    - Current: `und "Der Hobbit" endet mit 5 Sternen`
+- `smartwindow-tasks-form-error-invalid-url` — `browser/browser/aiWindow.ftl` — This error message uses informal "du", but the locale's convention is formal "Sie".
+    - Current: `Gib eine gültige URL ein.`
+    - Source: `Enter a valid URL.`
+    - Suggest: `Geben Sie eine gültige URL ein.`
+    - The de locale uses formal address (4235 formal vs 12 informal), and the other error messages in the same form use "Geben Sie …".
+- `smartwindow-tasks-notification-match-body` — `browser/browser/aiWindow.ftl` — The match notification says the match was found with the page itself, instead of on the page.
+    - Current: `hat eine Übereinstimmung mit einer Seite gefunden`
+    - Source: `{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.`
+    - Suggest: `hat auf einer Seite, die Sie beobachten, eine Übereinstimmung gefunden`
+    - The en-US "found a match on a page you're watching" means the user's condition was met on that page. "Übereinstimmung mit einer Seite" means a match against the page itself. The same error appears in the [one] variant and, as "mit Seiten", in the [other] variant; both should use "auf".
+- `dynamic-shortcut-tooltip-bookmarks-menu` — `browser/browser/browser.ftl` — "Show your bookmarks" is translated as "Lesezeichen verwalten" (manage bookmarks).
+    - Current: `Lesezeichen verwalten`
+    - Source: `Show your bookmarks ({ $shortcut })`
+    - Suggest: `Lesezeichen anzeigen`
+    - The source tooltip says the button shows the bookmarks, and the button opens a menu listing them. "Verwalten" means managing them, which suggests the Library window. That describes a different action.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — "Make a book reading log" is rendered as "Schreiben Sie" (write), not "create/build", unlike the plant example.
+    - Current: `Schreiben Sie ein Buchlese-Protokoll`
     - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
-    - Suggest: `und "Der Hobbit" als gelesen mit 5 Sternen enthält`
-    - In en-US The Hobbit is a book the user has finished reading and rated 5 stars. The German says the log ends with The Hobbit. The verb is also in main-clause position inside a relative clause.
-- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The Swiss spelling with "ss" is used instead of German "ß" in the forms of "gießen".
-    - Current: `Ein Blumengiessplan`
-    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
-    - Suggest: `Ein Blumengießplan`
-    - The de locale uses ß. The same applies to "Giessplan" and "giesse" in the prompt, which should be "Gießplan" and "gieße".
+    - Suggest: `Erstellen Sie ein Buchlese-Protokoll`
+    - The prompt asks the widget builder to make an interactive log widget. "Schreiben" means writing a text, which shifts the request. The plant example in the same file correctly uses "Erstellen Sie" for "Make".
 - `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — "check off" is translated as "abwählen" (deselect) instead of "abhaken".
     - Current: `die ich giesse, abwählen`
     - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
     - Suggest: `die ich gieße, abhaken`
     - "Check off" means marking a plant as done (watered). "Abwählen" means unselecting, which is the opposite action.
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The Swiss spelling with "ss" is used instead of German "ß" in the forms of "gießen".
+    - Current: `Ein Blumengiessplan`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `Ein Blumengießplan`
+    - The de locale uses ß. The same applies to "Giessplan" and "giesse" in the prompt, which should be "Gießplan" and "gieße".
 - `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — The label starts with a lowercase letter.
     - Current: `[one] morgendliche Trainings-Serie`
     - Source: `{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days`
     - Suggest: `[one] Morgendliche Trainings-Serie`
     - A label that starts a sentence needs a capital letter. This affects both variants.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `accessibility-badges-label` — `devtools/client/accessibility.ftl` — The compound is missing its linking "s".
+    - Current: `Barrierefreiheit-Überprüfungen`
+    - Source: `Accessibility checks`
+    - Suggest: `Barrierefreiheits-Überprüfungen`
+    - German compounds with "-heit" need a linking "s". The same file already does this correctly in "Barrierefreiheitsbaum" and "Barrierefreiheitslogo".
+- `accessibility-simulation-contrast-loss` — `devtools/client/accessibility.ftl` — The menu item starts with a lowercase letter.
+    - Current: `verringerter Kontrast`
+    - Source: `Contrast loss`
+    - Suggest: `Verringerter Kontrast`
+    - This is a menu item on its own, so its first word should be capitalized. All the other simulation items are capitalized ("Keine", "Protanopie…").
+- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Opening quote before the directive name is missing.
+    - Current: `Direktive { $directive }'`
+    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
+    - Suggest: `Direktive '{ $directive }'`
+    - Only a closing quote is present; the source quotes the directive on both sides.
+- `csp-report-only-generic-violation` — `dom/dom/csp.ftl` — Modal 'würden' is combined with participle 'blockiert' instead of infinitive.
+    - Current: `würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockiert`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block the loading of a resource ({ $effectiveDirective }) at { $source } because it violates the following directive: “{ $directive }”`
+    - Suggest: `würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockieren`
+    - 'würden' requires the infinitive 'blockieren'.
+- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — Report-only message states the script was blocked instead of would be blocked.
+    - Current: `haben die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockiert`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
+    - Suggest: `würden die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockieren`
+    - en-US says 'would block'; Report-Only policies do not block.
+- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — Pronoun 'er' does not agree with neuter 'Script'.
+    - Current: `da er gegen`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
+    - Suggest: `da es gegen`
+    - 'das Script' is neuter; the non-report-only variant correctly uses 'es'.
+- `csp-report-only-style-violation` — `dom/dom/csp.ftl` — Report-only message says a style was blocked (past) and calls it an inline style, unlike the source.
+    - Current: `haben die Anwendung eines Inline-Styles ({ $effectiveDirective }) auf { $source } blockiert`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”`
+    - Suggest: `würden die Anwendung eines Styles ({ $effectiveDirective }) auf { $source } blockieren`
+    - en-US: 'would block a style ... at { $source }'; German states it was blocked and adds 'Inline', which is a different message.
+- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "assigning to an injection sink" is rendered as assigning the sink itself rather than assigning a value to it.
+    - Current: `das Zuweisen einer Injektions-Senke`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
+    - Suggest: `das Zuweisen an eine Injektions-Senke`
+    - The en-US describes writing a value into an injection sink. The German genitive "das Zuweisen einer Injektions-Senke" means assigning the sink itself, which changes the technical meaning of the console message.
+- `csp-report-only-worker-violation` — `dom/dom/csp.ftl` — Report-only message states the worker script was blocked instead of would be blocked.
+    - Current: `haben die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockiert`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
+    - Suggest: `würden die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockieren`
+    - en-US says 'would block'; Report-Only policies do not block.
+- `csp-report-only-worker-violation` — `dom/dom/csp.ftl` — Pronoun 'er' does not agree with neuter 'Worker-Script'.
+    - Current: `da er gegen`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
+    - Suggest: `da es gegen`
+    - 'das Worker-Script' is neuter.
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — 'ohne' takes the accusative, not the dative/genitive.
+    - Current: `ohne gültiger Nonce`
+    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
+    - Suggest: `ohne gültige Nonce`
+    - German preposition 'ohne' governs the accusative: 'ohne gültige Nonce'.
+- `dom-deprecated-sync-xml-http-request` — `dom/dom/deprecations.ftl` — The plural subject "Synchrone XMLHttpRequests" doesn't agree with the singular verb "sollte" or the singular pronoun "es".
+    - Current: `Synchrone XMLHttpRequests am Haupt-Thread sollte`
+    - Source: `Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user’s experience. For more help { $url }`
+    - Suggest: `Synchroner XMLHttpRequest am Haupt-Thread sollte`
+    - The en-US subject is singular ("Synchronous XMLHttpRequest ... is deprecated"). The German makes the subject plural but keeps the verb "sollte" and the pronoun "es" singular, so the subject and verb don't agree. A singular subject fixes both.
+- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The do-not-translate identifier Element.requestFullscreen() was replaced with the old prefixed Element.mozRequestFullScreen().
+    - Current: `Element.mozRequestFullScreen()`
+    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
+    - Suggest: `Element.requestFullscreen()`
+    - The developer comment says not to translate "Element.requestFullscreen()". The German names a different, outdated API, so developers are pointed to the wrong method.
+- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — "unsupported" was translated as "ungültige" (invalid).
+    - Current: `Eine ungültige Zeichenkodierung`
+    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
+    - Suggest: `Eine nicht unterstützte Zeichenkodierung`
+    - The source says the encoding is unsupported, not that it is invalid. These are different conditions.
+- `html-parser-encoding-protocol-unsupported` — `dom/dom/htmlparser.ftl` — "unsupported" was translated as "ungültige" (invalid).
+    - Current: `Eine ungültige Zeichenkodierung`
+    - Source: `An unsupported character encoding was declared on the transfer protocol level. The declaration was ignored.`
+    - Suggest: `Eine nicht unterstützte Zeichenkodierung`
+    - The source says the encoding is unsupported, not that it is invalid. These are different conditions.
+- `html-parser-error-bad-char-before-attribute-name-lt` — `dom/dom/htmlparser.ftl` — "attribute name" is mistranslated as "Attribut-Wert" (attribute value).
+    - Current: `wo ein Attribut-Wert erwartet wurde`
+    - Source: `Saw “<” when expecting an attribute name. Probable cause: Missing “>” immediately before.`
+    - Suggest: `wo ein Attributname erwartet wurde`
+    - The source says "when expecting an attribute name". The German says an attribute value was expected, which points the developer at the wrong problem.
+- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — Spelling error: "gechriebenes" should be "geschriebenes".
+    - Current: `gechriebenes`
+    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
+    - Suggest: `geschriebenes`
+    - The "s" in "geschriebenes" is missing.
+- `html-parser-error-ncr-out-of-range` — `dom/dom/htmlparser.ftl` — The noun after the hyphen in this compound should be capitalized.
+    - Current: `Unicode-bereichs`
+    - Source: `Character reference outside the permissible Unicode range.`
+    - Suggest: `Unicode-Bereichs`
+    - In German hyphenated compounds, a noun after the hyphen keeps its capital letter.
+- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — "quote" here means the quotation mark, not a quotation ("Zitat").
+    - Current: `dem Zitat`
+    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
+    - Suggest: `dem Anführungszeichen`
+    - The error is about a missing space before the quotation mark that opens the identifier. "Zitat" means a quoted passage, which is the wrong meaning here.
+- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — "quote" here means the quotation mark, not a quotation ("Zitat").
+    - Current: `dem Zitat`
+    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
+    - Suggest: `dem Anführungszeichen`
+    - The error is about a missing space before the quotation mark that opens the identifier. "Zitat" means a quoted passage, which is the wrong meaning here.
+- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — Wrong gender: the adjective should be feminine to match "Zeichenreferenz".
+    - Current: `Benanntes Zeichenreferenz`
+    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
+    - Suggest: `Benannte Zeichenreferenz`
+    - "Referenz" is feminine, so the adjective must be "Benannte".
+- `html-parser-error-self-closing` — `dom/dom/htmlparser.ftl` — Typo "Ayntax" instead of "Syntax".
+    - Current: `Selbstschließende Ayntax`
+    - Source: `Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.`
+    - Suggest: `Selbstschließende Syntax`
+    - The source says 'Self-closing syntax'; "Ayntax" is a misspelling.
+- `html-parser-error-table-seen-while-table-open` — `dom/dom/htmlparser.ftl` — Two typos: "dir" for "die" and "verherige" for "vorherige".
+    - Current: `dir verherige`
+    - Source: `Start tag for “table” seen but the previous “table” is still open.`
+    - Suggest: `die vorherige`
+    - The source says 'the previous "table"'; the correct German is "die vorherige".
+- `html-parser-error-unclosed-elements` — `dom/dom/htmlparser.ftl` — The German says no elements were open, but the English says there were open elements.
+    - Current: `aber keine Elemente waren offen`
+    - Source: `End tag “{ $name }” seen, but there were open elements.`
+    - Suggest: `aber es gab offene Elemente`
+    - The en-US says "but there were open elements". The German reverses this to "but no elements were open", which contradicts the error being reported.
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — Wrong verb construction: "hätte … kodiert worden sein" is ungrammatical.
+    - Current: `hätte wahrscheinlich als “&amp;” kodiert worden sein`
+    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `hätte wahrscheinlich als “&amp;” kodiert werden sollen`
+    - The source means "should probably have been escaped". The correct German form is "hätte … kodiert werden sollen", the same form the neighbouring string uses.
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — Spelling error: "Zechenkette" should be "Zeichenkette".
+    - Current: `Zechenkette`
+    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
+    - Suggest: `Zeichenkette`
+    - Typo for "Zeichenkette" (string).
+- `experimental-features-custom-widgets-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The examples after "z. B." refer to the accusative object of "was Sie möchten" and should be in the accusative.
+    - Current: `z. B. ein Gewohnheitstracker oder ein Wortzähler`
+    - Source: `Build widgets for your homepage or sidebar by simply describing what you want, like a habit tracker or word counter. For your privacy, Mozilla can’t access your widgets.<br/><a data-l10n-name="learn-more">Learn more</a>…`
+    - Suggest: `z. B. einen Gewohnheitstracker oder einen Wortzähler`
+    - The examples stand in apposition to the object of "beschreiben, was Sie möchten" and should take the accusative "einen".
+- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — A hyphen is used as the separator dash instead of an en dash.
+    - Current: `" - Pfad:`
+    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
+    - Suggest: `" – Pfad:`
+    - The source uses a dash as the separator, and the locale convention for dashes is the en dash.
+- `profile-missing-message` — `toolkit/toolkit/global/profileStartup.ftl` — The brand name is shown in quotes as though it were the profile's name, not as the product the profile belongs to.
+    - Current: `Ihr Profil "{ -brand-product-name }" kann nicht geladen werden.`
+    - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
+    - Suggest: `Ihr { -brand-product-name }-Profil kann nicht geladen werden.`
+    - en-US 'Your { -brand-product-name } profile' means the user's Firefox profile. 'Ihr Profil "Firefox"' reads as a profile named 'Firefox'. Sibling strings use '{ -brand-product-name }-Profil'.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — "Make a book reading log" is rendered as "Schreiben Sie" (write), not "create/build", unlike the plant example.
+    - Current: `Schreiben Sie ein Buchlese-Protokoll`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `Erstellen Sie ein Buchlese-Protokoll`
+    - The prompt asks the widget builder to make an interactive log widget. "Schreiben" means writing a text, which shifts the request. The plant example in the same file correctly uses "Erstellen Sie" for "Make".
+- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — "assigning to an injection sink" is rendered as assigning the sink itself rather than assigning a value to it.
+    - Current: `das Zuweisen einer Injektions-Senke`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
+    - Suggest: `das Zuweisen an eine Injektions-Senke`
+    - The en-US describes writing a value into an injection sink. The German genitive "das Zuweisen einer Injektions-Senke" means assigning the sink itself, which changes the technical meaning of the console message.
+- `html-parser-error-ncr-in-c1-range` — `dom/dom/htmlparser.ftl` — Double space between two words of the message text.
+    - Current: `Zeichenreferenz  wird`
+    - Source: `A numeric character reference expanded to the C1 controls range.`
+    - Suggest: `Zeichenreferenz wird`
+    - There is an extra space between two words in the text users read.
+- `mathml-no-base` — `dom/dom/layout.ftl` — Double space between "Base-Element" and "in" in visible text.
+    - Current: `Base-Element  in`
+    - Source: `Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.`
+    - Suggest: `Base-Element in`
+    - A stray double space sits mid-sentence in the user-visible message; the en-US has no space issue at this position.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -78,8 +267,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 374 |
-| Strings | 19,210 |
+| Files | 375 |
+| Strings | 19,233 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -122,12 +311,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 896, `curly-double` 141, `german-double` 16, `curly-single` 3 | **straight-double** |
+| quotes | `straight-double` 895, `curly-double` 141, `german-double` 16, `curly-single` 3 | **straight-double** |
 | apostrophe | `typographic` 7, `straight` 129 | **straight** |
 | ellipsis | `char` 468 | **char** |
-| dash | `em` 19, `en` 76 | **en** |
+| dash | `em` 19, `en` 77 | **en** |
 | nbsp | `total` 7, `before-punctuation` 4, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 13, `formal` 4476 | **formal** |
+| register | `informal` 12, `formal` 4477 | **formal** |
 
 ---
 
@@ -137,15 +326,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (44)
+## 3. Open findings (3)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 18 |
-| 3 | Degraded language (grammar, spelling, terminology) | 21 |
-| 4 | Cosmetic (typography, spacing) | 5 |
+| 2 | Wrong content (says something other than the English) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -156,230 +345,27 @@ _Nothing reported._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-- `smartwindow-tasks-notification-match-body` — `browser/browser/aiWindow.ftl` — The match notification says the match was found with the page itself, instead of on the page.
-    - Current: `hat eine Übereinstimmung mit einer Seite gefunden`
-    - Source: `{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.`
-    - Suggest: `hat auf einer Seite, die Sie beobachten, eine Übereinstimmung gefunden`
-    - The en-US "found a match on a page you're watching" means the user's condition was met on that page. "Übereinstimmung mit einer Seite" means a match against the page itself. The same error appears in the [one] variant and, as "mit Seiten", in the [other] variant; both should use "auf".
-- `dynamic-shortcut-tooltip-bookmarks-menu` — `browser/browser/browser.ftl` — "Show your bookmarks" is translated as "Lesezeichen verwalten" (manage bookmarks).
-    - Current: `Lesezeichen verwalten`
-    - Source: `Show your bookmarks ({ $shortcut })`
-    - Suggest: `Lesezeichen anzeigen`
-    - The source tooltip says the button shows the bookmarks, and the button opens a menu listing them. "Verwalten" means managing them, which suggests the Library window. That describes a different action.
-- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — "The Hobbit finished with 5 stars" is rendered as the log ending with The Hobbit, and the clause has the wrong word order.
-    - Current: `und "Der Hobbit" endet mit 5 Sternen`
-    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
-    - Suggest: `und "Der Hobbit" als gelesen mit 5 Sternen enthält`
-    - In en-US The Hobbit is a book the user has finished reading and rated 5 stars. The German says the log ends with The Hobbit. The verb is also in main-clause position inside a relative clause.
-- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — "check off" is translated as "abwählen" (deselect) instead of "abhaken".
-    - Current: `die ich giesse, abwählen`
-    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
-    - Suggest: `die ich gieße, abhaken`
-    - "Check off" means marking a plant as done (watered). "Abwählen" means unselecting, which is the opposite action.
-- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — Report-only message states the script was blocked instead of would be blocked.
-    - Current: `haben die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockiert`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `würden die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockieren`
-    - en-US says 'would block'; Report-Only policies do not block.
-- `csp-report-only-style-violation` — `dom/dom/csp.ftl` — Report-only message says a style was blocked (past) and calls it an inline style, unlike the source.
-    - Current: `haben die Anwendung eines Inline-Styles ({ $effectiveDirective }) auf { $source } blockiert`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”`
-    - Suggest: `würden die Anwendung eines Styles ({ $effectiveDirective }) auf { $source } blockieren`
-    - en-US: 'would block a style ... at { $source }'; German states it was blocked and adds 'Inline', which is a different message.
-- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — Report-only message states the assignment was blocked instead of would be blocked.
-    - Current: `haben das Zuweisen einer Injektions-Senke blockiert`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
-    - Suggest: `würden das Zuweisen einer Injektions-Senke blockieren`
-    - en-US says 'would block' (Report-Only policy does not block); German says it did block.
-- `csp-report-only-worker-violation` — `dom/dom/csp.ftl` — Report-only message states the worker script was blocked instead of would be blocked.
-    - Current: `haben die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockiert`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `würden die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockieren`
-    - en-US says 'would block'; Report-Only policies do not block.
-- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — The do-not-translate identifier Element.requestFullscreen() was replaced with the old prefixed Element.mozRequestFullScreen().
-    - Current: `Element.mozRequestFullScreen()`
-    - Source: `Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.`
-    - Suggest: `Element.requestFullscreen()`
-    - The developer comment says not to translate "Element.requestFullscreen()". The German names a different, outdated API, so developers are pointed to the wrong method.
-- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — "unsupported" was translated as "ungültige" (invalid).
-    - Current: `Eine ungültige Zeichenkodierung`
-    - Source: `An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.`
-    - Suggest: `Eine nicht unterstützte Zeichenkodierung`
-    - The source says the encoding is unsupported, not that it is invalid. These are different conditions.
-- `html-parser-encoding-protocol-unsupported` — `dom/dom/htmlparser.ftl` — "unsupported" was translated as "ungültige" (invalid).
-    - Current: `Eine ungültige Zeichenkodierung`
-    - Source: `An unsupported character encoding was declared on the transfer protocol level. The declaration was ignored.`
-    - Suggest: `Eine nicht unterstützte Zeichenkodierung`
-    - The source says the encoding is unsupported, not that it is invalid. These are different conditions.
-- `html-parser-error-bad-char-before-attribute-name-lt` — `dom/dom/htmlparser.ftl` — "attribute name" is mistranslated as "Attribut-Wert" (attribute value).
-    - Current: `wo ein Attribut-Wert erwartet wurde`
-    - Source: `Saw “<” when expecting an attribute name. Probable cause: Missing “>” immediately before.`
-    - Suggest: `wo ein Attributname erwartet wurde`
-    - The source says "when expecting an attribute name". The German says an attribute value was expected, which points the developer at the wrong problem.
-- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — "quote" here means the quotation mark, not a quotation ("Zitat").
-    - Current: `dem Zitat`
-    - Source: `No space between the doctype “PUBLIC” keyword and the quote.`
-    - Suggest: `dem Anführungszeichen`
-    - The error is about a missing space before the quotation mark that opens the identifier. "Zitat" means a quoted passage, which is the wrong meaning here.
-- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — "quote" here means the quotation mark, not a quotation ("Zitat").
-    - Current: `dem Zitat`
-    - Source: `No space between the doctype “SYSTEM” keyword and the quote.`
-    - Suggest: `dem Anführungszeichen`
-    - The error is about a missing space before the quotation mark that opens the identifier. "Zitat" means a quoted passage, which is the wrong meaning here.
-- `html-parser-error-unclosed-elements` — `dom/dom/htmlparser.ftl` — The German says no elements were open, but the English says there were open elements.
-    - Current: `aber keine Elemente waren offen`
-    - Source: `End tag “{ $name }” seen, but there were open elements.`
-    - Suggest: `aber es gab offene Elemente`
-    - The en-US says "but there were open elements". The German reverses this to "but no elements were open", which contradicts the error being reported.
 - `about-studies-status-enabled` — `toolkit/toolkit/about/aboutStudies.ftl` — The leading question "What’s this?" from the en-US is missing in the German.
     - Current: `{ -brand-short-name } darf von Zeit zu Zeit Studien installieren und laufen lassen.`
     - Source: `What’s this? { -brand-short-name } may install and run studies from time to time.`
     - Suggest: `Was ist das? { -brand-short-name } darf von Zeit zu Zeit Studien installieren und laufen lassen.`
     - The en-US string starts with "What’s this?" (an explanatory prompt or link label). The German leaves it out entirely, so that content never reaches the user.
-- `profile-missing-message` — `toolkit/toolkit/global/profileStartup.ftl` — The brand name is shown in quotes as though it were the profile's name, not as the product the profile belongs to.
-    - Current: `Ihr Profil "{ -brand-product-name }" kann nicht geladen werden.`
-    - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
-    - Suggest: `Ihr { -brand-product-name }-Profil kann nicht geladen werden.`
-    - en-US 'Your { -brand-product-name } profile' means the user's Firefox profile. 'Ihr Profil "Firefox"' reads as a profile named 'Firefox'. Sibling strings use '{ -brand-product-name }-Profil'.
 
 ### C. Grammar, agreement & spelling
 
-- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The Swiss spelling with "ss" is used instead of German "ß" in the forms of "gießen".
-    - Current: `Ein Blumengiessplan`
-    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
-    - Suggest: `Ein Blumengießplan`
-    - The de locale uses ß. The same applies to "Giessplan" and "giesse" in the prompt, which should be "Gießplan" and "gieße".
-- `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — The label starts with a lowercase letter.
-    - Current: `[one] morgendliche Trainings-Serie`
-    - Source: `{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days`
-    - Suggest: `[one] Morgendliche Trainings-Serie`
-    - A label that starts a sentence needs a capital letter. This affects both variants.
 - `containers-delete-alert-history-checkbox` — `browser/browser/preferences/preferences.ftl` — The singular variant attaches the number to "Seite" with a hyphen, so it displays as "(1-Seite)" instead of "(1 Seite)".
     - Current: `({ $pageCount }-Seite)`
     - Source: `{$pageCount ->} [one] Also delete browsing history from this container ({ $pageCount } page) [other] Also delete browsing history from this container ({ $pageCount } pages)`
     - Suggest: `({ $pageCount } Seite)`
     - The en-US says "(1 page)". In German that is "1 Seite". The hyphenated compound "1-Seite" is ungrammatical here and does not match the plural variant "({ $pageCount } Seiten)".
-- `accessibility-badges-label` — `devtools/client/accessibility.ftl` — The compound is missing its linking "s".
-    - Current: `Barrierefreiheit-Überprüfungen`
-    - Source: `Accessibility checks`
-    - Suggest: `Barrierefreiheits-Überprüfungen`
-    - German compounds with "-heit" need a linking "s". The same file already does this correctly in "Barrierefreiheitsbaum" and "Barrierefreiheitslogo".
-- `accessibility-simulation-contrast-loss` — `devtools/client/accessibility.ftl` — The menu item starts with a lowercase letter.
-    - Current: `verringerter Kontrast`
-    - Source: `Contrast loss`
-    - Suggest: `Verringerter Kontrast`
-    - This is a menu item on its own, so its first word should be capitalized. All the other simulation items are capitalized ("Keine", "Protanopie…").
-- `csp-report-only-generic-violation` — `dom/dom/csp.ftl` — Modal 'würden' is combined with participle 'blockiert' instead of infinitive.
-    - Current: `würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockiert`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block the loading of a resource ({ $effectiveDirective }) at { $source } because it violates the following directive: “{ $directive }”`
-    - Suggest: `würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockieren`
-    - 'würden' requires the infinitive 'blockieren'.
-- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — Pronoun 'er' does not agree with neuter 'Script'.
-    - Current: `da er gegen`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `da es gegen`
-    - 'das Script' is neuter; the non-report-only variant correctly uses 'es'.
-- `csp-report-only-worker-violation` — `dom/dom/csp.ftl` — Pronoun 'er' does not agree with neuter 'Worker-Script'.
-    - Current: `da er gegen`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
-    - Suggest: `da es gegen`
-    - 'das Worker-Script' is neuter.
-- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — 'ohne' takes the accusative, not the dative/genitive.
-    - Current: `ohne gültiger Nonce`
-    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
-    - Suggest: `ohne gültige Nonce`
-    - German preposition 'ohne' governs the accusative: 'ohne gültige Nonce'.
-- `dom-deprecated-sync-xml-http-request` — `dom/dom/deprecations.ftl` — The plural subject "Synchrone XMLHttpRequests" doesn't agree with the singular verb "sollte" or the singular pronoun "es".
-    - Current: `Synchrone XMLHttpRequests am Haupt-Thread sollte`
-    - Source: `Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user’s experience. For more help { $url }`
-    - Suggest: `Synchroner XMLHttpRequest am Haupt-Thread sollte`
-    - The en-US subject is singular ("Synchronous XMLHttpRequest ... is deprecated"). The German makes the subject plural but keeps the verb "sollte" and the pronoun "es" singular, so the subject and verb don't agree. A singular subject fixes both.
-- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — Spelling error: "gechriebenes" should be "geschriebenes".
-    - Current: `gechriebenes`
-    - Source: `Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.`
-    - Suggest: `geschriebenes`
-    - The "s" in "geschriebenes" is missing.
-- `html-parser-error-ncr-out-of-range` — `dom/dom/htmlparser.ftl` — The noun after the hyphen in this compound should be capitalized.
-    - Current: `Unicode-bereichs`
-    - Source: `Character reference outside the permissible Unicode range.`
-    - Suggest: `Unicode-Bereichs`
-    - In German hyphenated compounds, a noun after the hyphen keeps its capital letter.
-- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — Wrong gender: the adjective should be feminine to match "Zeichenreferenz".
-    - Current: `Benanntes Zeichenreferenz`
-    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
-    - Suggest: `Benannte Zeichenreferenz`
-    - "Referenz" is feminine, so the adjective must be "Benannte".
-- `html-parser-error-self-closing` — `dom/dom/htmlparser.ftl` — Typo "Ayntax" instead of "Syntax".
-    - Current: `Selbstschließende Ayntax`
-    - Source: `Self-closing syntax (“/>”) used on a non-void HTML element. Ignoring the slash and treating as a start tag.`
-    - Suggest: `Selbstschließende Syntax`
-    - The source says 'Self-closing syntax'; "Ayntax" is a misspelling.
-- `html-parser-error-table-seen-while-table-open` — `dom/dom/htmlparser.ftl` — Two typos: "dir" for "die" and "verherige" for "vorherige".
-    - Current: `dir verherige`
-    - Source: `Start tag for “table” seen but the previous “table” is still open.`
-    - Suggest: `die vorherige`
-    - The source says 'the previous "table"'; the correct German is "die vorherige".
-- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — Wrong verb construction: "hätte … kodiert worden sein" is ungrammatical.
-    - Current: `hätte wahrscheinlich als “&amp;” kodiert worden sein`
-    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
-    - Suggest: `hätte wahrscheinlich als “&amp;” kodiert werden sollen`
-    - The source means "should probably have been escaped". The correct German form is "hätte … kodiert werden sollen", the same form the neighbouring string uses.
-- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — Spelling error: "Zechenkette" should be "Zeichenkette".
-    - Current: `Zechenkette`
-    - Source: `The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)`
-    - Suggest: `Zeichenkette`
-    - Typo for "Zeichenkette" (string).
-- `experimental-features-custom-widgets-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — The examples after "z. B." refer to the accusative object of "was Sie möchten" and should be in the accusative.
-    - Current: `z. B. ein Gewohnheitstracker oder ein Wortzähler`
-    - Source: `Build widgets for your homepage or sidebar by simply describing what you want, like a habit tracker or word counter. For your privacy, Mozilla can’t access your widgets.<br/><a data-l10n-name="learn-more">Learn more</a>…`
-    - Suggest: `z. B. einen Gewohnheitstracker oder einen Wortzähler`
-    - The examples stand in apposition to the object of "beschreiben, was Sie möchten" and should take the accusative "einen".
 
 ### D. Terminology, register & consistency
 
-- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — "share Firefox" is rendered as "Teilen Sie Firefox" here but as "Firefox empfehlen" in all other referral strings of this batch.
-    - Current: `Teilen Sie { -brand-product-name }`
-    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
-    - Suggest: `empfehlen Sie { -brand-product-name }`
-    - The developer comments for the parallel referral strings state that "Share" means recommending/referring the browser; the de tree consistently uses "empfehlen", so "Teilen" (file sharing sense) is inconsistent and misleading.
-- `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — "Widgets" is rendered as the vague "Elemente" here, while the next sentence and every other string in the feature use "Widgets".
-    - Current: `Erstellen Sie Elemente, die`
-    - Source: `description: Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets. label: Custom widgets`
-    - Suggest: `Erstellen Sie Widgets, die`
-    - The en-US says "Create widgets", and the feature is consistently called "Benutzerdefinierte Widgets" elsewhere. "Elemente" breaks that terminology inside the same description.
-- `smartwindow-tasks-form-error-invalid-url` — `browser/browser/aiWindow.ftl` — This error message uses informal "du", but the locale's convention is formal "Sie".
-    - Current: `Gib eine gültige URL ein.`
-    - Source: `Enter a valid URL.`
-    - Suggest: `Geben Sie eine gültige URL ein.`
-    - The de locale uses formal address (4235 formal vs 12 informal), and the other error messages in the same form use "Geben Sie …".
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — Superfluous comma before "oder" in the enumeration.
-    - Current: `Teilen Sie { -brand-product-name }</label>, oder`
-    - Source: `Want to help? <label data-l10n-name="helpus-donateLink">Make a donation</label>, <label data-l10n-name="helpus-shareFirefoxLink">share { -brand-product-name }</label>, or <label data-l10n-name="helpus-getInvolvedLink">g…`
-    - Suggest: `Teilen Sie { -brand-product-name }</label> oder`
-    - German does not use a comma before "oder" joining the last item of a simple enumeration; the comma is a direct carry-over of the English serial comma.
-- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — Opening quote before the directive name is missing.
-    - Current: `Direktive { $directive }'`
-    - Source: `Content-Security-Policy: Ignoring srcs for directive ‘{ $directive }’`
-    - Suggest: `Direktive '{ $directive }'`
-    - Only a closing quote is present; the source quotes the directive on both sides.
-- `html-parser-error-ncr-in-c1-range` — `dom/dom/htmlparser.ftl` — Double space between two words of the message text.
-    - Current: `Zeichenreferenz  wird`
-    - Source: `A numeric character reference expanded to the C1 controls range.`
-    - Suggest: `Zeichenreferenz wird`
-    - There is an extra space between two words in the text users read.
-- `mathml-no-base` — `dom/dom/layout.ftl` — Double space between "Base-Element" and "in" in visible text.
-    - Current: `Base-Element  in`
-    - Source: `Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.`
-    - Suggest: `Base-Element in`
-    - A stray double space sits mid-sentence in the user-visible message; the en-US has no space issue at this position.
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — A hyphen is used as the separator dash instead of an en dash.
-    - Current: `" - Pfad:`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `" – Pfad:`
-    - The source uses a dash as the separator, and the locale convention for dashes is the en dash.
+_Nothing in this category._
 
 ---
 
@@ -449,45 +435,45 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (105)
+### Fixed to date (146)
 
-- `policy-ExtensionInstallAllowlist` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-21
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-21
-- `tabbrowser-manager-current-window-tab-group-expanded` — `browser/browser/tabbrowser.ftl` — fixed 2026-12-21
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-21
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-21
-- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-21
-- `animation-inspector-no-animation` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-21
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-21
-- `memory-census-display-type` — `devtools/client/memory.ftl` — fixed 2026-12-21
-- `memory-snapshot-state-saving-census` — `devtools/client/memory.ftl` — fixed 2026-12-21
-- `memory-snapshot-state-saving-census-full` — `devtools/client/memory.ftl` — fixed 2026-12-21
-- `memory-tree-item-view-individuals-button` — `devtools/client/memory.ftl` — fixed 2026-12-21
-- `network-request-list-copy-as-curl` — `devtools/client/netmonitor.ftl` — fixed 2026-12-21
-- `network-request-list-copy-as-curl-posix` — `devtools/client/netmonitor.ftl` — fixed 2026-12-21
-- `network-request-list-copy-as-curl-windows` — `devtools/client/netmonitor.ftl` — fixed 2026-12-21
-- `network-request-list-open-in-debugger` — `devtools/client/netmonitor.ftl` — fixed 2026-12-21
-- `network-request-list-start-performance-analysis` — `devtools/client/netmonitor.ftl` — fixed 2026-12-21
-- `SpeculationRulesPrefetchDocumentBytesExceeded` — `dom/chrome/dom/dom.properties` — fixed 2026-12-21
-- `dom-connection-failure` — `dom/dom/dom.ftl` — fixed 2026-12-21
-- `about-processes-tab-estimate-tooltip` — `toolkit/toolkit/about/aboutProcesses.ftl` — fixed 2026-12-21
-- `notification-disable-when-closed` — `toolkit/toolkit/global/alert.ftl` — fixed 2026-12-21
-- `neterror-short-desc-csp-blocked` — `toolkit/toolkit/neterror/netError.ftl` — fixed 2026-12-21
-- `psmerr-mitm-detected` — `toolkit/toolkit/neterror/nsserrors.ftl` — fixed 2026-12-21
-- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
-- `ai-smart-form-fill-no-changes-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
-- `main-context-menu-open-link-mini-window` — `browser/browser/browserContext.ftl` — fixed 2026-12-02
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `error-create-directory-suffix` — `browser/installer/custom.ftl` — fixed 2026-12-02
-- `nsis-components-text` — `browser/installer/override.ftl` — fixed 2026-12-02
-- `browserconsole-parent-process-title` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `webconsole-editor-toolbar-close-button-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `webconsole-filtered-messages-by-text-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `webconsole-settings-button-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `errDisallowedProcessingInstructionTarget` — `dom/chrome/layout/htmlparser.properties` — fixed 2026-12-02
-- `dom-deprecated-mathml-mo-explicit-accent` — `dom/dom/deprecations.ftl` — fixed 2026-12-02
-- `dom-edit-context-character-bounds-warning` — `dom/dom/dom.ftl` — fixed 2026-12-02
-- `dom-form-validation-bad-input-number` — `dom/dom/form-validation.ftl` — fixed 2026-12-02
-- `restart-required-why-now-answer` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-11-16
-- `permissions-allow-app-links` — `browser/browser/preferences/preferences.ftl` — fixed 2026-11-16
-- `EditContextCharacterBoundsWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-11-16
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — fixed 2026-12-28
+- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — fixed 2026-12-28
+- `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-form-error-invalid-url` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-notification-match-body` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `dynamic-shortcut-tooltip-bookmarks-menu` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `accessibility-badges-label` — `devtools/client/accessibility.ftl` — fixed 2026-12-28
+- `accessibility-simulation-contrast-loss` — `devtools/client/accessibility.ftl` — fixed 2026-12-28
+- `csp-ignoring-sources-for-directive` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-generic-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-script-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-style-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-trusted-types-sink-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-worker-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-report-only-worker-violation` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — fixed 2026-12-28
+- `dom-deprecated-sync-xml-http-request` — `dom/dom/deprecations.ftl` — fixed 2026-12-28
+- `dom-fullscreen-denied-not-input-driven` — `dom/dom/dom.ftl` — fixed 2026-12-28
+- `html-parser-encoding-meta-unsupported` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-encoding-protocol-unsupported` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-bad-char-before-attribute-name-lt` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-lt-gt` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-ncr-in-c1-range` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-ncr-out-of-range` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-no-space-between-doctype-public-keyword-and-quote` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-no-space-between-doctype-system-keyword-and-quote` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-self-closing` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-table-seen-while-table-open` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-unclosed-elements` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `html-parser-error-unescaped-ampersand-interpreted-as-character-reference` — `dom/dom/htmlparser.ftl` — fixed 2026-12-28
+- `mathml-no-base` — `dom/dom/layout.ftl` — fixed 2026-12-28
+- `experimental-features-custom-widgets-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — fixed 2026-12-28
+- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — fixed 2026-12-28

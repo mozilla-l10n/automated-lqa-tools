@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 179 of 19,207 |
+| **Strings reviewed this run** | 23 of 19,237 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,103 +22,9 @@ Also for it: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 _No new findings._
 
-### ✅ Fixed since the last run (19)
+### ✅ Fixed since the last run (0)
 
-- `site-permissions-name-persist-data-on-shutdown` — `browser/browser/sitePermissions.ftl` — This permission name uses the imperative "Conserva", but every other permission name in the list uses the infinitive.
-    - Current: `Conserva i dati dei siti alla chiusura`
-    - Source: `Keep site data when closing`
-    - Suggest: `Conservare i dati dei siti alla chiusura`
-    - Other permission names in this list use the infinitive (Accedere, Salvare, Aprire, Installare). The imperative breaks the pattern.
-- `site-permissions-name-register-protocol-handler` — `browser/browser/sitePermissions.ftl` — This permission name uses the imperative "Chiedi", but every other permission name in the list uses the infinitive.
-    - Current: `Chiedi se aprire i link alle app`
-    - Source: `Ask to open app links`
-    - Suggest: `Chiedere se aprire i link alle app`
-    - The comment describes something the site may do ("the site may ask to open app links"), and other permission names use the infinitive. The imperative reads as an instruction to the user.
-- `accessibility-simulation-deuteranopia` — `devtools/client/accessibility.ftl` — The colour word "green" was left in English inside the Italian label.
-    - Current: `cecità green`
-    - Source: `Deuteranopia (no green)`
-    - Suggest: `cecità verde`
-    - The en-US "no green" should be rendered in Italian, the same way the sibling strings use "cecità rosso" and "cecità blu". "green" is an untranslated English word, not a brand or a keyword.
-- `snapshot.state.saving-census.full` — `devtools/client/memory.properties` — "Generating" is translated as "Registrazione" (recording/saving), not "Generazione".
-    - Current: `Registrazione rapporto aggregato…`
-    - Source: `Generating aggregate report…`
-    - Suggest: `Generazione rapporto aggregato…`
-    - The en-US "Generating aggregate report…" describes building the report. The same source string in memory.ftl is correctly rendered "Generazione rapporto aggregato…".
-- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — The phrase meant to say "wrapped in single quotes" comes out as "con il simbolo del primo come delimitatore", which makes no sense.
-    - Current: `con il simbolo del primo come delimitatore`
-    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
-    - Suggest: `racchiuso tra apici singoli`
-    - The en-US says to use the keyword "wrapped in single quotes". The Italian talks about "the symbol of the first" as delimiter, so a developer cannot tell that single quotes are needed.
-- `csp-ignoring-invalid-report-group` — `dom/dom/csp.ftl` — The closing quote after report-to is an opening curly quote (“) instead of a closing one (”).
-    - Current: `“report-to“`
-    - Source: `Content-Security-Policy: Ignoring report-to directive group ‘{ $group }’ with invalid token ‘{ $character }’.`
-    - Suggest: `“report-to”`
-    - The locale uses curly double quotes, opened with “ and closed with ”. Here the quote is closed with “. The en-US doesn't have this problem, since it uses single quotes in this string.
-- `csp-upgrade-insecure-request` — `dom/dom/csp.ftl` — The translation says the scheme is used in place of the URL, but the source says the request at the URL is upgraded to use the scheme.
-    - Current: `Aggiornamento richiesta non sicura utilizzando “{ $scheme }” al posto di “{ $url }”`
-    - Source: `Content-Security-Policy: Upgrading insecure request ‘{ $url }’ to use ‘{ $scheme }’`
-    - Suggest: `Aggiornamento della richiesta non sicura “{ $url }” per utilizzare “{ $scheme }”`
-    - In en-US, '{ $url }' is the request being upgraded and '{ $scheme }' (e.g. https) is the scheme it switches to. The Italian makes the scheme a replacement for the whole URL, which is not what happens.
-- `dom-deprecated-testing-attribute` — `dom/dom/deprecations.ftl` — The attribute is called an interface.
-    - Current: `è un’interfaccia utilizzata solo a scopo di test`
-    - Source: `TestingDeprecatedInterface.deprecatedAttribute is a testing-only attribute and this is its testing deprecation message.`
-    - Suggest: `è un attributo utilizzato solo a scopo di test`
-    - The source says "is a testing-only attribute". The translation says "interface", copied from the interface string.
-- `dom-deprecated-testing-method` — `dom/dom/deprecations.ftl` — The method is called an interface.
-    - Current: `è un’interfaccia utilizzata solo a scopo di test`
-    - Source: `TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.`
-    - Suggest: `è un metodo utilizzato solo a scopo di test`
-    - The source says "is a testing-only method". The translation says "interface", copied from the interface string.
-- `dom-fullscreen-denied-container-not-allowed` — `dom/dom/dom.ftl` — The singular verb makes the document the subject, so it reads as elements the document contains, not elements that contain the document.
-    - Current: `degli elementi che contiene il documento`
-    - Source: `Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.`
-    - Suggest: `degli elementi che contengono il documento`
-    - The source says "the document’s containing elements", meaning the elements that contain the document. Because "contiene" is singular, its subject has to be "il documento", which gives the opposite relationship.
-- `html-parser-encoding-meta-user-defined` — `dom/dom/htmlparser.ftl` — The past participle doesn't agree with its feminine subject "La richiesta".
-    - Current: `La richiesta è stato interpretata`
-    - Source: `A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate…`
-    - Suggest: `La richiesta è stata interpretata`
-    - "richiesta" is feminine, so the auxiliary participle must be "stata", not "stato". As written, the phrase mixes masculine and feminine forms.
-- `html-parser-error-not-semicolon-terminated` — `dom/dom/htmlparser.ftl` — The message ends with a stray comma instead of a period.
-    - Current: `al posto di “&”),`
-    - Source: `Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)`
-    - Suggest: `al posto di “&”).`
-    - This is a complete sentence and the en-US closes it with a period. The Italian ends with a comma after the closing parenthesis, which is clearly a typing slip, not a style choice.
-- `css-class-selector-not-identifier` — `dom/dom/layout.ftl` — The comma before "invece" is missing, unlike every parallel error message.
-    - Current: `selettore di classe invece`
-    - Source: `Expected identifier for class selector but found ‘{ $snippet }’.`
-    - Suggest: `selettore di classe, invece`
-    - All the other "Previsto…, invece è stato rilevato…" strings in the same file put a comma before "invece". This one has no comma, so the two clauses run together.
-- `css-unknown-at-rule` — `dom/dom/layout.ftl` — The sentence starts with a lowercase letter.
-    - Current: `at-rule non riconosciuto`
-    - Source: `Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.`
-    - Suggest: `At-rule non riconosciuto`
-    - The en-US starts with a capital letter and so do all the sibling error messages. "at-rule" is a descriptive term, not a code keyword that must keep its case.
-- `layout-compositor-animation-warning-opacity-frame-inactive` — `dom/dom/layout.ftl` — The Italian names the failed animation as “transform”, but this warning is about an opacity animation.
-    - Current: `Impossibile eseguire l’animazione di “transform” sul programma di composizione`
-    - Source: `Animation cannot be run on the compositor because the frame was not marked active for ‘opacity’ animation`
-    - Suggest: `Impossibile eseguire l’animazione sul programma di composizione`
-    - The en-US says only “Animation cannot be run…” and then says it is not marked active for ‘opacity’ animation. Saying “transform” looks like it was copied from the transform version of this string, and it tells the developer the wrong animation type.
-- `layout-image-map-poly-wrong-number-of-coords` — `dom/dom/layout.ftl` — The English word “format” was left at the end, so “formato” and “format” both appear.
-    - Current: `“x1, y1, x2, y2 …” format.`
-    - Source: `The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.`
-    - Suggest: `“x1, y1, x2, y2 …”.`
-    - The sentence already says “non è nel formato”. The trailing English “format” is a leftover from the source and makes the Italian ungrammatical.
-- `about-studies-list-no-studies` — `toolkit/toolkit/about/aboutStudies.ftl` — Wrong form of the determiner before a word starting with s + consonant: it should be “alcuno studio”, not “alcun studio”.
-    - Current: `alcun studio`
-    - Source: `You have not participated in any studies.`
-    - Suggest: `alcuno studio`
-    - In Italian, “alcuno” only drops to “alcun” where the article would be “un”. Before s + consonant the article is “uno” (“uno studio”), so the correct form is “alcuno studio”.
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — En dash used as separator where the source and the locale convention use an em dash.
-    - Current: `” – Percorso`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `” — Percorso`
-    - The en-US source uses an em dash (—) between the profile name and path, and the locale's established dash convention is em dash; the translation uses an en dash (–).
-- `css-keyframes-bad-name` — `dom/dom/layout.ftl` — The CSS at-rule name is changed from @keyframes to @keyframe.
-    - Current: `@keyframe`
-    - Source: `Expected identifier for name of @keyframes rule.`
-    - Suggest: `@keyframes`
-    - The en-US names the CSS at-rule @keyframes. It's a code identifier, so it has to stay exactly as written. The target drops the final 's', which names an at-rule that doesn't exist.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -138,10 +44,10 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 374 |
-| Strings | 19,207 |
+| Files | 375 |
+| Strings | 19,237 |
 | Missing strings | 0 |
-| Obsolete strings | 9 |
+| Obsolete strings | 4 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 8 |
 | Fluent / properties syntax errors | 0 |
@@ -170,7 +76,7 @@ The locale is complete against the en-US source.
 - `toolkit/toolkit/enterprise/enterprise.ftl`
 - `toolkit/toolkit/enterprise/felt.ftl`
 
-_166 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
+_178 strings. These files exist in the locale tree but not in the en-US reference — they are maintained elsewhere. The model review is a comparison against en-US, so it skips them entirely; only the checks that need no reference ran. Nothing reported from these files means nothing was looked for, not that they are clean._
 
 ### Conventions detected in this locale
 
@@ -179,11 +85,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `curly-double` 1289, `straight-double` 25 | **curly-double** |
-| apostrophe | `typographic` 2134, `straight` 12 | **typographic** |
-| ellipsis | `char` 469 | **char** |
+| apostrophe | `typographic` 2136, `straight` 12 | **typographic** |
+| ellipsis | `char` 470 | **char** |
 | dash | `em` 59, `en` 19 | **em** |
 | nbsp | `total` 15, `before-punctuation` 4, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 767, `formal` 73 | **informal** |
+| register | `informal` 772, `formal` 73 | **informal** |
 
 ---
 

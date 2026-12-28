@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 18,951 |
+| **Strings reviewed this run** | 19 of 18,970 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,951 |
-| Missing strings | 81 |
+| Files | 366 |
+| Strings | 18,970 |
+| Missing strings | 85 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -63,7 +63,7 @@ _Nothing retired._
 
 ### Completeness
 
-**81 strings** are not translated yet, concentrated in:
+**85 strings** are not translated yet, concentrated in:
 
 - `browser/browser/customWidgets.ftl` — 45
 - `browser/browser/newtab/newtab.ftl` — 14
@@ -72,7 +72,10 @@ _Nothing retired._
 - `devtools/client/toolbox.ftl` — 4
 - `browser/browser/aiFeatures.ftl` — 4
 - `toolkit/toolkit/firefoxlabs/features.ftl` — 2
+- `toolkit/toolkit/places/places.ftl` — 2
 - `devtools/client/debugger.ftl` — 1
+- `browser/browser/browser.ftl` — 1
+- `browser/browser/genai.ftl` — 1
 
 **Files absent from the locale:**
 
@@ -100,7 +103,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (15)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
@@ -108,7 +111,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 15 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -128,76 +131,11 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `csp-ignoring-invalid-token` — `dom/dom/csp.ftl` — The directive and token placeholders still have single quotes, while the locale switched the same placeholders to double quotes in the other strings.
-    - Current: `Ignoring directive ‘{ $directive }’ because the token contains invalid characters ‘{ $token }’`
-    - Source: `Content-Security-Policy: Ignoring directive ‘{ $directive }’ because the token contains invalid characters ‘{ $token }’`
-    - Suggest: `Ignoring directive “{ $directive }” because the token contains invalid characters “{ $token }”`
-    - The locale uses double quotes as its house style and has already converted the same placeholder quotes to double quotes in the neighbouring CSP strings. This string was missed.
-- `csp-obsolete-block-all-mixed-content` — `dom/dom/csp.ftl` — The directive placeholder still has single quotes, while the locale switched the same placeholder to double quotes in the other strings.
-    - Current: `‘{ $directive }’`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.`
-    - Suggest: `“{ $directive }”`
-    - In this file, en-CA changed ‘{ $directive }’ to its house double quotes in csp-unknown-directive, csp-unsupported-directive, csp-ignoring-directive-without-values and other strings. This string was missed, so the file is now inconsistent.
 - `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — The CSP keyword 'strict-dynamic' has been put in double quotes, unlike the other CSP keywords in this file.
     - Current: `“strict-dynamic”`
     - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
     - Suggest: `‘strict-dynamic’`
     - In CSP syntax, keywords like 'strict-dynamic' are written with single quotes. The locale keeps single quotes on the same kind of keyword elsewhere, for example ‘unsafe-eval’ and ‘wasm-unsafe-eval’ in csp-ignoring-unsafe-eval. Applying the house double-quote style here changes how a literal keyword looks, so the keywords no longer match each other.
-- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — This string puts the snippet in double curly quotes, but every sibling CSS message in this file uses single curly quotes.
-    - Current: `“{ $snippet }”`
-    - Source: `Expected media feature name but found ‘{ $snippet }’.`
-    - Suggest: `‘{ $snippet }’`
-    - The en-US uses ‘…’ around quoted CSS snippets. The other en-CA strings in layout.ftl keep that style (css-media-query-unexpected-token, css-border-radius-too-large-dashed/dotted), so this string alone uses a different quote style for the same kind of literal.
-- `css-never-matching-host-selector` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, inconsistent with the double quotes used elsewhere in the file.
-    - Current: `‘{ $snippet }’`
-    - Source: `:host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?`
-    - Suggest: `“{ $snippet }”`
-    - Inconsistent with sibling strings, which convert ‘ ’ to “ ” per the locale's curly-double convention.
-- `css-property-inherits-invalid` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, inconsistent with the double quotes used elsewhere in the file.
-    - Current: `‘{ $snippet }’`
-    - Source: `@property inherits descriptor ‘{ $snippet }’ does not match specified syntax.`
-    - Suggest: `“{ $snippet }”`
-    - Inconsistent with sibling strings, which convert ‘ ’ to “ ” per the locale's curly-double convention.
-- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, unlike the rest of the file which converts them to double quotes.
-    - Current: `‘{ $snippet }’`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains components without a pipe between them.`
-    - Suggest: `“{ $snippet }”`
-    - en-CA consistently renders the en-US single quotes around snippets as curly double quotes in this file (e.g. css-unknown-property), and curly-double is the locale's dominant convention.
-- `css-property-syntax-invalid-name` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, inconsistent with the double quotes used elsewhere in the file.
-    - Current: `‘{ $snippet }’`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains a component name with an invalid character.`
-    - Suggest: `“{ $snippet }”`
-    - Inconsistent with sibling strings, which convert ‘ ’ to “ ” per the locale's curly-double convention.
-- `css-property-syntax-invalid-name-start` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, inconsistent with the double quotes used elsewhere in the file.
-    - Current: `‘{ $snippet }’`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains a component name that starts with an invalid character.`
-    - Suggest: `“{ $snippet }”`
-    - Inconsistent with sibling strings, which convert ‘ ’ to “ ” per the locale's curly-double convention.
-- `css-property-syntax-unclosed-data-type-name` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, inconsistent with the double quotes used elsewhere in the file.
-    - Current: `‘{ $snippet }’`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unclosed data type name.`
-    - Suggest: `“{ $snippet }”`
-    - Inconsistent with sibling strings, which convert ‘ ’ to “ ” per the locale's curly-double convention.
-- `css-property-syntax-unexpected-eof` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, inconsistent with the double quotes used elsewhere in the file.
-    - Current: `‘{ $snippet }’`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ is incomplete.`
-    - Suggest: `“{ $snippet }”`
-    - Inconsistent with sibling strings, which convert ‘ ’ to “ ” per the locale's curly-double convention.
-- `css-property-syntax-unknown-data-type-name` — `dom/dom/layout.ftl` — Uses single curly quotes around the snippet, inconsistent with the double quotes used elsewhere in the file.
-    - Current: `‘{ $snippet }’`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unknown data type name.`
-    - Suggest: `“{ $snippet }”`
-    - Inconsistent with sibling strings, which convert ‘ ’ to “ ” per the locale's curly-double convention.
-- `css-property-syntax-unknown-data-type-name` — `dom/dom/layout.ftl` — Single quotes left unadapted around the snippet.
-    - Current: `descriptor ‘{ $snippet }’ contains an unknown`
-    - Source: `@property syntax descriptor ‘{ $snippet }’ contains an unknown data type name.`
-    - Suggest: `descriptor “{ $snippet }” contains an unknown`
-    - Same quote inconsistency as other css-property-syntax strings.
-- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — This string uses double quotes around the CSS property name, but the source and every sibling string use single curly quotes.
-    - Current: `“transform”`
-    - Source: `Animations of ‘transform’ on elements with SVG transforms cannot be run on the compositor`
-    - Suggest: `‘transform’`
-    - The source has ‘transform’, and all the other compositor animation warnings in this file keep ‘transform’ and ‘opacity’ in single quotes. Changing only this string makes it inconsistent with the rest.
 - `layout-image-map-rect-bounds-error` — `dom/dom/layout.ftl` — The quote that opens the format literal is a closing curly quote, not an opening one.
     - Current: `”left,top,right,bottom”`
     - Source: `The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.`
@@ -214,9 +152,21 @@ _Nothing in this category._
 
 _One line each in `locales/en-CA/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (13)
 
-_Nothing closed by the fixer._
+- `csp-ignoring-invalid-token` — `dom/dom/csp.ftl` — auto-suggest (2026-12-23, string 89105c8d): unreliable finding: The translation matches en-US exactly, including its single quotes, and quote usage around placeholders in this file is mixed, so this is a consistency preference rather than a confirmed defect.
+- `csp-obsolete-block-all-mixed-content` — `dom/dom/csp.ftl` — auto-suggest (2026-12-23, string 737d4eb8): unreliable finding: The translation matches en-US exactly, including its single quotes, and quote usage around placeholders in this file is mixed, so this is a consistency preference rather than a confirmed defect.
+- `css-media-query-expected-feature-name` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string d47a21dd): unreliable finding: Double curly quotes are the locale's dominant convention, and quote style around snippets in this file is mixed, so the change would be a preference.
+- `css-never-matching-host-selector` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string c8e0559b): unreliable finding: The translation matches en-US exactly, and snippet quote style in this file is mixed (siblings use both single and double), so this cannot be confirmed as a defect.
+- `css-property-inherits-invalid` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 2621fbbf): unreliable finding: The translation matches en-US exactly, and snippet quote style in this file is mixed, so this cannot be confirmed as a defect.
+- `css-property-syntax-expected-pipe` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 9204a36b): unreliable finding: The translation matches en-US exactly, and snippet quote style in this file is mixed, so this cannot be confirmed as a defect.
+- `css-property-syntax-invalid-name` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 80b37ba7): unreliable finding: The translation matches en-US exactly, and snippet quote style in this file is mixed, so this cannot be confirmed as a defect.
+- `css-property-syntax-invalid-name-start` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 12964c57): unreliable finding: The translation matches en-US exactly, and snippet quote style in this file is mixed, so this cannot be confirmed as a defect.
+- `css-property-syntax-unclosed-data-type-name` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 220e6ab1): unreliable finding: The translation matches en-US exactly, and snippet quote style in this file is mixed, so this cannot be confirmed as a defect.
+- `css-property-syntax-unexpected-eof` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 575f08a4): The single curly quotes are identical to the en-US source, and en-CA uses curly single quotes elsewhere (101 times), so nothing here is wrong.
+- `css-property-syntax-unknown-data-type-name` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 3748da2c): The single curly quotes are identical to the en-US source, and en-CA uses curly single quotes elsewhere, so nothing here is wrong.; Same as above: the quotes match the en-US source exactly and are a style en-CA uses.
+- `css-property-syntax-unknown-data-type-name` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 3748da2c): The single curly quotes are identical to the en-US source, and en-CA uses curly single quotes elsewhere, so nothing here is wrong.; Same as above: the quotes match the en-US source exactly and are a style en-CA uses.
+- `layout-compositor-animation-warning-transform-svg` — `dom/dom/layout.ftl` — auto-suggest (2026-12-23, string 7b408b1e): unreliable finding: Curly double quotes are the majority en-CA convention (916 vs 101), and the findings disagree on what the sibling strings do, so switching to single quotes would only be a style preference.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/en-CA/dismissed.txt` brings the finding back now._
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 10 of 14,726 |
+| **Strings reviewed this run** | 19 of 14,745 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for ar: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The phrase "parsing { $attribute } attribute" is translated as "the parsing attribute { $attribute }", which turns the action into a kind of attribute.
-    - Current: `لصفة التحليل { $attribute }`
-    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
-    - Suggest: `أثناء تحليل الصفة { $attribute }`
-    - The en-US means the unexpected value turned up while the attribute { $attribute } was being parsed. "لصفة التحليل" reads as "for the attribute of parsing", so it names a nonexistent "parsing attribute" instead of describing the parse of the named attribute.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -48,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 358 |
-| Strings | 14,726 |
-| Missing strings | 4,306 |
+| Files | 359 |
+| Strings | 14,745 |
+| Missing strings | 4,310 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 8 |
 | Files with no en-US counterpart | 0 |
@@ -67,7 +63,7 @@ _Nothing retired._
 
 ### Completeness
 
-**4,306 strings** are not translated yet, concentrated in:
+**4,310 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 383
 - `browser/browser/aiWindow.ftl` — 342
@@ -115,13 +111,13 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (441)
+## 3. Open findings (438)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 193 |
-| 2 | Wrong content (says something other than the English) | 156 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 191 |
+| 2 | Wrong content (says something other than the English) | 155 |
 | 3 | Degraded language (grammar, spelling, terminology) | 71 |
 | 4 | Cosmetic (typography, spacing) | 21 |
 
@@ -1219,7 +1215,7 @@ _Nothing reported._
     - Source: `Clears things like names, emails, and other items you enter in forms`
     - Suggest: `يمحو بيانات مثل الأسماء`
     - The correct form is يمحو, as written in sanitize-dialog-title2 (امحُ is the imperative, not the present).
-- _…and 71 more; see `state/` for the full list._
+- _…and 68 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1451,8 +1447,10 @@ _Nothing dismissed._
 
 _One line each in `locales/ar/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (7)
+### Closed by the fixer (10)
 
+- `InvalidChild` — `dom/chrome/mathml/mathml.properties` — auto-suggest (2026-12-23, string e9154879): unreliable finding: رقْم, written with a deliberate sukun, is used for markup consistently across several MathML strings, so it looks like a chosen term rather than a mistake.
+- `colorway-removal-notice-message` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string 54ce27ee): unreliable finding: The ar tree is split on quotes (96 straight-double vs 94 curly-double), so straight quotes are not a clear defect.
 - `menu-profiles-manage-profiles` — `browser/browser/menubar.ftl` — auto-suggest (2026-11-30, string 45f759a2): unreliable finding: The sibling strings cannot be seen to confirm the term conflict; ملفات الإعدادات is plausibly an established rendering.
 - `menu-view-full-zoom` — `browser/browser/menubar.ftl` — auto-suggest (2026-11-30, string 62220656): unreliable finding: The Zoom In string is not visible to confirm the duplication; the label is plausibly acceptable.
 - `mr2022-onboarding-pin-primary-button-label` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-11-30, string 3d512126): unreliable finding: The choice between التصريفة and الإرساء is terminological preference; التصريفة is also used elsewhere.
@@ -1460,6 +1458,7 @@ _One line each in `locales/ar/dismissed.txt`. Delete the line and the finding re
 - `protections-panel-cookie-banner-blocker-header` — `browser/browser/protectionsPanel.ftl` — auto-suggest (2026-11-30, string 577df2d1): unreliable finding: The tree uses both terms for cookies, and the feature name may deliberately use the newer term.
 - `sanitize-dialog-title2` — `browser/browser/sanitize.ftl` — auto-suggest (2026-11-30, string b13be485): unreliable finding: The tree uses both terms for cookies, so which one this title should use is a terminology choice for the ar team.
 - `site-data-removing-header` — `browser/browser/preferences/siteDataSettings.ftl` — auto-suggest (2026-11-30, string eafd0e51): unreliable finding: The tree uses both terms for cookies, and this header matches the two strings next to it, so changing only this one would add inconsistency.
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — auto-suggest (2026-12-23, string 71324c48): The translation quotes "الوضع المحلي", which matches the label; باستخدام is not inside quotes.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ar/dismissed.txt` brings the finding back now._
 

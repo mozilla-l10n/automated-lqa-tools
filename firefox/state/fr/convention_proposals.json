@@ -1,9 +1,9 @@
 {
- "input": "86c65df75d686ff42f2e4760b7ea4efc94ddd98b3663f0a960978c488a36e66a",
- "date": "2026-12-21",
+ "input": "afed1630468ac88fa8c6b1850220eb4a0a01c0b10c96d6adc955d158b9ac25c9",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "Accesskey strings (IDs such as `…-link-3.accesskey`, `markup-context-menu-paste-inner-html` accesskey attributes) hold only the single shortcut character. Do not raise findings about the wording of the associated label on an accesskey string, and do not propose a \"fix\" that repeats the existing key. If the label's wording is wrong, report it on the label string itself. On an accesskey string, only report a problem with the key character itself. Examples: the accesskey \"M\" for main-context-menu-bookmark-link-3 was flagged for the label's \"this page\" wording; the accesskeys \"i\" and \"e\" for markup-context-menu-paste-inner-html / paste-outer-html and \"C\" for text-action-copy-clean-link-to-highlight-2 were flagged for label wording, and each suggestion was identical to the original.",
+   "rule": "Access-key-only strings (IDs ending in an accesskey entry whose value is a single letter, e.g. main-context-menu-bookmark-link-3 = “M”) do not contain the label text. Do not raise findings about the wording of the associated label on these strings, and never propose a ‘fix’ that leaves the access key unchanged. Examples: markup-context-menu-paste-inner-html (“i”), markup-context-menu-paste-outer-html (“e”), text-action-copy-clean-link-to-highlight-2 (“C”). Each was flagged for label wording (e.g. “this page”), and the suggested fix was the same letter as before.",
    "support": [
     {
      "project": "firefox",

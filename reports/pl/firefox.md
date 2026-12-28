@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 18,617 |
+| **Strings reviewed this run** | 19 of 18,636 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for pl: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `places-bookmarks-menu-folder-title` — `toolkit/toolkit/places/places.ftl` — "Menu Zakładki" uses the nominative case instead of the genitive "zakładek" and capitalizes the noun for no reason.
+    - Current: `Menu Zakładki`
+    - Source: `Bookmarks Menu`
+    - Suggest: `Menu zakładek`
+    - "Bookmarks Menu" means the menu of bookmarks, which in Polish takes the genitive plural: "Menu zakładek". The sibling folder names are lower-case ("Pasek zakładek", "Pozostałe zakładki"), and nominative "Zakładki" after "Menu" is ungrammatical.
+- `identity-extension-tooltip` — `browser/browser/browser.ftl` — The impersonal form "Wczytano" is used with a "przez" agent phrase, which standard Polish grammar doesn't allow.
+    - Current: `Wczytano przez rozszerzenie`
+    - Source: `Loaded by extension: { $extensionName }`
+    - Suggest: `Wczytane przez rozszerzenie`
+    - Impersonal -no/-to forms can't take an agent introduced by "przez". The participle "Wczytane" (the page was loaded by the extension) is the correct construction.
 
 ### ✅ Fixed since the last run (0)
 
@@ -44,9 +53,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,617 |
-| Missing strings | 415 |
+| Files | 366 |
+| Strings | 18,636 |
+| Missing strings | 419 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -63,7 +72,7 @@ _Nothing retired._
 
 ### Completeness
 
-**415 strings** are not translated yet, concentrated in:
+**419 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 133
 - `browser/browser/customWidgets.ftl` — 45
@@ -94,7 +103,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | apostrophe | `straight` 1 | **straight** |
 | ellipsis | `char` 458 | **char** |
 | dash | `em` 141, `en` 14 | **em** |
-| nbsp | `total` 5593, `narrow` 3, `before-punctuation` 39, `space-before-punctuation` 14 | **total** |
+| nbsp | `total` 5595, `narrow` 3, `before-punctuation` 39, `space-before-punctuation` 14 | **total** |
 | register | `informal` 85 | **informal** |
 
 ---
@@ -105,14 +114,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (78)
+## 3. Open findings (80)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 8 |
 | 2 | Wrong content (says something other than the English) | 44 |
-| 3 | Degraded language (grammar, spelling, terminology) | 23 |
+| 3 | Degraded language (grammar, spelling, terminology) | 25 |
 | 4 | Cosmetic (typography, spacing) | 3 |
 
 ### A. Functional, markup, variables & plurals
@@ -440,6 +449,11 @@ _Nothing reported._
     - Source: `label: Learn from browsing in Classic and { -smart-window-brand-name }`
     - Suggest: `Ucz się z przeglądania w oknach klasycznych i { -smart-window-brand-name }`
     - "Classic" here names the Classic window mode; the Polish leaves a plural adjective with no noun, which is ungrammatical and unintelligible.
+- `identity-extension-tooltip` — `browser/browser/browser.ftl` — The impersonal form "Wczytano" is used with a "przez" agent phrase, which standard Polish grammar doesn't allow.
+    - Current: `Wczytano przez rozszerzenie`
+    - Source: `Loaded by extension: { $extensionName }`
+    - Suggest: `Wczytane przez rozszerzenie`
+    - Impersonal -no/-to forms can't take an agent introduced by "przez". The participle "Wczytane" (the page was loaded by the extension) is the correct construction.
 - `perm-geolocation-needs-system-setting` — `browser/browser/permissions.ftl` — The verb "udzielić" needs the genitive, but the translation has the accusative "uprawnienie".
     - Current: `Udziel przeglądarce { -brand-short-name } uprawnienie do korzystania`
     - Source: `This will open system location settings. Please grant location permission to { -brand-short-name }.`
@@ -457,6 +471,11 @@ _Nothing reported._
     - The en-US "combo box list" is the drop-down list of a single combo box (cf. "opcja pola combo" for combo box option); "lista pól combo" means a list of several combo boxes.
 - `temporary-override` — `security/manager/security/certificates/certManager.ftl` — the two values of one column mix an adverbial phrase and an adjective: "Na stałe" / "Tymczasowy". → "Stały" / "Tymczasowy" (both agreeing with wyjątek).
     - Source: `Temporary`
+- `places-bookmarks-menu-folder-title` — `toolkit/toolkit/places/places.ftl` — "Menu Zakładki" uses the nominative case instead of the genitive "zakładek" and capitalizes the noun for no reason.
+    - Current: `Menu Zakładki`
+    - Source: `Bookmarks Menu`
+    - Suggest: `Menu zakładek`
+    - "Bookmarks Menu" means the menu of bookmarks, which in Polish takes the genitive plural: "Menu zakładek". The sibling folder names are lower-case ("Pasek zakładek", "Pozostałe zakładki"), and nominative "Zakładki" after "Menu" is ungrammatical.
 
 ### D. Terminology, register & consistency
 

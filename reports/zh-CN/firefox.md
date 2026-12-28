@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `cecab41b2b34` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `cecab41b2b34` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 18,441 |
+| **Strings reviewed this run** | 19 of 18,460 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,28 +18,9 @@ Also for zh-CN: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (0)
 
-- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — The string has a typo (是 for 时) and a repeated 的.
-    - Current: `属性是遇到预期外的的值`
-    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
-    - Suggest: `属性时遇到预期外的值`
-    - 'Parsing … attribute' should read 解析…属性时 (when parsing). '是' is a homophone typo, and '的的' repeats the word.
-- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
-    - Current: `'{ $attribute }' 属性的值 '{ $value }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
-    - Suggest: `“{ $attribute }”属性的值“{ $value }”`
-    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
-    - Current: `'{ $attribute }' 属性的值 '{ $value }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `“{ $attribute }”属性的值“{ $value }”`
-    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Uses straight ASCII single quotes where zh-CN uses fullwidth curly quotes.
-    - Current: `'{ $value }'`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `“{ $value }”`
-    - The locale convention is fullwidth curly double quotes, and the source uses curly quotes.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -63,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,441 |
-| Missing strings | 591 |
+| Files | 366 |
+| Strings | 18,460 |
+| Missing strings | 595 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -82,7 +63,7 @@ _Nothing retired._
 
 ### Completeness
 
-**591 strings** are not translated yet, concentrated in:
+**595 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 195
 - `browser/browser/ipProtection.ftl` — 71
@@ -113,7 +94,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | apostrophe | `typographic` 59, `straight` 22 | _mixed_ |
 | ellipsis | `char` 431, `ascii` 11 | **char** |
 | dash | `em` 61, `en` 2 | **em** |
-| fullwidth | `punctuation` 10019 | **punctuation** |
+| fullwidth | `punctuation` 10022 | **punctuation** |
 | register | `informal` 28, `formal` 1663 | **formal** |
 
 ---
@@ -125,14 +106,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (176)
+## 3. Open findings (167)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 4 |
 | 2 | Wrong content (says something other than the English) | 52 |
-| 3 | Degraded language (grammar, spelling, terminology) | 36 |
+| 3 | Degraded language (grammar, spelling, terminology) | 27 |
 | 4 | Cosmetic (typography, spacing) | 84 |
 
 ### A. Functional, markup, variables & plurals
@@ -509,30 +490,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `description: Ready for a variety of tasks. Full name: { $model } by { $ownerName } label: { $shortName }`
     - Suggest: `{ $ownerName } 的 { $model }`
     - Only the variables are untranslatable. "by" is ordinary English text and should be rendered in Chinese.
-- `smartwindow-footer-history` — `browser/browser/aiWindow.ftl` — The same source word "History" is rendered inconsistently as 历史记录 (aria-label/tooltip) and 历史 (label).
-    - Current: `label: 历史`
-    - Source: `aria-label: History label: History tooltiptext: History`
-    - Suggest: `label: 历史记录`
-    - en-US uses the identical string for all three attributes; zh-CN uses 历史记录 elsewhere for History, so the visible label should match.
 - `refresh-unused-profile-infobar-message` — `browser/browser/newtab/asrouter.ftl` — Uses informal 你 instead of the locale's formal 您, inconsistent with the parallel string refresh-reinstalled-profile-infobar-message.
     - Current: `看起来你有一段时间没有打开`
     - Source: `It looks like you haven’t started { -brand-short-name } in a while. Do you want to clean it up for a fresh, like-new experience? And by the way, welcome back!`
     - Suggest: `看起来您有一段时间没有打开`
     - The zh-CN convention is the formal 您; the adjacent string refresh-reinstalled-profile-infobar-message uses 您, so this mixes registers.
-- `onboarding-many-tabs-title` — `browser/browser/newtab/onboarding.ftl` — onboarding-many-tabs-title (onboarding.ftl) — "你的标签，由你而定" → 您.
-    - Source: `Your tabs, your way`
-    - Suggest: `您.`
 - `browsing-protection-group2` — `browser/browser/preferences/preferences.ftl` — deceptive content: security-browsing-protection 欺诈内容 vs browsing-protection-group2 诈骗内容 — pick one.
     - Source: `description: Dangerous sites and downloads can put your data and device at risk. { -brand-short-name } automatically blocks them, and warns you about risky or unwanted software. label: Deceptive content and dangerous so…`
 - `cfr-protections-panel-body` — `browser/browser/protectionsPanel.ftl` — "你的数据只由你掌握。…可保护您…" mixes 你/您 → use 您 throughout.
     - Source: `Keep your data to yourself. { -brand-short-name } protects you from many of the most common trackers that follow what you do online.`
     - Suggest: `use 您 throughout.`
-- `reload-tab` — `browser/browser/tabContextMenu.ftl` — reload: reload-tab / reload-tabs (tabContextMenu.ftl) use 刷新 vs 重新加载 elsewhere → 重新加载.
-    - Source: `accesskey: R label: Reload Tab`
-    - Suggest: `重新加载.`
-- `reload-tabs` — `browser/browser/tabContextMenu.ftl` — reload: reload-tab / reload-tabs (tabContextMenu.ftl) use 刷新 vs 重新加载 elsewhere → 重新加载.
-    - Source: `accesskey: R label: Reload Tabs`
-    - Suggest: `重新加载.`
 - `un-survey-checkbox-label` — `browser/installer/custom.ftl` — Informal 你 is used where the locale and the rest of the installer use the formal 您.
     - Current: `告诉 Mozilla 你为什么卸载`
     - Source: `Tell Mozilla why you uninstalled { $BrandShortName }`
@@ -590,29 +557,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Non-space character inside “noscript” inside “head”.`
     - Suggest: `非空白字符`
     - 字元 is Taiwan usage. zh-CN uses 字符.
-- `download-cert-message-desc` — `security/manager/security/pippki/pippki.ftl` — Certificate Authority: download-cert-message 认证机构 vs download-cert-message-desc/edit-trust-ca 颁发机构 → 颁发机构.
-    - Source: `Before trusting this CA for any purpose, you should examine its certificate and its policy and procedures (if available).`
-    - Suggest: `颁发机构.`
-- `user-context-add-container2` — `toolkit/toolkit/global/contextual-identity.ftl` — "container" is rendered as 「身份」 instead of the established zh-CN term 「容器」.
-    - Current: `添加新身份`
-    - Source: `label: Add new container`
-    - Suggest: `添加新容器`
-    - Firefox Container Tabs are consistently translated as 容器标签页/容器 in zh-CN; 身份 names a different concept and is inconsistent with the rest of the container UI.
-- `user-context-add-container2-panel-item` — `toolkit/toolkit/global/contextual-identity.ftl` — "container" is rendered as 「身份」 instead of the established zh-CN term 「容器」.
-    - Current: `添加新身份`
-    - Source: `Add new container`
-    - Suggest: `添加新容器`
-    - Inconsistent with the zh-CN term 容器 used for Firefox container tabs.
-- `user-context-manage-containers2` — `toolkit/toolkit/global/contextual-identity.ftl` — "containers" is rendered as 「身份」 instead of the established zh-CN term 「容器」.
-    - Current: `管理身份`
-    - Source: `label: Manage containers`
-    - Suggest: `管理容器`
-    - Firefox Container Tabs are consistently translated as 容器 in zh-CN; 身份 names a different concept.
-- `user-context-manage-containers2-panel-item` — `toolkit/toolkit/global/contextual-identity.ftl` — "containers" is rendered as 「身份」 instead of the established zh-CN term 「容器」.
-    - Current: `管理身份`
-    - Source: `Manage containers`
-    - Suggest: `管理容器`
-    - Inconsistent with the zh-CN term 容器 used for Firefox container tabs.
 
 ### E. Typography, punctuation & spacing
 
@@ -882,10 +826,19 @@ _Nothing dismissed._
 
 _One line each in `locales/zh-CN/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (4)
+### Closed by the fixer (13)
 
 - `about-webrtc-aec-logging-unavailable-sandbox` — `toolkit/toolkit/about/aboutWebrtc.ftl` — auto-suggest (2026-11-30, string 6ee93ea0): unreliable finding: CJK–Latin spacing is not a recorded zh-CN convention and unspaced mixing is acceptable; adding spaces would be stylistic.
 - `autofill-country-warning-message-2` — `browser/browser/preferences/formAutofill.ftl` — auto-suggest (2026-11-30, string f6b221e8): unreliable finding: A full sentence ending in 。 is normal Chinese punctuation; not clearly a defect.
+- `download-cert-message-desc` — `security/manager/security/pippki/pippki.ftl` — auto-suggest (2026-12-23, string 8c8c7349): This string already uses 颁发机构, the term the finding recommends; the inconsistency lies in download-cert-message, not here.
+- `onboarding-many-tabs-title` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string 137db2aa): unreliable finding: The tagline consistently uses 你 with no 你/您 mix, and the locale only flags mixing; informal marketing taglines occur in the tree.
+- `reload-tab` — `browser/browser/tabContextMenu.ftl` — auto-suggest (2026-12-23, string fce28455): unreliable finding: 刷新标签页 is a natural, established rendering of Reload Tab, and the finding cites no evidence of the conflicting usage.
+- `reload-tabs` — `browser/browser/tabContextMenu.ftl` — auto-suggest (2026-12-23, string fce28455): unreliable finding: 刷新标签页 is a natural, established rendering of Reload Tabs, and the finding cites no evidence of the conflicting usage.
+- `smartwindow-footer-history` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string 259a5ad4): unreliable finding: A shorter visible label 历史 for a footer button alongside a fuller tooltip/aria-label is a plausible deliberate choice, not an error.
+- `user-context-add-container2` — `toolkit/toolkit/global/contextual-identity.ftl` — auto-suggest (2026-12-23, string 5f1a32d1): unreliable finding: zh-CN Firefox appears to call contextual identities/containers 身份 throughout (e.g. 身份标签页), so 身份 here may well be the established term; this can't be confirmed as an error.
+- `user-context-add-container2-panel-item` — `toolkit/toolkit/global/contextual-identity.ftl` — auto-suggest (2026-12-23, string 9c464b95): unreliable finding: zh-CN Firefox appears to call containers 身份 throughout (e.g. 身份标签页), so this can't be confirmed as an inconsistency.
+- `user-context-manage-containers2` — `toolkit/toolkit/global/contextual-identity.ftl` — auto-suggest (2026-12-23, string 5de03def): unreliable finding: zh-CN Firefox appears to call containers 身份 throughout (e.g. 身份标签页), so this can't be confirmed as an inconsistency.
+- `user-context-manage-containers2-panel-item` — `toolkit/toolkit/global/contextual-identity.ftl` — auto-suggest (2026-12-23, string cf4abff2): unreliable finding: zh-CN Firefox appears to call containers 身份 throughout (e.g. 身份标签页), so this can't be confirmed as an inconsistency.
 - `webconsole-console-api-disabled` — `devtools/shared/webconsole.ftl` — auto-suggest (2026-11-30, string 77d030eb): unreliable finding: Half-width parentheses and commas around a list of Latin code identifiers are commonly accepted in zh-CN; the change is stylistic.
 - `xslt-parse-failure` — `dom/dom/xslt.ftl` — auto-suggest (2026-11-30, string 36f155d7): unreliable finding: 样式表单 is an established, if less common, rendering of 'stylesheet'; this is a terminology preference, not a typography defect.
 

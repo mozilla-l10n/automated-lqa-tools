@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "fr",
-  "prose_chunks": 20143,
-  "strings": 19197
+  "prose_chunks": 20166,
+  "strings": 19220
  },
  "apostrophe": {
   "straight": 16,
-  "typographic": 6098
+  "typographic": 6101
  },
  "dash": {
   "em": 52,
@@ -24,10 +24,10 @@
   "open-question": 0
  },
  "nbsp": {
-  "before-punctuation": 2065,
+  "before-punctuation": 2068,
   "narrow": 0,
   "space-before-punctuation": 1,
-  "total": 5135
+  "total": 5140
  },
  "quotes": {
   "curly-double": 4,

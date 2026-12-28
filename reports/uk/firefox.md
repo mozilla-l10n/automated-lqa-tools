@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 44 of 17,293 |
+| **Strings reviewed this run** | 177 of 17,454 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,17 +18,81 @@ Also for uk: [Firefox for Android](android.md) · [Focus for Android](focus_andr
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (4)
 
-- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — The XML term "prolog" is left in English inside a Ukrainian sentence, where it can't be declined.
-    - Current: `за межами prolog`
-    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
-    - Suggest: `за межами прологу`
-    - The developer comment explains that the prolog is the part of an XML document before the root element. It is an ordinary term, not a keyword or code identifier, and the standard Ukrainian word is "пролог". Leaving it in Latin script breaks the grammar of the phrase.
+- `newtab-privacy-message-info-4` — `browser/browser/newtab/newtab.ftl` — The phrase "by default" is dropped, so the message no longer says protection is on by default.
+    - Current: `це вибір захисту приватності`
+    - Source: `Choosing { -brand-short-name } means choosing protection by default.`
+    - Suggest: `це вибір типового захисту`
+    - The en-US point is that protection comes by default ("protection by default"). The Ukrainian only says "choosing privacy protection", which loses that point.
+- `newtab-privacy-empty-state` — `browser/browser/newtab/newtab.ftl` — "Keeping more of your activity private" becomes "keeping your activity private", which claims full privacy.
+    - Current: `зберігаючи приватність вашої активності`
+    - Source: `{ -brand-short-name } automatically blocks trackers, keeping more of your activity private.`
+    - Suggest: `зберігаючи вашу активність приватнішою`
+    - The en-US deliberately hedges with "more of" because blocking trackers does not make all activity private. The Ukrainian drops the hedge and implies complete privacy.
+- `plugins-openh264-description` — `toolkit/toolkit/about/aboutAddons.ftl` — "to comply with the WebRTC specification" is rendered as "to interact with the specification".
+    - Current: `для взаємодії зі специфікацією WebRTC`
+    - Source: `This plugin is automatically installed by Mozilla to comply with the WebRTC specification and to enable WebRTC calls with devices that require the H.264 video codec. Visit https://www.openh264.org/ to view the codec sou…`
+    - Suggest: `для дотримання специфікації WebRTC`
+    - en-US says the plugin is installed to comply with (conform to) the WebRTC specification; "взаємодії" means interaction, which is a different meaning.
+- `multi-cta-fox-doodle-msix-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — Straight double quotes are used around "Пуск" instead of the locale's curly double quotes.
+    - Current: `"Пуск"`
+    - Source: `Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and pin it to your taskbar and Start menu.`
+    - Suggest: `“Пуск”`
+    - The locale convention is curly double quotes; straight quotes deviate from it.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (10)
 
-_Nothing was fixed._
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — There is an extra comma before "або" where it joins two predicates of the same clause.
+    - Current: `жодною програмою, або не дозволений`
+    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
+    - Suggest: `жодною програмою або не дозволений`
+    - Ukrainian punctuation rules put no comma before a single "або" joining two predicates of the same clause ("не пов'язаний… або не дозволений…").
+- `menu-edit-bidi-switch-text-direction` — `browser/browser/menubar.ftl` — “Switch Text Direction” is rendered identically to “Switch Page Direction”.
+    - Current: `Перемкнути напрям тексту на сторінці`
+    - Source: `accesskey: w label: Switch Text Direction`
+    - Suggest: `Перемкнути напрям тексту`
+    - The Edit-menu command switches the direction of text in the focused field, not of the page; the added “на сторінці” duplicates menu-view-bidi-switch-page-direction, leaving the two distinct commands indistinguishable.
+- `multi-cta-fox-doodle-msix-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — Wrong case after "закріпіть на": accusative instead of locative.
+    - Current: `закріпіть його на панель завдань і в меню Пуск`
+    - Source: `Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and pin it to your taskbar and Start menu.`
+    - Suggest: `закріпіть його на панелі завдань і в меню Пуск`
+    - Same agreement error as in multi-cta-fox-doodle-privacy-focused-subtitle; "закріпити" requires "на панелі завдань", the form used throughout the rest of the file.
+- `multi-cta-fox-doodle-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — Wrong case after "закріпіть на": accusative instead of locative.
+    - Current: `закріпіть його на панель завдань`
+    - Source: `{$sel_1 ->} [macos] Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and keep it in your Dock. [other] Keep your favorite privacy-focuse…`
+    - Suggest: `закріпіть його на панелі завдань`
+    - "Закріпити" (to pin something somewhere) governs the locative: "на панелі завдань", as used everywhere else in this file (spotlight-pin-primary-button, multi-cta-fox-doodle-pin-checkbox, windows-10-eos-challenger-pin-callout-subtitle).
+- `windows-10-eos-challenger-sync-callout-subtitle` — `browser/browser/newtab/asrouter.ftl` — Dangling adverbial participle: its subject does not match the main clause.
+    - Current: `Створивши резервну копію закладок і паролів { -brand-product-name }, вам буде легше перенести улюблений браузер на інший пристрій.`
+    - Source: `When you back up your { -brand-product-name } bookmarks and passwords, it’s easier to bring the browser you chose to your next device.`
+    - Suggest: `Якщо ви створите резервну копію закладок і паролів { -brand-product-name }, вам буде легше перенести улюблений браузер на інший пристрій.`
+    - A дієприслівниковий зворот must share its subject with the main clause; here the main clause is impersonal ("вам буде легше"), so the participle has no valid subject.
+- `fx-backup-confirmation-screen-easy-setup-item-text-1` — `browser/browser/newtab/onboarding.ftl` — Case disagreement in the list after the impersonal "Включено".
+    - Current: `Включено закладки, історія, налаштування та інші дані`
+    - Source: `Bookmarks, history, settings, and other data included`
+    - Suggest: `Включено закладки, історію, налаштування та інші дані`
+    - The impersonal predicate "включено" takes the accusative; "історія" is nominative and does not agree with the surrounding accusative items.
+- `autofill-card-billing-address` — `browser/browser/preferences/formAutofill.ftl` — Adjective does not agree with the feminine noun “адреса”.
+    - Current: `autofill-card-billing-address = Платіжний адреса`
+    - Source: `Billing Address`
+    - Suggest: `autofill-card-billing-address = Платіжна адреса`
+    - Gender agreement error: feminine “адреса” requires “Платіжна”.
+- `autofill-card-billing-address-2` — `browser/browser/preferences/formAutofill.ftl` — Adjective does not agree with the feminine noun “адреса”.
+    - Current: `Платіжний адреса`
+    - Source: `label: Billing address`
+    - Suggest: `Платіжна адреса`
+    - “адреса” is feminine, so the attribute must be “Платіжна”, not the masculine “Платіжний”. Same error appears in autofill-card-billing-address.
+- `fxa-qrcode-pair-step3` — `browser/browser/preferences/fxaPairDevice.ftl` — The word “Cканувати” starts with a Latin “C” instead of the Cyrillic “С”.
+    - Current: `<strong>Cканувати</strong>`
+    - Source: `3. Tap <strong>Ready to Scan</strong> and hold your phone over this code`
+    - Suggest: `<strong>Сканувати</strong>`
+    - The first character is U+0043 LATIN CAPITAL LETTER C, not U+0421 CYRILLIC CAPITAL LETTER ES; this is the only mixed-script word in the whole preferences partition and breaks search, spell check and font rendering of the word.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Усувати проблеми з сайтами” but the string it names, `trustpanel-fix-site-issue-button`, reads “Усунути проблему з сайтом”
+    - Current: `heading: Увага! Деякі сайти можуть не працювати належним чином. message: Деякі сайти вбудовують елементи стеження у свої функції та вміст. Коли { -brand-short-name } блокує їх, сайт здається пошкодженим. Скористайтеся ф…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Усунути проблему з сайтом`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -48,43 +112,42 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 363 |
-| Strings | 17,293 |
-| Missing strings | 1,739 |
+| Files | 365 |
+| Strings | 17,454 |
+| Missing strings | 1,601 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 3 |
+| Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 1 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 3 |
+| Text quoting a UI label that no longer matches | 2 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 3 |
 | Markup & `data-l10n-name` defects | 1 |
-| Typography deviations from this locale's own norm | 96 |
+| Typography deviations from this locale's own norm | 97 |
 
 ### Completeness
 
-**1,739 strings** are not translated yet, concentrated in:
+**1,601 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 396
-- `browser/browser/aiWindow.ftl` — 212
+- `browser/browser/newtab/newtab.ftl` — 319
+- `browser/browser/aiWindow.ftl` — 211
 - `browser/browser/preferences/preferences.ftl` — 106
 - `browser/browser/newtab/onboarding.ftl` — 89
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 61
-- `browser/browser/customWidgets.ftl` — 45
+- `browser/browser/customWidgets.ftl` — 43
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 37
-- `toolkit/toolkit/neterror/netError.ftl` — 33
-- `browser/browser/newtab/asrouter.ftl` — 33
+- `toolkit/toolkit/neterror/netError.ftl` — 32
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 31
 - `browser/browser/sidebar.ftl` — 31
+- `browser/browser/genai.ftl` — 29
 - `toolkit/toolkit/formautofill/formAutofill.ftl` — 28
 
 **Files absent from the locale:**
 
-- `browser/browser/customWidgets.ftl`
 - `browser/browser/windowLock.ftl`
 - `toolkit/toolkit/pdfviewer/embedFallback.ftl`
 
@@ -96,30 +159,39 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 672, `curly-single` 162, `straight-double` 149 | **curly-double** |
-| apostrophe | `typographic` 182, `straight` 845 | **straight** |
+| quotes | `curly-double` 672, `curly-single` 162, `straight-double` 150 | **curly-double** |
+| apostrophe | `typographic` 182, `straight` 850 | **straight** |
 | ellipsis | `char` 445, `ascii` 4 | **char** |
-| dash | `em` 14, `en` 110 | **en** |
+| dash | `em` 14, `en` 115 | **en** |
 | nbsp | `total` 7, `space-before-punctuation` 8 | _mixed_ |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **typography — 96 strings** — 96 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `ForgotFileEnctypeWarning`, `ForgotPostWarning`, `FullscreenDeniedContainerNotAllowed`, `FullscreenDeniedPiP`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LoadingMixedActiveContent2` …and 82 more
+- **typography — 97 strings** — 97 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `ForgotFileEnctypeWarning`, `ForgotPostWarning`, `FullscreenDeniedContainerNotAllowed`, `FullscreenDeniedPiP`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError`, `IneligibleResource`, `LoadingMixedActiveContent2` …and 83 more
 
 ---
 
-## 3. Open findings (316)
+## 3. Open findings (305)
 
+> **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
+
+- `newtab-privacy-empty-state` — `browser/browser/newtab/newtab.ftl` — "Keeping more of your activity private" becomes "keeping your activity private", which claims full privacy.
+    - Current: `зберігаючи приватність вашої активності`
+    - Source: `{ -brand-short-name } automatically blocks trackers, keeping more of your activity private.`
+    - Suggest: `зберігаючи вашу активність приватнішою`
+    - The en-US deliberately hedges with "more of" because blocking trackers does not make all activity private. The Ukrainian drops the hedge and implies complete privacy.
+
+_Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 101 |
-| 2 | Wrong content (says something other than the English) | 147 |
-| 3 | Degraded language (grammar, spelling, terminology) | 51 |
-| 4 | Cosmetic (typography, spacing) | 17 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 93 |
+| 2 | Wrong content (says something other than the English) | 148 |
+| 3 | Degraded language (grammar, spelling, terminology) | 49 |
+| 4 | Cosmetic (typography, spacing) | 15 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -452,6 +524,16 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Keep unlimited bandwidth after August 31, with 300+ locations on 5 devices to make your browsing harder to trace back to you.`
     - Suggest: `із понад 300 розташуваннями`
     - The en-US says 300+ (more than 300) locations, but the Ukrainian says exactly 300, which understates the offer.
+- `newtab-privacy-empty-state` — `browser/browser/newtab/newtab.ftl` — "Keeping more of your activity private" becomes "keeping your activity private", which claims full privacy.
+    - Current: `зберігаючи приватність вашої активності`
+    - Source: `{ -brand-short-name } automatically blocks trackers, keeping more of your activity private.`
+    - Suggest: `зберігаючи вашу активність приватнішою`
+    - The en-US deliberately hedges with "more of" because blocking trackers does not make all activity private. The Ukrainian drops the hedge and implies complete privacy.
+- `newtab-privacy-message-info-4` — `browser/browser/newtab/newtab.ftl` — The phrase "by default" is dropped, so the message no longer says protection is on by default.
+    - Current: `це вибір захисту приватності`
+    - Source: `Choosing { -brand-short-name } means choosing protection by default.`
+    - Suggest: `це вибір типового захисту`
+    - The en-US point is that protection comes by default ("protection by default"). The Ukrainian only says "choosing privacy protection", which loses that point.
 - `origin-controls-state-blocked-by-mozilla` — `browser/browser/originControls.ftl` — "Не дозволено { -vendor-short-name }" reads in Ukrainian as "not allowed to Mozilla" rather than "not allowed by Mozilla".
     - Current: `Не дозволено { -vendor-short-name } на цьому сайті`
     - Source: `Not allowed by { -vendor-short-name } on this site`
@@ -712,17 +794,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Non-space in “colgroup” when parsing fragment.`
     - Suggest: `Непробільний символ у “colgroup”`
     - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
-- `html-parser-error-non-space-in-frameset` — `dom/dom/htmlparser.ftl` — "Non-space" is translated as "no space", which reverses the meaning.
-    - Current: `Немає пробілу в “frameset”.`
-    - Source: `Non-space in “frameset”.`
-    - Suggest: `Непробільний символ у “frameset”.`
-    - The error is about non-whitespace characters being present. The Ukrainian says a space is missing.
-- `html-parser-error-start-tag-with-select-open` — `dom/dom/htmlparser.ftl` — The Ukrainian says the start tag is open, when it is "select" that is open.
-    - Current: `Відкритий початковий тег “{ $name }” з “select”.`
-    - Source: `“{ $name }” start tag with “select” open.`
-    - Suggest: `Початковий тег “{ $name }” при відкритому “select”.`
-    - The source means a start tag was seen while a select element was open. The translation attaches "open" to the wrong element.
-- _…and 20 more; see `state/` for the full list._
+- _…and 23 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -1019,31 +1091,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{$count ->} [1] This will remove the password saved to { -brand-short-name } on all your synced devices. This will also remove any breach alerts that appear here. You cannot undo this action. [other] This will remove al…`
     - Suggest: `[1] Ця дія призведе до вилучення пароля, збереженого у { -brand-short-name }, на всіх синхронізованих пристроях`
     - en-US uses the singular "the password" in the [1] variant, and the non-synced counterpart about-logins-confirm-remove-all-dialog-message2 correctly uses "пароля" there; this variant claims all passwords will be deleted.
-- `menu-edit-bidi-switch-text-direction` — `browser/browser/menubar.ftl` — “Switch Text Direction” is rendered identically to “Switch Page Direction”.
-    - Current: `Перемкнути напрям тексту на сторінці`
-    - Source: `accesskey: w label: Switch Text Direction`
-    - Suggest: `Перемкнути напрям тексту`
-    - The Edit-menu command switches the direction of text in the focused field, not of the page; the added “на сторінці” duplicates menu-view-bidi-switch-page-direction, leaving the two distinct commands indistinguishable.
-- `multi-cta-fox-doodle-msix-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — Wrong case after "закріпіть на": accusative instead of locative.
-    - Current: `закріпіть його на панель завдань і в меню Пуск`
-    - Source: `Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and pin it to your taskbar and Start menu.`
-    - Suggest: `закріпіть його на панелі завдань і в меню Пуск`
-    - Same agreement error as in multi-cta-fox-doodle-privacy-focused-subtitle; "закріпити" requires "на панелі завдань", the form used throughout the rest of the file.
-- `multi-cta-fox-doodle-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — Wrong case after "закріпіть на": accusative instead of locative.
-    - Current: `закріпіть його на панель завдань`
-    - Source: `{$sel_1 ->} [macos] Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and keep it in your Dock. [other] Keep your favorite privacy-focuse…`
-    - Suggest: `закріпіть його на панелі завдань`
-    - "Закріпити" (to pin something somewhere) governs the locative: "на панелі завдань", as used everywhere else in this file (spotlight-pin-primary-button, multi-cta-fox-doodle-pin-checkbox, windows-10-eos-challenger-pin-callout-subtitle).
-- `windows-10-eos-challenger-sync-callout-subtitle` — `browser/browser/newtab/asrouter.ftl` — Dangling adverbial participle: its subject does not match the main clause.
-    - Current: `Створивши резервну копію закладок і паролів { -brand-product-name }, вам буде легше перенести улюблений браузер на інший пристрій.`
-    - Source: `When you back up your { -brand-product-name } bookmarks and passwords, it’s easier to bring the browser you chose to your next device.`
-    - Suggest: `Якщо ви створите резервну копію закладок і паролів { -brand-product-name }, вам буде легше перенести улюблений браузер на інший пристрій.`
-    - A дієприслівниковий зворот must share its subject with the main clause; here the main clause is impersonal ("вам буде легше"), so the participle has no valid subject.
-- `fx-backup-confirmation-screen-easy-setup-item-text-1` — `browser/browser/newtab/onboarding.ftl` — Case disagreement in the list after the impersonal "Включено".
-    - Current: `Включено закладки, історія, налаштування та інші дані`
-    - Source: `Bookmarks, history, settings, and other data included`
-    - Suggest: `Включено закладки, історію, налаштування та інші дані`
-    - The impersonal predicate "включено" takes the accusative; "історія" is nominative and does not agree with the surrounding accusative items.
 - `onboarding-new-user-survey-familiarity-based-option-4` — `browser/browser/newtab/onboarding.ftl` — Gendered masculine past-tense form used to address the user.
     - Current: `Користувався в минулому`
     - Source: `I used it in the past, but it’s been a while`
@@ -1054,26 +1101,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Customize your { -brand-short-name } experience`
     - Suggest: `Налаштуйте свою роботу з { -brand-short-name }`
     - Ukrainian does not place an unmarked noun (the brand) before another noun as a modifier; the phrase is ungrammatical. Compare onboarding-personalization-subtitle in the same file, which correctly uses "роботу з { -brand-short-name }".
-- `autofill-card-billing-address` — `browser/browser/preferences/formAutofill.ftl` — Adjective does not agree with the feminine noun “адреса”.
-    - Current: `autofill-card-billing-address = Платіжний адреса`
-    - Source: `Billing Address`
-    - Suggest: `autofill-card-billing-address = Платіжна адреса`
-    - Gender agreement error: feminine “адреса” requires “Платіжна”.
-- `autofill-card-billing-address-2` — `browser/browser/preferences/formAutofill.ftl` — Adjective does not agree with the feminine noun “адреса”.
-    - Current: `Платіжний адреса`
-    - Source: `label: Billing address`
-    - Suggest: `Платіжна адреса`
-    - “адреса” is feminine, so the attribute must be “Платіжна”, not the masculine “Платіжний”. Same error appears in autofill-card-billing-address.
-- `fxa-qrcode-pair-step3` — `browser/browser/preferences/fxaPairDevice.ftl` — The word “Cканувати” starts with a Latin “C” instead of the Cyrillic “С”.
-    - Current: `<strong>Cканувати</strong>`
-    - Source: `3. Tap <strong>Ready to Scan</strong> and hold your phone over this code`
-    - Suggest: `<strong>Сканувати</strong>`
-    - The first character is U+0043 LATIN CAPITAL LETTER C, not U+0421 CYRILLIC CAPITAL LETTER ES; this is the only mixed-script word in the whole preferences partition and breaks search, spell check and font rendering of the word.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Усувати проблеми з сайтами” but the string it names, `trustpanel-fix-site-issue-button`, reads “Усунути проблему з сайтом”
-    - Current: `heading: Увага! Деякі сайти можуть не працювати належним чином. message: Деякі сайти вбудовують елементи стеження у свої функції та вміст. Коли { -brand-short-name } блокує їх, сайт здається пошкодженим. Скористайтеся ф…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Усунути проблему з сайтом`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `clearSiteDataPromptText` — `browser/chrome/browser/siteData.properties` — Dangling adverbial participle: "Вибравши…, усі файли … будуть стерті" attaches the gerund to an inanimate passive subject, which is ungrammatical in Ukrainian; the quotation marks are also straight "…" instead of the tree's “…”.
     - Current: `Вибравши "Стерти зараз", усі файли cookie та дані сайтів, які зберігаються в %S, будуть стерті.`
     - Source: `Selecting ‘Clear Now’ will clear all cookies and site data stored by %S. This may sign you out of websites and remove offline web content.`
@@ -1104,11 +1131,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Toggle on the 3-pane inspector`
     - Suggest: `inspector.showThreePaneMode = Увімкнути 3-панельний інспектор`
     - “Увімкнути” takes a direct object; the preposition “на” leaves the tooltip ungrammatical, and the paired hideThreePaneMode string has no such preposition.
-- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “Локального режиму” but the string it names, `options-local-mode-label`, reads “Локальний режим”
-    - Current: `Цей документ також можна завантажити з “{ $url }” за допомогою “Локального режиму” в DevTools, який можна ввімкнути на панелі налаштувань.`
-    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
-    - Suggest: `Локальний режим`
-    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `webconsole-commands-copy-error` — `devtools/shared/webconsole-commands.ftl` — Non-standard calque «стрингувати» used for 'stringify'.
     - Current: `Об'єкт не можна стрингувати`
     - Source: `` `copy` command failed, object can’t be stringified: { $error } ``
@@ -1119,16 +1141,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `:unblock URL_STRING  Stop blocking network requests    It accepts only one argument, the exact same string previously passed to :block.`
     - Suggest: `Приймається лише один аргумент – той самий рядок, який ви раніше передали команді :block.`
     - “Пройшов до” makes the string the subject of an intransitive motion verb, so the usage help no longer says the user passed it to the command.
-- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name “Persist Logs” is left in English instead of matching the translated settings label.
-    - Current: `через “Persist Logs”`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `через “Зберігати журнали”`
-    - The developer comment says “Persist Logs” should match webconsole-settings-persistent-logs.label. The locale translates that label, so English here doesn't match the option the user can see.
-- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — Code "evaluation" is rendered as "оцінка" (assessment) instead of the "обчислення" used elsewhere in the console.
-    - Current: `Миттєва оцінка`
-    - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
-    - Suggest: `Миттєве обчислення`
-    - Here "evaluation" means executing or computing code. Other console strings use "обчислюваний/обчислення", while "оцінка" means rating or assessment.
 - `CannotEncodeAllUnicode` — `dom/chrome/layout/HtmlForm.properties` — Garbled word “наділана” instead of “надіслана”.
     - Current: `Форма була наділана у кодуванні %S`
     - Source: `A form was submitted in the %S encoding which cannot encode all Unicode characters, so user input may get corrupted. To avoid this problem, the page should be changed so that the form is submitted in the UTF-8 encoding…`
@@ -1314,15 +1326,19 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: P label: Portrait`
     - Suggest: `Книжкова`
     - The standard Ukrainian term for portrait orientation is "книжкова", which is what printUI.ftl uses (printui-portrait-2). "Книжна" means bookish/literary. printpreview-portrait in printPreview.ftl has the same form.
-- _…and 1 more; see `state/` for the full list._
+- `webauthn-pin-invalid-long-prompt` — `toolkit/toolkit/webauthnDialog.ftl` — Ungrammatical clause makes the consequence of further wrong PINs unreadable.
+    - Current: `до остаточної втратити доступу до облікових даних на цьому пристрої`
+    - Source: `{$retriesLeft ->} [one] Incorrect PIN. You have { $retriesLeft } attempt left before you permanently lose access to the credentials on this device. [other] Incorrect PIN. You have { $retriesLeft } attempts left before y…`
+    - Suggest: `перш ніж ви остаточно втратите доступ до облікових даних на цьому пристрої`
+    - "до остаточної втратити доступу" mixes an adjective with an infinitive and a genitive object; the phrase does not parse in Ukrainian, so the warning that the credentials will be lost is not conveyed. All three plural variants carry the same broken clause.
 
 ### E. Typography, punctuation & spacing
 
-- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — There is an extra comma before "або" where it joins two predicates of the same clause.
-    - Current: `жодною програмою, або не дозволений`
-    - Source: `{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.`
-    - Suggest: `жодною програмою або не дозволений`
-    - Ukrainian punctuation rules put no comma before a single "або" joining two predicates of the same clause ("не пов'язаний… або не дозволений…").
+- `multi-cta-fox-doodle-msix-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — Straight double quotes are used around "Пуск" instead of the locale's curly double quotes.
+    - Current: `"Пуск"`
+    - Source: `Keep your favorite privacy-focused browser just one click away. Set { -brand-short-name } as your default browser for opening links and pin it to your taskbar and Start menu.`
+    - Suggest: `“Пуск”`
+    - The locale convention is curly double quotes; straight quotes deviate from it.
 - `csp-duplicate-directive` — `dom/dom/csp.ftl` — Missing closing comma after the parenthetical "окрім першого".
     - Current: `окрім першого будуть`
     - Source: `Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.`
@@ -1398,16 +1414,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `This web page at { $hostname } has been reported as a deceptive site and has been blocked based on your security preferences.`
     - Suggest: `відома як шахрайська`
     - Here "як" means "as" (in the role of), and Ukrainian doesn't put a comma before it in that use. The neighbouring strings correctly write "відомий як" without a comma.
-- `neterror-short-desc-net-timeout` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
-    - Current: `{ $hostname }, час`
-    - Source: `The operation timed out when attempting to contact { $hostname }.`
-    - Suggest: `{ $hostname } час`
-    - Ukrainian does not put a comma after an opening prepositional phrase like this. The parallel string dom-connection-failure correctly has no comma.
-- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — There is a comma after the opening prepositional phrase "Під час спроби…" that should not be there.
-    - Current: `проксі-сервером, з'єднання`
-    - Source: `The connection was refused when attempting to contact the proxy server you have configured. Please check your proxy settings and try again.`
-    - Suggest: `проксі-сервером з'єднання`
-    - Ukrainian does not put a comma after an opening prepositional phrase like this, because it is not a participial or adverbial-participle clause. The parallel string dom-connection-failure correctly has no comma.
 
 ---
 
@@ -1421,10 +1427,15 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 _One line each in `locales/uk/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (7)
 
 - `login-list-name-reverse-option` — `browser/browser/aboutLogins.ftl` — auto-suggest (2026-11-30, string 02efecee): unreliable finding: "Назва" is the appropriate rendering for the site name here (and avoids colliding with "Ім'я користувача"); the inconsistency should be resolved in the paired A-Z string, not by changing this one to "Ім'я".
+- `neterror-short-desc-net-timeout` — `toolkit/toolkit/neterror/netError.ftl` — auto-suggest (2026-12-23, string 88f94db0): unreliable finding: Ukrainian punctuation allows a comma after a long opening adverbial phrase for emphasis, so the comma is optional, not an error.
+- `neterror-short-desc-proxy-connect-failure` — `toolkit/toolkit/neterror/netError.ftl` — auto-suggest (2026-12-23, string 38659941): unreliable finding: Ukrainian punctuation allows a comma after a long opening adverbial phrase for emphasis, so the comma is optional, not an error.
 - `pdf-features-notification-message` — `toolkit/toolkit/about/pdfFeaturesNotification.ftl` — auto-suggest (2026-11-30, string 3ffb6aca): unreliable finding: The typographic apostrophe is correct Ukrainian and appears 126 times in the tree; changing it is a stylistic preference.
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — auto-suggest (2026-12-23, string fc23fa9f): “Локального режиму” is the label “Локальний режим” in the genitive case that “за допомогою” requires, so it still names the same UI label.
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — auto-suggest (2026-12-23, string a45fda5b): unreliable finding: I can't see the uk translation of webconsole-settings-persistent-logs.label, so the suggested wording might not match the real label.
+- `webconsole-settings-instant-evaluation` — `devtools/shared/webconsole.ftl` — auto-suggest (2026-12-23, string 8ad23947): unreliable finding: The title line also uses "оцінено", so changing only the label would make the string inconsistent, and I can't check how the term is used in the rest of the console.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/uk/dismissed.txt` brings the finding back now._
 
@@ -1438,8 +1449,18 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (20)
+### Fixed to date (30)
 
+- `browser-neterror-short-desc-unknown-protocol-found` — `browser/browser/aboutNetError.ftl` — fixed 2026-12-28
+- `menu-edit-bidi-switch-text-direction` — `browser/browser/menubar.ftl` — fixed 2026-12-28
+- `multi-cta-fox-doodle-msix-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `multi-cta-fox-doodle-privacy-focused-subtitle` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `windows-10-eos-challenger-sync-callout-subtitle` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `fx-backup-confirmation-screen-easy-setup-item-text-1` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `autofill-card-billing-address` — `browser/browser/preferences/formAutofill.ftl` — fixed 2026-12-28
+- `autofill-card-billing-address-2` — `browser/browser/preferences/formAutofill.ftl` — fixed 2026-12-28
+- `fxa-qrcode-pair-step3` — `browser/browser/preferences/fxaPairDevice.ftl` — fixed 2026-12-28
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
 - `ai-window-learn-from-browsing-activity` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-14
 - `main-context-menu-media-show-controls` — `browser/browser/browserContext.ftl` — fixed 2026-12-14
 - `downloads-unblock-type-potentially-unwanted` — `browser/browser/downloads.ftl` — fixed 2026-12-14

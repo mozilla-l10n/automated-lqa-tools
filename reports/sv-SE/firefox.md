@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 92 of 19,031 |
+| **Strings reviewed this run** | 167 of 19,055 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,82 +18,372 @@ Also for sv-SE: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (14)
+### 🆕 New findings (12)
+
+- `RewriteYouTubeEmbedPathParams` — `dom/chrome/dom/dom.properties` — The brand name YouTube is spelled with the wrong capitalization as "Youtube".
+    - Current: `Youtube Flash`
+    - Source: `Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.`
+    - Suggest: `YouTube Flash`
+    - The developer comment says not to translate 'YouTube', so the brand has to keep its exact spelling and capitalization.
+- `BlockModuleWithWrongMimeType` — `dom/chrome/security/security.properties` — The sentence is ungrammatical because a present-tense verb "Laddar" is used as the subject of "blockerades".
+    - Current: `Laddar modul från`
+    - Source: `Loading module from “%1$S” was blocked because of a disallowed MIME type (“%2$S”).`
+    - Suggest: `Laddning av modul från`
+    - The en-US "Loading module … was blocked" uses a gerund as the subject. "Laddar modul … blockerades" is not a valid Swedish sentence and needs a noun phrase such as "Laddning av modul".
+- `csp-error-illegal-keyword` — `toolkit/toolkit/global/cspErrors.ftl` — "keyword" (a CSP keyword) is translated as "sökord", which means search term.
+    - Current: `förbjudet sökord`
+    - Source: `‘{ $directive }’ directive contains a forbidden { $keyword } keyword`
+    - Suggest: `förbjudet nyckelord`
+    - The $keyword is a CSP keyword such as 'unsafe-inline'. In Swedish, "sökord" means a search query term; the correct word is "nyckelord".
+- `responsive.remoteOnly` — `devtools/client/responsive.properties` — "i flera processer Firefox" is an ungrammatical rendering of "multi-process Firefox".
+    - Current: `i flera processer Firefox`
+    - Source: `Responsive Design Mode is only available for remote browser tabs, such as those used for web content in multi-process Firefox.`
+    - Suggest: `i Firefox med flera processer`
+    - Swedish does not allow a prepositional phrase in front of a noun as a modifier like this, so the phrase reads as broken.
+- `download-ui-confirm-leave-private-browsing-windows-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — There is a double space before the download count in the [other] variant.
+    - Current: `kommer  { $downloadsCount }`
+    - Source: `{$downloadsCount ->} [1] If you close all Private Browsing windows now, 1 download will be canceled. Are you sure you want to leave Private Browsing? [other] If you close all Private Browsing windows now, { $downloadsCo…`
+    - Suggest: `kommer { $downloadsCount }`
+    - This is a visible double space between words in text the user reads.
+- `serverReceiveOOBBody` — `devtools/shared/debugger.properties` — The authentication "token value" is rendered as "symboliskt värde" (symbolic value).
+    - Current: `Klienten bör visa ett symboliskt värde.  Ange det symboliska värdet här`
+    - Source: `The client should be displaying a token value.  Enter that token value here to complete authentication with this client.`
+    - Suggest: `Klienten bör visa en token.  Ange denna token här`
+    - The developer comment says this is an authentication token from the client. "Symboliskt värde" means a symbolic value, which misleads the user about what to enter.
+- `ssl-error-missing-extended-master-secret` — `toolkit/toolkit/neterror/nsserrors.ftl` — The compound made from the code identifier and "tillägg" is missing its hyphen.
+    - Current: `extended_master_secret tillägg`
+    - Source: `The peer tried to resume without a correct extended_master_secret extension.`
+    - Suggest: `extended_master_secret-tillägg`
+    - In Swedish, a compound that starts with a code identifier is joined with a hyphen. The same file already does this in "Server Key Exchange-handskakningsmeddelande".
+- `about-glean-adhoc-explanation2` — `toolkit/toolkit/about/aboutGlean.ftl` — The word order breaks the Swedish verb-second rule after the opening adverbial phrase.
+    - Current: `du kan också bestämma`
+    - Source: `For more <i>ad hoc</i> testing, you can also determine the current value of a particular piece of instrumentation by opening a devtools console here on <code>about:glean</code> and using the <code>testGetValue()</code>…`
+    - Suggest: `kan du också bestämma`
+    - After the opening adverbial "För mer ad hoc-tester", Swedish needs the verb before the subject ("kan du"). Copying the English comma and "you can" order gives an ungrammatical sentence.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" (the user's per-website VPN rules) is rendered as "the rules for your website".
+    - Current: `Reglerna för din webbplats gäller alltid först.`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Dina webbplatsregler gäller alltid först.`
+    - The source means the website rules the user has set, which take priority over the browser rules. The Swedish says "rules for your website", which suggests the user owns a website.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The example price still uses US dollars, although the comment asks for a local currency.
+    - Current: `för under $50`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `för under 500 kr`
+    - The developer comment explicitly says to adapt the examples and use a local currency and price.
+- `media-animated-image-type` — `browser/browser/pageInfo.ftl` — The compound "{ $type } bild" is split into two words; Swedish needs a hyphenated compound (e.g. "GIF-bild").
+    - Current: `{ $type } bild (animerad, { $frames } bildrutor)`
+    - Source: `value: {$frames ->} [one] { $type } Image (animated, { $frames } frame) [other] { $type } Image (animated, { $frames } frames)`
+    - Suggest: `{ $type }-bild (animerad, { $frames } bildrutor)`
+    - In Swedish, an abbreviation plus a noun forms a hyphenated compound, so the open spelling is a compound-splitting error (särskrivning). The same fix applies to the [one] variant.
+- `customkeys-conflict-confirm-body` — `browser/browser/customkeys.ftl` — Uses the English opening quote “ instead of the Swedish ”.
+    - Current: `“{ $conflict }”`
+    - Source: `This key is already used by “{ $conflict }”.`
+    - Suggest: `”{ $conflict }”`
+    - Swedish uses ” on both sides of a quotation, as in widget-composer-tip-describe in this same batch.
+
+### ✅ Fixed since the last run (127)
 
 - `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — "Av din integritet" is an ungrammatical calque of "For your privacy", and the sentence mixes "widgets" with "widgetar".
     - Current: `Av din integritet kan Mozilla inte komma åt dina widgets`
     - Source: `description: Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets. label: Custom widgets`
     - Suggest: `Av integritetsskäl kan Mozilla inte komma åt dina widgetar`
     - "Av din integritet" means roughly "out of your privacy" and doesn't make sense in Swedish. The idiomatic way to say "for your privacy" is "av integritetsskäl" or "för din integritets skull". The same sentence also uses "widgetar" first and then "widgets".
-- `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — "till sidofält" is missing the definite article; it should be "till sidofältet".
-    - Current: `label: Flytta till sidofält`
-    - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
-    - Suggest: `label: Flytta till sidofältet`
-    - This refers to one specific sidebar, so Swedish needs the definite form, as in widget-studio-card-menu-move-to-sidebar ("Flytta till sidofältet").
-- `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — The aria-label is missing the definite article: "till sidofält" should be "till sidofältet".
-    - Current: `till sidofält`
-    - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
-    - Suggest: `till sidofältet`
-    - The indefinite form without an article is ungrammatical here. It should be the definite "sidofältet".
-- `widget-studio-group-sidebar` — `browser/browser/customWidgets.ftl` — "I sidofält" is missing the definite article; it should be "I sidofältet".
-    - Current: `I sidofält`
-    - Source: `heading: In sidebar ({ $count })`
-    - Suggest: `I sidofältet`
-    - This means the specific sidebar, so Swedish needs the definite form. The parallel heading for the homepage already uses "På startsidan".
-- `toolbox-onboarding-page-accept-button` — `devtools/client/toolbox.ftl` — "Utvecklarverktyg" is wrongly capitalised in the middle of the sentence.
-    - Current: `öppna Utvecklarverktyg`
-    - Source: `Accept the risk and open Developer Tools`
-    - Suggest: `öppna utvecklarverktygen`
-    - In Swedish a common noun in the middle of a sentence takes a lower-case letter. The checkbox on the same page writes "öppna utvecklarverktygen".
-- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — Progressive "Creating your widget" is rendered as an imperative "Create your widget".
-    - Current: `Skapa din widget`
-    - Source: `aria-label: Creating your widget`
-    - Suggest: `Skapar din widget`
-    - The label describes a widget that is being made, as the developer comment says. The imperative reads as an instruction to the user.
-- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is rendered as "rules for your website".
-    - Current: `Reglerna för din webbplats gäller alltid först.`
-    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
-    - Suggest: `Dina webbplatsregler gäller alltid först.`
-    - The source means the per-site VPN rules the user has set. The Swedish says they are rules for the user's own website.
-- `widget-composer-example-word` — `browser/browser/customWidgets.ftl` — "A word of the day" is rendered as "a word from the day".
-    - Current: `Ett ord från dagen`
-    - Source: `label: A word of the day prompt: Make a word of the day widget that picks a new word each day from a built-in list of 30 words and shows its meaning and an example sentence, with arrows to go back through the past week’…`
-    - Suggest: `Dagens ord`
-    - "Word of the day" is a fixed concept, and the standard Swedish for it is "dagens ord". The prompt in the same string already uses "dagens ord".
-- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — "Due today" (watering is due) is rendered as plants "coming/arriving today".
-    - Current: `tre plantor som kommer idag`
-    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
-    - Suggest: `tre växter som ska vattnas idag`
-    - "Due today" here means the plants need watering today. "Som kommer idag" means they arrive today.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — Compound split: the product name plus "hörlurar" needs a hyphen.
+    - Current: `JBL Tune 670NC hörlurar`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `JBL Tune 670NC-hörlurar`
+    - Swedish joins a name and a noun into one compound with a hyphen. Writing them as two words (särskrivning) is a grammar error.
+- `default-browser-notification-privacy-body-text` — `browser/browser/backgroundtasks/defaultagent.ftl` — Missing verb makes the sentence ungrammatical
+    - Current: `Din standardwebbläsare ändrad.`
+    - Source: `Your default changed. Come back to { -brand-short-name } for built-in privacy and protection.`
+    - Suggest: `Din standardwebbläsare har ändrats.`
+    - "Your default changed" needs a finite verb in Swedish; "Din standardwebbläsare ändrad" is not a sentence.
+- `trustpanel-delete-site-data-button` — `browser/browser/browser.ftl` — "Site data" is rendered as "platsdata" (location data) instead of "webbplatsdata", which the header in the same panel uses.
+    - Current: `Ta bort platsdata`
+    - Source: `Delete site data`
+    - Suggest: `Ta bort webbplatsdata`
+    - In Swedish, "platsdata" reads as location data, not website data. The dialog this button opens (trustpanel-clear-cookies-header-redesign) uses "webbplatsdata", so the same term appears in two forms in one panel and one of them is misleading.
 - `widget-composer-disclaimer` — `browser/browser/customWidgets.ftl` — Uses the English plural "Widgets" instead of the Swedish plural "widgetar" used elsewhere.
     - Current: `Widgets är byggda med AI.`
     - Source: `Widgets are built with AI. Check that yours works as expected.`
     - Suggest: `Widgetar är byggda med AI.`
     - The rest of the surface consistently uses "widgetar" (for example "anpassade widgetar").
-- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — Uses the English plural "widgets" instead of "widgetar".
-    - Current: `gör bättre widgets`
-    - Source: `heading: More details make better widgets`
-    - Suggest: `gör bättre widgetar`
-    - This is inconsistent with the Swedish plural "widgetar" used throughout the Custom Widgets strings.
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — "Due today" (watering is due) is rendered as plants "coming/arriving today".
+    - Current: `tre plantor som kommer idag`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `tre växter som ska vattnas idag`
+    - "Due today" here means the plants need watering today. "Som kommer idag" means they arrive today.
 - `widget-composer-tip` — `browser/browser/customWidgets.ftl` — "Mer" is used with a countable plural noun.
     - Current: `Mer detaljer`
     - Source: `heading: More details make better widgets`
     - Suggest: `Fler detaljer`
     - "Detaljer" is a countable plural noun, so standard Swedish uses "fler".
-- `widget-studio-sign-in-description` — `browser/browser/customWidgets.ftl` — The possessive does not agree with the neuter noun "sidofält".
-    - Current: `din startsida eller sidofält`
-    - Source: `Build helpful tools for your homepage or sidebar.`
-    - Suggest: `din startsida eller ditt sidofält`
-    - "Sidofält" is neuter and needs "ditt". "Din" only agrees with "startsida".
+- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — Uses the English plural "widgets" instead of "widgetar".
+    - Current: `gör bättre widgets`
+    - Source: `heading: More details make better widgets`
+    - Suggest: `gör bättre widgetar`
+    - This is inconsistent with the Swedish plural "widgetar" used throughout the Custom Widgets strings.
 - `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — "Streak" is rendered as a bare "Rad", which reads as ungrammatical ("Row morning workouts").
     - Current: `Rad morgonträningspass:`
     - Source: `{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days`
     - Suggest: `Morgonträning i rad:`
     - A streak of consecutive days is expressed in Swedish with "i rad". "Rad morgonträningspass" does not form a meaningful phrase.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `customkeys-conflict-confirm-body` — `browser/browser/customkeys.ftl` — A keyboard key is called "nyckel" (key for a lock) instead of "tangent".
+    - Current: `Den här nyckeln används redan av`
+    - Source: `This key is already used by “{ $conflict }”.`
+    - Suggest: `Den här tangenten används redan av`
+    - customkeys-conflict-confirm in the same file uses "Den här tangenten"; "nyckel" is the wrong sense of "key" in a keyboard-shortcut dialog.
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — A keyboard key is called "Nyckeln" (key for a lock) instead of "Tangenten".
+    - Current: `Nyckeln kan inte användas`
+    - Source: `Key cannot be used`
+    - Suggest: `Tangenten kan inte användas`
+    - Same surface uses "tangent" elsewhere (customkeys-conflict-confirm, customkeys-new-key); "nyckel" is the wrong sense of "key".
+- `bookmark-overlay-tags-caption-label` — `browser/browser/editBookmarkOverlay.ftl` — The caption calls the field "taggar" while the field label in the same dialog is "Etiketter".
+    - Current: `Använd taggar för att ordna`
+    - Source: `Use tags to organize and search for bookmarks from the address bar`
+    - Suggest: `Använd etiketter för att ordna`
+    - bookmark-overlay-tags-2 and bookmark-overlay-tags-expander2 both use "etiketter" for "tags", so the caption refers to a control by a name the UI does not use.
+- `newtab-topsites-image-url-label` — `browser/browser/newtab/newtab.ftl` — The field label "Custom Image URL" is translated with the verb "Anpassa" (customize) instead of the adjective.
+    - Current: `Anpassa bild-URL`
+    - Source: `Custom Image URL`
+    - Suggest: `Anpassad bild-URL`
+    - This is a label for a text field, not a button; "Anpassa bild-URL" reads as the command "Customize image URL".
+- `newtab-wallpaper-suspension-bridge` — `browser/browser/newtab/newtab.ftl` — "Photography" (the photograph) rendered as "fotografering" (the act of photographing).
+    - Current: `Grå fotografering av helhängbro under dagtid`
+    - Source: `Grey full-suspension bridge photography during daytime`
+    - Suggest: `Grått fotografi av helhängbro under dagtid`
+    - The string describes an image for screen readers; "fotografering" denotes the activity, not the picture.
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Synkronisera till mobil” but the string it names, `sync-to-mobile-button-label`, reads “Synka till mobil”
+    - Current: `Skanna QR-koden för att ladda ner { -brand-product-name } för mobil. När du har installerat den, välj "Synkronisera till mobil" för att komma åt dina lösenord, bokmärken och mer när du är på språng.`
+    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
+    - Suggest: `Synka till mobil`
+    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `onboarding-existing-horizontal-tabs-label` — `browser/browser/newtab/onboarding.ftl` — Spelling error: "Beåll" instead of "Behåll".
+    - Current: `Beåll horisontella flikar`
+    - Source: `Keep horizontal tabs`
+    - Suggest: `Behåll horisontella flikar`
+    - Missing letter h in the verb "behåll"; the label is visible text under the tab-layout image.
+- `onboarding-genai-sidebar-title` — `browser/browser/newtab/onboarding.ftl` — Compound written as two words: "AI chatbot" instead of a hyphenated Swedish compound.
+    - Current: `Testa en AI chatbot i sidofältet`
+    - Source: `Try an AI chatbot in the sidebar`
+    - Suggest: `Testa en AI-chattbot i sidofältet`
+    - Swedish compounds an abbreviation with a following noun using a hyphen; the locale does this elsewhere ("AI-kontroller", "AI-funktioner" in policies-descriptions.ftl).
+- `smartwindow-onboarding-subtitle` — `browser/browser/newtab/onboarding.ftl` — Verb form mismatch: an infinitive "jämföra" in a list of imperatives.
+    - Current: `Sammanfatta, jämföra och ställ frågor utan problem.`
+    - Source: `Summarize, compare, and ask questions without missing a beat.`
+    - Suggest: `Sammanfatta, jämför och ställ frågor utan problem.`
+    - The English is a list of imperatives (Summarize, compare, and ask); "jämföra" is the infinitive and does not agree with "Sammanfatta" and "ställ".
+- `media-animated-image-type` — `browser/browser/pageInfo.ftl` — Animation "frames" translated as "ramar" (borders/frames of a picture).
+    - Current: `animerad, { $frames } ramar`
+    - Source: `value: {$frames ->} [one] { $type } Image (animated, { $frames } frame) [other] { $type } Image (animated, { $frames } frames)`
+    - Suggest: `animerad, { $frames } bildrutor`
+    - In the context of an animated image, "frame" is "bildruta" in Swedish; "ram" means a border/frame, which is also how media-border-img is translated in the same file.
+- `policy-IPProtectionAvailable` — `browser/browser/policies/policies-descriptions.ftl` — Doubled construction "Förhindra att … från att" makes the sentence ungrammatical.
+    - Current: `Förhindra att inbyggt VPN från att vara tillgängligt för användarna.`
+    - Source: `Prevent the built-in VPN from being available to users.`
+    - Suggest: `Förhindra att inbyggt VPN är tillgängligt för användarna.`
+    - Either "Förhindra att X är …" or "Förhindra X från att vara …" is correct; combining both leaves a stray subordinate clause.
+- `policy-LocalNetworkAccess` — `browser/browser/policies/policies-descriptions.ftl` — Adjective agreement error: "lokala nätverksåtkomst".
+    - Current: `kontroller av lokala nätverksåtkomst`
+    - Source: `Enable or disable local network access checks.`
+    - Suggest: `kontroller av lokal nätverksåtkomst`
+    - "Nätverksåtkomst" is an indefinite singular common-gender noun, so the attributive adjective must be "lokal", not the definite/plural "lokala".
+- `policy-PopupBlocking2` — `browser/browser/policies/policies-descriptions.ftl` — Missing infinitive marker "att" after "Tillåt vissa webbplatser".
+    - Current: `Tillåt vissa webbplatser visa popup-fönster`
+    - Source: `Allow certain websites to display popups and be redirected by third-party frames.`
+    - Suggest: `Tillåt vissa webbplatser att visa popup-fönster`
+    - Swedish requires "att" here; compare policy-InstallAddonsPermission "Tillåt vissa webbplatser att installera tillägg" in the same file.
+- `permissions-site-notification-disable-desc` — `browser/browser/preferences/permissions.ftl` — Ungrammatical mix of "förhindra att …" and "… från att"
+    - Current: `Detta kommer att förhindra att webbplatser som inte listas ovan från att begära tillstånd att skicka meddelanden.`
+    - Source: `This will prevent any websites not listed above from requesting permission to send notifications. Blocking notifications may break some website features.`
+    - Suggest: `Detta kommer att förhindra att webbplatser som inte listas ovan begär tillstånd att skicka meddelanden.`
+    - Two competing constructions are combined ("förhindra att X" + "förhindra X från att"), leaving the clause without a finite verb; the same error recurs in the location, camera and microphone disable-desc strings.
+- `site-data-clear-all-prompt-title` — `browser/browser/preferences/siteDataSettings.ftl` — Missing plural agreement on "all"
+    - Current: `Rensa all kakor och webbplatsdata`
+    - Source: `Clear all cookies and site data`
+    - Suggest: `Rensa alla kakor och webbplatsdata`
+    - "kakor" is plural, so the determiner must be "alla", not "all".
+- `decoder.decodeError.message` — `browser/chrome/browser/browser.properties` — Missing preposition after "avkodning"
+    - Current: `Ett fel uppstod vid avkodning en mediaresurs.`
+    - Source: `An error occurred while decoding a media resource.`
+    - Suggest: `Ett fel uppstod vid avkodning av en mediaresurs.`
+    - The noun "avkodning" requires "av" before its object in Swedish.
+- `decoder.decodeWarning.message` — `browser/chrome/browser/browser.properties` — Missing preposition after "avkodning"
+    - Current: `Ett återhämtningsbart fel uppstod vid avkodning en mediaresurs.`
+    - Source: `A recoverable error occurred while decoding a media resource.`
+    - Suggest: `Ett återhämtningsbart fel uppstod vid avkodning av en mediaresurs.`
+    - The noun "avkodning" requires "av" before its object in Swedish.
+- `decoder.noPulseAudio.message` — `browser/chrome/browser/browser.properties` — Missing "För" in the purpose clause, plus split compound "PulseAudio programvara"
+    - Current: `Att spela upp ljud, kan du behöva installera PulseAudio programvara som krävs.`
+    - Source: `To play audio, you may need to install the required PulseAudio software.`
+    - Suggest: `För att spela upp ljud kan du behöva installera den PulseAudio-programvara som krävs.`
+    - "Att spela upp ljud, kan du…" is ungrammatical; the parallel strings decoder.noCodecsLinux and decoder.noHWAcceleration both begin with "För att…". "PulseAudio programvara" is a missing-hyphen compound.
+- `permissions.fullscreen.fullScreenCanceled` — `browser/chrome/browser/browser.properties` — Spelling error "Avlutade"
+    - Current: `Avlutade DOM-helskärm`
+    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
+    - Suggest: `Avslutade DOM-helskärm`
+    - "Avlutade" is not a word; the intended verb is "avslutade" (exited).
+- `safebrowsing.reportedAttackSite` — `browser/chrome/browser/browser.properties` — Gender agreement error and inconsistent term for "attack site"
+    - Current: `Rapporterat skadlig plats!`
+    - Source: `Reported Attack Site!`
+    - Suggest: `Rapporterad angreppswebbplats!`
+    - "plats" is common gender, so the participle must be "Rapporterad"; the adjacent button string renders "attack site" as "angreppswebbplats", while here it becomes the unrelated "skadlig plats".
+- `unsignedAddonsDisabled.message` — `browser/chrome/browser/browser.properties` — Word order error: negation placed before the verb in a main clause
+    - Current: `Ett eller flera installerade tillägg inte kan verifieras och har inaktiverats.`
+    - Source: `One or more installed add-ons cannot be verified and have been disabled.`
+    - Suggest: `Ett eller flera installerade tillägg kan inte verifieras och har inaktiverats.`
+    - In a Swedish main clause the negation follows the finite verb; "tillägg inte kan verifieras" is subordinate-clause order and reads as broken Swedish.
+- `unblockHeaderUnblock` — `browser/chrome/browser/downloads/downloads.properties` — Missing "på" after "säker"
+    - Current: `Är du säker att du vill tillåta denna hämtning?`
+    - Source: `Are you sure you want to allow this download?`
+    - Suggest: `Är du säker på att du vill tillåta denna hämtning?`
+    - Swedish requires "säker på att"; the neighbouring unblockHeaderOpen gets it right.
+- `clearSiteDataPromptTitle` — `browser/chrome/browser/siteData.properties` — Agreement error: "all" with a plural noun
+    - Current: `Rensa all kakor och webbplatsdata`
+    - Source: `Clear all cookies and site data`
+    - Suggest: `Rensa alla kakor och webbplatsdata`
+    - "kakor" is plural, so the quantifier must be "alla"; the body text of the same dialog already uses "alla kakor".
+- `accessibility-keyboard-issue-mouse-only` — `devtools/client/accessibility.ftl` — Spelling: "Klickabara" should be "Klickbara".
+    - Current: `Klickabara element måste vara fokuserbara`
+    - Source: `Clickable elements must be focusable and should have interactive semantics. <a>Learn more</a>`
+    - Suggest: `Klickbara element måste vara fokuserbara`
+    - Simple misspelling of "klickbara".
+- `accessibility-progress-progressbar` — `devtools/client/accessibility.ftl` — Singular variant uses the imperative/infinitive "Kontrollera" instead of present tense.
+    - Current: `[one] Kontrollera { $nodeCount } nod`
+    - Source: `{$nodeCount ->} [one] Checking { $nodeCount } node [other] Checking { $nodeCount } nodes`
+    - Suggest: `[one] Kontrollerar { $nodeCount } nod`
+    - The plural variant correctly reads "Kontrollerar" (is checking); the singular reads as a command.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — "CSS Animation" is left in English, unlike the sibling string "Skriptanimation".
+    - Current: `CSS Animation`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `CSS-animation`
+    - The sibling string "Script Animation" is translated as "Skriptanimation". Leaving "CSS Animation" in English is inconsistent and not correct Swedish.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - CSS`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — CSS`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Compound is written as two words with a capitalized second part instead of a hyphenated compound.
+    - Current: `CSS Övergång`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `CSS-övergång`
+    - Swedish compounds with an abbreviation take a hyphen and lowercase noun: "CSS-övergång".
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - CSS`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — CSS`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
+    - Current: `{ $name } - Skriptanimation`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — Skriptanimation`
+    - en-US uses an em dash; sv-SE convention is em dash.
+- `colorpicker-tooltip-contrast-aa` — `devtools/client/colorpicker.ftl` — "accessible text" is rendered as "hjälpmedelstext" (assistive-technology text), unlike "tillgänglig text" in the matching failure message.
+    - Current: `hjälpmedelstext`
+    - Source: `Meets WCAG AA standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `tillgänglig text`
+    - WCAG "accessible text" means text that is accessible, not text for assistive aids. The sibling string colorpicker-tooltip-contrast-fail correctly uses "tillgänglig text".
+- `colorpicker-tooltip-contrast-aaa` — `devtools/client/colorpicker.ftl` — "accessible text" is rendered as "hjälpmedelstext" (assistive-technology text), unlike "tillgänglig text" in the matching failure message.
+    - Current: `hjälpmedelstext`
+    - Source: `Meets WCAG AAA standards for accessible text. Calculated against background: { $backgroundColor }`
+    - Suggest: `tillgänglig text`
+    - WCAG "accessible text" means text that is accessible, not text for assistive aids. The sibling string colorpicker-tooltip-contrast-fail correctly uses "tillgänglig text".
+- `colorpicker-tooltip-contrast-label-large-text` — `devtools/client/colorpicker.ftl` — An extra colon after "Kontrast" makes the label read "Kontrast: stor text:", with two colons.
+    - Current: `Kontrast: { $largeText }:`
+    - Source: `Contrast { $largeText }:`
+    - Suggest: `Kontrast { $largeText }:`
+    - The en-US "Contrast { $largeText }:" has only one colon, at the end. The added colon after "Kontrast" leaves two colons in one short label.
+- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Lines of code are called "linjer" here, while the matching Ignore string uses the correct "rader".
+    - Current: `Ignorera inte linjer`
+    - Source: `accesskey: n label: Unignore lines`
+    - Suggest: `Ignorera inte rader`
+    - The paired string debugger-editor-ignore-lines uses "rader". "Linjer" means geometric lines, not lines of text or code.
+- `collapseSources` — `devtools/client/debugger.properties` — The Sources pane is called "resurs" here but "Källor" everywhere else in the debugger.
+    - Current: `Fäll ihop resurs och konturpanel`
+    - Source: `Collapse Sources and Outline panes`
+    - Suggest: `Fäll ihop panelerna Källor och Kontur`
+    - sources.header is "Källor" and outline.header is "Kontur"; naming the same pane "resurs" makes the tooltip point at a pane that does not exist in the UI (expandSources has the same problem).
+- `editor.continueToHere.label` — `devtools/client/debugger.properties` — Ungrammatical "Fortsätt till hit".
+    - Current: `Fortsätt till hit`
+    - Source: `Continue to here`
+    - Suggest: `Fortsätt hit`
+    - "hit" already means "to here"; the preposition makes the phrase ungrammatical.
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Avbryt vid…” but the string it names, `watchpoints.submenu`, reads “Bryt vid…”
+    - Current: `Högerklicka på ett element i inspektören och välj "Avbryt vid…" för att lägga till en brytpunkt`
+    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
+    - Suggest: `Bryt vid…`
+    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `memory-snapshot-state-reading` — `devtools/client/memory.ftl` — "snapshot" is rendered as "skärmbild" (screenshot), while the identical source in the -full variant uses the correct "ögonblicksbild".
+    - Current: `Behandlar skärmbild…`
+    - Source: `Reading snapshot…`
+    - Suggest: `Behandlar ögonblicksbild…`
+    - A heap/memory snapshot is not a screenshot; "skärmbild" means screenshot, and the paired string memory-snapshot-state-reading-full with the same en-US source uses "ögonblicksbild".
+- `certmgr.certificateTransparency.status.ok` — `devtools/client/netmonitor.properties` — The acronym SCT is misspelled "STC".
+    - Current: `Giltiga STC-poster`
+    - Source: `Valid SCT records`
+    - Suggest: `Giltiga SCT-poster`
+    - The neighbouring strings correctly use "SCT:er" for signed certificate timestamps.
+- `netmonitor.search.status.labels.matchingLines` — `devtools/client/netmonitor.properties` — Plural form uses the passive "Hittades" where the singular uses "Hittade".
+    - Current: `Hittades #1 matchande rader`
+    - Source: `Found #1 matching line;Found #1 matching lines`
+    - Suggest: `Hittade #1 matchande rader`
+    - Inconsistent verb form between the two plural variants of the same message; the plural reads "was found".
+- `pref-thread-stream-trans` — `devtools/client/perftools.ftl` — Spelling: "Nätvärksströmstransport".
+    - Current: `Nätvärksströmstransport`
+    - Source: `title: Network stream transport`
+    - Suggest: `Nätverksströmstransport`
+    - "Nätvärks-" is a misspelling of "Nätverks-".
+- `responsive.remoteOnly` — `devtools/client/responsive.properties` — Agreement: "designläge … är endast tillgänglig" should be "tillgängligt".
+    - Current: `Följsamt designläge är endast tillgänglig för fjärrwebbläsarflikar`
+    - Source: `Responsive Design Mode is only available for remote browser tabs, such as those used for web content in multi-process Firefox.`
+    - Suggest: `Följsamt designläge är endast tillgängligt för fjärrwebbläsarflikar`
+    - "läge" is a neuter noun and requires the -t form of the predicative adjective.
+- `application.panelLabel` — `devtools/client/startup.properties` — Compound written as two words: "Applikations panel".
+    - Current: `Applikations panel`
+    - Source: `Application Panel`
+    - Suggest: `Applikationspanel`
+    - Swedish compounds are written together; the same file writes "Nätverkspanel", "Minnespanel" correctly.
+- `toolbox.buttons.measure` — `devtools/client/startup.properties` — Double article: "en del av en sidan".
+    - Current: `Mät en del av en sidan`
+    - Source: `Measure a portion of the page`
+    - Suggest: `Mät en del av sidan`
+    - "en sidan" combines indefinite article with definite noun.
+- `constructedStyleSheet` — `devtools/client/styleeditor.properties` — Adjective in definite form: "konstruerade stilmall".
+    - Current: `<konstruerade stilmall #%S>`
+    - Source: `<constructed style sheet #%S>`
+    - Suggest: `<konstruerad stilmall #%S>`
+    - An indefinite singular noun requires "konstruerad".
+- `options-inspector-rules-focus-next-on-enter-label` — `devtools/client/toolbox-options.ftl` — Spelling: "Focusera" should be "Fokusera".
+    - Current: `Focusera nästa inmatning på <kbd>Enter</kbd>`
+    - Source: `Focus next input on <kbd>Enter</kbd>`
+    - Suggest: `Fokusera nästa inmatning på <kbd>Enter</kbd>`
+    - Swedish spells the verb with k; the rest of the tree uses "fokus"/"fokusera".
+- `toolbox-onboarding-page-accept-button` — `devtools/client/toolbox.ftl` — "Utvecklarverktyg" is wrongly capitalised in the middle of the sentence.
+    - Current: `öppna Utvecklarverktyg`
+    - Source: `Accept the risk and open Developer Tools`
+    - Suggest: `öppna utvecklarverktygen`
+    - In Swedish a common noun in the middle of a sentence takes a lower-case letter. The checkbox on the same page writes "öppna utvecklarverktygen".
+- `accessibility.keyboard.issue.mouse.only` — `devtools/shared/accessibility.properties` — Spelling: "Klickabara" should be "Klickbara".
+    - Current: `Klickabara element måste vara fokuserbara`
+    - Source: `Clickable elements must be focusable and should have interactive semantics.`
+    - Suggest: `Klickbara element måste vara fokuserbara`
+    - Same misspelling as in accessibility.ftl.
+- `remoteIncomingPromptHeader` — `devtools/shared/debugger.properties` — Two grammar errors in the remote-debugging security prompt.
+    - Current: `Ett inkommande begäran att tillåta anslutning för fjärrfelsökning har upptäcktes.`
+    - Source: `An incoming request to permit remote debugging connection was detected. A remote client can take complete control over your browser!`
+    - Suggest: `En inkommande begäran om att tillåta anslutning för fjärrfelsökning har upptäckts.`
+    - "begäran" is an en-word ("En inkommande begäran") and the perfect tense is "har upptäckts", not "har upptäcktes".
+- `serverReceiveOOBBody` — `devtools/shared/debugger.properties` — "token value" rendered as "symboliskt värde" with broken agreement ("det symboliskt värde").
+    - Current: `Ange det symboliskt värde här`
+    - Source: `The client should be displaying a token value.  Enter that token value here to complete authentication with this client.`
+    - Suggest: `Ange tokenvärdet här`
+    - "symboliskt värde" means symbolic value rather than an authentication token, and the definite construction is ungrammatical.
+- `screenshotDPRDecreasedWarning` — `devtools/shared/screenshot.properties` — Compound split: "Enhets pixelförhållande".
+    - Current: `Enhets pixelförhållande reducerades till 1`
+    - Source: `The device pixel ratio was reduced to 1 as the resulting image was too large`
+    - Suggest: `Enhetspixelförhållandet reducerades till 1`
+    - The same file writes "Enhetspixelförhållande" as one word in screenshotDPRDesc.
+- _…and 67 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -113,9 +403,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 366 |
-| Strings | 19,031 |
-| Missing strings | 1 |
+| Files | 367 |
+| Strings | 19,055 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -124,7 +414,7 @@ _Nothing retired._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 0 |
 | Markup & `data-l10n-name` defects | 4 |
@@ -132,11 +422,7 @@ _Nothing retired._
 
 ### Completeness
 
-**1 strings** are not translated yet, concentrated in:
-
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -144,10 +430,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `straight-double` 345, `curly-double` 276, `curly-single` 174 | _mixed_ |
+| quotes | `straight-double` 344, `curly-double` 276, `curly-single` 174 | _mixed_ |
 | apostrophe | `typographic` 178, `straight` 50 | **typographic** |
 | ellipsis | `char` 460 | **char** |
-| dash | `em` 75, `en` 9 | **em** |
+| dash | `em` 79, `en` 9 | **em** |
 | nbsp | `total` 9, `before-punctuation` 2, `space-before-punctuation` 7 | _mixed_ |
 
 ---
@@ -158,7 +444,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (439)
+## 3. Open findings (322)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -172,10 +458,10 @@ _Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 185 |
-| 2 | Wrong content (says something other than the English) | 139 |
-| 3 | Degraded language (grammar, spelling, terminology) | 105 |
-| 4 | Cosmetic (typography, spacing) | 10 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 103 |
+| 2 | Wrong content (says something other than the English) | 127 |
+| 3 | Degraded language (grammar, spelling, terminology) | 90 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -480,6 +766,11 @@ _Also listed under their own category below._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The example price still uses US dollars, although the comment asks for a local currency.
+    - Current: `för under $50`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `för under 500 kr`
+    - The developer comment explicitly says to adapt the examples and use a local currency and price.
 - `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — The macOS app name "Mail" is translated as the common noun "e-post" instead of the app's Swedish macOS name.
     - Current: `Meddelanden, e-post och mer…`
     - Source: `accesskey: M label: Messages, Mail, and More…`
@@ -500,11 +791,6 @@ _Also listed under their own category below._
     - Source: `Find tab groups in this menu`
     - Suggest: `Hitta flikgrupper`
     - The developer comment says the hint points to the app menu where tab groups can still be found. "Sök efter" means "search for" and suggests a search action, not finding something in the menu.
-- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — "Due today" (watering is due) is rendered as plants "coming/arriving today".
-    - Current: `tre plantor som kommer idag`
-    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
-    - Suggest: `tre växter som ska vattnas idag`
-    - "Due today" here means the plants need watering today. "Som kommer idag" means they arrive today.
 - `widget-composer-example-word` — `browser/browser/customWidgets.ftl` — "A word of the day" is rendered as "a word from the day".
     - Current: `Ett ord från dagen`
     - Source: `label: A word of the day prompt: Make a word of the day widget that picks a new word each day from a built-in list of 30 words and shows its meaning and an example sentence, with arrows to go back through the past week’…`
@@ -520,11 +806,6 @@ _Also listed under their own category below._
     - Source: `By choosing Anthropic Claude, you agree to the Anthropic <a data-l10n-name="link1">Consumer Terms of Service</a>, <a data-l10n-name="link2">Usage Policy</a>, and <a data-l10n-name="link3">Privacy Policy</a>.`
     - Suggest: `Genom att välja Anthropic Claude godkänner du`
     - The same brand is spelled correctly in genai-onboarding-claude-tooltip ("Anthropic Claude"); brand names must not be altered.
-- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is rendered as "rules for your website".
-    - Current: `Reglerna för din webbplats gäller alltid först.`
-    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
-    - Suggest: `Dina webbplatsregler gäller alltid först.`
-    - The source means the per-site VPN rules the user has set. The Swedish says they are rules for the user's own website.
 - `jump-list-frequent` — `browser/browser/jumpLists.ftl` — The jump-list heading "Frequent" is translated as "recurring tabs" instead of frequently visited pages.
     - Current: `Återkommande flikar`
     - Source: `Frequent`
@@ -605,6 +886,11 @@ _Also listed under their own category below._
     - Source: `(value): Tree Map title: Visualize memory usage: larger blocks account for a larger percent of memory usage`
     - Suggest: `större block motsvarar en större andel av minnesanvändningen`
     - The en-US says larger blocks represent a larger share of memory use. The Swedish read "account" as in a bank or user account, so the sentence makes no sense.
+- `serverReceiveOOBBody` — `devtools/shared/debugger.properties` — The authentication "token value" is rendered as "symboliskt värde" (symbolic value).
+    - Current: `Klienten bör visa ett symboliskt värde.  Ange det symboliska värdet här`
+    - Source: `The client should be displaying a token value.  Enter that token value here to complete authentication with this client.`
+    - Suggest: `Klienten bör visa en token.  Ange denna token här`
+    - The developer comment says this is an authentication token from the client. "Symboliskt värde" means a symbolic value, which misleads the user about what to enter.
 - `accessibility-infobar-text-label-issue-figure` — `devtools/shared/highlighters.ftl` — “Figures” (HTML figure elements) is translated as “Siffror” (numbers/digits).
     - Current: `Siffror med valfria bildtexter`
     - Source: `Figures with optional captions should be labeled.`
@@ -625,6 +911,11 @@ _Also listed under their own category below._
     - Source: `Content-Security-Policy warnings`
     - Suggest: `Content-Security-Policy`
     - The developer comment says "Content-Security-Policy" is the name of an HTTP header and should not be translated. The literal calque also hides which header the warnings are about.
+- `RewriteYouTubeEmbedPathParams` — `dom/chrome/dom/dom.properties` — The brand name YouTube is spelled with the wrong capitalization as "Youtube".
+    - Current: `Youtube Flash`
+    - Source: `Rewriting old-style YouTube Flash embed (%S) to iframe embed (%S). Params were unsupported by iframe embeds and converted. Please update page to use iframe instead of embed/object, if possible.`
+    - Suggest: `YouTube Flash`
+    - The developer comment says not to translate 'YouTube', so the brand has to keep its exact spelling and capitalization.
 - `a11y-android-state-partially-checked` — `dom/dom/accessible.ftl` — The checkbox state "partially checked" is translated as "delvis kontrollerad", which means "partially verified".
     - Current: `delvis kontrollerad`
     - Source: `partially checked`
@@ -735,6 +1026,11 @@ _Also listed under their own category below._
     - Source: `Directory Name`
     - Suggest: `Katalognamn`
     - The developer comment says this is a name in an X.500 directory. In that sense the directory is a "katalog", not a "mapp" (a file-system folder).
+- `csp-error-illegal-keyword` — `toolkit/toolkit/global/cspErrors.ftl` — "keyword" (a CSP keyword) is translated as "sökord", which means search term.
+    - Current: `förbjudet sökord`
+    - Source: `‘{ $directive }’ directive contains a forbidden { $keyword } keyword`
+    - Suggest: `förbjudet nyckelord`
+    - The $keyword is a CSP keyword such as 'unsafe-inline'. In Swedish, "sökord" means a search query term; the correct word is "nyckelord".
 - `language-name-se` — `toolkit/toolkit/intl/languageNames.ftl` — "Northern Sami" rendered as the name of the whole Sami language group.
     - Current: `Samiska`
     - Source: `Northern Sami`
@@ -773,11 +1069,6 @@ _Also listed under their own category below._
     - Source: `description: Learning from activity is off, so { -smart-window-brand-name } isn’t creating memories. label: No memories to show`
     - Suggest: `Att lära från aktivitet är avstängt`
     - The subject is a clause (neuter), so the predicative adjective must be "avstängt".
-- `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — "Av din integritet" is an ungrammatical calque of "For your privacy", and the sentence mixes "widgets" with "widgetar".
-    - Current: `Av din integritet kan Mozilla inte komma åt dina widgets`
-    - Source: `description: Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets. label: Custom widgets`
-    - Suggest: `Av integritetsskäl kan Mozilla inte komma åt dina widgetar`
-    - "Av din integritet" means roughly "out of your privacy" and doesn't make sense in Swedish. The idiomatic way to say "for your privacy" is "av integritetsskäl" or "för din integritets skull". The same sentence also uses "widgetar" first and then "widgets".
 - `aiwindow-feedback-include-page-content` — `browser/browser/aiWindow.ftl` — "chat" left in the English spelling instead of Swedish "chatt".
     - Current: `i denna chat`
     - Source: `Share the pages referenced in this chat`
@@ -793,11 +1084,6 @@ _Also listed under their own category below._
     - Source: `Let’s create a task to watch this page. The more detail you include about what you’re looking for, the better.`
     - Suggest: `Ju fler detaljer du inkluderar`
     - "Detaljer" is a countable plural noun, so the comparative should be "fler", not "mer" (which goes with uncountable nouns).
-- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — Compound split: the product name plus "hörlurar" needs a hyphen.
-    - Current: `JBL Tune 670NC hörlurar`
-    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
-    - Suggest: `JBL Tune 670NC-hörlurar`
-    - Swedish joins a name and a noun into one compound with a hyphen. Writing them as two words (särskrivning) is a grammar error.
 - `smartwindow-tasks-page-group-active` — `browser/browser/aiWindow.ftl` — The heading for the group of active tasks uses the singular adjective "Aktiv" instead of the plural.
     - Current: `Aktiv`
     - Source: `Active`
@@ -848,31 +1134,16 @@ _Also listed under their own category below._
     - Source: `One or more installed add-ons cannot be verified and have been disabled.`
     - Suggest: `tillägg kan inte verifieras`
     - Swedish main clauses put the verb second, so the finite verb 'kan' must come before 'inte'. The current order is only correct in a subordinate clause.
-- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — "Mer" is used with a countable plural noun.
-    - Current: `Mer detaljer`
-    - Source: `heading: More details make better widgets`
-    - Suggest: `Fler detaljer`
-    - "Detaljer" is a countable plural noun, so standard Swedish uses "fler".
-- `widget-studio-group-sidebar` — `browser/browser/customWidgets.ftl` — "I sidofält" is missing the definite article; it should be "I sidofältet".
-    - Current: `I sidofält`
-    - Source: `heading: In sidebar ({ $count })`
-    - Suggest: `I sidofältet`
-    - This means the specific sidebar, so Swedish needs the definite form. The parallel heading for the homepage already uses "På startsidan".
-- `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — "till sidofält" is missing the definite article; it should be "till sidofältet".
-    - Current: `label: Flytta till sidofält`
-    - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
-    - Suggest: `label: Flytta till sidofältet`
-    - This refers to one specific sidebar, so Swedish needs the definite form, as in widget-studio-card-menu-move-to-sidebar ("Flytta till sidofältet").
 - `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — The aria-label is missing the definite article: "till sidofält" should be "till sidofältet".
     - Current: `till sidofält`
     - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
     - Suggest: `till sidofältet`
     - The indefinite form without an article is ungrammatical here. It should be the definite "sidofältet".
-- `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — "Streak" is rendered as a bare "Rad", which reads as ungrammatical ("Row morning workouts").
-    - Current: `Rad morgonträningspass:`
-    - Source: `{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days`
-    - Suggest: `Morgonträning i rad:`
-    - A streak of consecutive days is expressed in Swedish with "i rad". "Rad morgonträningspass" does not form a meaningful phrase.
+- `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — "till sidofält" is missing the definite article; it should be "till sidofältet".
+    - Current: `label: Flytta till sidofält`
+    - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
+    - Suggest: `label: Flytta till sidofältet`
+    - This refers to one specific sidebar, so Swedish needs the definite form, as in widget-studio-card-menu-move-to-sidebar ("Flytta till sidofältet").
 - `widget-studio-sign-in-description` — `browser/browser/customWidgets.ftl` — The possessive does not agree with the neuter noun "sidofält".
     - Current: `din startsida eller sidofält`
     - Source: `Build helpful tools for your homepage or sidebar.`
@@ -913,6 +1184,11 @@ _Also listed under their own category below._
     - Source: `Unlimited bandwidth until { $endDate }`
     - Suggest: `Obegränsad bandbredd till { $endDate }`
     - In standard Swedish "tills" joins a clause; before a date or other noun phrase the preposition "till" (or "fram till") is correct.
+- `media-animated-image-type` — `browser/browser/pageInfo.ftl` — The compound "{ $type } bild" is split into two words; Swedish needs a hyphenated compound (e.g. "GIF-bild").
+    - Current: `{ $type } bild (animerad, { $frames } bildrutor)`
+    - Source: `value: {$frames ->} [one] { $type } Image (animated, { $frames } frame) [other] { $type } Image (animated, { $frames } frames)`
+    - Suggest: `{ $type }-bild (animerad, { $frames } bildrutor)`
+    - In Swedish, an abbreviation plus a noun forms a hyphenated compound, so the open spelling is a compound-splitting error (särskrivning). The same fix applies to the [one] variant.
 - `perm-fullscreen-exited` — `browser/browser/permissions.ftl` — "Avlutade" is a misspelling of "Avslutade" ("Exited"): the "s" is missing.
     - Current: `Avlutade`
     - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
@@ -1008,11 +1284,6 @@ _Also listed under their own category below._
     - Source: `Use a <code>label</code> attribute to label an <span>optgroup</span>. <a>Learn more</a>`
     - Suggest: `<span>optgroup</span>`
     - The element name inside the markup span is a code identifier (the shared string keeps "optgroup"); "optgrupp" is not a valid HTML element.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Compound is written as two words with a capitalized second part instead of a hyphenated compound.
-    - Current: `CSS Övergång`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `CSS-övergång`
-    - Swedish compounds with an abbreviation take a hyphen and lowercase noun: "CSS-övergång".
 - `changes-no-changes-description` — `devtools/client/changes.ftl` — "i inspektör" has no article; the common noun needs the definite form.
     - Current: `i inspektör`
     - Source: `Changes to CSS in Inspector will appear here.`
@@ -1053,125 +1324,40 @@ _Also listed under their own category below._
     - Source: `(value): Retained Size (Bytes) title: The sum of the size of the object itself, and the sizes of all the other objects kept alive by it`
     - Suggest: `hålls vid liv av det`
     - The pronoun refers back to "själva objektet", which is neuter, so it must be "det".
-- _…and 68 more; see `state/` for the full list._
+- `memory-shortest-paths-header` — `devtools/client/memory.ftl` — "Retaining Paths" is rendered in the singular.
+    - Current: `Behållande sökväg`
+    - Source: `Retaining Paths (from Garbage Collector Roots)`
+    - Suggest: `Behållande sökvägar`
+    - The source is plural, and the related strings in the same file use "sökvägar".
+- `memory-toolbar-record-call-stacks-tooltip` — `devtools/client/memory.ftl` — The compound is split into two words (särskrivning): "prestanda overhead".
+    - Current: `har en prestanda overhead`
+    - Source: `title: Toggle the recording of the call stack of when an object was allocated. Subsequent snapshots will be able to group and label objects by call stacks, but only with those objects created after toggling this option.…`
+    - Suggest: `medför en prestandakostnad`
+    - In Swedish a noun modifying another noun must be written as one compound word. Writing them separately is a spelling error.
+- `memory-tree-item-gc-roots` — `devtools/client/memory.ftl` — "GC Roots" is plural but the Swedish is singular definite and lacks the compound hyphen.
+    - Current: `GC roten`
+    - Source: `GC Roots`
+    - Suggest: `GC-rötter`
+    - The source says "Roots" (plural). "roten" means "the root", and an abbreviation joined to a noun in a Swedish compound needs a hyphen.
+- `network-request-list-copy-request-data` — `devtools/client/netmonitor.ftl` — The compound "{ $method } data" is split into two words; Swedish needs a hyphenated compound.
+    - Current: `Kopiera { $method } data`
+    - Source: `accesskey: D label: Copy { $method } Data`
+    - Suggest: `Kopiera { $method }-data`
+    - In Swedish a compound made of a code word and a noun is joined with a hyphen, so "POST data" should be "POST-data". The locale does this elsewhere, for example in "URL-parametrar" and "data-URI".
+- `responsive.remoteOnly` — `devtools/client/responsive.properties` — "i flera processer Firefox" is an ungrammatical rendering of "multi-process Firefox".
+    - Current: `i flera processer Firefox`
+    - Source: `Responsive Design Mode is only available for remote browser tabs, such as those used for web content in multi-process Firefox.`
+    - Suggest: `i Firefox med flera processer`
+    - Swedish does not allow a prepositional phrase in front of a noun as a modifier like this, so the phrase reads as broken.
+- _…and 66 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — The example keeps a US dollar price, although the developer comment asks for a local currency.
-    - Current: `för under $50`
-    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
-    - Suggest: `för under 500 kr`
-    - The developer comment says to adapt the examples and use a local currency and price. "$50" was left as it is and also uses the English symbol position.
-- `smartwindow-tasks-notification-created-body` — `browser/browser/aiWindow.ftl` — "match" used for a found result, while the rest of the feature uses "matchning".
-    - Current: `när det finns en match`
-    - Source: `{$extraCount ->} [one] Now watching { $site } and { $extraCount } other page. You’ll get a notification like this one when there’s a match. [other] Now watching { $site } and { $extraCount } other pages. You’ll get a no…`
-    - Suggest: `när det finns en matchning`
-    - Same as the single-page variant. The match notification strings use "matchning", and "match" in Swedish usually means a sports match.
-- `smartwindow-tasks-notification-created-single-body` — `browser/browser/aiWindow.ftl` — "match" used for a found result, while the rest of the feature uses "matchning".
-    - Current: `när det finns en match`
-    - Source: `Now watching { $site }. You’ll get a notification like this one when there’s a match.`
-    - Suggest: `när det finns en matchning`
-    - In Swedish, "match" mainly means a sports match. The neighbouring notifications use "matchning" for the same en-US "match", so this rendering is an inconsistent anglicism.
-- `default-browser-notification-privacy-body-text` — `browser/browser/backgroundtasks/defaultagent.ftl` — Missing verb makes the sentence ungrammatical
-    - Current: `Din standardwebbläsare ändrad.`
-    - Source: `Your default changed. Come back to { -brand-short-name } for built-in privacy and protection.`
-    - Suggest: `Din standardwebbläsare har ändrats.`
-    - "Your default changed" needs a finite verb in Swedish; "Din standardwebbläsare ändrad" is not a sentence.
-- `trustpanel-delete-site-data-button` — `browser/browser/browser.ftl` — "Site data" is rendered as "platsdata" (location data) instead of "webbplatsdata", which the header in the same panel uses.
-    - Current: `Ta bort platsdata`
-    - Source: `Delete site data`
-    - Suggest: `Ta bort webbplatsdata`
-    - In Swedish, "platsdata" reads as location data, not website data. The dialog this button opens (trustpanel-clear-cookies-header-redesign) uses "webbplatsdata", so the same term appears in two forms in one panel and one of them is misleading.
-- `widget-composer-disclaimer` — `browser/browser/customWidgets.ftl` — Uses the English plural "Widgets" instead of the Swedish plural "widgetar" used elsewhere.
-    - Current: `Widgets är byggda med AI.`
-    - Source: `Widgets are built with AI. Check that yours works as expected.`
-    - Suggest: `Widgetar är byggda med AI.`
-    - The rest of the surface consistently uses "widgetar" (for example "anpassade widgetar").
-- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — Uses the English plural "widgets" instead of "widgetar".
-    - Current: `gör bättre widgets`
-    - Source: `heading: More details make better widgets`
-    - Suggest: `gör bättre widgetar`
-    - This is inconsistent with the Swedish plural "widgetar" used throughout the Custom Widgets strings.
-- `customkeys-conflict-confirm-body` — `browser/browser/customkeys.ftl` — A keyboard key is called "nyckel" (key for a lock) instead of "tangent".
-    - Current: `Den här nyckeln används redan av`
-    - Source: `This key is already used by “{ $conflict }”.`
-    - Suggest: `Den här tangenten används redan av`
-    - customkeys-conflict-confirm in the same file uses "Den här tangenten"; "nyckel" is the wrong sense of "key" in a keyboard-shortcut dialog.
-- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — A keyboard key is called "Nyckeln" (key for a lock) instead of "Tangenten".
-    - Current: `Nyckeln kan inte användas`
-    - Source: `Key cannot be used`
-    - Suggest: `Tangenten kan inte användas`
-    - Same surface uses "tangent" elsewhere (customkeys-conflict-confirm, customkeys-new-key); "nyckel" is the wrong sense of "key".
-- `bookmark-overlay-tags-caption-label` — `browser/browser/editBookmarkOverlay.ftl` — The caption calls the field "taggar" while the field label in the same dialog is "Etiketter".
-    - Current: `Använd taggar för att ordna`
-    - Source: `Use tags to organize and search for bookmarks from the address bar`
-    - Suggest: `Använd etiketter för att ordna`
-    - bookmark-overlay-tags-2 and bookmark-overlay-tags-expander2 both use "etiketter" for "tags", so the caption refers to a control by a name the UI does not use.
 - `newtab-privacy-message-milestone-week` — `browser/browser/newtab/newtab.ftl` — Missing space between the brand placeholder and the following word in the plural variant.
     - Current: `{ -brand-short-name }skyddar dig ifrån`
     - Source: `{$count ->} [one] { $count } tracker blocked this week. See what { -brand-short-name } is keeping out of your way [other] { $count } trackers blocked this week. See what { -brand-short-name } is keeping out of your way`
     - Suggest: `{ -brand-short-name } skyddar dig ifrån`
     - The [one] variant has the space; the [other] variant renders as "Firefoxskyddar dig ifrån" for users.
-- `newtab-topsites-image-url-label` — `browser/browser/newtab/newtab.ftl` — The field label "Custom Image URL" is translated with the verb "Anpassa" (customize) instead of the adjective.
-    - Current: `Anpassa bild-URL`
-    - Source: `Custom Image URL`
-    - Suggest: `Anpassad bild-URL`
-    - This is a label for a text field, not a button; "Anpassa bild-URL" reads as the command "Customize image URL".
-- `newtab-wallpaper-suspension-bridge` — `browser/browser/newtab/newtab.ftl` — "Photography" (the photograph) rendered as "fotografering" (the act of photographing).
-    - Current: `Grå fotografering av helhängbro under dagtid`
-    - Source: `Grey full-suspension bridge photography during daytime`
-    - Suggest: `Grått fotografi av helhängbro under dagtid`
-    - The string describes an image for screen readers; "fotografering" denotes the activity, not the picture.
-- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Synkronisera till mobil” but the string it names, `sync-to-mobile-button-label`, reads “Synka till mobil”
-    - Current: `Skanna QR-koden för att ladda ner { -brand-product-name } för mobil. När du har installerat den, välj "Synkronisera till mobil" för att komma åt dina lösenord, bokmärken och mer när du är på språng.`
-    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
-    - Suggest: `Synka till mobil`
-    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `onboarding-existing-horizontal-tabs-label` — `browser/browser/newtab/onboarding.ftl` — Spelling error: "Beåll" instead of "Behåll".
-    - Current: `Beåll horisontella flikar`
-    - Source: `Keep horizontal tabs`
-    - Suggest: `Behåll horisontella flikar`
-    - Missing letter h in the verb "behåll"; the label is visible text under the tab-layout image.
-- `onboarding-genai-sidebar-title` — `browser/browser/newtab/onboarding.ftl` — Compound written as two words: "AI chatbot" instead of a hyphenated Swedish compound.
-    - Current: `Testa en AI chatbot i sidofältet`
-    - Source: `Try an AI chatbot in the sidebar`
-    - Suggest: `Testa en AI-chattbot i sidofältet`
-    - Swedish compounds an abbreviation with a following noun using a hyphen; the locale does this elsewhere ("AI-kontroller", "AI-funktioner" in policies-descriptions.ftl).
-- `smartwindow-onboarding-subtitle` — `browser/browser/newtab/onboarding.ftl` — Verb form mismatch: an infinitive "jämföra" in a list of imperatives.
-    - Current: `Sammanfatta, jämföra och ställ frågor utan problem.`
-    - Source: `Summarize, compare, and ask questions without missing a beat.`
-    - Suggest: `Sammanfatta, jämför och ställ frågor utan problem.`
-    - The English is a list of imperatives (Summarize, compare, and ask); "jämföra" is the infinitive and does not agree with "Sammanfatta" and "ställ".
-- `media-animated-image-type` — `browser/browser/pageInfo.ftl` — Animation "frames" translated as "ramar" (borders/frames of a picture).
-    - Current: `animerad, { $frames } ramar`
-    - Source: `value: {$frames ->} [one] { $type } Image (animated, { $frames } frame) [other] { $type } Image (animated, { $frames } frames)`
-    - Suggest: `animerad, { $frames } bildrutor`
-    - In the context of an animated image, "frame" is "bildruta" in Swedish; "ram" means a border/frame, which is also how media-border-img is translated in the same file.
-- `policy-IPProtectionAvailable` — `browser/browser/policies/policies-descriptions.ftl` — Doubled construction "Förhindra att … från att" makes the sentence ungrammatical.
-    - Current: `Förhindra att inbyggt VPN från att vara tillgängligt för användarna.`
-    - Source: `Prevent the built-in VPN from being available to users.`
-    - Suggest: `Förhindra att inbyggt VPN är tillgängligt för användarna.`
-    - Either "Förhindra att X är …" or "Förhindra X från att vara …" is correct; combining both leaves a stray subordinate clause.
-- `policy-LocalNetworkAccess` — `browser/browser/policies/policies-descriptions.ftl` — Adjective agreement error: "lokala nätverksåtkomst".
-    - Current: `kontroller av lokala nätverksåtkomst`
-    - Source: `Enable or disable local network access checks.`
-    - Suggest: `kontroller av lokal nätverksåtkomst`
-    - "Nätverksåtkomst" is an indefinite singular common-gender noun, so the attributive adjective must be "lokal", not the definite/plural "lokala".
-- `policy-PopupBlocking2` — `browser/browser/policies/policies-descriptions.ftl` — Missing infinitive marker "att" after "Tillåt vissa webbplatser".
-    - Current: `Tillåt vissa webbplatser visa popup-fönster`
-    - Source: `Allow certain websites to display popups and be redirected by third-party frames.`
-    - Suggest: `Tillåt vissa webbplatser att visa popup-fönster`
-    - Swedish requires "att" here; compare policy-InstallAddonsPermission "Tillåt vissa webbplatser att installera tillägg" in the same file.
-- `permissions-site-notification-disable-desc` — `browser/browser/preferences/permissions.ftl` — Ungrammatical mix of "förhindra att …" and "… från att"
-    - Current: `Detta kommer att förhindra att webbplatser som inte listas ovan från att begära tillstånd att skicka meddelanden.`
-    - Source: `This will prevent any websites not listed above from requesting permission to send notifications. Blocking notifications may break some website features.`
-    - Suggest: `Detta kommer att förhindra att webbplatser som inte listas ovan begär tillstånd att skicka meddelanden.`
-    - Two competing constructions are combined ("förhindra att X" + "förhindra X från att"), leaving the clause without a finite verb; the same error recurs in the location, camera and microphone disable-desc strings.
-- `site-data-clear-all-prompt-title` — `browser/browser/preferences/siteDataSettings.ftl` — Missing plural agreement on "all"
-    - Current: `Rensa all kakor och webbplatsdata`
-    - Source: `Clear all cookies and site data`
-    - Suggest: `Rensa alla kakor och webbplatsdata`
-    - "kakor" is plural, so the determiner must be "alla", not "all".
 - `site-data-settings-description` — `browser/browser/preferences/siteDataSettings.ftl` — Verb not conjugated and adjective/noun agreement error
     - Current: `{ -brand-short-name } spara data från webbplatser med beständig lagring tills du raderar det och raderar data från webbplatser med icke-beständig lagringsutrymme, eftersom det behövs utrymme.`
     - Source: `The following websites store cookies and site data on your computer. { -brand-short-name } keeps data from websites with persistent storage until you delete it, and deletes data from websites with non-persistent storage…`
@@ -1212,215 +1398,29 @@ _Also listed under their own category below._
     - Source: `We’ve updated our <a data-l10n-name="privacy-notice-link">Privacy Notice</a> to reflect the latest features in { -brand-short-name }.`
     - Suggest: `sekretessmeddelande`
     - The two neighbouring strings in the same file (and preonboarding.ftl) translate the same link label "Privacy Notice" as "sekretessmeddelande"; "sekretesspolicy" names a different document (Privacy Policy).
-- `decoder.decodeError.message` — `browser/chrome/browser/browser.properties` — Missing preposition after "avkodning"
-    - Current: `Ett fel uppstod vid avkodning en mediaresurs.`
-    - Source: `An error occurred while decoding a media resource.`
-    - Suggest: `Ett fel uppstod vid avkodning av en mediaresurs.`
-    - The noun "avkodning" requires "av" before its object in Swedish.
-- `decoder.decodeWarning.message` — `browser/chrome/browser/browser.properties` — Missing preposition after "avkodning"
-    - Current: `Ett återhämtningsbart fel uppstod vid avkodning en mediaresurs.`
-    - Source: `A recoverable error occurred while decoding a media resource.`
-    - Suggest: `Ett återhämtningsbart fel uppstod vid avkodning av en mediaresurs.`
-    - The noun "avkodning" requires "av" before its object in Swedish.
-- `decoder.noPulseAudio.message` — `browser/chrome/browser/browser.properties` — Missing "För" in the purpose clause, plus split compound "PulseAudio programvara"
-    - Current: `Att spela upp ljud, kan du behöva installera PulseAudio programvara som krävs.`
-    - Source: `To play audio, you may need to install the required PulseAudio software.`
-    - Suggest: `För att spela upp ljud kan du behöva installera den PulseAudio-programvara som krävs.`
-    - "Att spela upp ljud, kan du…" is ungrammatical; the parallel strings decoder.noCodecsLinux and decoder.noHWAcceleration both begin with "För att…". "PulseAudio programvara" is a missing-hyphen compound.
-- `permissions.fullscreen.fullScreenCanceled` — `browser/chrome/browser/browser.properties` — Spelling error "Avlutade"
-    - Current: `Avlutade DOM-helskärm`
-    - Source: `Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.`
-    - Suggest: `Avslutade DOM-helskärm`
-    - "Avlutade" is not a word; the intended verb is "avslutade" (exited).
-- `safebrowsing.reportedAttackSite` — `browser/chrome/browser/browser.properties` — Gender agreement error and inconsistent term for "attack site"
-    - Current: `Rapporterat skadlig plats!`
-    - Source: `Reported Attack Site!`
-    - Suggest: `Rapporterad angreppswebbplats!`
-    - "plats" is common gender, so the participle must be "Rapporterad"; the adjacent button string renders "attack site" as "angreppswebbplats", while here it becomes the unrelated "skadlig plats".
-- `unsignedAddonsDisabled.message` — `browser/chrome/browser/browser.properties` — Word order error: negation placed before the verb in a main clause
-    - Current: `Ett eller flera installerade tillägg inte kan verifieras och har inaktiverats.`
-    - Source: `One or more installed add-ons cannot be verified and have been disabled.`
-    - Suggest: `Ett eller flera installerade tillägg kan inte verifieras och har inaktiverats.`
-    - In a Swedish main clause the negation follows the finite verb; "tillägg inte kan verifieras" is subordinate-clause order and reads as broken Swedish.
-- `unblockHeaderUnblock` — `browser/chrome/browser/downloads/downloads.properties` — Missing "på" after "säker"
-    - Current: `Är du säker att du vill tillåta denna hämtning?`
-    - Source: `Are you sure you want to allow this download?`
-    - Suggest: `Är du säker på att du vill tillåta denna hämtning?`
-    - Swedish requires "säker på att"; the neighbouring unblockHeaderOpen gets it right.
-- `clearSiteDataPromptTitle` — `browser/chrome/browser/siteData.properties` — Agreement error: "all" with a plural noun
-    - Current: `Rensa all kakor och webbplatsdata`
-    - Source: `Clear all cookies and site data`
-    - Suggest: `Rensa alla kakor och webbplatsdata`
-    - "kakor" is plural, so the quantifier must be "alla"; the body text of the same dialog already uses "alla kakor".
-- `accessibility-keyboard-issue-mouse-only` — `devtools/client/accessibility.ftl` — Spelling: "Klickabara" should be "Klickbara".
-    - Current: `Klickabara element måste vara fokuserbara`
-    - Source: `Clickable elements must be focusable and should have interactive semantics. <a>Learn more</a>`
-    - Suggest: `Klickbara element måste vara fokuserbara`
-    - Simple misspelling of "klickbara".
-- `accessibility-progress-progressbar` — `devtools/client/accessibility.ftl` — Singular variant uses the imperative/infinitive "Kontrollera" instead of present tense.
-    - Current: `[one] Kontrollera { $nodeCount } nod`
-    - Source: `{$nodeCount ->} [one] Checking { $nodeCount } node [other] Checking { $nodeCount } nodes`
-    - Suggest: `[one] Kontrollerar { $nodeCount } nod`
-    - The plural variant correctly reads "Kontrollerar" (is checking); the singular reads as a command.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — "CSS Animation" is left in English, unlike the sibling string "Skriptanimation".
-    - Current: `CSS Animation`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `CSS-animation`
-    - The sibling string "Script Animation" is translated as "Skriptanimation". Leaving "CSS Animation" in English is inconsistent and not correct Swedish.
-- `colorpicker-tooltip-contrast-aa` — `devtools/client/colorpicker.ftl` — "accessible text" is rendered as "hjälpmedelstext" (assistive-technology text), unlike "tillgänglig text" in the matching failure message.
-    - Current: `hjälpmedelstext`
-    - Source: `Meets WCAG AA standards for accessible text. Calculated against background: { $backgroundColor }`
-    - Suggest: `tillgänglig text`
-    - WCAG "accessible text" means text that is accessible, not text for assistive aids. The sibling string colorpicker-tooltip-contrast-fail correctly uses "tillgänglig text".
-- `colorpicker-tooltip-contrast-aaa` — `devtools/client/colorpicker.ftl` — "accessible text" is rendered as "hjälpmedelstext" (assistive-technology text), unlike "tillgänglig text" in the matching failure message.
-    - Current: `hjälpmedelstext`
-    - Source: `Meets WCAG AAA standards for accessible text. Calculated against background: { $backgroundColor }`
-    - Suggest: `tillgänglig text`
-    - WCAG "accessible text" means text that is accessible, not text for assistive aids. The sibling string colorpicker-tooltip-contrast-fail correctly uses "tillgänglig text".
-- `debugger-editor-unignore-lines` — `devtools/client/debugger.ftl` — Lines of code are called "linjer" here, while the matching Ignore string uses the correct "rader".
-    - Current: `Ignorera inte linjer`
-    - Source: `accesskey: n label: Unignore lines`
-    - Suggest: `Ignorera inte rader`
-    - The paired string debugger-editor-ignore-lines uses "rader". "Linjer" means geometric lines, not lines of text or code.
-- `editor.continueToHere.label` — `devtools/client/debugger.properties` — Ungrammatical "Fortsätt till hit".
-    - Current: `Fortsätt till hit`
-    - Source: `Continue to here`
-    - Suggest: `Fortsätt hit`
-    - "hit" already means "to here"; the preposition makes the phrase ungrammatical.
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Avbryt vid…” but the string it names, `watchpoints.submenu`, reads “Bryt vid…”
-    - Current: `Högerklicka på ett element i inspektören och välj "Avbryt vid…" för att lägga till en brytpunkt`
-    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
-    - Suggest: `Bryt vid…`
-    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `memory-snapshot-state-reading` — `devtools/client/memory.ftl` — "snapshot" is rendered as "skärmbild" (screenshot), while the identical source in the -full variant uses the correct "ögonblicksbild".
-    - Current: `Behandlar skärmbild…`
-    - Source: `Reading snapshot…`
-    - Suggest: `Behandlar ögonblicksbild…`
-    - A heap/memory snapshot is not a screenshot; "skärmbild" means screenshot, and the paired string memory-snapshot-state-reading-full with the same en-US source uses "ögonblicksbild".
 - `network-menu-summary-requests-count` — `devtools/client/netmonitor.ftl` — Plural variant uses the singular noun "begäran".
     - Current: `*[other] { $requestCount } begäran`
     - Source: `{$requestCount ->} [0] No requests [one] { $requestCount } request [other] { $requestCount } requests`
     - Suggest: `*[other] { $requestCount } förfrågningar`
     - The plural of "begäran" is "begäranden"; "5 begäran" is ungrammatical.
-- `certmgr.certificateTransparency.status.ok` — `devtools/client/netmonitor.properties` — The acronym SCT is misspelled "STC".
-    - Current: `Giltiga STC-poster`
-    - Source: `Valid SCT records`
-    - Suggest: `Giltiga SCT-poster`
-    - The neighbouring strings correctly use "SCT:er" for signed certificate timestamps.
-- `netmonitor.search.status.labels.matchingLines` — `devtools/client/netmonitor.properties` — Plural form uses the passive "Hittades" where the singular uses "Hittade".
-    - Current: `Hittades #1 matchande rader`
-    - Source: `Found #1 matching line;Found #1 matching lines`
-    - Suggest: `Hittade #1 matchande rader`
-    - Inconsistent verb form between the two plural variants of the same message; the plural reads "was found".
-- `pref-thread-stream-trans` — `devtools/client/perftools.ftl` — Spelling: "Nätvärksströmstransport".
-    - Current: `Nätvärksströmstransport`
-    - Source: `title: Network stream transport`
-    - Suggest: `Nätverksströmstransport`
-    - "Nätvärks-" is a misspelling of "Nätverks-".
-- `responsive.remoteOnly` — `devtools/client/responsive.properties` — Agreement: "designläge … är endast tillgänglig" should be "tillgängligt".
-    - Current: `Följsamt designläge är endast tillgänglig för fjärrwebbläsarflikar`
-    - Source: `Responsive Design Mode is only available for remote browser tabs, such as those used for web content in multi-process Firefox.`
-    - Suggest: `Följsamt designläge är endast tillgängligt för fjärrwebbläsarflikar`
-    - "läge" is a neuter noun and requires the -t form of the predicative adjective.
-- `application.panelLabel` — `devtools/client/startup.properties` — Compound written as two words: "Applikations panel".
-    - Current: `Applikations panel`
-    - Source: `Application Panel`
-    - Suggest: `Applikationspanel`
-    - Swedish compounds are written together; the same file writes "Nätverkspanel", "Minnespanel" correctly.
-- `toolbox.buttons.measure` — `devtools/client/startup.properties` — Double article: "en del av en sidan".
-    - Current: `Mät en del av en sidan`
-    - Source: `Measure a portion of the page`
-    - Suggest: `Mät en del av sidan`
-    - "en sidan" combines indefinite article with definite noun.
-- `constructedStyleSheet` — `devtools/client/styleeditor.properties` — Adjective in definite form: "konstruerade stilmall".
-    - Current: `<konstruerade stilmall #%S>`
-    - Source: `<constructed style sheet #%S>`
-    - Suggest: `<konstruerad stilmall #%S>`
-    - An indefinite singular noun requires "konstruerad".
-- `options-inspector-rules-focus-next-on-enter-label` — `devtools/client/toolbox-options.ftl` — Spelling: "Focusera" should be "Fokusera".
-    - Current: `Focusera nästa inmatning på <kbd>Enter</kbd>`
-    - Source: `Focus next input on <kbd>Enter</kbd>`
-    - Suggest: `Fokusera nästa inmatning på <kbd>Enter</kbd>`
-    - Swedish spells the verb with k; the rest of the tree uses "fokus"/"fokusera".
-- `accessibility.keyboard.issue.mouse.only` — `devtools/shared/accessibility.properties` — Spelling: "Klickabara" should be "Klickbara".
-    - Current: `Klickabara element måste vara fokuserbara`
-    - Source: `Clickable elements must be focusable and should have interactive semantics.`
-    - Suggest: `Klickbara element måste vara fokuserbara`
-    - Same misspelling as in accessibility.ftl.
-- `remoteIncomingPromptHeader` — `devtools/shared/debugger.properties` — Two grammar errors in the remote-debugging security prompt.
-    - Current: `Ett inkommande begäran att tillåta anslutning för fjärrfelsökning har upptäcktes.`
-    - Source: `An incoming request to permit remote debugging connection was detected. A remote client can take complete control over your browser!`
-    - Suggest: `En inkommande begäran om att tillåta anslutning för fjärrfelsökning har upptäckts.`
-    - "begäran" is an en-word ("En inkommande begäran") and the perfect tense is "har upptäckts", not "har upptäcktes".
-- `serverReceiveOOBBody` — `devtools/shared/debugger.properties` — "token value" rendered as "symboliskt värde" with broken agreement ("det symboliskt värde").
-    - Current: `Ange det symboliskt värde här`
-    - Source: `The client should be displaying a token value.  Enter that token value here to complete authentication with this client.`
-    - Suggest: `Ange tokenvärdet här`
-    - "symboliskt värde" means symbolic value rather than an authentication token, and the definite construction is ungrammatical.
-- _…and 58 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
+- `customkeys-conflict-confirm-body` — `browser/browser/customkeys.ftl` — Uses the English opening quote “ instead of the Swedish ”.
+    - Current: `“{ $conflict }”`
+    - Source: `This key is already used by “{ $conflict }”.`
+    - Suggest: `”{ $conflict }”`
+    - Swedish uses ” on both sides of a quotation, as in widget-composer-tip-describe in this same batch.
 - `fxa-menu-send-to-device` — `browser/browser/sync.ftl` — Plural variant of the menu label starts with a lowercase letter.
     - Current: `skicka { $tabCount } flikar till enhet`
     - Source: `label: {$tabCount ->} [1] Send to device [other] Send { $tabCount } tabs to device`
     - Suggest: `Skicka { $tabCount } flikar till enhet`
     - The singular variant and the parallel fxa-menu-send-to-mobile variants all start with a capital "S"; this label would display lowercase in the menu.
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
-    - Current: `{ $name } - CSS`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — CSS`
-    - en-US uses an em dash; sv-SE convention is em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
-    - Current: `{ $name } - CSS`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — CSS`
-    - en-US uses an em dash; sv-SE convention is em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used instead of the em dash in the source and locale convention.
-    - Current: `{ $name } - Skriptanimation`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — Skriptanimation`
-    - en-US uses an em dash; sv-SE convention is em dash.
-- `colorpicker-tooltip-contrast-label-large-text` — `devtools/client/colorpicker.ftl` — An extra colon after "Kontrast" makes the label read "Kontrast: stor text:", with two colons.
-    - Current: `Kontrast: { $largeText }:`
-    - Source: `Contrast { $largeText }:`
-    - Suggest: `Kontrast { $largeText }:`
-    - The en-US "Contrast { $largeText }:" has only one colon, at the end. The added colon after "Kontrast" leaves two colons in one short label.
-- `collapseSources` — `devtools/client/debugger.properties` — The Sources pane is called "resurs" here but "Källor" everywhere else in the debugger.
-    - Current: `Fäll ihop resurs och konturpanel`
-    - Source: `Collapse Sources and Outline panes`
-    - Suggest: `Fäll ihop panelerna Källor och Kontur`
-    - sources.header is "Källor" and outline.header is "Kontur"; naming the same pane "resurs" makes the tooltip point at a pane that does not exist in the UI (expandSources has the same problem).
-- `csp-eval-violation` — `dom/dom/csp.ftl` — There is a stray space after the opening parenthesis.
-    - Current: `( Saknar`
-    - Source: `Content-Security-Policy: The page’s settings blocked a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsafe-eval')`
-    - Suggest: `(Saknar`
-    - The en-US reads "(Missing" with no space.
-- `csp-report-only-eval-violation` — `dom/dom/csp.ftl` — There is a stray space after the opening parenthesis.
-    - Current: `( Saknar`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsaf…`
-    - Suggest: `(Saknar`
-    - The en-US reads "(Missing" with no space.
-- `csp-report-only-wasm-eval-violation` — `dom/dom/csp.ftl` — There is a stray space after the opening parenthesis.
-    - Current: `( Saknar`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe…`
-    - Suggest: `(Saknar`
-    - The en-US reads "(Missing" with no space.
-- `csp-wasm-eval-violation` — `dom/dom/csp.ftl` — There is a stray space after the opening parenthesis.
-    - Current: `( Saknar`
-    - Source: `Content-Security-Policy: The page’s settings blocked WebAssembly ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'wasm-unsafe-eval' or 'unsafe-eval')`
-    - Suggest: `(Saknar`
-    - The en-US reads "(Missing" with no space.
-- `dom-deprecated-mathml-href-on-non-anchor-element` — `dom/dom/deprecations.ftl` — Stray space before the hyphen in the compound.
-    - Current: `<a> -element`
-    - Source: `The href attribute on the MathML <{ $element }> element is deprecated. Consider using an <a> element instead.`
-    - Suggest: `<a>-element`
-    - Swedish hyphenated compounds have no space before the hyphen, as used elsewhere ('SVG-<use>-element').
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — A plain hyphen is used where the source has an em dash.
-    - Current: `‘{ $name }’ - Sökväg`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `‘{ $name }’ — Sökväg`
-    - The en-US source uses an em dash as the separator, and the locale's house dash is the em dash. A hyphen-minus is the wrong character here.
+- `download-ui-confirm-leave-private-browsing-windows-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — There is a double space before the download count in the [other] variant.
+    - Current: `kommer  { $downloadsCount }`
+    - Source: `{$downloadsCount ->} [1] If you close all Private Browsing windows now, 1 download will be canceled. Are you sure you want to leave Private Browsing? [other] If you close all Private Browsing windows now, { $downloadsCo…`
+    - Suggest: `kommer { $downloadsCount }`
+    - This is a visible double space between words in text the user reads.
 
 ---
 
@@ -1432,10 +1432,11 @@ _Nothing dismissed._
 
 _One line each in `locales/sv-SE/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (3)
+### Closed by the fixer (4)
 
 - `jsonViewer.responseHeaders` — `devtools/client/jsonview.properties` — auto-suggest (2026-11-30, string c1789207): unreliable finding: "rubriker" is an accepted Swedish term for HTTP headers; sibling wording cannot be verified here.
 - `pageTitle` — `toolkit/chrome/global/aboutStudies.properties` — auto-suggest (2026-11-30, string a55cf0ee): unreliable finding: "Undersökningar" is a plausible rendering of Studies; the sibling terminology cannot be confirmed here.
+- `shortcuts-card-expand-button` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string 937f5f19): unreliable finding: "mera" is a correct Swedish form of "mer", so the choice is a matter of style, and the suggested "till" would be a rewording.
 - `styleeditor-visibility-toggle-system` — `devtools/client/styleeditor.ftl` — auto-suggest (2026-11-30, string 1fce0626): unreliable finding: "formatmall" is a valid Swedish term for style sheet; consistency claim cannot be verified here.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/sv-SE/dismissed.txt` brings the finding back now._
@@ -1451,45 +1452,45 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (53)
+### Fixed to date (180)
 
-- `about-debugging-browser-version-too-old` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-14
-- `about-debugging-browser-version-too-recent` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-14
-- `about-telemetry-no-search-results` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-12-14
-- `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-02
-- `smart-window-grouped-tabs-summary` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-02
-- `appmenu-help-share-ideas` — `browser/browser/appmenu.ftl` — fixed 2026-12-02
-- `edit-popup-settings2` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `menu-share-mac-picker-multiple` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `restore-session-startup-suggestion-message` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `menu-help-share-ideas` — `browser/browser/menubar.ftl` — fixed 2026-12-02
-- `migration-chrome-windows-password-import-step1` — `browser/browser/migrationWizard.ftl` — fixed 2026-12-02
-- `cfr-doorhanger-bookmark-fxa-link-text` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-02
-- `restore-session-startup-suggestion-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-02
-- `home-mode-choice-custom-srd` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
-- `newtab-widget-section-minimize` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
-- `places-edit-folder2` — `browser/browser/places.ftl` — fixed 2026-12-02
-- `browser-languages-search` — `browser/browser/preferences/languages.ftl` — fixed 2026-12-02
-- `browser-languages-search` — `browser/browser/preferences/languages.ftl` — fixed 2026-12-02
-- `browser-languages-searching` — `browser/browser/preferences/languages.ftl` — fixed 2026-12-02
-- `home-mode-choice-custom` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `sync-syncing-across-devices-empty-state2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `safeb-blocked-malware-page-learn-more-sumo` — `browser/browser/safebrowsing/blockedSite.ftl` — fixed 2026-12-02
-- `synced-tabs-sidebar-title` — `browser/browser/syncedTabs.ftl` — fixed 2026-12-02
-- `tou-existing-user-spotlight-body` — `browser/browser/termsofuse.ftl` — fixed 2026-12-02
-- `open-sidebar` — `browser/browser/touchbar/touchbar.ftl` — fixed 2026-12-02
-- `corruptedContentErrorv2` — `browser/chrome/overrides/appstrings.properties` — fixed 2026-12-02
-- `STUB_BLURB_THIRD2` — `browser/installer/nsisstrings.properties` — fixed 2026-12-02
-- `about-debugging-sidebar-runtime-item-waiting-for-browser` — `devtools/client/aboutdebugging.ftl` — fixed 2026-12-02
-- `manifest-loading` — `devtools/client/application.ftl` — fixed 2026-12-02
-- `ignoreContextItem.ignoreLines` — `devtools/client/debugger.properties` — fixed 2026-12-02
-- `settings.autoPrettyPrint.label` — `devtools/client/debugger.properties` — fixed 2026-12-02
-- `sourceSearch.search` — `devtools/client/debugger.properties` — fixed 2026-12-02
-- `inspectorBreakpointSubmenu.label` — `devtools/client/inspector.properties` — fixed 2026-12-02
-- `perftools-presets-web-developer-description` — `devtools/client/perftools.ftl` — fixed 2026-12-02
-- `gridtype-dual` — `devtools/shared/highlighters.ftl` — fixed 2026-12-02
-- `rule.colorSwatch.tooltip` — `devtools/shared/styleinspector.properties` — fixed 2026-12-02
-- `webconsole-reverse-search-previous-button-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `uninstall.confirmation.message` — `toolkit/chrome/global/extensions.properties` — fixed 2026-12-02
-- `context_goToLine_label` — `toolkit/chrome/global/viewSource.properties` — fixed 2026-12-02
-- `about-reader-loading` — `toolkit/toolkit/about/aboutReader.ftl` — fixed 2026-12-02
+- `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-notification-created-body` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-notification-created-single-body` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `default-browser-notification-privacy-body-text` — `browser/browser/backgroundtasks/defaultagent.ftl` — fixed 2026-12-28
+- `trustpanel-delete-site-data-button` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `widget-composer-disclaimer` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-studio-group-sidebar` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `customkeys-conflict-confirm-body` — `browser/browser/customkeys.ftl` — fixed 2026-12-28
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — fixed 2026-12-28
+- `bookmark-overlay-tags-caption-label` — `browser/browser/editBookmarkOverlay.ftl` — fixed 2026-12-28
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `newtab-topsites-image-url-label` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-wallpaper-suspension-bridge` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-existing-horizontal-tabs-label` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-genai-sidebar-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `smartwindow-onboarding-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `media-animated-image-type` — `browser/browser/pageInfo.ftl` — fixed 2026-12-28
+- `policy-IPProtectionAvailable` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-LocalNetworkAccess` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-PopupBlocking2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `permissions-site-notification-disable-desc` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-28
+- `site-data-clear-all-prompt-title` — `browser/browser/preferences/siteDataSettings.ftl` — fixed 2026-12-28
+- `decoder.decodeError.message` — `browser/chrome/browser/browser.properties` — fixed 2026-12-28
+- `decoder.decodeWarning.message` — `browser/chrome/browser/browser.properties` — fixed 2026-12-28
+- `decoder.noPulseAudio.message` — `browser/chrome/browser/browser.properties` — fixed 2026-12-28
+- `permissions.fullscreen.fullScreenCanceled` — `browser/chrome/browser/browser.properties` — fixed 2026-12-28
+- `safebrowsing.reportedAttackSite` — `browser/chrome/browser/browser.properties` — fixed 2026-12-28
+- `unsignedAddonsDisabled.message` — `browser/chrome/browser/browser.properties` — fixed 2026-12-28
+- `unblockHeaderUnblock` — `browser/chrome/browser/downloads/downloads.properties` — fixed 2026-12-28
+- `clearSiteDataPromptTitle` — `browser/chrome/browser/siteData.properties` — fixed 2026-12-28
+- `accessibility-keyboard-issue-mouse-only` — `devtools/client/accessibility.ftl` — fixed 2026-12-28
+- `accessibility-progress-progressbar` — `devtools/client/accessibility.ftl` — fixed 2026-12-28
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28

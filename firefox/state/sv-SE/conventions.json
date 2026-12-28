@@ -1,15 +1,15 @@
 {
  "_meta": {
   "locale": "sv-SE",
-  "prose_chunks": 19959,
-  "strings": 19031
+  "prose_chunks": 19983,
+  "strings": 19055
  },
  "apostrophe": {
   "straight": 50,
   "typographic": 178
  },
  "dash": {
-  "em": 75,
+  "em": 79,
   "en": 9
  },
  "ellipsis": {
@@ -32,6 +32,6 @@
  "quotes": {
   "curly-double": 276,
   "curly-single": 174,
-  "straight-double": 345
+  "straight-double": 344
  }
 }

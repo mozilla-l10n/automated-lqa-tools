@@ -37,3 +37,8 @@ neterror-search-cta-learn-more @ toolkit/toolkit/neterror/netError.ftl — auto-
 neterror-search-cta-reload-button @ toolkit/toolkit/neterror/netError.ftl — auto-suggest (2026-12-23, string aba734ac): unreliable finding: There is no evidence that "Yeniden yükle" is the established term, and "Tazele" is a plausible translation of Reload.
 pdfjs-editor-undo-bar-message-stamp @ toolkit/toolkit/pdfviewer/viewer.ftl — auto-suggest (2026-12-23, string 3fff0369): unreliable finding: "Görsel" is a correct, common Turkish word for image, and I can't check the claim that every other image string uses "Resim".
 print-setup @ toolkit/toolkit/printing/printDialogs.ftl — auto-suggest (2026-12-23, string 86506d0c): unreliable finding: "Sayfa Yapısı" is the usual Turkish name for a Page Setup dialog, and it's unclear which of the two terms should change, so this is a preference call.
+newtab-clock-widget-input-nickname @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+newtab-sports-widget-match-aria-label-upcoming-suspended @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+protected-auth-prompt @ security/manager/security/pippki/pippki.ftl — pontoon-rejected (2026-12-24): rejected in Pontoon without comment; reason unclear
+about-telemetry-slow-sql-statement @ toolkit/toolkit/about/aboutTelemetry.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+pdfjs-editor-alt-text-button-label @ toolkit/toolkit/pdfviewer/viewer.ftl — pontoon-rejected (2026-12-24): rejected in Pontoon: U34abrLq06f2c9x-pVR_mw7UoiM: <p>"Alternatif metin" is the correct translation. "Alt metin" means "subtext"</p>
