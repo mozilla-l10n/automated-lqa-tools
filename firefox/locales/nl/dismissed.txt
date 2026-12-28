@@ -55,3 +55,10 @@ about-logging-set-log-file @ toolkit/toolkit/about/aboutLogging.ftl — auto-sug
 webext-perms-header-update-required-perms @ toolkit/toolkit/global/extensions.ftl — auto-suggest (2026-12-23, string e6163bce): unreliable finding: The finding only points to another note (S-3) and names no defect; the translation is a correct rendering of the source.
 narrate-toggle-label @ toolkit/toolkit/global/narrate.ftl — auto-suggest (2026-12-23, string b33466bd): unreliable finding: 'Hardop lezen' is a correct rendering of 'Read aloud'; the header wording cannot be verified here and the change is stylistic.
 pdfjs-editor-edit-comment-dialog-text-input @ toolkit/toolkit/pdfviewer/viewer.ftl — auto-suggest (2026-12-23, string 0b6ba348): "Begin met typen…" is correct idiomatic Dutch; the inconsistency is resolved by aligning pdfjs-free-text2 to this wording.
+closed-browser-notifications-callout-title @ browser/browser/featureCallout.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+link-preview-first-time-setup-message @ browser/browser/genai.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+newtab-picture-header @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+newtab-picture-image-alt @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+newtab-sports-widget-match-aria-label-upcoming-suspended @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
+origin-controls-toolbar-button-permission-needed @ browser/browser/originControls.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; likely reason (inferred): The suggestion is identical to the original label and never changes the tooltip wording that the finding is about, so it fixed nothing.
+policy-AllowedDomainsForApps @ browser/browser/policies/policies-descriptions.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear

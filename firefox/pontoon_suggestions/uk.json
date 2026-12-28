@@ -486,13 +486,13 @@
    "text": "Налаштування застосовано та пінг відправлено!",
    "full_original": ".message = Налаштування застосовано та сигнал відправлено!",
    "full_text": ".message = Налаштування застосовано та пінг відправлено!",
-   "status": "rejected",
-   "status_date": "2026-12-09",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "pontoon_pk": 12516582,
    "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=311130",
-   "outcome": "moved",
-   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -578,8 +578,8 @@
    "source": "{ -brand-short-name } doesn’t know how to open this address, because one of the following protocols ({ $protocols }) isn’t associated with any program or is not allowed in this context.",
    "original": "{ -brand-short-name } не знає, як відкрити цю адресу, оскільки один із вказаних протоколів ({ $protocols }) не пов'язаний із жодною програмою, або не дозволений в цьому контексті.",
    "text": "{ -brand-short-name } не знає, як відкрити цю адресу, оскільки один із вказаних протоколів ({ $protocols }) не пов'язаний із жодною програмою або не дозволений в цьому контексті.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Removed the comma before 'або': it joins two predicates of the same clause, so no comma is needed.",
    "pontoon_pk": 12707185,
@@ -587,7 +587,10 @@
     "id": 35692,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/browser/browser/aboutNetError.ftl/?string=347252",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -613,8 +616,8 @@
    "text": "к",
    "full_original": ".accesskey = к\n.label = Перемкнути напрям тексту на сторінці",
    "full_text": ".accesskey = к\n.label = Перемкнути напрям тексту",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Removed 'на сторінці': the source is just 'Switch Text Direction', and the extra words make this look like the separate 'Switch Page Direction' command.",
    "pontoon_pk": 12707186,
@@ -622,7 +625,10 @@
     "id": 35693,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/browser/browser/menubar.ftl/?string=200981",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -745,8 +751,8 @@
    "source": "Bookmarks, history, settings, and other data included",
    "original": "Включено закладки, історія, налаштування та інші дані",
    "text": "Включено закладки, історію, налаштування та інші дані",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "'Включено' takes the accusative, so 'історія' becomes 'історію' to match the other items in the list.",
    "pontoon_pk": 12707190,
@@ -754,7 +760,10 @@
     "id": 35697,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/browser/browser/newtab/onboarding.ftl/?string=324138",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -778,8 +787,8 @@
    "source": "Billing Address",
    "original": "Платіжний адреса",
    "text": "Платіжна адреса",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "'Адреса' is feminine, so the adjective should be 'Платіжна', not 'Платіжний'.",
    "pontoon_pk": 12707192,
@@ -787,7 +796,10 @@
     "id": 35699,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/browser/browser/preferences/formAutofill.ftl/?string=248190",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -813,8 +825,8 @@
    "text": "Платіжна адреса",
    "full_original": ".label = Платіжний адреса",
    "full_text": ".label = Платіжна адреса",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The adjective did not agree with the feminine noun “адреса”; changed “Платіжний” to “Платіжна”.",
    "pontoon_pk": 12707191,
@@ -822,7 +834,10 @@
     "id": 35698,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/browser/browser/preferences/formAutofill.ftl/?string=336233",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -846,8 +861,8 @@
    "source": "3. Tap <strong>Ready to Scan</strong> and hold your phone over this code",
    "original": "3. Торкніться <strong>Cканувати</strong> й наведіть камеру на цей код",
    "text": "3. Торкніться <strong>Сканувати</strong> й наведіть камеру на цей код",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The word “Сканувати” started with a Latin letter C; replaced it with the Cyrillic С.",
    "pontoon_pk": 12707193,
@@ -855,7 +870,10 @@
     "id": 35700,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/uk/firefox/browser/browser/preferences/fxaPairDevice.ftl/?string=246433",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",

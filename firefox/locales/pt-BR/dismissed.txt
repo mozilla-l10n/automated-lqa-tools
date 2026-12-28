@@ -84,3 +84,10 @@ pdfjs-free-text2 @ toolkit/toolkit/pdfviewer/viewer.ftl — auto-suggest (2026-1
 pdfjs-scroll-page-button @ toolkit/toolkit/pdfviewer/viewer.ftl — auto-suggest (2026-12-23, string 9f531c91): unreliable finding: "Rolagem" is the standard pt-BR term and the suggestion matches the current text; any inconsistency is in the other strings.
 pp-change2empty-in-fips-mode @ toolkit/toolkit/preferences/preferences.ftl — auto-suggest (2026-12-23, string 1c2c538c): unreliable finding: "O modo FIPS exige" is correct and arguably clearer; the variation is stylistic.
 remove-primary-password-info @ toolkit/toolkit/preferences/preferences.ftl — auto-suggest (2026-12-23, string 24605727): unreliable finding: The wording is acceptable and the suggestion is identical to the current translation.
+login-item-timeline-action-created @ browser/browser/aboutLogins.ftl — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
+profiler-button-dropmarker @ browser/browser/appmenu.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+customkeys-dev-profiler-capture @ browser/browser/customkeys.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+sidebar-customization-callout-1-subtitle @ browser/browser/featureCallout.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+onboarding-live-language-skip-button-label @ browser/browser/newtab/onboarding.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+onboarding-refresh-gratitude-subtitle @ browser/browser/newtab/onboarding.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+settings-translations-subpage-download-progress @ browser/browser/preferences/preferences.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear

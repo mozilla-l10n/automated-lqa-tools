@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 94 of 19,032 |
+| **Strings reviewed this run** | 86 of 19,055 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,47 +18,331 @@ Also for ko: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (7)
+### 🆕 New findings (4)
 
-- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — "Processing instruction" (an XML construct) is rendered as "instruction being processed".
-    - Current: `처리 중인 명령어는`
-    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
-    - Suggest: `처리 명령은`
-    - The developer comment says <?…?> is an XML processing instruction, a fixed technical term. "처리 중인 명령어" means "the command currently being processed", which is a different meaning.
-- `debugger-source-footer-readonly-icon` — `devtools/client/debugger.ftl` — "보기에 토글할 수 없습니다" is ungrammatical and does not clearly say that the sheet's visibility cannot be toggled.
-    - Current: `보기에 토글할 수 없습니다`
-    - Source: `title: This style sheet is read-only and its visibility cannot be toggled.`
-    - Suggest: `표시 여부를 전환할 수 없습니다`
-    - The source says the style sheet's visibility cannot be toggled. "보기에 토글할" ("toggle to/into view") is a broken construction and does not name visibility as the thing being toggled.
-- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — Double space between "속성" and "파싱" in user-visible text.
-    - Current: `속성  파싱`
-    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
-    - Suggest: `속성 파싱`
-    - This is a stray extra space between two words in the message text that users see.
-- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — Progress status "Creating your widget" is rendered as the action label "Create widget".
-    - Current: `위젯 만들기`
-    - Source: `aria-label: Creating your widget`
-    - Suggest: `위젯 만드는 중`
-    - The developer comment says this labels the placeholder of a widget that is being made, so it is a progress status. "위젯 만들기" reads as a command or button label, so screen-reader users hear an action, not a status.
+- `places-history-local-files` — `toolkit/toolkit/places/places.ftl` — "local files" is rendered as "내부 파일" (internal files) instead of "로컬 파일".
+    - Current: `(내부 파일)`
+    - Source: `(local files)`
+    - Suggest: `(로컬 파일)`
+    - The en-US means files on the local file system (the developer comment calls the container local files). "내부" means internal or inside, which is a different concept. The standard Korean term is "로컬".
+- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — There is a double space between words in the user-visible text.
+    - Current: `해야함을  잊고`
+    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
+    - Suggest: `해야함을 잊고`
+    - A stray extra space between "해야함을" and "잊고" shows up in the message users read.
+- `try-newer-driver` — `toolkit/toolkit/about/aboutSupport.ftl` — The first sentence adds "drawing support" and drops "version", so it no longer matches the source.
+    - Current: `그래픽 드라이버는 그리기 지원이 차단되었습니다.`
+    - Source: `Blocked for your graphics driver version. Try updating your graphics driver to version { $driverVersion } or newer.`
+    - Suggest: `그래픽 드라이버 버전 때문에 차단되었습니다.`
+    - The en-US says the feature is blocked for the user's graphics driver version. The Korean instead says the graphics driver has drawing support blocked. That adds "drawing support", which isn't in the source, and leaves out that the block depends on the driver version.
+- `screenshotFileManual` — `devtools/shared/screenshot.properties` — "클립보드" (clipboard) is written with a space in the middle.
+    - Current: `클립 보드`
+    - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
+    - Suggest: `클립보드`
+    - Standard Korean spelling, and the usage across Firefox ko, writes clipboard as one word: 클립보드.
+
+### ✅ Fixed since the last run (67)
+
+- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — "form field" is rendered as "서식 필드" while the rest of the Smart Form Fill surface renders "form" as "양식".
+    - Current: `서식 필드를`
+    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
+    - Suggest: `양식 필드를`
+    - Every other string in this feature translates "form" as 양식, for example "양식 채우기" and "양식에 제안이 추가됨". 서식 usually means formatting or a template, so it doesn't match the feature's term for a web form.
+- `fxa-adoption-passwords-title` — `browser/browser/featureCallout.ftl` — 'Password' is rendered as 암호, but the locale consistently uses 비밀번호.
+    - Current: `암호가 저장되었습니다.`
+    - Source: `Password saved. Let’s back it up.`
+    - Suggest: `비밀번호가 저장되었습니다.`
+    - Elsewhere the locale uses 비밀번호 for saved passwords (e.g. confirmation-hint-password-created '비밀번호 저장됨'), and the next string in this callout uses 비밀번호. 암호 is reserved for encryption here.
+- `perplexity-callout-theme-1-subtitle-2` — `browser/browser/featureCallout.ftl` — The brand name Perplexity is misspelled as 'Perflexity'.
+    - Current: `Perflexity를 사용해 보려면`
+    - Source: `Ask questions. Get complete, well-cited answers. To try Perplexity, choose it from the search button.`
+    - Suggest: `Perplexity를 사용해 보려면`
+    - Brand misspelling. Sibling strings use Perplexity.
+- `perplexity-callout-theme-2-title` — `browser/browser/featureCallout.ftl` — The brand name Perplexity is misspelled as 'Perflexity'.
+    - Current: `Perflexity 사용해보기`
+    - Source: `Try Perplexity: a new way to search`
+    - Suggest: `Perplexity 사용해보기`
+    - The brand is Perplexity, and the other strings in this group spell it correctly.
+- `start-page-callout-primary-label` — `browser/browser/featureCallout.ftl` — The brand name Startpage is translated as 시작 페이지 on the button.
+    - Current: `시작 페이지 사용해보기`
+    - Source: `Try Startpage`
+    - Suggest: `Startpage 사용해보기`
+    - The comment forbids translating or transliterating Startpage.
+- `start-page-callout-subtitle` — `browser/browser/featureCallout.ftl` — The brand name Startpage is translated as 시작 페이지 ('start page').
+    - Current: `시작 페이지를 사용해 보세요.`
+    - Source: `Try Startpage. It’s designed to keep your searches more private from the start.`
+    - Suggest: `Startpage를 사용해 보세요.`
+    - The group comment says Startpage is a brand name and must not be translated or transliterated. 시작 페이지 also reads as the browser's own start page.
+- `hnt-card-wallpaper-header` — `browser/browser/newtab/onboarding.ftl` — "Wallpaper" is written "배경화면" here but "배경 화면" in the card body directly below and in the New Tab menu.
+    - Current: `배경화면`
+    - Source: `Pick a fresh wallpaper`
+    - Suggest: `배경 화면`
+    - The same term in the same card is written two different ways. hnt-card-wallpaper-body and newtab-widget-wrexhamafc-menu-wallpapers both use "배경 화면".
+- `info-exposed-passwords-found` — `browser/browser/protections.ftl` — Spelling error: 걸처 should be 걸쳐.
+    - Current: `걸처`
+    - Source: `{$count ->} [one] Password exposed across all breaches [other] Passwords exposed across all breaches`
+    - Suggest: `걸쳐`
+    - The standard spelling of the connective form of 걸치다 is 걸쳐.
+- `monitor-header-content-signed-in` — `browser/browser/protections.ftl` — Typo: 사용의 정보 should be 사용자의 정보 ("your info").
+    - Current: `사용의 정보`
+    - Source: `{ -monitor-brand-name } warns you if your info has appeared in a known data breach.`
+    - Suggest: `사용자의 정보`
+    - The syllable 자 is missing. 사용의 means "of use", which makes the sentence ungrammatical.
 - `widget-studio-menu-about` — `browser/browser/sidebar.ftl` — The feature name is "사용자 정의 위젯" here but "사용자 지정 위젯" everywhere else.
     - Current: `사용자 정의 위젯 정보`
     - Source: `About Custom Widgets`
     - Suggest: `사용자 지정 위젯 정보`
     - Custom Widgets is a feature name. Every other string in this surface (sidebar title, menu items, sign-in title, newtab message) uses "사용자 지정 위젯", so this menu item names the feature inconsistently.
-- `widget-studio-sign-in-title` — `browser/browser/customWidgets.ftl` — "로그인하세요" is wrongly split into two words.
-    - Current: `로그인 하세요`
-    - Source: `Sign in to create custom widgets`
-    - Suggest: `로그인하세요`
-    - Here 로그인하다 is a single verb and should be written without a space. widget-studio-signed-out-message in the same file already writes "로그인하세요".
-- `sidebar-tab-group-unnamed` — `browser/browser/sidebar.ftl` — "이름 없는" is missing the space between its words.
-    - Current: `이름없는 그룹`
-    - Source: `label: Unnamed group`
-    - Suggest: `이름 없는 그룹`
-    - Under standard Korean spacing rules (띄어쓰기), 이름 and 없다 are separate words, so it should be written "이름 없는".
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - CSS 애니메이션`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `{ $name } — CSS 애니메이션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - CSS 트랜지션`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `{ $name } — CSS 트랜지션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
+    - Current: `{ $name } - 스크립트 애니메이션`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `{ $name } — 스크립트 애니메이션`
+    - The source uses an em dash, and the locale convention is the em dash.
+- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — "소스보기" is missing a word space, unlike the sibling string "소스 보기".
+    - Current: `소스보기`
+    - Source: `View source in Style Editor → { $url }`
+    - Suggest: `소스 보기`
+    - Korean spacing rules separate 소스 and 보기, and the parallel Debugger string uses "디버거에서 소스 보기".
+- `generated` — `devtools/client/debugger.properties` — Typo: '성성됨' should be '생성됨' (generated)
+    - Current: `성성됨`
+    - Source: `generated`
+    - Suggest: `생성됨`
+    - en-US 'generated' is the Source Map term for a generated source. '성성됨' is not a Korean word; it is a typo for 생성됨.
+- `eyedropper.disabled.title` — `devtools/client/inspector.properties` — Typo: 'HTM' instead of 'HTML'
+    - Current: `HTM이 아닌 문서에서 사용할 수 없음`
+    - Source: `Unavailable in non-HTML documents`
+    - Suggest: `HTML이 아닌 문서에서 사용할 수 없음`
+    - en-US: 'Unavailable in non-HTML documents'. The 'L' of HTML is missing.
+- `memory-heap-no-difference` — `devtools/client/memory.ftl` — A space is missing between 비교 and 사이에.
+    - Current: `비교사이에`
+    - Source: `No difference between the baseline and comparison.`
+    - Suggest: `비교 사이에`
+    - 사이 is a separate noun and must be spaced from the preceding noun.
+- `memory-toolbar-pop-view-label` — `devtools/client/memory.ftl` — "Aggregates" is rendered as 집합체, but the view is called 집계 elsewhere, and "Go back" is reduced to 가기 ("go").
+    - Current: `집합체로 가기`
+    - Source: `Go back to aggregates`
+    - Suggest: `집계로 돌아가기`
+    - This button returns the user to the Aggregate view, which this locale labels 집계 (memory-toolbar-view-census). 집합체 points to a different concept, and the 'back' meaning is lost.
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request bodies" is rendered as "요청 전문" (full text), while the matching response string uses "본문".
+    - Current: `요청 전문이 들어있지 않습니다.`
+    - Source: `Request bodies are not included.`
+    - Suggest: `요청 본문이 포함되지 않습니다.`
+    - An HTTP body is 본문, as in the paired response string. "전문" means full text or telegram, which is the wrong term here.
+- `network-request-list-save-response-as` — `devtools/client/netmonitor.ftl` — "Response" is translated as 답변 (answer) here, while the neighbouring strings use 응답.
+    - Current: `다른 이름으로 답변 저장`
+    - Source: `accesskey: v label: Save Response As`
+    - Suggest: `다른 이름으로 응답 저장`
+    - An HTTP response is 응답, as in "응답 복사" and "응답 헤더 복사" in this same menu. 답변 means a reply to a question and is the wrong term here.
+- `netmonitor.security.state.weak` — `devtools/client/netmonitor.properties` — The adjective is doubled: '약한 취약한 암호화'
+    - Current: `약한 취약한 암호화`
+    - Source: `This resource was transferred over a connection that used weak encryption.`
+    - Suggest: `취약한 암호화`
+    - en-US 'weak encryption'. Two adjectives with the same meaning sit side by side, which is ungrammatical. It looks like an edit that was never cleaned up.
+- `netmonitor.toolbar.enablePersistentLogs.tooltip` — `devtools/client/netmonitor.properties` — Typo: '요정' (fairy) instead of '요청' (request)
+    - Current: `요정 목록이 지워지지 않음`
+    - Source: `If you enable this option the requests list will not be cleared each time you navigate to a new page`
+    - Suggest: `요청 목록이 지워지지 않음`
+    - en-US: 'the requests list will not be cleared'. 요정 means 'fairy'.
+- `inactive-css-at-position-try-not-supported` — `devtools/client/tooltips.ftl` — The at-rule name is misspelled: '@position-tri' instead of '@position-try'
+    - Current: `<strong>@position-tri</strong>`
+    - Source: `<strong>{ $property }</strong> is not supported in <strong>@position-try</strong> rules.`
+    - Suggest: `<strong>@position-try</strong>`
+    - en-US names the CSS at-rule @position-try. It is a code identifier and must not be altered.
+- `inactive-css-not-absolutely-positioned-item-fix` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
+    - Current: `<strong>position:absolve</strong>`
+    - Source: `Try adding <strong>position:absolute</strong> to the element. { learn-more }`
+    - Suggest: `<strong>position:absolute</strong>`
+    - The comment says CSS properties and values in <strong> must not be translated. 'absolve' is not a valid CSS value, so a user who copies the fix gets broken CSS.
+- `inactive-css-not-absolutely-positioned-item-fix-1` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
+    - Current: `<strong>position:absolve</strong>`
+    - Source: `Try adding <strong>position:absolute</strong> to the element.`
+    - Suggest: `<strong>position:absolute</strong>`
+    - Same error as the -fix variant. 'absolve' is not a valid CSS value.
+- `inactive-css-not-grid-or-absolutely-positioned-item-fix` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
+    - Current: `<strong>position:absolve</strong>`
+    - Source: `Try adding <strong>position:absolute</strong> to the element, or <strong>display:grid</strong> or <strong>display:inline-grid</strong> to the element’s parent. { learn-more }`
+    - Suggest: `<strong>position:absolute</strong>`
+    - The CSS keyword must be kept verbatim. 'absolve' is invalid.
+- `inactive-css-not-grid-or-absolutely-positioned-item-fix-1` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
+    - Current: `<strong>position:absolve</strong>`
+    - Source: `Try adding <strong>position:absolute</strong> to the element, or <strong>display:grid</strong> or <strong>display:inline-grid</strong> to the element’s parent.`
+    - Suggest: `<strong>position:absolute</strong>`
+    - The CSS keyword must be kept verbatim. 'absolve' is invalid.
+- `screenshotFileManual` — `devtools/shared/screenshot.properties` — Typo: 'ture' instead of 'true'
+    - Current: `ture입니다`
+    - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
+    - Suggest: `true입니다`
+    - The parameter takes the literal value true/false, as in the sibling strings '(true/false)'. 'ture' is a misspelling of the value the user must type.
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name "Persist Logs" is still in English, but the comment says it must match the Korean label of the Persist Logs setting.
+    - Current: `"Persist Logs"`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `"로그 유지"`
+    - The developer comment says “Persist Logs” should match webconsole-settings-persistent-logs.label. Korean settings labels are translated, so this English text doesn't match the setting name users see.
+- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The action is rendered as a noun phrase ("pretty output expression"), and "expression" is translated 표현 instead of the 식 used by the neighbouring buttons.
+    - Current: `예쁜 출력 표현`
+    - Source: `Pretty print expression`
+    - Suggest: `식을 보기 좋게 출력`
+    - The sibling tooltips render "Expression" as 식 (이전 식, 다음 식, 식을 실행합니다). The en-US is an action (pretty-print the expression), not a noun phrase.
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — 'Persist Logs' is left in English, but the comment says it must match the localized setting label '로그 유지'
+    - Current: `"Persist Logs"로 인해`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `“로그 유지”로 인해`
+    - The comment says: '"Persist Logs" should be kept in sync with webconsole.console.settings.menu.item.enablePersistentLogs.label', which is localized as '로그 유지'. As written, users can't find the setting the message names.
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “로그 유지”
+    - Current: `console.clear()는 "Persist Logs"로 인해 차단되었습니다.`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `로그 유지`
+    - In the source this string quotes “Persist Logs”, which is exactly the value of `webconsole.console.settings.menu.item.enablePersistentLogs.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `CSSContainerRuleSingleConditionWarning` — `dom/chrome/dom/dom.properties` — API name casing changed
+    - Current: `CSSContainerRule.containerquery는`
+    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
+    - Suggest: `CSSContainerRule.containerQuery는`
+    - Do-not-translate identifier must match exactly.
+- `EditContextCharacterBoundsWarning` — `dom/chrome/dom/dom.properties` — API name corrupted and DNT event name translated
+    - Current: `캐릭터 바운드 업데이트 이벤트 리스너에서 AddContext.updateCharacterBounds()가`
+    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: https://developer.mozilla.org/docs/W…`
+    - Suggest: `characterboundsupdate 이벤트 리스너에서 EditContext.updateCharacterBounds()가`
+    - The comment says do not translate EditContext.updateCharacterBounds() and characterboundsupdate. 'AddContext' is a wrong API name.
+- `MozlockorientationDeprecatedWarning` — `dom/chrome/dom/dom.properties` — API name casing changed
+    - Current: `mozlockOrientation()은`
+    - Source: `mozLockOrientation() is deprecated. Use orientation.lock() instead.`
+    - Suggest: `mozLockOrientation()은`
+    - Do-not-translate identifier must match exactly.
+- `ScreenFingerprintingProtectionWarning` — `dom/chrome/dom/dom.properties` — Property name casing changed
+    - Current: `Screen.availwidth`
+    - Source: `Fingerprinting Protection is altering screen.availWidth and screen.availHeight. These values may not match your actual screen dimensions. This protection helps prevent websites building a fingerprint that can be used to…`
+    - Suggest: `screen.availWidth`
+    - The property is screen.availWidth.
+- `PEPRInheritsFieldInvalid` — `dom/chrome/layout/css.properties` — 'inherits' translated despite DNT note
+    - Current: `'%S' @property 상속 설명자가`
+    - Source: `@property inherits descriptor ‘%S’ does not match specified syntax.`
+    - Suggest: `@property inherits 설명자 '%S'가`
+    - The comment says do not translate 'inherits'.
+- `PEPRInheritsFieldMissing` — `dom/chrome/layout/css.properties` — 'inherits' translated despite DNT note
+    - Current: `@property 상속 설명자가 없습니다.`
+    - Source: `@property inherits descriptor is missing.`
+    - Suggest: `@property inherits 설명자가 없습니다.`
+    - The comment says do not translate 'inherits' because it is a technical term.
+- `CSPTrustedTypesPolicyViolation` — `dom/chrome/security/csp.properties` — 'Trusted Types' translated despite DNT note
+    - Current: `신뢰할 수 있는 유형 정책 생성`
+    - Source: `The page’s settings blocked creating a Trusted Types policy because it violates the following directive: “%1$S“`
+    - Suggest: `Trusted Types 정책 생성`
+    - The comment says do not translate 'Trusted Types' because it is a feature name. The same issue is in CSPROTrustedTypesPolicyViolation.
+- `reportURINorReportToNotInReportOnlyHeader` — `dom/chrome/security/csp.properties` — Directive identifiers report-uri / report-to translated
+    - Current: `보고-uri 지시문이나 보고 대상 지시문`
+    - Source: `This site (%1$S) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.`
+    - Suggest: `report-uri 지시자나 report-to 지시자`
+    - These are literal CSP directive names that developers must type. The rest of the file keeps directive names in English and uses '지시자'.
+- `BlockFileScriptWithWrongMimeType` — `dom/chrome/security/security.properties` — 'file: URI' translated and split
+    - Current: `파일에서 스크립트 로드: URI (“%1$S”)의`
+    - Source: `Loading script from file: URI (“%1$S”) was blocked because its MIME type (“%2$S”) is not a valid JavaScript MIME type.`
+    - Suggest: `file: URI (“%1$S”)에서 스크립트 로드가`
+    - The comment says do not translate 'file: URI'.
+- `BlockRedirectToDataURI` — `dom/chrome/security/security.properties` — 'data: URI' translated; says 'not an allowed URI'
+    - Current: `데이터로 리다이렉션: 허용된 URI가 아님`
+    - Source: `Redirecting to data: URI not allowed (Blocked loading of: “%1$S”)`
+    - Suggest: `data: URI로 리디렉션은 허용되지 않음`
+    - The comment says do not translate 'data: URI'.
+- `BlockTopLevelDataURINavigation` — `dom/chrome/security/security.properties` — 'data: URI' broken apart and translated; meaning garbled
+    - Current: `최고 수준 데이터에 접근: URI 허용되지 않음`
+    - Source: `Navigation to toplevel data: URI not allowed (Blocked loading of: “%1$S”)`
+    - Suggest: `최상위 data: URI로의 탐색이 허용되지 않음`
+    - The comment says do not translate 'data: URI'. Splitting it into '데이터에 접근: URI' makes the message unreadable.
+- `WAICTManifestInvalidAnyHash` — `dom/chrome/security/security.properties` — Identifier any_hashes changed to all_hashes
+    - Current: `“all_hashes”`
+    - Source: `WAICT: Manifest has an invalid hash “%1$S” in “any_hashes”.`
+    - Suggest: `“any_hashes”`
+    - The comment says do not translate 'any_hashes'. The key name is wrong.
+- `XFrameOptionsDeny` — `dom/chrome/security/security.properties` — Header name corrupted to X1-Frame-Options
+    - Current: `“X1-Frame-Options”`
+    - Source: `The loading of “%2$S” in a frame is denied by “X-Frame-Options“ directive set to “%1$S“.`
+    - Suggest: `“X-Frame-Options”`
+    - Do-not-translate header name has been altered.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The directive is called "사이트" (site) instead of a directive.
+    - Current: `사이트를 무시합니다`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `지시자를 무시합니다`
+    - The en-US says the directive is ignored because it has no parameters. Nothing about a site is mentioned.
+- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is a left single quote instead of a right single quote.
+    - Current: `‘{ $directive }‘`
+    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
+    - Suggest: `‘{ $directive }’`
+    - The source uses a matching pair ‘…’. Here the quote mark at the end is the opening character.
+- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — Spacing error: the dependent noun 수 must be written separately.
+    - Current: `다를수도`
+    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
+    - Suggest: `다를 수도`
+    - Standard Korean spacing requires a space before the dependent noun 수.
+- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — Missing space after the period between the two sentences.
+    - Current: `않습니다.프레임`
+    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
+    - Suggest: `않습니다. 프레임`
+    - The two sentences run together without a space.
+- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — The particle is wrong: escaping 'as' &lt; needs 로, not 에.
+    - Current: `"&lt;"에 이스케이프`
+    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
+    - Suggest: `"&lt;"로 이스케이프`
+    - The source means 'escape it as &lt;'. Here 에 is ungrammatical and 로 is needed; other strings in this file use 로.
+- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — '부정한 문자' is a Japanese calque. In Korean, 부정한 means 'dishonest' or 'immoral'.
+    - Current: `부정한 문자`
+    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
+    - Suggest: `잘못된 문자`
+    - 'Bad character' means an invalid character. The Korean word 부정한 suggests something unethical.
+- `html-parser-error-eof-after-lt` — `dom/dom/htmlparser.ftl` — The translation adds 'The tag is ignored', which is not in the source.
+    - Current: `태그는 무시됩니다.`
+    - Source: `End of file after “<”.`
+    - en-US only says 'End of file after "<"'. It says nothing about the tag being ignored.
+- `html-parser-error-eof-after-lt` — `dom/dom/htmlparser.ftl` — There is no space after the full stop between the two sentences.
+    - Current: `이르렀습니다.태그는`
+    - Source: `End of file after “<”.`
+    - Suggest: `이르렀습니다. 태그는`
+    - Two sentences run together with no space between them.
+- `html-parser-error-slash-not-followed-by-gt` — `dom/dom/htmlparser.ftl` — The English word 'slash' was left in the Korean sentence.
+    - Current: `slash 직후에`
+    - Source: `A slash was not immediately followed by “>”.`
+    - Suggest: `슬래시(/) 직후에`
+    - Everywhere else in this file, ordinary words are translated into Korean. 'slash' should be 슬래시.
+- `html-parser-error-unquoted-attribute-start-lt` — `dom/dom/htmlparser.ftl` — There is no space after the period between the two sentences.
+    - Current: `있습니다.이전의`
+    - Source: `“<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before.`
+    - Suggest: `있습니다. 이전의`
+    - In the text the user reads, two sentences run together with no space between them.
+- `css-keyframes-bad-name` — `dom/dom/layout.ftl` — "identifier" is rendered as 인식자 instead of the 식별자 used everywhere else.
+    - Current: `인식자`
+    - Source: `Expected identifier for name of @keyframes rule.`
+    - Suggest: `식별자`
+    - Every other string in this file translates 'identifier' as 식별자. 인식자 is not the standard term and is wrong here.
+- `css-type-selector-not-type` — `dom/dom/layout.ftl` — There is a stray space between the quoted '*' and its particle.
+    - Current: `'*' 가`
+    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
+    - Suggest: `'*'가`
+    - In Korean, a particle attaches directly to the word before it, with no space.
+- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — Stray space inside the keyword non-scaling-stroke.
+    - Current: `non-scaling- stroke`
+    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
+    - Suggest: `non-scaling-stroke`
+    - non-scaling-stroke is a single identifier and should not contain a space.
+- `certmgr-ca` — `security/manager/security/certificates/certManager.ftl` — 'certificate authorities' rendered as '인증 권한' instead of the locale's '인증 기관'
+    - Current: `다음 인증 권한을 확인하는`
+    - Source: `You have certificates on file that identify these certificate authorities`
+    - Suggest: `다음 인증 기관을 확인하는`
+    - The same tab is labelled '인증 기관', and the rest of the PSM strings use 인증 기관. 권한 means permission.
+- `quitMenuitem.label` — `toolkit/chrome/global/fallbackMenubar.properties` — 'Quit' is rendered as 나가기, while the locale uses 종료 for Quit everywhere else.
+    - Current: `나가기`
+    - Source: `Quit`
+    - Suggest: `종료`
+    - Terminology inconsistency: for example profiledowngrade-quit, crashreporter-button-quit and flushFailExitButton all use 종료.
+- _…and 7 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -68,12 +352,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `sidebar-syncedtabs-tab-group-unnamed` — `browser/browser/sidebar.ftl` — '이름없는' is missing the required space between the noun and '없는'.
-    - Current: `이름없는 그룹`
-    - Suggest: `이름 없는 그룹`
-    - '이름없다' is not a single compound word in the standard dictionary, so it should be spaced as '이름 없는'.
+_Nothing retired._
 
 ---
 
@@ -81,8 +362,8 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 366 |
-| Strings | 19,032 |
+| Files | 367 |
+| Strings | 19,055 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -92,7 +373,7 @@ _Nothing to re-read._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 5 |
-| Text quoting a UI label that no longer matches | 1 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | _skipped for this locale_ |
 | Markup & `data-l10n-name` defects | 0 |
@@ -108,10 +389,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 518, `straight-double` 283, `curly-single` 116 | _mixed_ |
-| apostrophe | `typographic` 116, `straight` 109 | _mixed_ |
+| quotes | `curly-double` 518, `straight-double` 283, `curly-single` 117 | _mixed_ |
+| apostrophe | `typographic` 117, `straight` 109 | _mixed_ |
 | ellipsis | `char` 454 | **char** |
-| dash | `em` 48, `en` 1 | **em** |
+| dash | `em` 51, `en` 1 | **em** |
 | nbsp | `space-before-punctuation` 5 | **space-before-punctuation** |
 
 ---
@@ -122,15 +403,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (456)
+## 3. Open findings (393)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 150 |
-| 2 | Wrong content (says something other than the English) | 226 |
-| 3 | Degraded language (grammar, spelling, terminology) | 62 |
-| 4 | Cosmetic (typography, spacing) | 18 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 123 |
+| 2 | Wrong content (says something other than the English) | 213 |
+| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 4 | Cosmetic (typography, spacing) | 7 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -630,11 +911,6 @@ _Nothing reported._
     - Source: `search text field`
     - Suggest: `검색 텍스트 필드`
     - This is the role description for an input of type=search, so it should be a text field used for searching. '텍스트 필드 검색' means searching a text field.
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The directive is called "사이트" (site) instead of a directive.
-    - Current: `사이트를 무시합니다`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `지시자를 무시합니다`
-    - The en-US says the directive is ignored because it has no parameters. Nothing about a site is mentioned.
 - `csp-ignoring-sandbox-in-report-only` — `dom/dom/csp.ftl` — "report-only policy" is rendered as "보고서 유일 정책" (report unique policy), which is meaningless.
     - Current: `보고서 유일 정책`
     - Source: `Content-Security-Policy: Ignoring sandbox directive when delivered in a report-only policy ‘{ $policy }’`
@@ -735,6 +1011,11 @@ _Nothing reported._
     - Source: `Please select a valid value. The two nearest valid values are { $lowValue } and { $highValue }.`
     - Suggest: `가장 가까운 유효한 두 값은`
     - The source says the two nearest valid values. The Korean instead talks about values that approximate a "most valid value", which is garbled and means something else.
+- `dom-form-validation-step-mismatch-one-value` — `dom/dom/form-validation.ftl` — "The nearest valid value" is rendered as "the value close to the most valid value".
+    - Current: `가장 유효한 값에 근사한 값은`
+    - Source: `Please select a valid value. The nearest valid value is { $value }.`
+    - Suggest: `가장 가까운 유효한 값은`
+    - The source names the nearest valid value. The Korean says a value that approximates the "most valid value", which is a different and confusing meaning.
 - _…and 54 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
@@ -929,6 +1210,11 @@ _Nothing reported._
     - Source: `Avoid using “tabindex” attribute greater than zero.`
     - Suggest: `0보다`
     - Korean spelling rules attach particles to the preceding word.
+- `screenshotFileManual` — `devtools/shared/screenshot.properties` — "클립보드" (clipboard) is written with a space in the middle.
+    - Current: `클립 보드`
+    - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
+    - Suggest: `클립보드`
+    - Standard Korean spelling, and the usage across Firefox ko, writes clipboard as one word: 클립보드.
 - `screenshotFullPageDesc` — `devtools/shared/screenshot.properties` — "캡쳐" is a non-standard spelling of the loanword "캡처".
     - Current: `캡쳐`
     - Source: `Entire webpage? (true/false)`
@@ -939,11 +1225,6 @@ _Nothing reported._
     - Source: `label: Instant Evaluation title: If you enable this option the input will be instantly evaluated as you type in it`
     - Suggest: `입력할 때`
     - Standard Korean spelling attaches 하다 to the noun (입력할). The sibling string writes it correctly as 입력할 때.
-- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — 'Persist Logs' is left in English, but the comment says it must match the localized setting label '로그 유지'
-    - Current: `"Persist Logs"로 인해`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `“로그 유지”로 인해`
-    - The comment says: '"Persist Logs" should be kept in sync with webconsole.console.settings.menu.item.enablePersistentLogs.label', which is localized as '로그 유지'. As written, users can't find the setting the message names.
 - `heading` — `dom/chrome/accessibility/mac/accessible.properties` — Non-standard spelling
     - Current: `머릿말`
     - Source: `heading`
@@ -1039,288 +1320,14 @@ _Nothing reported._
     - Source: `navigation`
     - Suggest: `내비게이션`
     - The standard Korean spelling for 'navigation' under the loanword rules is '내비게이션'.
-- _…and 49 more; see `state/` for the full list._
+- _…and 47 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — "form field" is rendered as "서식 필드" while the rest of the Smart Form Fill surface renders "form" as "양식".
-    - Current: `서식 필드를`
-    - Source: `Something went wrong. To try again, select a form field and choose Fill from sources.`
-    - Suggest: `양식 필드를`
-    - Every other string in this feature translates "form" as 양식, for example "양식 채우기" and "양식에 제안이 추가됨". 서식 usually means formatting or a template, so it doesn't match the feature's term for a web form.
-- `fxa-adoption-passwords-title` — `browser/browser/featureCallout.ftl` — 'Password' is rendered as 암호, but the locale consistently uses 비밀번호.
-    - Current: `암호가 저장되었습니다.`
-    - Source: `Password saved. Let’s back it up.`
-    - Suggest: `비밀번호가 저장되었습니다.`
-    - Elsewhere the locale uses 비밀번호 for saved passwords (e.g. confirmation-hint-password-created '비밀번호 저장됨'), and the next string in this callout uses 비밀번호. 암호 is reserved for encryption here.
-- `perplexity-callout-theme-1-subtitle-2` — `browser/browser/featureCallout.ftl` — The brand name Perplexity is misspelled as 'Perflexity'.
-    - Current: `Perflexity를 사용해 보려면`
-    - Source: `Ask questions. Get complete, well-cited answers. To try Perplexity, choose it from the search button.`
-    - Suggest: `Perplexity를 사용해 보려면`
-    - Brand misspelling. Sibling strings use Perplexity.
-- `perplexity-callout-theme-2-title` — `browser/browser/featureCallout.ftl` — The brand name Perplexity is misspelled as 'Perflexity'.
-    - Current: `Perflexity 사용해보기`
-    - Source: `Try Perplexity: a new way to search`
-    - Suggest: `Perplexity 사용해보기`
-    - The brand is Perplexity, and the other strings in this group spell it correctly.
-- `start-page-callout-primary-label` — `browser/browser/featureCallout.ftl` — The brand name Startpage is translated as 시작 페이지 on the button.
-    - Current: `시작 페이지 사용해보기`
-    - Source: `Try Startpage`
-    - Suggest: `Startpage 사용해보기`
-    - The comment forbids translating or transliterating Startpage.
-- `start-page-callout-subtitle` — `browser/browser/featureCallout.ftl` — The brand name Startpage is translated as 시작 페이지 ('start page').
-    - Current: `시작 페이지를 사용해 보세요.`
-    - Source: `Try Startpage. It’s designed to keep your searches more private from the start.`
-    - Suggest: `Startpage를 사용해 보세요.`
-    - The group comment says Startpage is a brand name and must not be translated or transliterated. 시작 페이지 also reads as the browser's own start page.
-- `hnt-card-wallpaper-header` — `browser/browser/newtab/onboarding.ftl` — "Wallpaper" is written "배경화면" here but "배경 화면" in the card body directly below and in the New Tab menu.
-    - Current: `배경화면`
-    - Source: `Pick a fresh wallpaper`
-    - Suggest: `배경 화면`
-    - The same term in the same card is written two different ways. hnt-card-wallpaper-body and newtab-widget-wrexhamafc-menu-wallpapers both use "배경 화면".
-- `info-exposed-passwords-found` — `browser/browser/protections.ftl` — Spelling error: 걸처 should be 걸쳐.
-    - Current: `걸처`
-    - Source: `{$count ->} [one] Password exposed across all breaches [other] Passwords exposed across all breaches`
-    - Suggest: `걸쳐`
-    - The standard spelling of the connective form of 걸치다 is 걸쳐.
-- `monitor-header-content-signed-in` — `browser/browser/protections.ftl` — Typo: 사용의 정보 should be 사용자의 정보 ("your info").
-    - Current: `사용의 정보`
-    - Source: `{ -monitor-brand-name } warns you if your info has appeared in a known data breach.`
-    - Suggest: `사용자의 정보`
-    - The syllable 자 is missing. 사용의 means "of use", which makes the sentence ungrammatical.
-- `widget-studio-menu-about` — `browser/browser/sidebar.ftl` — The feature name is "사용자 정의 위젯" here but "사용자 지정 위젯" everywhere else.
-    - Current: `사용자 정의 위젯 정보`
-    - Source: `About Custom Widgets`
-    - Suggest: `사용자 지정 위젯 정보`
-    - Custom Widgets is a feature name. Every other string in this surface (sidebar title, menu items, sign-in title, newtab message) uses "사용자 지정 위젯", so this menu item names the feature inconsistently.
-- `generated` — `devtools/client/debugger.properties` — Typo: '성성됨' should be '생성됨' (generated)
-    - Current: `성성됨`
-    - Source: `generated`
-    - Suggest: `생성됨`
-    - en-US 'generated' is the Source Map term for a generated source. '성성됨' is not a Korean word; it is a typo for 생성됨.
-- `eyedropper.disabled.title` — `devtools/client/inspector.properties` — Typo: 'HTM' instead of 'HTML'
-    - Current: `HTM이 아닌 문서에서 사용할 수 없음`
-    - Source: `Unavailable in non-HTML documents`
-    - Suggest: `HTML이 아닌 문서에서 사용할 수 없음`
-    - en-US: 'Unavailable in non-HTML documents'. The 'L' of HTML is missing.
-- `memory-toolbar-pop-view-label` — `devtools/client/memory.ftl` — "Aggregates" is rendered as 집합체, but the view is called 집계 elsewhere, and "Go back" is reduced to 가기 ("go").
-    - Current: `집합체로 가기`
-    - Source: `Go back to aggregates`
-    - Suggest: `집계로 돌아가기`
-    - This button returns the user to the Aggregate view, which this locale labels 집계 (memory-toolbar-view-census). 집합체 points to a different concept, and the 'back' meaning is lost.
-- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — "Request bodies" is rendered as "요청 전문" (full text), while the matching response string uses "본문".
-    - Current: `요청 전문이 들어있지 않습니다.`
-    - Source: `Request bodies are not included.`
-    - Suggest: `요청 본문이 포함되지 않습니다.`
-    - An HTTP body is 본문, as in the paired response string. "전문" means full text or telegram, which is the wrong term here.
-- `network-request-list-save-response-as` — `devtools/client/netmonitor.ftl` — "Response" is translated as 답변 (answer) here, while the neighbouring strings use 응답.
-    - Current: `다른 이름으로 답변 저장`
-    - Source: `accesskey: v label: Save Response As`
-    - Suggest: `다른 이름으로 응답 저장`
-    - An HTTP response is 응답, as in "응답 복사" and "응답 헤더 복사" in this same menu. 답변 means a reply to a question and is the wrong term here.
-- `netmonitor.security.state.weak` — `devtools/client/netmonitor.properties` — The adjective is doubled: '약한 취약한 암호화'
-    - Current: `약한 취약한 암호화`
-    - Source: `This resource was transferred over a connection that used weak encryption.`
-    - Suggest: `취약한 암호화`
-    - en-US 'weak encryption'. Two adjectives with the same meaning sit side by side, which is ungrammatical. It looks like an edit that was never cleaned up.
-- `netmonitor.toolbar.enablePersistentLogs.tooltip` — `devtools/client/netmonitor.properties` — Typo: '요정' (fairy) instead of '요청' (request)
-    - Current: `요정 목록이 지워지지 않음`
-    - Source: `If you enable this option the requests list will not be cleared each time you navigate to a new page`
-    - Suggest: `요청 목록이 지워지지 않음`
-    - en-US: 'the requests list will not be cleared'. 요정 means 'fairy'.
-- `inactive-css-at-position-try-not-supported` — `devtools/client/tooltips.ftl` — The at-rule name is misspelled: '@position-tri' instead of '@position-try'
-    - Current: `<strong>@position-tri</strong>`
-    - Source: `<strong>{ $property }</strong> is not supported in <strong>@position-try</strong> rules.`
-    - Suggest: `<strong>@position-try</strong>`
-    - en-US names the CSS at-rule @position-try. It is a code identifier and must not be altered.
-- `inactive-css-not-absolutely-positioned-item-fix` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
-    - Current: `<strong>position:absolve</strong>`
-    - Source: `Try adding <strong>position:absolute</strong> to the element. { learn-more }`
-    - Suggest: `<strong>position:absolute</strong>`
-    - The comment says CSS properties and values in <strong> must not be translated. 'absolve' is not a valid CSS value, so a user who copies the fix gets broken CSS.
-- `inactive-css-not-absolutely-positioned-item-fix-1` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
-    - Current: `<strong>position:absolve</strong>`
-    - Source: `Try adding <strong>position:absolute</strong> to the element.`
-    - Suggest: `<strong>position:absolute</strong>`
-    - Same error as the -fix variant. 'absolve' is not a valid CSS value.
-- `inactive-css-not-grid-or-absolutely-positioned-item-fix` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
-    - Current: `<strong>position:absolve</strong>`
-    - Source: `Try adding <strong>position:absolute</strong> to the element, or <strong>display:grid</strong> or <strong>display:inline-grid</strong> to the element’s parent. { learn-more }`
-    - Suggest: `<strong>position:absolute</strong>`
-    - The CSS keyword must be kept verbatim. 'absolve' is invalid.
-- `inactive-css-not-grid-or-absolutely-positioned-item-fix-1` — `devtools/client/tooltips.ftl` — The CSS value is misspelled: 'position:absolve' instead of 'position:absolute'
-    - Current: `<strong>position:absolve</strong>`
-    - Source: `Try adding <strong>position:absolute</strong> to the element, or <strong>display:grid</strong> or <strong>display:inline-grid</strong> to the element’s parent.`
-    - Suggest: `<strong>position:absolute</strong>`
-    - The CSS keyword must be kept verbatim. 'absolve' is invalid.
-- `screenshotFileManual` — `devtools/shared/screenshot.properties` — Typo: 'ture' instead of 'true'
-    - Current: `ture입니다`
-    - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
-    - Suggest: `true입니다`
-    - The parameter takes the literal value true/false, as in the sibling strings '(true/false)'. 'ture' is a misspelling of the value the user must type.
-- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — The setting name "Persist Logs" is still in English, but the comment says it must match the Korean label of the Persist Logs setting.
-    - Current: `"Persist Logs"`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `"로그 유지"`
-    - The developer comment says “Persist Logs” should match webconsole-settings-persistent-logs.label. Korean settings labels are translated, so this English text doesn't match the setting name users see.
-- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — The action is rendered as a noun phrase ("pretty output expression"), and "expression" is translated 표현 instead of the 식 used by the neighbouring buttons.
-    - Current: `예쁜 출력 표현`
-    - Source: `Pretty print expression`
-    - Suggest: `식을 보기 좋게 출력`
-    - The sibling tooltips render "Expression" as 식 (이전 식, 다음 식, 식을 실행합니다). The en-US is an action (pretty-print the expression), not a noun phrase.
-- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Persist Logs” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “로그 유지”
-    - Current: `console.clear()는 "Persist Logs"로 인해 차단되었습니다.`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `로그 유지`
-    - In the source this string quotes “Persist Logs”, which is exactly the value of `webconsole.console.settings.menu.item.enablePersistentLogs.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `CSSContainerRuleSingleConditionWarning` — `dom/chrome/dom/dom.properties` — API name casing changed
-    - Current: `CSSContainerRule.containerquery는`
-    - Source: `CSSContainerRule.containerName and CSSContainerRule.containerQuery don’t support multiple conditions. Use CSSContainerRule.conditions instead.`
-    - Suggest: `CSSContainerRule.containerQuery는`
-    - Do-not-translate identifier must match exactly.
-- `EditContextCharacterBoundsWarning` — `dom/chrome/dom/dom.properties` — API name corrupted and DNT event name translated
-    - Current: `캐릭터 바운드 업데이트 이벤트 리스너에서 AddContext.updateCharacterBounds()가`
-    - Source: `EditContext.updateCharacterBounds() was not called synchronously in characterboundsupdate event listener. IME interface may move around unexpectedly for some users. More information: https://developer.mozilla.org/docs/W…`
-    - Suggest: `characterboundsupdate 이벤트 리스너에서 EditContext.updateCharacterBounds()가`
-    - The comment says do not translate EditContext.updateCharacterBounds() and characterboundsupdate. 'AddContext' is a wrong API name.
-- `MozlockorientationDeprecatedWarning` — `dom/chrome/dom/dom.properties` — API name casing changed
-    - Current: `mozlockOrientation()은`
-    - Source: `mozLockOrientation() is deprecated. Use orientation.lock() instead.`
-    - Suggest: `mozLockOrientation()은`
-    - Do-not-translate identifier must match exactly.
-- `ScreenFingerprintingProtectionWarning` — `dom/chrome/dom/dom.properties` — Property name casing changed
-    - Current: `Screen.availwidth`
-    - Source: `Fingerprinting Protection is altering screen.availWidth and screen.availHeight. These values may not match your actual screen dimensions. This protection helps prevent websites building a fingerprint that can be used to…`
-    - Suggest: `screen.availWidth`
-    - The property is screen.availWidth.
-- `PEPRInheritsFieldInvalid` — `dom/chrome/layout/css.properties` — 'inherits' translated despite DNT note
-    - Current: `'%S' @property 상속 설명자가`
-    - Source: `@property inherits descriptor ‘%S’ does not match specified syntax.`
-    - Suggest: `@property inherits 설명자 '%S'가`
-    - The comment says do not translate 'inherits'.
-- `PEPRInheritsFieldMissing` — `dom/chrome/layout/css.properties` — 'inherits' translated despite DNT note
-    - Current: `@property 상속 설명자가 없습니다.`
-    - Source: `@property inherits descriptor is missing.`
-    - Suggest: `@property inherits 설명자가 없습니다.`
-    - The comment says do not translate 'inherits' because it is a technical term.
-- `CSPTrustedTypesPolicyViolation` — `dom/chrome/security/csp.properties` — 'Trusted Types' translated despite DNT note
-    - Current: `신뢰할 수 있는 유형 정책 생성`
-    - Source: `The page’s settings blocked creating a Trusted Types policy because it violates the following directive: “%1$S“`
-    - Suggest: `Trusted Types 정책 생성`
-    - The comment says do not translate 'Trusted Types' because it is a feature name. The same issue is in CSPROTrustedTypesPolicyViolation.
-- `reportURINorReportToNotInReportOnlyHeader` — `dom/chrome/security/csp.properties` — Directive identifiers report-uri / report-to translated
-    - Current: `보고-uri 지시문이나 보고 대상 지시문`
-    - Source: `This site (%1$S) has a Report-Only policy without a report-uri directive nor a report-to directive. CSP will not block and cannot report violations of this policy.`
-    - Suggest: `report-uri 지시자나 report-to 지시자`
-    - These are literal CSP directive names that developers must type. The rest of the file keeps directive names in English and uses '지시자'.
-- `BlockFileScriptWithWrongMimeType` — `dom/chrome/security/security.properties` — 'file: URI' translated and split
-    - Current: `파일에서 스크립트 로드: URI (“%1$S”)의`
-    - Source: `Loading script from file: URI (“%1$S”) was blocked because its MIME type (“%2$S”) is not a valid JavaScript MIME type.`
-    - Suggest: `file: URI (“%1$S”)에서 스크립트 로드가`
-    - The comment says do not translate 'file: URI'.
-- `BlockRedirectToDataURI` — `dom/chrome/security/security.properties` — 'data: URI' translated; says 'not an allowed URI'
-    - Current: `데이터로 리다이렉션: 허용된 URI가 아님`
-    - Source: `Redirecting to data: URI not allowed (Blocked loading of: “%1$S”)`
-    - Suggest: `data: URI로 리디렉션은 허용되지 않음`
-    - The comment says do not translate 'data: URI'.
-- `BlockTopLevelDataURINavigation` — `dom/chrome/security/security.properties` — 'data: URI' broken apart and translated; meaning garbled
-    - Current: `최고 수준 데이터에 접근: URI 허용되지 않음`
-    - Source: `Navigation to toplevel data: URI not allowed (Blocked loading of: “%1$S”)`
-    - Suggest: `최상위 data: URI로의 탐색이 허용되지 않음`
-    - The comment says do not translate 'data: URI'. Splitting it into '데이터에 접근: URI' makes the message unreadable.
-- `WAICTManifestInvalidAnyHash` — `dom/chrome/security/security.properties` — Identifier any_hashes changed to all_hashes
-    - Current: `“all_hashes”`
-    - Source: `WAICT: Manifest has an invalid hash “%1$S” in “any_hashes”.`
-    - Suggest: `“any_hashes”`
-    - The comment says do not translate 'any_hashes'. The key name is wrong.
-- `XFrameOptionsDeny` — `dom/chrome/security/security.properties` — Header name corrupted to X1-Frame-Options
-    - Current: `“X1-Frame-Options”`
-    - Source: `The loading of “%2$S” in a frame is denied by “X-Frame-Options“ directive set to “%1$S“.`
-    - Suggest: `“X-Frame-Options”`
-    - Do-not-translate header name has been altered.
-- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — '부정한 문자' is a Japanese calque. In Korean, 부정한 means 'dishonest' or 'immoral'.
-    - Current: `부정한 문자`
-    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
-    - Suggest: `잘못된 문자`
-    - 'Bad character' means an invalid character. The Korean word 부정한 suggests something unethical.
-- `html-parser-error-slash-not-followed-by-gt` — `dom/dom/htmlparser.ftl` — The English word 'slash' was left in the Korean sentence.
-    - Current: `slash 직후에`
-    - Source: `A slash was not immediately followed by “>”.`
-    - Suggest: `슬래시(/) 직후에`
-    - Everywhere else in this file, ordinary words are translated into Korean. 'slash' should be 슬래시.
-- `css-keyframes-bad-name` — `dom/dom/layout.ftl` — "identifier" is rendered as 인식자 instead of the 식별자 used everywhere else.
-    - Current: `인식자`
-    - Source: `Expected identifier for name of @keyframes rule.`
-    - Suggest: `식별자`
-    - Every other string in this file translates 'identifier' as 식별자. 인식자 is not the standard term and is wrong here.
-- `certmgr-ca` — `security/manager/security/certificates/certManager.ftl` — 'certificate authorities' rendered as '인증 권한' instead of the locale's '인증 기관'
-    - Current: `다음 인증 권한을 확인하는`
-    - Source: `You have certificates on file that identify these certificate authorities`
-    - Suggest: `다음 인증 기관을 확인하는`
-    - The same tab is labelled '인증 기관', and the rest of the PSM strings use 인증 기관. 권한 means permission.
-- `quitMenuitem.label` — `toolkit/chrome/global/fallbackMenubar.properties` — 'Quit' is rendered as 나가기, while the locale uses 종료 for Quit everywhere else.
-    - Current: `나가기`
-    - Source: `Quit`
-    - Suggest: `종료`
-    - Terminology inconsistency: for example profiledowngrade-quit, crashreporter-button-quit and flushFailExitButton all use 종료.
-- `disabled-unsigned-devinfo` — `toolkit/toolkit/about/aboutAddons.ftl` — Misspelling: 메뉴얼 should be 매뉴얼, the standard loanword spelling of 'manual'.
-    - Current: `메뉴얼`
-    - Source: `Developers interested in getting their add-ons verified can continue by reading our <label data-l10n-name="learn-more">manual</label>.`
-    - Suggest: `매뉴얼`
-    - Standard Korean loanword orthography is 매뉴얼.
-- `extensions-warning-imported-addons2` — `toolkit/toolkit/about/aboutAddons.ftl` — There is a double space inside the term 확장 기능.
-    - Current: `확장  기능`
-    - Source: `message: Please finalize the installation of extensions that were imported to { -brand-short-name }.`
-    - Suggest: `확장 기능`
-    - The stray space appears inside the visible message text.
-- `about-logging-upload-question` — `toolkit/toolkit/about/aboutLogging.ftl` — Misspelling: 캡쳐 should be 캡처. aboutGlean and aboutWebrtc use 캡처.
-    - Current: `캡쳐했습니다`
-    - Source: `The profile data has been captured. Do you want to save or upload it?`
-    - Suggest: `캡처했습니다`
-    - The standard loanword spelling is 캡처, and the locale uses it elsewhere, for example '성능 프로필을 캡처'.
-- `try-newer-driver` — `toolkit/toolkit/about/aboutSupport.ftl` — There is a double space between the two sentences.
-    - Current: `차단되었습니다.  그래픽`
-    - Source: `Blocked for your graphics driver version. Try updating your graphics driver to version { $driverVersion } or newer.`
-    - Suggest: `차단되었습니다. 그래픽`
-    - The extra space appears in the visible text.
-- `webgl2-renderer` — `toolkit/toolkit/about/aboutSupport.ftl` — Misspelling: 랜더러 should be 렌더러, which is the spelling used in the WebGL 1 string just above.
-    - Current: `WebGL2 드라이버 랜더러`
-    - Source: `WebGL 2 Driver Renderer`
-    - Suggest: `WebGL 2 드라이버 렌더러`
-    - The standard loanword spelling is 렌더러, and webgl1-renderer uses it.
-- `windows-messages-intro` — `toolkit/toolkit/about/aboutWindowsMessages.ftl` — Wrong object particle: 것 ends in a consonant, so it takes 을, not 를.
-    - Current: `현재의 것를`
-    - Source: `This page shows the most recent messages sent by Windows to the { -brand-short-name } browser windows. The bolded entry represents this window. Note that this page shows the most recent messages at the time the page was…`
-    - Suggest: `현재의 것을`
-    - This is a grammar error in user-visible text.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
-    - Current: `{ $name } - CSS 애니메이션`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `{ $name } — CSS 애니메이션`
-    - The source uses an em dash, and the locale convention is the em dash.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
-    - Current: `{ $name } - CSS 트랜지션`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `{ $name } — CSS 트랜지션`
-    - The source uses an em dash, and the locale convention is the em dash.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — Hyphen used where the source and locale convention use an em dash.
-    - Current: `{ $name } - 스크립트 애니메이션`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `{ $name } — 스크립트 애니메이션`
-    - The source uses an em dash, and the locale convention is the em dash.
-- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — "소스보기" is missing a word space, unlike the sibling string "소스 보기".
-    - Current: `소스보기`
-    - Source: `View source in Style Editor → { $url }`
-    - Suggest: `소스 보기`
-    - Korean spacing rules separate 소스 and 보기, and the parallel Debugger string uses "디버거에서 소스 보기".
-- `memory-heap-no-difference` — `devtools/client/memory.ftl` — A space is missing between 비교 and 사이에.
-    - Current: `비교사이에`
-    - Source: `No difference between the baseline and comparison.`
-    - Suggest: `비교 사이에`
-    - 사이 is a separate noun and must be spaced from the preceding noun.
 - `netmonitor.status.tooltip.cached` — `devtools/client/netmonitor.properties` — The space between status code and status text is missing
     - Current: `%1$S%2$S (캐시)`
     - Source: `%1$S %2$S (cached)`
@@ -1331,41 +1338,11 @@ _Nothing reported._
     - Source: `%1$S %2$S`
     - Suggest: `%1$S %2$S`
     - en-US '%1$S %2$S' renders as '200 OK'. Without the space the tooltip reads '200OK'. The sibling worker strings keep the space.
-- `csp-ignoring-directive-without-values` — `dom/dom/csp.ftl` — The closing quote is a left single quote instead of a right single quote.
-    - Current: `‘{ $directive }‘`
-    - Source: `Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.`
-    - Suggest: `‘{ $directive }’`
-    - The source uses a matching pair ‘…’. Here the quote mark at the end is the opening character.
-- `dom-svg-attribute-parse-warning` — `dom/dom/dom.ftl` — Double space between "속성" and "파싱" in user-visible text.
-    - Current: `속성  파싱`
-    - Source: `Unexpected value { $value } parsing { $attribute } attribute.`
-    - Suggest: `속성 파싱`
-    - This is a stray extra space between two words in the message text that users see.
-- `html-parser-encoding-no-declaration-frame` — `dom/dom/htmlparser.ftl` — Missing space after the period between the two sentences.
-    - Current: `않습니다.프레임`
-    - Source: `The character encoding of a framed document was not declared. The document may appear different if viewed without the document framing it.`
-    - Suggest: `않습니다. 프레임`
-    - The two sentences run together without a space.
-- `html-parser-error-eof-after-lt` — `dom/dom/htmlparser.ftl` — There is no space after the full stop between the two sentences.
-    - Current: `이르렀습니다.태그는`
-    - Source: `End of file after “<”.`
-    - Suggest: `이르렀습니다. 태그는`
-    - Two sentences run together with no space between them.
-- `html-parser-error-unquoted-attribute-start-lt` — `dom/dom/htmlparser.ftl` — There is no space after the period between the two sentences.
-    - Current: `있습니다.이전의`
-    - Source: `“<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before.`
-    - Suggest: `있습니다. 이전의`
-    - In the text the user reads, two sentences run together with no space between them.
-- `css-type-selector-not-type` — `dom/dom/layout.ftl` — There is a stray space between the quoted '*' and its particle.
-    - Current: `'*' 가`
-    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
-    - Suggest: `'*'가`
-    - In Korean, a particle attaches directly to the word before it, with no space.
-- `layout-compositor-animation-warning-non-scaling-stroke` — `dom/dom/layout.ftl` — Stray space inside the keyword non-scaling-stroke.
-    - Current: `non-scaling- stroke`
-    - Source: `Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor`
-    - Suggest: `non-scaling-stroke`
-    - non-scaling-stroke is a single identifier and should not contain a space.
+- `html-parser-error-bad-char-after-lt` — `dom/dom/htmlparser.ftl` — There is a double space between words in the user-visible text.
+    - Current: `해야함을  잊고`
+    - Source: `Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.`
+    - Suggest: `해야함을 잊고`
+    - A stray extra space between "해야함을" and "잊고" shows up in the message users read.
 
 ---
 
@@ -1393,22 +1370,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (17)
+### Fixed to date (84)
 
-- `ai-window-delete-all-memories-message` — `browser/browser/aiFeatures.ftl` — fixed 2026-12-07
-- `aiwindow-input-cta-menu-label-search-with` — `browser/browser/aiWindow.ftl` — fixed 2026-12-07
-- `smartbar-placeholder-hint-1` — `browser/browser/aiWindow.ftl` — fixed 2026-12-07
-- `crashed-subframe-title` — `browser/browser/contentCrash.ftl` — fixed 2026-12-07
-- `sidebar-button-callout-vertical-tabs` — `browser/browser/featureCallout.ftl` — fixed 2026-12-07
-- `genai-input-ask-provider` — `browser/browser/genai.ftl` — fixed 2026-12-07
-- `more-from-moz-firefox-relay-button` — `browser/browser/preferences/moreFromMozilla.ftl` — fixed 2026-12-07
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — fixed 2026-12-07
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — fixed 2026-12-07
-- `UseOfCaptureEventsWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
-- `UseOfReleaseEventsWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-07
-- `dom-deprecated-capture-events` — `dom/dom/deprecations.ftl` — fixed 2026-12-07
-- `dom-deprecated-release-events` — `dom/dom/deprecations.ftl` — fixed 2026-12-07
-- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-12-07
-- `about-glean-ping-list-optgroup-built-in` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-07
-- `can-sandbox-content` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-07
-- `about-webrtc-raw-local-candidate` — `toolkit/toolkit/about/aboutWebrtc.ftl` — fixed 2026-12-07
+- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `fxa-adoption-passwords-title` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `perplexity-callout-theme-1-subtitle-2` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `perplexity-callout-theme-2-title` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `start-page-callout-primary-label` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `start-page-callout-subtitle` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `hnt-card-wallpaper-header` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `info-exposed-passwords-found` — `browser/browser/protections.ftl` — fixed 2026-12-28
+- `monitor-header-content-signed-in` — `browser/browser/protections.ftl` — fixed 2026-12-28
+- `widget-studio-menu-about` — `browser/browser/sidebar.ftl` — fixed 2026-12-28
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — fixed 2026-12-28
+- `frame-view-source-in-style-editor` — `devtools/client/components.ftl` — fixed 2026-12-28
+- `generated` — `devtools/client/debugger.properties` — fixed 2026-12-28
+- `eyedropper.disabled.title` — `devtools/client/inspector.properties` — fixed 2026-12-28
+- `memory-heap-no-difference` — `devtools/client/memory.ftl` — fixed 2026-12-28
+- `memory-toolbar-pop-view-label` — `devtools/client/memory.ftl` — fixed 2026-12-28
+- `network-har-request-bodies-not-included` — `devtools/client/netmonitor.ftl` — fixed 2026-12-28
+- `network-request-list-save-response-as` — `devtools/client/netmonitor.ftl` — fixed 2026-12-28
+- `netmonitor.security.state.weak` — `devtools/client/netmonitor.properties` — fixed 2026-12-28
+- `netmonitor.toolbar.enablePersistentLogs.tooltip` — `devtools/client/netmonitor.properties` — fixed 2026-12-28
+- `inactive-css-at-position-try-not-supported` — `devtools/client/tooltips.ftl` — fixed 2026-12-28
+- `inactive-css-not-absolutely-positioned-item-fix` — `devtools/client/tooltips.ftl` — fixed 2026-12-28
+- `inactive-css-not-absolutely-positioned-item-fix-1` — `devtools/client/tooltips.ftl` — fixed 2026-12-28
+- `inactive-css-not-grid-or-absolutely-positioned-item-fix` — `devtools/client/tooltips.ftl` — fixed 2026-12-28
+- `inactive-css-not-grid-or-absolutely-positioned-item-fix-1` — `devtools/client/tooltips.ftl` — fixed 2026-12-28
+- `screenshotFileManual` — `devtools/shared/screenshot.properties` — fixed 2026-12-28
+- `webconsole-console-clear-prevented` — `devtools/shared/webconsole.ftl` — fixed 2026-12-28
+- `webconsole-editor-toolbar-pretty-print-button-tooltip` — `devtools/shared/webconsole.ftl` — fixed 2026-12-28
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — fixed 2026-12-28
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — fixed 2026-12-28
+- `CSSContainerRuleSingleConditionWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-28
+- `EditContextCharacterBoundsWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-28
+- `MozlockorientationDeprecatedWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-28
+- `ScreenFingerprintingProtectionWarning` — `dom/chrome/dom/dom.properties` — fixed 2026-12-28
+- `PEPRInheritsFieldInvalid` — `dom/chrome/layout/css.properties` — fixed 2026-12-28
+- `PEPRInheritsFieldMissing` — `dom/chrome/layout/css.properties` — fixed 2026-12-28
+- `CSPTrustedTypesPolicyViolation` — `dom/chrome/security/csp.properties` — fixed 2026-12-28
+- `reportURINorReportToNotInReportOnlyHeader` — `dom/chrome/security/csp.properties` — fixed 2026-12-28

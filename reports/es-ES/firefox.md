@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 18,367 |
+| **Strings reviewed this run** | 19 of 18,386 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 364 |
-| Strings | 18,367 |
-| Missing strings | 665 |
+| Files | 365 |
+| Strings | 18,386 |
+| Missing strings | 669 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
@@ -63,10 +63,10 @@ _Nothing retired._
 
 ### Completeness
 
-**665 strings** are not translated yet, concentrated in:
+**669 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 147
-- `browser/browser/browser.ftl` — 46
+- `browser/browser/browser.ftl` — 47
 - `browser/browser/customWidgets.ftl` — 45
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 40
 - `browser/browser/preferences/preferences.ftl` — 38
@@ -108,14 +108,14 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (145)
+## 3. Open findings (141)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 58 |
-| 3 | Degraded language (grammar, spelling, terminology) | 59 |
+| 3 | Degraded language (grammar, spelling, terminology) | 55 |
 | 4 | Cosmetic (typography, spacing) | 28 |
 
 ### A. Functional, markup, variables & plurals
@@ -578,11 +578,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ### D. Terminology, register & consistency
 
-- `ai-smart-form-fill-review-description` — `browser/browser/aiWindow.ftl` — Uses informal tú ("Edita o elimina") where the locale uses formal usted.
-    - Current: `Edita o elimina las sugerencias incorrectas.`
-    - Source: `{$count ->} [one] We found suggestions for { $count } field. Edit or delete anything that’s not correct. [other] We found suggestions for { $count } fields. Edit or delete anything that’s not correct.`
-    - Suggest: `Edite o elimine las sugerencias incorrectas.`
-    - The locale convention is formal register, and the surrounding strings in the same feature use usted ("Abra o seleccione").
 - `backup-service-error-corrupt-file` — `browser/browser/backupSettings.ftl` — backup — "respaldo" (backup-service-error-corrupt-file) vs "copia de seguridad" (rest of backupSettings.ftl).
     - Source: `heading: This file isn’t working message: There was a problem with your backup file. Choose a different file and try again.`
 - `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Sincronizar con móvil” but the string it names, `sync-to-mobile-button-label`, reads “Sincronización con el móvil”
@@ -590,9 +585,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
     - Suggest: `Sincronización con el móvil`
     - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `connection-proxy-socks-remote-dns` — `browser/browser/preferences/connection.ftl` — SOCKS DNS — connection-proxy-socks-remote-dns "Proxy DNS al usar SOCKS v4" vs -socks4-remote-dns "DNS proxy usando SOCKS v5".
-    - Source: `accesskey: D label: Proxy DNS when using SOCKS v5`
-    - Suggest: `-socks4-remote-dns`
 - `backup-multi-profile-warning-message` — `browser/browser/preferences/preferences.ftl` — `backup-multi-profile-warning-message` quotes “Hacer copia de seguridad ahora” but the string it names, `settings-data-backup-trigger-button`, reads “Hacer ahora copia de seguridad”
     - Current: `message: Para garantizar que este cambio sea incluido en sus copias de seguridad, abra cada perfil y seleccione “Hacer copia de seguridad ahora” en Ajustes.`
     - Source: `message: To make sure this change is included in your backups, open each profile and choose “Backup now” in Settings.`
@@ -603,11 +595,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `accesskey: S description: This will open the containers menu every time you press the open new tab button. label: Select a container for each new tab`
     - Suggest: `Seleccione un contenedor para cada pestaña nueva`
     - The locale convention is formal (usted); the accompanying description uses "presione", so the informal imperative is inconsistent within the same string.
-- `forms-primary-pw-on-2` — `browser/browser/preferences/preferences.ftl` — "Primary password" translated as "contraseña maestra" instead of the current term "contraseña principal".
-    - Current: `La contraseña maestra está <strong>ACTIVADA</strong>`
-    - Source: `Primary password is <strong>ON</strong>`
-    - Suggest: `La contraseña principal está <strong>ACTIVADA</strong>`
-    - Mozilla renamed "master password" to "primary password"; es-ES uses "contraseña principal" for "primary password", so this reintroduces the deprecated term.
 - `tracking-protection-icon-active` — `browser/browser/siteProtections.ftl` — "entre sitios" vs "sitios cruzados" (tracking-protection-icon-active and prefs). Unify to entre sitios.
     - Source: `Blocking social media trackers, cross-site tracking cookies, and fingerprinters.`
 - `un-refresh-page-explanation` — `browser/installer/custom.ftl` — "Refresh" rendered as "reparación" (repair), which doesn't match the "Restaurar" button on the same page.
@@ -635,9 +622,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Sorry, { $BrandShortName } can’t be installed. This version of { $BrandShortName } requires { $MinSupportedVer } or newer. Please click the OK button for additional information.`
     - Suggest: `Pulse el botón Aceptar`
     - The Windows es-ES button is "Aceptar", and other installer strings (warn-write-access, warn-disk-space) already say "Pulse Aceptar".
-- `manifest-empty-intro2` — `devtools/client/application.ftl` — manifest — "Manifesto" (manifest-view-header, manifest-loading, etc.) vs "Manifiesto" (manifest-empty-intro2) → Manifiesto.
-    - Source: `No web app manifest detected`
-    - Suggest: `Manifiesto.`
 - `manifest-view-header` — `devtools/client/application.ftl` — manifest — "Manifesto" (manifest-view-header, manifest-loading, etc.) vs "Manifiesto" (manifest-empty-intro2) → Manifiesto.
     - Source: `App Manifest`
     - Suggest: `Manifiesto.`
@@ -824,9 +808,12 @@ _Nothing dismissed._
 
 _One line each in `locales/es-ES/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (4)
 
-_Nothing closed by the fixer._
+- `ai-smart-form-fill-review-description` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string e4bcd1b3): unreliable finding: Locale instructions state register is not consistent and normalization should be treated as one decision, not per-string defects.
+- `connection-proxy-socks-remote-dns` — `browser/browser/preferences/connection.ftl` — auto-suggest (2026-12-23, string fbc3cf7e): unreliable finding: The finding swaps string IDs and SOCKS versions, so the claimed inconsistency cannot be confirmed as stated.
+- `forms-primary-pw-on-2` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string 0e992493): unreliable finding: es-ES appears to have kept "contraseña maestra" for Primary password; the claimed "contraseña principal" usage cannot be confirmed.
+- `manifest-empty-intro2` — `devtools/client/application.ftl` — auto-suggest (2026-12-23, string e0d0f560): This string already uses "manifiesto", the correct Spanish word and the target term; only the other strings need changing.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-ES/dismissed.txt` brings the finding back now._
 

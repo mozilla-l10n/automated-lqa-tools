@@ -540,8 +540,8 @@
    "source": "You can also skip troubleshooting and refresh { -brand-short-name }, instead.",
    "original": "También puedes omitir el modo de resolución de problemas y en cambio refrescar { -brand-short-name }.",
    "text": "También puede omitir el modo de resolución de problemas y en cambio refrescar { -brand-short-name }.",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516115,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/safeMode.ftl/?string=220814",
@@ -550,7 +550,9 @@
     "id": 33662,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -574,8 +576,8 @@
    "source": "Welcome to the { $BrandFullNameDA } Setup Wizard",
    "original": "Bienvenido al asistente de  instalación de { $BrandFullNameDA }",
    "text": "Bienvenido al asistente de instalación de { $BrandFullNameDA }",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516116,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/installer/mui.ftl/?string=344823",
@@ -584,7 +586,9 @@
     "id": 33663,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -610,8 +614,8 @@
    "source": "`copy` command failed, object can’t be stringified: { $error }",
    "original": "El comando `copy` falló, el objeto no se puede covertir en cadena:{ $error }",
    "text": "El comando `copy` falló, el objeto no se puede convertir en cadena: { $error }",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516117,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/shared/webconsole-commands.ftl/?string=345487",
@@ -620,7 +624,9 @@
     "id": 33664,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -644,8 +650,8 @@
    "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
    "original": "El atributo \"coords\" del tag <area shape=\"poly\"> no tiene el formato \"x1,y1,x2,y2 ...\".",
    "text": "El atributo \"coords\" del tag <area shape=\"poly\"> no tiene el formato \"x1,y1,x2,y2 …\".",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516119,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/chrome/layout/layout_errors.properties/?string=70088",
@@ -654,7 +660,9 @@
     "id": 33665,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -680,8 +688,8 @@
    "source": "{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.",
    "original": "El elemento{ $memberName } en el índice{ $index } incluye propósito/s no admitidos: { $purposes }.",
    "text": "El elemento { $memberName } en el índice { $index } incluye propósito/s repetidos: { $purposes }.",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516122,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/manifest.ftl/?string=344116",
@@ -690,7 +698,9 @@
     "id": 33666,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -714,8 +724,8 @@
    "source": "{ $memberName } item at index { $index } lacks a usable purpose. It will be ignored.",
    "original": "El elemento{ $memberName } en el índice{ $index } carece de un propósito utilizable. Va a ser ignorado.",
    "text": "El elemento { $memberName } en el índice { $index } carece de un propósito utilizable. Va a ser ignorado.",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516121,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/manifest.ftl/?string=344114",
@@ -724,7 +734,9 @@
     "id": 33667,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -748,8 +760,8 @@
    "source": "Uses Tiling (Content)",
    "original": "Utiliza baldosas (contenido)",
    "text": "Utiliza mosaicos (contenido)",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516124,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/about/aboutSupport.ftl/?string=193944",
@@ -758,7 +770,9 @@
     "id": 33668,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -852,8 +866,8 @@
    "source": "Download and run AI models on your device",
    "original": "Descargar y ejecutar modelos de IA en tu dispositivo",
    "text": "Descargar y ejecutar modelos de IA en su dispositivo",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516128,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/global/extensionPermissions.ftl/?string=313559",
@@ -862,7 +876,9 @@
     "id": 33671,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -886,8 +902,8 @@
    "source": "You’ll need to choose an application.",
    "original": "Tendrás que elegir una aplicación.",
    "text": "Tendrá que elegir una aplicación.",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516129,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/global/handlerDialog.ftl/?string=216025",
@@ -896,7 +912,9 @@
     "id": 33672,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -920,8 +938,8 @@
    "source": "Your computer clock is set to { $now }. Make sure your computer is set to the correct date, time, and time zone in your system settings, and then refresh <b>{ $hostname }</b>.",
    "original": "El reloj de su computadora está puesto a las { DATETIME($now, dateStyle: \"medium\") }. Asegúrese de que su computadora esté ajustada a la fecha, hora y zona horaria correctas en la configuración de tu sistema, y luego actualice <b>{ $hostname }</b>.",
    "text": "El reloj de su computadora está puesto a las { DATETIME($now, dateStyle: \"medium\") }. Asegúrese de que su computadora esté ajustada a la fecha, hora y zona horaria correctas en la configuración de su sistema, y luego actualice <b>{ $hostname }</b>.",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516131,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/neterror/netError.ftl/?string=261704",
@@ -930,7 +948,9 @@
     "id": 33673,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -954,8 +974,8 @@
    "source": "Helps you make sure all your images have alt text.",
    "original": "Te ayuda a asegurarse de que todas las imágenes tengan texto alternativo.",
    "text": "Ayuda a asegurarse de que todas las imágenes tengan texto alternativo.",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516133,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/pdfviewer/viewer.ftl/?string=309353",
@@ -964,7 +984,9 @@
     "id": 33674,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -988,8 +1010,8 @@
    "source": "The “from” page number must be smaller than the “to” page number.",
    "original": "El número de página “desde” debe ser menor que el número “hasta“.",
    "text": "El número de página “desde” debe ser menor que el número “hasta”.",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516136,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/printing/printUI.ftl/?string=214816",
@@ -998,7 +1020,9 @@
     "id": 33675,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-11-30",
@@ -1022,8 +1046,8 @@
    "source": "Flip on long edge",
    "original": "Doblar por el margen largo",
    "text": "Doblar por el borde largo",
-   "status": "pending",
-   "status_date": "2026-11-30",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "pontoon_pk": 12516135,
    "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/printing/printUI.ftl/?string=220545",
@@ -1032,7 +1056,9 @@
     "id": 33676,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1056,8 +1082,8 @@
    "source": "I can’t watch this page — watching works on regular web pages, not { -brand-short-name }’s own screens.<br/>\nOpen the page you want checked and type { $command } there.",
    "original": "No se puede seguir esta página — El seguimiento funciona en páginas web normales, no en las pantallas internas de { -brand-short-name }.<br/>\nAbra la página que quiere seguir y escriba { $command } allí.",
    "text": "No se puede seguir esta página — el seguimiento funciona en páginas web normales, no en las pantallas internas de { -brand-short-name }.<br/>\nAbra la página que quiere seguir y escriba { $command } allí.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The dash joins two parts of the same sentence, so \"El\" after it should be lowercase, as in the English (\"— watching works\").",
    "pontoon_pk": 12706092,
@@ -1065,7 +1091,10 @@
     "id": 34767,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/aiWindow.ftl/?string=347456",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1089,8 +1118,8 @@
    "source": "{ -smart-window-brand-name } couldn’t process this request. This task will try again at its next scheduled time.",
    "original": "{ -smart-window-brand-name } no pudo procesar este pedido. Esta tarea volverá a intentarlo  en el próximo horario programado.",
    "text": "{ -smart-window-brand-name } no pudo procesar este pedido. Esta tarea volverá a intentarlo en el próximo horario programado.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Removed a double space between \"intentarlo\" and \"en\".",
    "pontoon_pk": 12706093,
@@ -1098,7 +1127,10 @@
     "id": 34768,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/aiWindow.ftl/?string=347481",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1122,8 +1154,8 @@
    "source": "Please summarize the webpage at { $url } using precise and concise language. Use headers and bulleted lists in the summary, to make it scannable. Maintain the meaning and factual accuracy.",
    "original": "Resume la página web en { $url } usando un lenguaje preciso y conciso. Debes usar encabezados y listas con viñetas en el resumen para hacerlo escaneable. Debes mantener el significado y exactitud fáctica.",
    "text": "Resuma la página web en { $url } usando un lenguaje preciso y conciso. Debe usar encabezados y listas con viñetas en el resumen para hacerlo escaneable. Debe mantener el significado y exactitud fáctica.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Resume\" and \"Debes\" are tú forms, which es-AR doesn't use. Changed them to the usted forms \"Resuma\" and \"Debe\".",
    "pontoon_pk": 12706094,
@@ -1131,7 +1163,10 @@
     "id": 34769,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/genai.ftl/?string=341305",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1155,8 +1190,8 @@
    "source": "Exited DOM fullscreen: permission requests should not be issued while in DOM fullscreen.",
    "original": "Se salió de la pantalla completa DOM : no se deben emitir solicitudes de permiso mientras se está en pantalla completa DOM.",
    "text": "Se salió de la pantalla completa DOM: no se deben emitir solicitudes de permiso mientras se está en pantalla completa DOM.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Removed the stray space before the colon.",
    "pontoon_pk": 12706095,
@@ -1164,7 +1199,10 @@
     "id": 34770,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/permissions.ftl/?string=346529",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1190,8 +1228,8 @@
    "text": "Buscar sitios web",
    "full_original": ".placeholder = Buscar sitios Web",
    "full_text": ".placeholder = Buscar sitios web",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Lowercased \"web\" to match standard spelling and the \"sitios web\" used elsewhere in this settings panel.",
    "pontoon_pk": 12706096,
@@ -1199,7 +1237,10 @@
     "id": 34771,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/preferences/preferences.ftl/?string=342543",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1225,8 +1266,8 @@
    "text": "¡Atención! Algunos sitios pueden no funcionar como se esperaba.",
    "full_original": ".heading = ¡Atención! Algunos sitios pueden no funcionar como se esperaba.\n.message = Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio aparece roto. Pruebe usar “Corregir problemas del sitio” o desactivar la protección de rastreo en ese sitio.",
    "full_text": ".heading = ¡Atención! Algunos sitios pueden no funcionar como se esperaba.\n.message = Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio aparece roto. Pruebe usar “Corregir problema del sitio” o desactivar la protección de rastreo en ese sitio.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The quoted label didn't match the actual button text, \"Corregir problema del sitio\" (trustpanel-fix-site-issue-button). I changed the quote to match the button.",
    "pontoon_pk": 12706097,
@@ -1234,7 +1275,10 @@
     "id": 34772,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/browser/preferences/preferences.ftl/?string=330923",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1291,8 +1335,8 @@
    "source": "Click Uninstall to start the uninstallation.",
    "original": "Haga clic en desinstalar para comenzar la desinstalación.",
    "text": "Haga clic en Desinstalar para comenzar la desinstalación.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Capitalized \"Desinstalar\" because it is a button name, as other installer instructions capitalize button labels like \"Siguiente\" and \"Instalar\".",
    "pontoon_pk": 12706099,
@@ -1300,7 +1344,10 @@
     "id": 34774,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/installer/override.ftl/?string=344898",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1326,8 +1373,8 @@
    "source": "The Mozilla Maintenance Service ensures that you have the latest and most secure version of Mozilla Firefox on your computer. Keeping Firefox up to date is very important for your online security, and Mozilla strongly recommends that you keep this service enabled.",
    "original": "El servicio de matenimiento de Mozilla asegura que tiene la última y más segura versión de  Mozilla Firefox en su computadora. Mantener Firefox actualizado es muy importante para su seguridad en línea y Mozilla recomienda encarecidamente que mantenga este servicio habilitado.",
    "text": "El servicio de mantenimiento de Mozilla asegura que tiene la última y más segura versión de Mozilla Firefox en su computadora. Mantener Firefox actualizado es muy importante para su seguridad en línea y Mozilla recomienda encarecidamente que mantenga este servicio habilitado.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Fixed the typo \"matenimiento\" → \"mantenimiento\" and removed a double space before \"Mozilla Firefox\".",
    "pontoon_pk": 12706100,
@@ -1335,7 +1382,10 @@
     "id": 34775,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/browser/updater/updater.ftl/?string=347870",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1359,8 +1409,8 @@
    "source": "{ $name } — CSS Animation",
    "original": "{ $name } - Animación CSS",
    "text": "{ $name } — Animación CSS",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Replaced the hyphen with an em dash, as in the source and the rest of the locale.",
    "pontoon_pk": 12706101,
@@ -1368,7 +1418,10 @@
     "id": 34776,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/client/animation-inspector.ftl/?string=345961",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1392,8 +1445,8 @@
    "source": "{ $name } — CSS Transition",
    "original": "{ $name } - Transición CSS",
    "text": "{ $name } — Transición CSS",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Replaced the hyphen with an em dash, as in the source and the rest of the locale.",
    "pontoon_pk": 12706102,
@@ -1401,7 +1454,10 @@
     "id": 34777,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/client/animation-inspector.ftl/?string=345962",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1425,8 +1481,8 @@
    "source": "{ $rate }×",
    "original": "{ $rate }x",
    "text": "{ $rate }×",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The letter x replaces the multiplication sign × used in the source; changed it back to ×.",
    "pontoon_pk": 12706104,
@@ -1434,7 +1490,10 @@
     "id": 34779,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/client/animation-inspector.ftl/?string=345969",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1458,8 +1517,8 @@
    "source": "{ $name } — Script Animation",
    "original": "{ $name } - Animación de script",
    "text": "{ $name } — Animación de script",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Replaced the hyphen with an em dash, as in the source and in the rest of the locale.",
    "pontoon_pk": 12706103,
@@ -1467,7 +1526,10 @@
     "id": 34778,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/client/animation-inspector.ftl/?string=345963",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1491,8 +1553,8 @@
    "source": "Dimensions: Width { $width }, height { $height }, position { $position }",
    "original": "Dimensiones: Width { $width }, height { $height }, position { $position }",
    "text": "Dimensiones: ancho { $width }, alto { $height }, posición { $position }",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Width\", \"height\" and \"position\" were left in English; translated them as ancho, alto and posición.",
    "pontoon_pk": 12706106,
@@ -1500,7 +1562,10 @@
     "id": 34781,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/client/boxmodel.ftl/?string=347146",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1524,8 +1589,8 @@
    "source": "Size: Width { $width }, height { $height }",
    "original": "Tamaño: Width { $width }, height { $height }",
    "text": "Tamaño: ancho { $width }, alto { $height }",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Width\" and \"height\" were left in English; translated them as ancho and alto.",
    "pontoon_pk": 12706105,
@@ -1533,7 +1598,10 @@
     "id": 34780,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/client/boxmodel.ftl/?string=347145",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1557,8 +1625,8 @@
    "source": "View source in Style Editor → { $url }",
    "original": "Ver fuente en el Editor de estilos →{ $url }",
    "text": "Ver fuente en el Editor de estilos → { $url }",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Added the missing space after the arrow so the URL doesn't run into it, as in the source.",
    "pontoon_pk": 12706107,
@@ -1566,7 +1634,10 @@
     "id": 34782,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/client/components.ftl/?string=347617",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1590,8 +1661,8 @@
    "source": "console.clear() was prevented due to “Persist Logs”",
    "original": "console.clear() se evitó debido a “Registros presistentes”",
    "text": "console.clear() se evitó debido a “Registros persistentes”",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Fixed the typo \"presistentes\" so the quoted text matches the setting label \"Registros persistentes\".",
    "pontoon_pk": 12706108,
@@ -1599,7 +1670,10 @@
     "id": 34783,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/devtools/shared/webconsole.properties/?string=332125",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1623,8 +1697,8 @@
    "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
    "original": "Content-Security-Policy: Ignorando ‘{ $directive }‘ porque no contiene ningún parámetro.",
    "text": "Content-Security-Policy: Ignorando ‘{ $directive }’ porque no contiene ningún parámetro.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The closing quote after the directive was a left single quote; changed it to a right single quote.",
    "pontoon_pk": 12706110,
@@ -1632,7 +1706,10 @@
     "id": 34785,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/csp.ftl/?string=347917",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1658,8 +1735,8 @@
    "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block an event handler ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using a hash ('sha256-{ $hash }') together with 'unsafe-hashes'.",
    "original": "Content-Security-Policy: (Políticas Report-Only) La configuración de la página debería bloquear la ejecución de un controlador de eventos ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considere usar un hash ('sha256-{ $hash }') junto con 'unsafe-hashes'.",
    "text": "Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la ejecución de un controlador de eventos ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considere usar un hash ('sha256-{ $hash }') junto con 'unsafe-hashes'.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"debería bloquear\" means \"should block\"; changed it to the conditional \"bloquearía\". Also made \"Políticas\" singular, as in the source and the other Report-Only strings.",
    "pontoon_pk": 12706109,
@@ -1667,7 +1744,10 @@
     "id": 34784,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/csp.ftl/?string=347889",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1691,8 +1771,8 @@
    "source": "Document.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }",
    "original": "Document.releaseCapture () está en desuso. Utilice Element.releasePointerCapture() en su lugar. Para obtener más ayuda { $url }",
    "text": "Document.releaseCapture() está en desuso. Utilice Element.releasePointerCapture() en su lugar. Para obtener más ayuda { $url }",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Removed the stray space before the parentheses so the method name matches the code.",
    "pontoon_pk": 12706113,
@@ -1700,7 +1780,10 @@
     "id": 34788,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/deprecations.ftl/?string=347544",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1724,8 +1807,8 @@
    "source": "Element.releaseCapture() is deprecated. Use Element.releasePointerCapture() instead. For more help { $url }",
    "original": "Element.releaseCapture () está en desuso. Utilice Element.releasePointerCapture () en su lugar. Para obtener más ayuda { $url }",
    "text": "Element.releaseCapture() está en desuso. Utilice Element.releasePointerCapture() en su lugar. Para obtener más ayuda { $url }",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "A space was inserted before the parentheses in the method names; removed so the code identifiers match the source.",
    "pontoon_pk": 12706112,
@@ -1733,7 +1816,10 @@
     "id": 34787,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/deprecations.ftl/?string=347543",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1757,8 +1843,8 @@
    "source": "Element.setCapture() is deprecated. Use Element.setPointerCapture() instead. For more help { $url }",
    "original": "Element.setCapture () está en desuso. Utilice Element.setPointerCapture () en su lugar. Para obtener más ayuda { $url }",
    "text": "Element.setCapture() está en desuso. Utilice Element.setPointerCapture() en su lugar. Para obtener más ayuda { $url }",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "A space was inserted before the parentheses in the method names; removed so the code identifiers match the source.",
    "pontoon_pk": 12706111,
@@ -1766,7 +1852,10 @@
     "id": 34786,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/deprecations.ftl/?string=347542",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1792,8 +1881,8 @@
    "source": "Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.",
    "original": "El pedido para fullscreen fue denegado porque al menos uno de los elementos contenedores en el documento no es un iframe o no tiene un atributo \"allowfullscreen\" attribute.",
    "text": "El pedido de pantalla completa fue denegado porque al menos uno de los elementos contenedores en el documento no es un iframe o no tiene un atributo \"allowfullscreen\".",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Removed the leftover English word \"attribute\" after \"atributo\", and translated \"fullscreen\" as \"pantalla completa\" as the other fullscreen-denied messages do.",
    "pontoon_pk": 12706114,
@@ -1801,7 +1890,10 @@
     "id": 34789,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/dom.ftl/?string=347600",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1825,8 +1917,8 @@
    "source": "Exited fullscreen because fullscreen element was removed from document.",
    "original": "Saliendo de pantalla completa porque el elemento fullscreen fue eliminado del documento.",
    "text": "Saliendo de pantalla completa porque el elemento en pantalla completa fue eliminado del documento.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"fullscreen\" was left in English; translated as \"en pantalla completa\", consistent with the other fullscreen strings in this file.",
    "pontoon_pk": 12706115,
@@ -1834,7 +1926,10 @@
     "id": 34790,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/dom.ftl/?string=347612",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1858,8 +1953,8 @@
    "source": "The “coords” attribute of the <area shape=\"poly\"> tag is not in the “x1,y1,x2,y2 …” format.",
    "original": "El atributo \"coords\" del tag <area shape=\"poly\"> no tiene el formato \"x1,y1,x2,y2 ...\".",
    "text": "El atributo \"coords\" del tag <area shape=\"poly\"> no tiene el formato \"x1,y1,x2,y2 …\".",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Replaced the three periods with the ellipsis character, as in the source and the rest of the locale.",
    "pontoon_pk": 12706116,
@@ -1867,7 +1962,10 @@
     "id": 34791,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/layout.ftl/?string=348146",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1891,8 +1989,8 @@
    "source": "The id member did not resolve to a valid URL.",
    "original": "El id member no resolvió a una URL válida.",
    "text": "El miembro id no resolvió a una URL válida.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"member\" was left in English; changed to \"El miembro id\" as other manifest strings use \"miembro\".",
    "pontoon_pk": 12706117,
@@ -1900,7 +1998,10 @@
     "id": 34792,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/manifest.ftl/?string=344102",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1924,8 +2025,8 @@
    "source": "The id member must have the same origin as the start_url member.",
    "original": "El id member debe tener el mismo origen que start_url member.",
    "text": "El miembro id debe tener el mismo origen que el miembro start_url.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"member\" was left in English twice; translated as \"miembro\" as in the other manifest strings.",
    "pontoon_pk": 12706118,
@@ -1933,7 +2034,10 @@
     "id": 34793,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/manifest.ftl/?string=344103",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1957,8 +2061,8 @@
    "source": "{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }",
    "original": "El artículo { $memberName } en el índice { $index } es inválido. El miembro { $member } es una URL { $value } inválida",
    "text": "El elemento { $memberName } en el índice { $index } es inválido. El miembro { $member } es una URL { $value } inválida",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"item\" here is a list entry, not an article/product; changed \"artículo\" to \"elemento\" as in the sibling manifest strings.",
    "pontoon_pk": 12706119,
@@ -1966,7 +2070,10 @@
     "id": 34794,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/dom/dom/manifest.ftl/?string=344113",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1990,8 +2097,8 @@
    "source": "Warning: ‘%1$S’ deprecated, please use ‘%2$S’",
    "original": "Advertencia: ´%1$S´ está obsoleto, por favor usa ´%2$S´",
    "text": "Advertencia: ´%1$S´ está obsoleto, por favor use ´%2$S´",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"usa\" is the tú imperative, which doesn't fit es-AR; changed it to \"use\", matching \"Use … en su lugar\" in other deprecation messages.",
    "pontoon_pk": 12706120,
@@ -1999,7 +2106,10 @@
     "id": 34795,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/netwerk/necko.properties/?string=237564",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2023,8 +2133,8 @@
    "source": "Your personal certificate has been installed. You should keep a backup copy of this certificate.",
    "original": "Se instaló su certificado personal . Debería tener una copia de seguridad de este certificado.",
    "text": "Se instaló su certificado personal. Debería tener una copia de seguridad de este certificado.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "There was a stray space before the period. I removed it.",
    "pontoon_pk": 12706121,
@@ -2032,7 +2142,10 @@
     "id": 34796,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/security/manager/security/pipnss/pipnss.ftl/?string=347786",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2058,8 +2171,8 @@
    "text": "Perfil: '{ $name }' — Ruta: '{ $path }'",
    "full_original": ".tooltiptext = Perfil: '{ $name }' - Ruta: '{ $path }'",
    "full_text": ".tooltiptext = Perfil: '{ $name }' — Ruta: '{ $path }'",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The source uses an em dash as the separator, and so does es-AR. I replaced the hyphen with an em dash.",
    "pontoon_pk": 12706122,
@@ -2067,7 +2180,10 @@
     "id": 34797,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=348120",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -2091,8 +2207,8 @@
    "source": "Changing your language setting to English will make you more difficult to identify and enhance your privacy. Do you want to request English language versions of web pages?",
    "original": "Cambiar la configuración de idioma a Inglés hará más difícil identificar y mejorar la privacidad. ¿Desea solicitar versiones en Inglés de páginas web?",
    "text": "Cambiar la configuración de idioma a inglés hará más difícil identificar y mejorar la privacidad. ¿Desea solicitar versiones en inglés de páginas web?",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Spanish writes language names in lowercase. I changed both \"Inglés\" to \"inglés\".",
    "pontoon_pk": 12706123,
@@ -2100,7 +2216,10 @@
     "id": 34798,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/global/resistFingerPrinting.ftl/?string=291952",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2124,8 +2243,8 @@
    "source": "Try connecting again. Without VPN connected, { $hostname } can see your location.",
    "original": "Intente conectarse de nuevo. Sin una VPN conectada, { $hostname } puede ver tu ubicación.",
    "text": "Intentá conectarte de nuevo. Sin una VPN conectada, { $hostname } puede ver tu ubicación.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The string switched from usted (\"Intente conectarse\") to vos (\"tu ubicación\"). I changed the command to voseo, \"Intentá conectarte\", so the whole message uses vos.",
    "pontoon_pk": 12706124,
@@ -2133,7 +2252,10 @@
     "id": 34799,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox/toolkit/toolkit/neterror/netError.ftl/?string=346434",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

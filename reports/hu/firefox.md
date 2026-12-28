@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 18,951 |
+| **Strings reviewed this run** | 195 of 19,051 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,327 @@ Also for hu: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (3)
 
-_No new findings._
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The prompt translates "monstera" as "pálma" (palm), which names a different plant.
+    - Current: `egy pálma 7 naponta`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `egy monstera 7 naponta`
+    - The en-US example names a monstera, which is not a palm. In Hungarian it is called "monstera" (also "filodendron"), so the prompt now asks for the wrong plant.
+- `custom-widgets-notification-failed` — `browser/browser/customWidgets.ftl` — The body is a noun phrase followed by a "hogy" purpose clause, and the comma before "mi történt" is missing.
+    - Current: `Egyéni kisalkalmazások megnyitása, hogy megnézze mi történt.`
+    - Source: `body: Open custom widgets to see what happened. title: Your widget couldn’t be created`
+    - Suggest: `Nyissa meg az egyéni kisalkalmazásokat, hogy megnézze, mi történt.`
+    - The en-US is an instruction ("Open custom widgets to see what happened"). A noun phrase like "megnyitása" cannot take a "hogy" clause with a second-person verb. Hungarian also requires a comma before the clause "mi történt".
+- `safeb-blocked-harmful-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — The qualifier "potentially" is dropped, so the site is reported as containing harmful software rather than a potentially harmful application.
+    - Current: `ártalmas szoftvert tartalmazóként jelentették`
+    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing a potentially harmful application</a>.`
+    - Suggest: `potenciálisan ártalmas alkalmazást tartalmazóként jelentették`
+    - The en-US says the site was reported as containing a "potentially harmful application". The Hungarian leaves out "potentially" and presents the harm as certain.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (91)
 
-_Nothing was fixed._
+- `smartwindow-tasks-delete-dialog-message` — `browser/browser/aiWindow.ftl` — "Watching" is rendered as "megtekintés" (viewing) instead of the feature's term, "figyelés".
+    - Current: `A megtekintés ideiglenes leállításához`
+    - Source: `{ -smart-window-brand-name } won’t watch these pages anymore. To stop watching temporarily, pause instead.`
+    - Suggest: `A figyelés ideiglenes leállításához`
+    - "stop watching" here means pausing the page-monitoring task. "Megtekintés" means viewing a page, which is the wrong concept. The rest of the surface uses "figyelés" for watching.
+- `smartwindow-tasks-history-error-content-extraction` — `browser/browser/aiWindow.ftl` — An em dash is used where the locale's house dash is the spaced en dash.
+    - Current: `Az oldal nem olvasható — lehet`
+    - Source: `This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.`
+    - Suggest: `Az oldal nem olvasható – lehet`
+    - The hu conventions use the en dash (164 vs 2). The sibling string smartwindow-tasks-chat-page-not-watchable also uses " – ".
+- `smartwindow-tasks-history-error-model` — `browser/browser/aiWindow.ftl` — There is no space between the article "Az" and the brand name.
+    - Current: `Az{ -smart-window-brand-name }`
+    - Source: `{ -smart-window-brand-name } couldn’t reach the service that reads pages. Nothing was compared. This task will try again at its next scheduled time.`
+    - Suggest: `Az { -smart-window-brand-name }`
+    - The article and the brand name run together in the displayed text. Every sibling string uses "Az { -smart-window-brand-name }" with a space.
+- `aiwindow-applied-memories-list` — `browser/browser/aiWindowContent.ftl` — “Memories” is translated as “Emlékek” here while the rest of the feature uses “Memóriák”.
+    - Current: `Emlékek`
+    - Source: `aria-label: Memories`
+    - Suggest: `Memóriák`
+    - Every other Memories string in aiWindow.ftl, aiWindowContent.ftl and aiFeatures.ftl uses “Memóriák”, including the sibling popover label in the same block.
+- `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — The button uses the informal imperative "vigyél" instead of the formal address the locale uses everywhere else.
+    - Current: `Igen, vigyél ide`
+    - Source: `accesskey: Y label: Yes, take me to { $hostName }`
+    - Suggest: `Igen, vigyen ide`
+    - Hungarian Firefox uses the formal "you" (magázás) throughout, for example "Tegye", "Kapjon" and "Szerezze be" in this same batch. "vigyél" is the informal form, which breaks the established register.
+- `confirmation-hint-pin-tab-description` — `browser/browser/confirmationHints.ftl` — “tab” rendered as “fül” although the tree consistently uses “lap”.
+    - Current: `kattintson a fülre jobb egérgombbal`
+    - Source: `Right-click the tab to unpin it.`
+    - Suggest: `kattintson a lapra jobb egérgombbal`
+    - Every other tab-related string in this partition uses “lap”; “fül” is an isolated inconsistency in the same UI surface.
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — Keyboard “key” is translated as “kulcs” (cryptographic/lock key) instead of “billentyű”.
+    - Current: `A kulcs nem használható`
+    - Source: `Key cannot be used`
+    - Suggest: `A billentyű nem használható`
+    - The whole file is about keyboard shortcuts and elsewhere uses “billentyű” (customkeys-new-key: “Nyomja meg az új billentyűt”); “kulcs” names the wrong object.
+- `menu-application-hide-other` — `browser/browser/menubar.ftl` — “A több elrejtése” is not grammatical; the pronoun for “others” is “a többi”.
+    - Current: `A több elrejtése`
+    - Source: `label: Hide Others`
+    - Suggest: `A többi elrejtése`
+    - en-US “Hide Others”. “több” means “more”; the correct pronoun is “többi”.
+- `menu-application-touch-bar` — `browser/browser/menubar.ftl` — Typo: “Érintősár” instead of “Érintősáv” (Touch Bar).
+    - Current: `Érintősár testreszabása…`
+    - Source: `label: Customize Touch Bar…`
+    - Suggest: `Érintősáv testreszabása…`
+    - “sár” means mud; the intended word is “sáv” (bar).
+- `migration-chrome-windows-password-import-step1` — `browser/browser/migrationWizard.ftl` — Wrong definite article before a vowel-initial word.
+    - Current: `és ugorjon a Automatikus kitöltés és jelszavak`
+    - Source: `Open the main menu <img data-l10n-name="chrome-icon-3dots"/> and go to Passwords and Autofill > Google Password Manager.`
+    - Suggest: `és ugorjon az Automatikus kitöltés és jelszavak`
+    - “a” must become “az” before a word starting with a vowel.
+- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — Thousands written with a period, which is the decimal separator in Hungarian.
+    - Current: `átlagosan 3.000 nyomkövetőt`
+    - Source: `Every month, { -brand-short-name } blocks an average of over 3,000 trackers per user. Because nothing, especially privacy nuisances like trackers, should stand between you and the good internet.`
+    - Suggest: `átlagosan 3000 nyomkövetőt`
+    - Hungarian uses no separator for four-digit numbers (or a space), and the period marks decimals, so "3.000" reads as three; july-jam-body in the same file correctly writes "3000".
+- `home-prefs-mission-message-learn-more-link-srd` — `browser/browser/newtab/newtab.ftl` — Missing comma before the subordinate clause.
+    - Current: `Tudja meg hogyan`
+    - Source: `Find out how`
+    - Suggest: `Tudja meg, hogyan`
+    - Hungarian requires a comma before a subordinating conjunction; the same file writes "Tudja meg, hogyan működik…" (newtab-privacy-modal-link).
+- `newtab-privacy-empty-state-small-message` — `browser/browser/newtab/newtab.ftl` — Uses the informal form "Kezdj el", but the Hungarian locale addresses the user formally (Ön).
+    - Current: `Kezdj el böngészni`
+    - Source: `Browse to start blocking.`
+    - Suggest: `Kezdjen el böngészni`
+    - The hu Firefox strings address the user formally (Ön/magázás), as the onboarding strings in this batch do (e.g. "Állítsa be", "Importálja"). The informal imperative breaks that register.
+- `newtab-widget-section-feedback` — `browser/browser/newtab/newtab.ftl` — Missing comma before the subordinate clause.
+    - Current: `Mondja el nekünk mit gondol`
+    - Source: `Tell us what you think`
+    - Suggest: `Mondja el nekünk, mit gondol`
+    - A comma is obligatory before the embedded question "mit gondol".
+- `fx-backup-opt-in-filepath-label` — `browser/browser/newtab/onboarding.ftl` — Wrong vowel-harmony suffix on "OneDrive".
+    - Current: `például a OneDrive-re`
+    - Source: `Pick a place you plan to transfer to a new device, like OneDrive.`
+    - Suggest: `például a OneDrive-ra`
+    - "Drive" is pronounced with a back vowel in Hungarian, so it takes -ra; create-backup-screen-1-backup-body in the same file correctly writes "OneDrive-ra".
+- `onboarding-genai-sidebar-subtitle` — `browser/browser/newtab/onboarding.ftl` — Ungrammatical, garbled rendering of "draft messages".
+    - Current: `írjon összes piszkozatokat`
+    - Source: `Summarize web content, brainstorm ideas, draft messages — all as you browse. Choose from multiple providers. Switch anytime. <a data-l10n-name="learn-more">Learn more</a>`
+    - Suggest: `írjon üzenetpiszkozatokat`
+    - "összes piszkozatokat" is not grammatical Hungarian (mismatched quantifier and plural accusative) and does not convey "draft messages".
+- `onboarding-refresh-ai-killswitch-block-notice` — `browser/browser/newtab/onboarding.ftl` — There is an unnecessary comma before 'vagy' joining two objects of the same verb.
+    - Current: `találataira, vagy a`
+    - Source: `AI controls don’t affect Google search results or AI features on sites you visit.`
+    - Suggest: `találataira vagy a`
+    - Under Hungarian orthography, no comma goes before 'vagy' when it joins coordinated sentence parts rather than clauses.
+- `onboarding-refresh-primary-button-save-start` — `browser/browser/newtab/onboarding.ftl` — There is an unnecessary comma before 'és' joining two noun phrases.
+    - Current: `Mentés, és a böngészés megkezdése`
+    - Source: `Save and start browsing`
+    - Suggest: `Mentés és a böngészés megkezdése`
+    - Hungarian puts no comma before 'és' when it joins coordinated noun phrases.
+- `onboarding-sign-up-description` — `browser/browser/newtab/onboarding.ftl` — Misspelling of "egyebek".
+    - Current: `egyeket`
+    - Source: `Sign up for an account and all of your important info — passwords, bookmarks, and more — will be securely stored and available when you sign in to any device.`
+    - Suggest: `egyebek`
+    - "egyeket" is not a word; the intended form in the list "jelszavak, könyvjelzők és egyebek" is "egyebek".
+- `managed-bookmarks` — `browser/browser/places.ftl` — Verb stem used instead of the participle: “Menedzsel könyvjelzők”.
+    - Current: `Menedzsel könyvjelzők`
+    - Source: `label: Managed bookmarks`
+    - Suggest: `Felügyelt könyvjelzők`
+    - en-US “Managed bookmarks”; “menedzsel” is a finite verb form and cannot modify a noun. A participle (e.g. “felügyelt” / “menedzselt”) is required.
+- `policy-EnableTrackingProtection` — `browser/browser/policies/policies-descriptions.ftl` — Misspelling: "válaszható" instead of "választható".
+    - Current: `válaszható módon`
+    - Source: `Enable or disable Content Blocking and optionally lock it.`
+    - Suggest: `választható módon`
+    - The word for "optionally" is "választható" (from választ); "válaszható" is a typo, cf. policy-Homepage which spells it correctly.
+- `policy-EncryptedMediaExtensions` — `browser/browser/policies/policies-descriptions.ftl` — Misspelling: "válaszható" instead of "választható".
+    - Current: `válaszható módon`
+    - Source: `Enable or disable Encrypted Media Extensions and optionally lock it.`
+    - Suggest: `választható módon`
+    - Same typo as in policy-EnableTrackingProtection; policy-Homepage spells it "választható".
+- `policy-OverrideFirstRunPage` — `browser/browser/policies/policies-descriptions.ftl` — Duplicated article "a az".
+    - Current: `ha le akarja tiltani a az első indítás oldalt`
+    - Source: `Override the first run page. Set this policy to blank if you want to disable the first run page.`
+    - Suggest: `ha le akarja tiltani az első indítás oldalt`
+    - Two stacked definite articles; only "az" belongs before "első".
+- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — Missing case suffix makes the sentence ungrammatical.
+    - Current: `Állítsa üres ezt a házirendet`
+    - Source: `Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.`
+    - Suggest: `Állítsa üresre ezt a házirendet`
+    - "Állít" requires the sublative -re on the resulting state; cf. the parallel policy-OverrideFirstRunPage which uses "Állítsa üres értékre".
+- `containers-site-invalid-error` — `browser/browser/preferences/containers.ftl` — "website" rendered as "weboldalt" while the surrounding container strings consistently use "webhely".
+    - Current: `Adjon meg egy érvényes, biztonságos weboldalt`
+    - Source: `Enter a valid, secure website`
+    - Suggest: `Adjon meg egy érvényes, biztonságos webhelyet`
+    - The same en-US term "website" is translated "webhely" in containers-site-label, containers-site-window and containers-site-duplicate-error; this string breaks that consistency.
+- `browser-language-heading` — `browser/browser/preferences/preferences.ftl` — Misspelling "menüijeinek".
+    - Current: `menüijeinek`
+    - Source: `description: Choose the language used to display menus, messages, and notifications from { -brand-short-name }. label: Browser language`
+    - Suggest: `menüinek`
+    - The possessive plural of "menü" is "menüinek"; "menüijeinek" is not a word.
+- `notifications-state-allow` — `browser/browser/preferences/preferences.ftl` — The read-only state value uses the action noun "Engedélyezés" instead of a state form.
+    - Current: `Engedélyezés`
+    - Source: `Allow`
+    - Suggest: `Engedélyezve`
+    - The developer comment says this is a read-only state in the "Allow notifications" column, next to "Mindig" and "Soha". "Engedélyezés" (allowing) reads as a button or action label, not a state.
+- `preferences-data-migration-group` — `browser/browser/preferences/preferences.ftl` — Verb misspelled: "Hozzá át" instead of "Hozza át".
+    - Current: `Hozzá át a könyvjelzőit`
+    - Source: `description: Bring your bookmarks, passwords, history, extensions, and autofill data from another browser. label: Import browser data`
+    - Suggest: `Hozza át a könyvjelzőit`
+    - "Hozzá" is not an imperative form; the imperative of "hoz" is "hozza". Visible in the Import browser data group description.
+- `preferences-doh-description2` — `browser/browser/preferences/preferences.ftl` — "lássak" (1sg) should be "lássák" (3pl).
+    - Current: `hogy lássak, hogy melyik weboldalakat éri el`
+    - Source: `Domain Name System (DNS) over HTTPS sends your request for a domain name through an encrypted connection, providing a secure DNS and making it harder for others to see which website you’re about to access.`
+    - Suggest: `hogy lássák, hogy mely weboldalakat éri el`
+    - The subject is "mások" (others), so the verb must be third person plural "lássák".
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Webhelyproblémák javítása” but the string it names, `trustpanel-fix-site-issue-button`, reads “Oldalhiba javítása”
+    - Current: `heading: Figyelem! Előfordulhat, hogy egyes webhelyek nem a várt módon működnek. message: Egyes webhelyek a funkcióikba vagy tartalmaikba építik a nyomkövetőket. Ha a { -brand-short-name } blokkolja ezeket, akkor az old…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Oldalhiba javítása`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `privacy-segmentation-section-description` — `browser/browser/preferences/preferences.ftl` — Number agreement: plural subject with singular verb.
+    - Current: `amelyek az Ön adatait használja`
+    - Source: `When we offer features that use your data to give you a more personal experience:`
+    - Suggest: `amelyek az Ön adatait használják`
+    - The relative pronoun "amelyek" is plural (referring to "funkciókat"), so the verb must be "használják".
+- `search-results-empty-message2` — `browser/browser/preferences/preferences.ftl` — "Elnézését" should be "Elnézést".
+    - Current: `Elnézését, nincs találat`
+    - Source: `Sorry! There are no results in Settings for “<span data-l10n-name="query"></span>”.`
+    - Suggest: `Elnézést, nincs találat`
+    - The fixed apologetic phrase is "Elnézést"; "Elnézését" (a possessive accusative) is ungrammatical here.
+- `security-privacy-status-update-needed-description` — `browser/browser/preferences/preferences.ftl` — Typo "sebességbelii".
+    - Current: `sebességbelii`
+    - Source: `Update for the latest speed, stability, and security updates.`
+    - Suggest: `sebességbeli`
+    - Doubled final "i"; the correct adjective is "sebességbeli".
+- `settings-tabs-show-image-in-preview` — `browser/browser/preferences/preferences.ftl` — "fülé" should be "fölé" (over/above).
+    - Current: `ha az egérmutatót egy lap fülé húzza`
+    - Source: `accessKey: h label: Show an image preview when you hover on a tab`
+    - Suggest: `ha az egérmutatót egy lap fölé húzza`
+    - en-US: "when you hover on a tab". "fülé" means "to his/her ear"; the postposition meaning "over" is "fölé".
+- `sitedata-delete-on-close-private-browsing4` — `browser/browser/preferences/preferences.ftl` — Wrong definite article "az" before a consonant-initial word.
+    - Current: `törli a sütiket és az webhelyadatokat`
+    - Source: `heading: History won’t be saved. message: { -brand-short-name } clears cookies and site data from your session when you close the browser.`
+    - Suggest: `törli a sütiket és a webhelyadatokat`
+    - "webhelyadatokat" starts with a consonant, so the article must be "a", not "az".
+- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — "szükségesen" should be the predicate "szükséges".
+    - Current: `írási engedély szükségesen a lenti fájlon`
+    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
+    - Suggest: `írási engedély szükséges a lenti fájlra`
+    - en-US: "requires permission to write to the file below". "szükségesen" is an adverb and makes the clause ungrammatical.
+- `site-data-settings-description` — `browser/browser/preferences/siteDataSettings.ftl` — Missing accusative ending on "oldaladatok".
+    - Current: `tárolnak sütiket és oldaladatok a számítógépén`
+    - Source: `The following websites store cookies and site data on your computer. { -brand-short-name } keeps data from websites with persistent storage until you delete it, and deletes data from websites with non-persistent storage…`
+    - Suggest: `tárolnak sütiket és oldaladatokat a számítógépén`
+    - The object of "tárolnak" must be accusative: "oldaladatokat", matching the preceding "sütiket".
+- `preonboarding-manage-and-read-header` — `browser/browser/preonboarding.ftl` — Case mismatch between the two coordinated objects of “elolvasása”.
+    - Current: `a felhasználási feltételeinket és az adatvédelmi nyilatkozat elolvasása`
+    - Source: `Manage data collection settings and read our Terms of Use and Privacy Notice`
+    - Suggest: `a felhasználási feltételeink és az adatvédelmi nyilatkozat elolvasása`
+    - With the possessive noun phrase “… elolvasása”, both coordinated members must be nominative; “feltételeinket” is accusative and does not agree with “nyilatkozat”.
+- `preonboarding-privacy-notice-header-button-title` — `browser/browser/preonboarding.ftl` — “felolvasása” means “reading aloud”, not “reading”.
+    - Current: `Adatvédelmi nyilatkozat felolvasása`
+    - Source: `Read our Privacy Notice`
+    - Suggest: `Adatvédelmi nyilatkozat elolvasása`
+    - en-US “Read our Privacy Notice”; the parallel button preonboarding-terms-of-use-header-button-title correctly uses “elolvasása”.
+- `fingerprinter-tab-content` — `browser/browser/protections.ftl` — Wrong definite article (“A” before a vowel) and missing accusative on “Ön”.
+    - Current: `A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között.`
+    - Source: `Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites. <a data-l10n-name="learn-more-link">Learn more</a>`
+    - Suggest: `Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között.`
+    - “A” must be “az” before a vowel-initial word, and the object of “követhetik” requires the accusative “Önt”.
+- `graph-week-summary-private-window` — `browser/browser/protections.ftl` — Relative pronoun does not agree in number with the plural antecedent.
+    - Current: `Követők, melyet a { -brand-short-name } blokkolt a héten`
+    - Source: `Trackers { -brand-short-name } blocked this week`
+    - Suggest: `Követők, amelyeket a { -brand-short-name } blokkolt a héten`
+    - “Követők” is plural, so the accusative relative pronoun must be “amelyeket/melyeket”.
+- `monitor-partial-breaches-motivation-description` — `browser/browser/protections.ftl` — Sentence ends with a bare brand term missing its case suffix, so it is ungrammatical.
+    - Current: `Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }.`
+    - Source: `Resolve the rest of your breaches on { -monitor-brand-short-name }.`
+    - Suggest: `Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }on.`
+    - en-US “Resolve the rest of your breaches on { -monitor-brand-short-name }.”; every other string in this file attaches “on” to the brand term (e.g. monitor-resolve-breaches-link tooltip).
+- `protections-panel-cross-site-tracking-cookies` — `browser/browser/protectionsPanel.ftl` — Missing accusative: “követik Ön” instead of “követik Önt”.
+    - Current: `Ezek a sütik követik Ön oldalról oldalra`
+    - Source: `These cookies follow you from site to site to gather data about what you do online. They are set by third parties such as advertisers and analytics companies.`
+    - Suggest: `Ezek a sütik követik Önt oldalról oldalra`
+    - The direct object of “követik” must be in the accusative.
+- `protections-panel-fingerprinters` — `browser/browser/protectionsPanel.ftl` — Wrong definite article (“A” before a vowel) and missing accusative on “Ön”.
+    - Current: `A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között.`
+    - Source: `Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites.`
+    - Suggest: `Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között.`
+    - Same two errors as in protections.ftl: “az” is required before a vowel, and “követhetik” takes the accusative “Önt”.
+- `report-broken-site-panel-description2` — `browser/browser/reportBrokenSite.ftl` — Indefinite conjugation used with a definite object: “Adjon meg a lépéseket”.
+    - Current: `Adjon meg a lépéseket a probléma reprodukálásához.`
+    - Source: `placeholder: What happened? What did you expect to happen? Please provide steps to reproduce the issue.`
+    - Suggest: `Adja meg a lépéseket a probléma reprodukálásához.`
+    - “a lépéseket” is a definite object, so the verb must take the definite conjugation “adja meg”.
+- `safeb-blocked-harmful-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — Missing accusative ending (and missing space) before the link: “oldal” should be “oldalt”.
+    - Current: `oldal<a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>`
+    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing a potentially harmful application</a>.`
+    - Suggest: `oldalt <a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>`
+    - Same defect as the -override variant: “jelentették” requires the accusative “oldalt”, and the noun is glued to the opening link tag.
+- `protections-not-blocking-fingerprinters` — `browser/browser/siteProtections.ftl` — Compound misspelled with a plural first member: “ujjlenyomatok-készítőket”.
+    - Current: `Nem blokkolja az ujjlenyomatok-készítőket`
+    - Source: `title: Not Blocking Fingerprinters`
+    - Suggest: `Nem blokkolja az ujjlenyomat-készítőket`
+    - Everywhere else in this file and in protections.ftl the term is “ujjlenyomat-készítő”; the first element of the compound must be singular.
+- `tab-groups-list-empty-description` — `browser/browser/tabbrowser.ftl` — Missing accusative ending on the object of “Húzzon”.
+    - Current: `Húzzon egy lap egy másikra`
+    - Source: `Drag one tab onto another or right-click a tab to start organizing. We’ll save your groups here so they’re easy to find later.`
+    - Suggest: `Húzzon egy lapot egy másikra`
+    - en-US “Drag one tab onto another”; the object requires the accusative “lapot”.
+- `existing-user-tou-message` — `browser/browser/termsofuse.ftl` — Object of “frissítettük” is left in the nominative instead of the accusative.
+    - Current: `frissítettük az <a data-l10n-name="privacy-notice-link">Adatvédelmi nyilatkozat</a>`
+    - Source: `<strong>Update</strong> We’ve introduced a { -brand-short-name } <a data-l10n-name="terms-of-use-link">Terms of Use</a> and updated our <a data-l10n-name="privacy-notice-link">Privacy Notice</a>. Please take a moment to…`
+    - Suggest: `frissítettük az <a data-l10n-name="privacy-notice-link">Adatvédelmi nyilatkozatot</a>`
+    - The sibling string existing-user-privacy-notice-update-message correctly uses the accusative “Adatvédelmi nyilatkozatot”.
+- `unblockInsecure2` — `browser/chrome/browser/downloads/downloads.properties` — Case-agreement error: accusative subject with a passive predicate.
+    - Current: `annak ellenére, hogy az aktuális dokumentumot biztonságos HTTPS-kapcsolaton keresztül lett kézbesítve`
+    - Source: `The download is offered over HTTP even though the current document was delivered over a secure HTTPS connection. If you proceed, the download may be corrupted or tampered with during the download process.`
+    - Suggest: `annak ellenére, hogy az aktuális dokumentum biztonságos HTTPS-kapcsolaton keresztül lett kézbesítve`
+    - “az aktuális dokumentumot” is accusative but “lett kézbesítve” requires a nominative subject; the clause is ungrammatical.
+- `nsis-file-error` — `browser/installer/override.ftl` — The Retry button is called "Ismét" here but "Újra" in the sibling string and in the standard Windows dialog button.
+    - Current: `az újrapróbálkozáshoz az Ismét gombra`
+    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
+    - Suggest: `az újrapróbálkozáshoz az Újra gombra`
+    - nsis-file-error-no-ignore refers to the same Retry button as "Újra", which is the Hungarian Windows label. "Ismét" names a button the user will not see.
+- `accessibility-checks-empty` — `devtools/client/accessibility.ftl` — "node" is rendered as "pont" here but as "csomópont" in the other node strings in this panel.
+    - Current: `ennél a pontnál`
+    - Source: `No checks for this node.`
+    - Suggest: `ennél a csomópontnál`
+    - The surrounding strings consistently translate DOM/tree node as "csomópont"; "pont" (point) is the wrong term here.
+- `accessibility-text-label-issue-dialog` — `devtools/client/accessibility.ftl` — Spelling error: "párbeszablakokat" instead of "párbeszédablakokat".
+    - Current: `A párbeszablakokat címkézni kell.`
+    - Source: `Dialogs should be labeled. <a>Learn more</a>`
+    - Suggest: `A párbeszédablakokat címkézni kell.`
+    - The same message in devtools/shared/accessibility.properties (accessibility.text.label.issue.dialog) is spelled "párbeszédablakokat".
+- `accessibility.enable.disabledTitle` — `devtools/client/accessibility.properties` — Truncated word: "akadálymentesít szolgáltatások" is missing its ending.
+    - Current: `az akadálymentesít szolgáltatások adatvédelmi beállításán keresztül`
+    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
+    - Suggest: `az akadálymentesítési szolgáltatások adatvédelmi beállításán keresztül`
+    - "akadálymentesít" is a verb form; the noun modifier used consistently elsewhere in this file is "akadálymentesítési".
+- `animation-inspector-resume-button-title` — `devtools/client/animation-inspector.ftl` — The space between "Animációk" and "folytatása" is missing.
+    - Current: `Animációkfolytatása`
+    - Source: `Resume the animations`
+    - Suggest: `Animációk folytatása`
+    - Two separate words have run together. The sibling strings ("Animációk megállítása", "Animációk visszatekerése") keep the words apart.
+- `timeline.pausedButtonTooltip` — `devtools/client/animationinspector.properties` — Missing space between the two words: "Animációkfolytatása".
+    - Current: `timeline.pausedButtonTooltip = Animációkfolytatása`
+    - Source: `Resume the animations`
+    - Suggest: `timeline.pausedButtonTooltip = Animációk folytatása`
+    - Two words are run together; the parallel strings (timeline.resumedButtonTooltip, timeline.rewindButtonTooltip) are correctly spaced.
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Töréspont…” but the string it names, `watchpoints.submenu`, reads “Szüneteltetés…”
+    - Current: `Kattintson a jobb gombbal egy elemre a Vizsgálóban, és válassza a „Töréspont…” lehetőséget`
+    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
+    - Suggest: `Szüneteltetés…`
+    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `emptyPresetList` — `devtools/client/filterwidget.properties` — Typo: "előbeállítáokat" is missing an "s".
+    - Current: `Tárolhat szűrő-előbeállítáokat`
+    - Source: `You don’t have any saved presets. You can store filter presets by choosing a name and saving them. Presets are quickly accessible and you can reuse them with ease.`
+    - Suggest: `Tárolhat szűrő-előbeállításokat`
+    - The correct accusative plural is "előbeállításokat", as used in presetsToggleButton/newPresetPlaceholder.
+- `markupView.scrollableBadge.interactive.tooltip` — `devtools/client/inspector.properties` — Case agreement error: "azokat az elemek" instead of "azokat az elemeket".
+    - Current: `hogy felfedje azokat az elemek, melyek a túlcsordulást okozzák`
+    - Source: `This element has scrollable overflow. Click to reveal elements that are causing the overflow.`
+    - Suggest: `hogy felfedje azokat az elemeket, amelyek a túlcsordulást okozzák`
+    - The object of "felfedje" must be accusative; the demonstrative is accusative but the noun is not.
+- `network-throttling-profile-description` — `devtools/client/network-throttling.ftl` — No space between the latency value and "ms", unlike the other values in the same string and the profile label.
+    - Current: `késés: { $latency }ms`
+    - Source: `download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms`
+    - Suggest: `késés: { $latency } ms`
+    - Hungarian puts a space between a number and its unit. This string already does so for download and upload, and network-throttling-profile-label writes "{ $latency } ms", so the latency value here is inconsistent.
+- _…and 31 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,18 +358,18 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,951 |
-| Missing strings | 81 |
+| Files | 367 |
+| Strings | 19,051 |
+| Missing strings | 4 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 2 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 5 |
 | Markup & `data-l10n-name` defects | 0 |
@@ -63,20 +377,11 @@ _Nothing retired._
 
 ### Completeness
 
-**81 strings** are not translated yet, concentrated in:
+**4 strings** are not translated yet, concentrated in:
 
-- `browser/browser/customWidgets.ftl` — 45
-- `browser/browser/newtab/newtab.ftl` — 14
-- `browser/browser/ipProtection.ftl` — 6
-- `browser/browser/sidebar.ftl` — 5
-- `devtools/client/toolbox.ftl` — 4
-- `browser/browser/aiFeatures.ftl` — 4
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
-- `devtools/client/debugger.ftl` — 1
-
-**Files absent from the locale:**
-
-- `browser/browser/customWidgets.ftl`
+- `toolkit/toolkit/places/places.ftl` — 2
+- `browser/browser/browser.ftl` — 1
+- `browser/browser/genai.ftl` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
@@ -86,10 +391,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `polish-double` 1090, `straight-double` 31, `german-double` 2, `curly-single` 1 | **polish-double** |
+| quotes | `polish-double` 1096, `straight-double` 31, `german-double` 2, `curly-single` 1 | **polish-double** |
 | apostrophe | `typographic` 1, `straight` 1 | _mixed_ |
-| ellipsis | `char` 459 | **char** |
-| dash | `em` 3, `en` 145 | **en** |
+| ellipsis | `char` 460 | **char** |
+| dash | `em` 2, `en` 146 | **en** |
 | nbsp | `total` 6, `before-punctuation` 2, `space-before-punctuation` 6 | _mixed_ |
 
 ---
@@ -100,7 +405,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (350)
+## 3. Open findings (261)
 
 > **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -119,10 +424,10 @@ _Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 21 |
-| 2 | Wrong content (says something other than the English) | 172 |
-| 3 | Degraded language (grammar, spelling, terminology) | 126 |
-| 4 | Cosmetic (typography, spacing) | 27 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 16 |
+| 2 | Wrong content (says something other than the English) | 135 |
+| 3 | Degraded language (grammar, spelling, terminology) | 91 |
+| 4 | Cosmetic (typography, spacing) | 15 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -455,6 +760,11 @@ _Also listed under their own category below._
     - Source: `label: Edit controls title: Edit controls`
     - Suggest: `Szerkesztésvezérlők`
     - "Edit controls" names the Cut/Copy/Paste toolbar group, and the label translates it correctly as a noun. The title instead says "editing the controls".
+- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The prompt translates "monstera" as "pálma" (palm), which names a different plant.
+    - Current: `egy pálma 7 naponta`
+    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
+    - Suggest: `egy monstera 7 naponta`
+    - The en-US example names a monstera, which is not a palm. In Hungarian it is called "monstera" (also "filodendron"), so the prompt now asks for the wrong plant.
 - `customize-mode-toolbarspacer` — `browser/browser/customizeMode.ftl` — "Szóköz" means the space character, not the empty toolbar spacer item.
     - Current: `Szóköz`
     - Source: `title: Space`
@@ -540,6 +850,11 @@ _Also listed under their own category below._
     - Source: `description: You aren’t syncing anything… yet. Choose what to sync on this device. label: Manage synced data`
     - Suggest: `Válassza ki, hogy mit szinkronizáljon ezen az eszközön.`
     - The source is an imperative instruction to choose what to sync; the conditional "szinkronizálna" changes the meaning.
+- `safeb-blocked-harmful-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — The qualifier "potentially" is dropped, so the site is reported as containing harmful software rather than a potentially harmful application.
+    - Current: `ártalmas szoftvert tartalmazóként jelentették`
+    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing a potentially harmful application</a>.`
+    - Suggest: `potenciálisan ártalmas alkalmazást tartalmazóként jelentették`
+    - The en-US says the site was reported as containing a "potentially harmful application". The Hungarian leaves out "potentially" and presents the harm as certain.
 - `clear-time-duration-value-all-time` — `browser/browser/sanitize.ftl` — "Bármikor" means "at any time", not "All time" (the entire history range).
     - Current: `Bármikor`
     - Source: `label: All time`
@@ -715,17 +1030,7 @@ _Also listed under their own category below._
     - Source: `Animation cannot be run on the compositor because the frame size ({ $frameWidth }, { $frameHeight }) is too large relative to the viewport (larger than ({ $viewportLimitWidth }, { $viewportLimitHeight })) or larger than…`
     - Suggest: `a keret mérete ({ $frameWidth }, { $frameHeight })`
     - The source says “frame size”, given as width and height. The text is copied from the sibling string about area.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — “The Principal Writing Mode” was translated even though the developer comment says not to translate it.
-    - Current: `„A fő írásmód”`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `„The Principal Writing Mode”`
-    - The developer comment lists “The Principal Writing Mode” as a technical term that must not be translated. It is the title of the section in the specification.
-- `dom-manifest-image-repeated-purposes` — `dom/dom/manifest.ftl` — 'Repeated purpose(s)' is rendered as 'multiple purposes', losing the meaning of duplication.
-    - Current: `több célt is tartalmaz`
-    - Source: `{ $memberName } item at index { $index } includes repeated purpose(s): { $purposes }.`
-    - Suggest: `ismétlődő célo(ka)t tartalmaz`
-    - The en-US warns that the same purpose appears more than once; 'több célt is tartalmaz' means the item has several purposes, which is valid and not the error being reported.
-- _…and 19 more; see `state/` for the full list._
+- _…and 21 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -794,6 +1099,11 @@ _Also listed under their own category below._
     - Source: `heading: No shareable links included message: Only links to web content can be shared.`
     - Suggest: `Nem tartalmaz megosztható hivatkozásokat`
     - “Nincs tartalmaz” combines a negative existential with a finite verb and is not a valid Hungarian clause.
+- `custom-widgets-notification-failed` — `browser/browser/customWidgets.ftl` — The body is a noun phrase followed by a "hogy" purpose clause, and the comma before "mi történt" is missing.
+    - Current: `Egyéni kisalkalmazások megnyitása, hogy megnézze mi történt.`
+    - Source: `body: Open custom widgets to see what happened. title: Your widget couldn’t be created`
+    - Suggest: `Nyissa meg az egyéni kisalkalmazásokat, hogy megnézze, mi történt.`
+    - The en-US is an instruction ("Open custom widgets to see what happened"). A noun phrase like "megnyitása" cannot take a "hogy" clause with a second-person verb. Hungarian also requires a comma before the clause "mi történt".
 - `customize-mode-touchbar-cmd` — `browser/browser/customizeMode.ftl` — “Touch Bar” is misspelled as “Érintősár”.
     - Current: `Érintősár testreszabása…`
     - Source: `label: Customize Touch Bar…`
@@ -1024,387 +1334,31 @@ _Also listed under their own category below._
     - Source: `Animation cannot be run on the compositor because the area of the frame ({ $frameArea }) is too large relative to the viewport (larger than { $limitArea })`
     - Suggest: `(nagyobb, mint { $limitArea })`
     - Hungarian punctuation rules require a comma before „mint” when it introduces a comparison.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — „tulajdonságainak” appears twice, which makes the sentence ungrammatical.
-    - Current: `a <html> elem CSS tulajdonságainak „writing-mode”, „direction” és „text-orientation” tulajdonságainak értékeit`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `a <html> elem „writing-mode”, „direction” és „text-orientation” CSS-tulajdonságainak értékeit`
-    - The noun is repeated in the same possessive chain, so the sentence does not read correctly.
-- _…and 20 more; see `state/` for the full list._
+- _…and 21 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `smartwindow-tasks-delete-dialog-message` — `browser/browser/aiWindow.ftl` — "Watching" is rendered as "megtekintés" (viewing) instead of the feature's term, "figyelés".
-    - Current: `A megtekintés ideiglenes leállításához`
-    - Source: `{ -smart-window-brand-name } won’t watch these pages anymore. To stop watching temporarily, pause instead.`
-    - Suggest: `A figyelés ideiglenes leállításához`
-    - "stop watching" here means pausing the page-monitoring task. "Megtekintés" means viewing a page, which is the wrong concept. The rest of the surface uses "figyelés" for watching.
-- `aiwindow-applied-memories-list` — `browser/browser/aiWindowContent.ftl` — “Memories” is translated as “Emlékek” here while the rest of the feature uses “Memóriák”.
-    - Current: `Emlékek`
-    - Source: `aria-label: Memories`
-    - Suggest: `Memóriák`
-    - Every other Memories string in aiWindow.ftl, aiWindowContent.ftl and aiFeatures.ftl uses “Memóriák”, including the sibling popover label in the same block.
-- `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — The button uses the informal imperative "vigyél" instead of the formal address the locale uses everywhere else.
-    - Current: `Igen, vigyél ide`
-    - Source: `accesskey: Y label: Yes, take me to { $hostName }`
-    - Suggest: `Igen, vigyen ide`
-    - Hungarian Firefox uses the formal "you" (magázás) throughout, for example "Tegye", "Kapjon" and "Szerezze be" in this same batch. "vigyél" is the informal form, which breaks the established register.
-- `confirmation-hint-pin-tab-description` — `browser/browser/confirmationHints.ftl` — “tab” rendered as “fül” although the tree consistently uses “lap”.
-    - Current: `kattintson a fülre jobb egérgombbal`
-    - Source: `Right-click the tab to unpin it.`
-    - Suggest: `kattintson a lapra jobb egérgombbal`
-    - Every other tab-related string in this partition uses “lap”; “fül” is an isolated inconsistency in the same UI surface.
-- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — Keyboard “key” is translated as “kulcs” (cryptographic/lock key) instead of “billentyű”.
-    - Current: `A kulcs nem használható`
-    - Source: `Key cannot be used`
-    - Suggest: `A billentyű nem használható`
-    - The whole file is about keyboard shortcuts and elsewhere uses “billentyű” (customkeys-new-key: “Nyomja meg az új billentyűt”); “kulcs” names the wrong object.
-- `menu-application-hide-other` — `browser/browser/menubar.ftl` — “A több elrejtése” is not grammatical; the pronoun for “others” is “a többi”.
-    - Current: `A több elrejtése`
-    - Source: `label: Hide Others`
-    - Suggest: `A többi elrejtése`
-    - en-US “Hide Others”. “több” means “more”; the correct pronoun is “többi”.
-- `menu-application-touch-bar` — `browser/browser/menubar.ftl` — Typo: “Érintősár” instead of “Érintősáv” (Touch Bar).
-    - Current: `Érintősár testreszabása…`
-    - Source: `label: Customize Touch Bar…`
-    - Suggest: `Érintősáv testreszabása…`
-    - “sár” means mud; the intended word is “sáv” (bar).
-- `migration-chrome-windows-password-import-step1` — `browser/browser/migrationWizard.ftl` — Wrong definite article before a vowel-initial word.
-    - Current: `és ugorjon a Automatikus kitöltés és jelszavak`
-    - Source: `Open the main menu <img data-l10n-name="chrome-icon-3dots"/> and go to Passwords and Autofill > Google Password Manager.`
-    - Suggest: `és ugorjon az Automatikus kitöltés és jelszavak`
-    - “a” must become “az” before a word starting with a vowel.
-- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — Thousands written with a period, which is the decimal separator in Hungarian.
-    - Current: `átlagosan 3.000 nyomkövetőt`
-    - Source: `Every month, { -brand-short-name } blocks an average of over 3,000 trackers per user. Because nothing, especially privacy nuisances like trackers, should stand between you and the good internet.`
-    - Suggest: `átlagosan 3000 nyomkövetőt`
-    - Hungarian uses no separator for four-digit numbers (or a space), and the period marks decimals, so "3.000" reads as three; july-jam-body in the same file correctly writes "3000".
-- `home-prefs-mission-message-learn-more-link-srd` — `browser/browser/newtab/newtab.ftl` — Missing comma before the subordinate clause.
-    - Current: `Tudja meg hogyan`
-    - Source: `Find out how`
-    - Suggest: `Tudja meg, hogyan`
-    - Hungarian requires a comma before a subordinating conjunction; the same file writes "Tudja meg, hogyan működik…" (newtab-privacy-modal-link).
-- `newtab-privacy-empty-state-small-message` — `browser/browser/newtab/newtab.ftl` — Uses the informal form "Kezdj el", but the Hungarian locale addresses the user formally (Ön).
-    - Current: `Kezdj el böngészni`
-    - Source: `Browse to start blocking.`
-    - Suggest: `Kezdjen el böngészni`
-    - The hu Firefox strings address the user formally (Ön/magázás), as the onboarding strings in this batch do (e.g. "Állítsa be", "Importálja"). The informal imperative breaks that register.
-- `newtab-widget-section-feedback` — `browser/browser/newtab/newtab.ftl` — Missing comma before the subordinate clause.
-    - Current: `Mondja el nekünk mit gondol`
-    - Source: `Tell us what you think`
-    - Suggest: `Mondja el nekünk, mit gondol`
-    - A comma is obligatory before the embedded question "mit gondol".
-- `fx-backup-opt-in-filepath-label` — `browser/browser/newtab/onboarding.ftl` — Wrong vowel-harmony suffix on "OneDrive".
-    - Current: `például a OneDrive-re`
-    - Source: `Pick a place you plan to transfer to a new device, like OneDrive.`
-    - Suggest: `például a OneDrive-ra`
-    - "Drive" is pronounced with a back vowel in Hungarian, so it takes -ra; create-backup-screen-1-backup-body in the same file correctly writes "OneDrive-ra".
-- `onboarding-genai-sidebar-subtitle` — `browser/browser/newtab/onboarding.ftl` — Ungrammatical, garbled rendering of "draft messages".
-    - Current: `írjon összes piszkozatokat`
-    - Source: `Summarize web content, brainstorm ideas, draft messages — all as you browse. Choose from multiple providers. Switch anytime. <a data-l10n-name="learn-more">Learn more</a>`
-    - Suggest: `írjon üzenetpiszkozatokat`
-    - "összes piszkozatokat" is not grammatical Hungarian (mismatched quantifier and plural accusative) and does not convey "draft messages".
-- `onboarding-sign-up-description` — `browser/browser/newtab/onboarding.ftl` — Misspelling of "egyebek".
-    - Current: `egyeket`
-    - Source: `Sign up for an account and all of your important info — passwords, bookmarks, and more — will be securely stored and available when you sign in to any device.`
-    - Suggest: `egyebek`
-    - "egyeket" is not a word; the intended form in the list "jelszavak, könyvjelzők és egyebek" is "egyebek".
-- `managed-bookmarks` — `browser/browser/places.ftl` — Verb stem used instead of the participle: “Menedzsel könyvjelzők”.
-    - Current: `Menedzsel könyvjelzők`
-    - Source: `label: Managed bookmarks`
-    - Suggest: `Felügyelt könyvjelzők`
-    - en-US “Managed bookmarks”; “menedzsel” is a finite verb form and cannot modify a noun. A participle (e.g. “felügyelt” / “menedzselt”) is required.
-- `policy-EnableTrackingProtection` — `browser/browser/policies/policies-descriptions.ftl` — Misspelling: "válaszható" instead of "választható".
-    - Current: `válaszható módon`
-    - Source: `Enable or disable Content Blocking and optionally lock it.`
-    - Suggest: `választható módon`
-    - The word for "optionally" is "választható" (from választ); "válaszható" is a typo, cf. policy-Homepage which spells it correctly.
-- `policy-EncryptedMediaExtensions` — `browser/browser/policies/policies-descriptions.ftl` — Misspelling: "válaszható" instead of "választható".
-    - Current: `válaszható módon`
-    - Source: `Enable or disable Encrypted Media Extensions and optionally lock it.`
-    - Suggest: `választható módon`
-    - Same typo as in policy-EnableTrackingProtection; policy-Homepage spells it "választható".
-- `policy-OverrideFirstRunPage` — `browser/browser/policies/policies-descriptions.ftl` — Duplicated article "a az".
-    - Current: `ha le akarja tiltani a az első indítás oldalt`
-    - Source: `Override the first run page. Set this policy to blank if you want to disable the first run page.`
-    - Suggest: `ha le akarja tiltani az első indítás oldalt`
-    - Two stacked definite articles; only "az" belongs before "első".
-- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — Missing case suffix makes the sentence ungrammatical.
-    - Current: `Állítsa üres ezt a házirendet`
-    - Source: `Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.`
-    - Suggest: `Állítsa üresre ezt a házirendet`
-    - "Állít" requires the sublative -re on the resulting state; cf. the parallel policy-OverrideFirstRunPage which uses "Állítsa üres értékre".
-- `containers-site-invalid-error` — `browser/browser/preferences/containers.ftl` — "website" rendered as "weboldalt" while the surrounding container strings consistently use "webhely".
-    - Current: `Adjon meg egy érvényes, biztonságos weboldalt`
-    - Source: `Enter a valid, secure website`
-    - Suggest: `Adjon meg egy érvényes, biztonságos webhelyet`
-    - The same en-US term "website" is translated "webhely" in containers-site-label, containers-site-window and containers-site-duplicate-error; this string breaks that consistency.
-- `browser-language-heading` — `browser/browser/preferences/preferences.ftl` — Misspelling "menüijeinek".
-    - Current: `menüijeinek`
-    - Source: `description: Choose the language used to display menus, messages, and notifications from { -brand-short-name }. label: Browser language`
-    - Suggest: `menüinek`
-    - The possessive plural of "menü" is "menüinek"; "menüijeinek" is not a word.
-- `notifications-state-allow` — `browser/browser/preferences/preferences.ftl` — The read-only state value uses the action noun "Engedélyezés" instead of a state form.
-    - Current: `Engedélyezés`
-    - Source: `Allow`
-    - Suggest: `Engedélyezve`
-    - The developer comment says this is a read-only state in the "Allow notifications" column, next to "Mindig" and "Soha". "Engedélyezés" (allowing) reads as a button or action label, not a state.
-- `preferences-data-migration-group` — `browser/browser/preferences/preferences.ftl` — Verb misspelled: "Hozzá át" instead of "Hozza át".
-    - Current: `Hozzá át a könyvjelzőit`
-    - Source: `description: Bring your bookmarks, passwords, history, extensions, and autofill data from another browser. label: Import browser data`
-    - Suggest: `Hozza át a könyvjelzőit`
-    - "Hozzá" is not an imperative form; the imperative of "hoz" is "hozza". Visible in the Import browser data group description.
-- `preferences-doh-description2` — `browser/browser/preferences/preferences.ftl` — "lássak" (1sg) should be "lássák" (3pl).
-    - Current: `hogy lássak, hogy melyik weboldalakat éri el`
-    - Source: `Domain Name System (DNS) over HTTPS sends your request for a domain name through an encrypted connection, providing a secure DNS and making it harder for others to see which website you’re about to access.`
-    - Suggest: `hogy lássák, hogy mely weboldalakat éri el`
-    - The subject is "mások" (others), so the verb must be third person plural "lássák".
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Webhelyproblémák javítása” but the string it names, `trustpanel-fix-site-issue-button`, reads “Oldalhiba javítása”
-    - Current: `heading: Figyelem! Előfordulhat, hogy egyes webhelyek nem a várt módon működnek. message: Egyes webhelyek a funkcióikba vagy tartalmaikba építik a nyomkövetőket. Ha a { -brand-short-name } blokkolja ezeket, akkor az old…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Oldalhiba javítása`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `privacy-segmentation-section-description` — `browser/browser/preferences/preferences.ftl` — Number agreement: plural subject with singular verb.
-    - Current: `amelyek az Ön adatait használja`
-    - Source: `When we offer features that use your data to give you a more personal experience:`
-    - Suggest: `amelyek az Ön adatait használják`
-    - The relative pronoun "amelyek" is plural (referring to "funkciókat"), so the verb must be "használják".
-- `search-results-empty-message2` — `browser/browser/preferences/preferences.ftl` — "Elnézését" should be "Elnézést".
-    - Current: `Elnézését, nincs találat`
-    - Source: `Sorry! There are no results in Settings for “<span data-l10n-name="query"></span>”.`
-    - Suggest: `Elnézést, nincs találat`
-    - The fixed apologetic phrase is "Elnézést"; "Elnézését" (a possessive accusative) is ungrammatical here.
-- `security-privacy-status-update-needed-description` — `browser/browser/preferences/preferences.ftl` — Typo "sebességbelii".
-    - Current: `sebességbelii`
-    - Source: `Update for the latest speed, stability, and security updates.`
-    - Suggest: `sebességbeli`
-    - Doubled final "i"; the correct adjective is "sebességbeli".
-- `settings-tabs-show-image-in-preview` — `browser/browser/preferences/preferences.ftl` — "fülé" should be "fölé" (over/above).
-    - Current: `ha az egérmutatót egy lap fülé húzza`
-    - Source: `accessKey: h label: Show an image preview when you hover on a tab`
-    - Suggest: `ha az egérmutatót egy lap fölé húzza`
-    - en-US: "when you hover on a tab". "fülé" means "to his/her ear"; the postposition meaning "over" is "fölé".
-- `sitedata-delete-on-close-private-browsing4` — `browser/browser/preferences/preferences.ftl` — Wrong definite article "az" before a consonant-initial word.
-    - Current: `törli a sütiket és az webhelyadatokat`
-    - Source: `heading: History won’t be saved. message: { -brand-short-name } clears cookies and site data from your session when you close the browser.`
-    - Suggest: `törli a sütiket és a webhelyadatokat`
-    - "webhelyadatokat" starts with a consonant, so the article must be "a", not "az".
-- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — "szükségesen" should be the predicate "szükséges".
-    - Current: `írási engedély szükségesen a lenti fájlon`
-    - Source: `{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the err…`
-    - Suggest: `írási engedély szükséges a lenti fájlra`
-    - en-US: "requires permission to write to the file below". "szükségesen" is an adverb and makes the clause ungrammatical.
-- `site-data-settings-description` — `browser/browser/preferences/siteDataSettings.ftl` — Missing accusative ending on "oldaladatok".
-    - Current: `tárolnak sütiket és oldaladatok a számítógépén`
-    - Source: `The following websites store cookies and site data on your computer. { -brand-short-name } keeps data from websites with persistent storage until you delete it, and deletes data from websites with non-persistent storage…`
-    - Suggest: `tárolnak sütiket és oldaladatokat a számítógépén`
-    - The object of "tárolnak" must be accusative: "oldaladatokat", matching the preceding "sütiket".
-- `preonboarding-manage-and-read-header` — `browser/browser/preonboarding.ftl` — Case mismatch between the two coordinated objects of “elolvasása”.
-    - Current: `a felhasználási feltételeinket és az adatvédelmi nyilatkozat elolvasása`
-    - Source: `Manage data collection settings and read our Terms of Use and Privacy Notice`
-    - Suggest: `a felhasználási feltételeink és az adatvédelmi nyilatkozat elolvasása`
-    - With the possessive noun phrase “… elolvasása”, both coordinated members must be nominative; “feltételeinket” is accusative and does not agree with “nyilatkozat”.
-- `preonboarding-privacy-notice-header-button-title` — `browser/browser/preonboarding.ftl` — “felolvasása” means “reading aloud”, not “reading”.
-    - Current: `Adatvédelmi nyilatkozat felolvasása`
-    - Source: `Read our Privacy Notice`
-    - Suggest: `Adatvédelmi nyilatkozat elolvasása`
-    - en-US “Read our Privacy Notice”; the parallel button preonboarding-terms-of-use-header-button-title correctly uses “elolvasása”.
-- `fingerprinter-tab-content` — `browser/browser/protections.ftl` — Wrong definite article (“A” before a vowel) and missing accusative on “Ön”.
-    - Current: `A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között.`
-    - Source: `Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites. <a data-l10n-name="learn-more-link">Learn more</a>`
-    - Suggest: `Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között.`
-    - “A” must be “az” before a vowel-initial word, and the object of “követhetik” requires the accusative “Önt”.
-- `graph-week-summary-private-window` — `browser/browser/protections.ftl` — Relative pronoun does not agree in number with the plural antecedent.
-    - Current: `Követők, melyet a { -brand-short-name } blokkolt a héten`
-    - Source: `Trackers { -brand-short-name } blocked this week`
-    - Suggest: `Követők, amelyeket a { -brand-short-name } blokkolt a héten`
-    - “Követők” is plural, so the accusative relative pronoun must be “amelyeket/melyeket”.
-- `monitor-partial-breaches-motivation-description` — `browser/browser/protections.ftl` — Sentence ends with a bare brand term missing its case suffix, so it is ungrammatical.
-    - Current: `Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }.`
-    - Source: `Resolve the rest of your breaches on { -monitor-brand-short-name }.`
-    - Suggest: `Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }on.`
-    - en-US “Resolve the rest of your breaches on { -monitor-brand-short-name }.”; every other string in this file attaches “on” to the brand term (e.g. monitor-resolve-breaches-link tooltip).
-- `protections-panel-cross-site-tracking-cookies` — `browser/browser/protectionsPanel.ftl` — Missing accusative: “követik Ön” instead of “követik Önt”.
-    - Current: `Ezek a sütik követik Ön oldalról oldalra`
-    - Source: `These cookies follow you from site to site to gather data about what you do online. They are set by third parties such as advertisers and analytics companies.`
-    - Suggest: `Ezek a sütik követik Önt oldalról oldalra`
-    - The direct object of “követik” must be in the accusative.
-- `protections-panel-fingerprinters` — `browser/browser/protectionsPanel.ftl` — Wrong definite article (“A” before a vowel) and missing accusative on “Ön”.
-    - Current: `A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között.`
-    - Source: `Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites.`
-    - Suggest: `Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között.`
-    - Same two errors as in protections.ftl: “az” is required before a vowel, and “követhetik” takes the accusative “Önt”.
-- `report-broken-site-panel-description2` — `browser/browser/reportBrokenSite.ftl` — Indefinite conjugation used with a definite object: “Adjon meg a lépéseket”.
-    - Current: `Adjon meg a lépéseket a probléma reprodukálásához.`
-    - Source: `placeholder: What happened? What did you expect to happen? Please provide steps to reproduce the issue.`
-    - Suggest: `Adja meg a lépéseket a probléma reprodukálásához.`
-    - “a lépéseket” is a definite object, so the verb must take the definite conjugation “adja meg”.
-- `safeb-blocked-harmful-page-error-desc-no-override` — `browser/browser/safebrowsing/blockedSite.ftl` — Missing accusative ending (and missing space) before the link: “oldal” should be “oldalt”.
-    - Current: `oldal<a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>`
-    - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing a potentially harmful application</a>.`
-    - Suggest: `oldalt <a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>`
-    - Same defect as the -override variant: “jelentették” requires the accusative “oldalt”, and the noun is glued to the opening link tag.
 - `safeb-blocked-harmful-page-error-desc-override` — `browser/browser/safebrowsing/blockedSite.ftl` — Missing accusative ending (and missing space) before the link: “oldal” should be “oldalt”.
     - Current: `oldal<a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>`
     - Source: `<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing a potentially harmful application</a>. You can <a data-l10n-name='ignore_warning_link'>ignore the…`
     - Suggest: `oldalt <a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>`
     - “jelentették” takes an accusative object, so it must be “oldalt”, as in the parallel phishing strings (“A(z) … oldalt … megtévesztő oldalként jelentették”). The word also runs into the link with no space.
-- `protections-not-blocking-fingerprinters` — `browser/browser/siteProtections.ftl` — Compound misspelled with a plural first member: “ujjlenyomatok-készítőket”.
-    - Current: `Nem blokkolja az ujjlenyomatok-készítőket`
-    - Source: `title: Not Blocking Fingerprinters`
-    - Suggest: `Nem blokkolja az ujjlenyomat-készítőket`
-    - Everywhere else in this file and in protections.ftl the term is “ujjlenyomat-készítő”; the first element of the compound must be singular.
-- `tab-groups-list-empty-description` — `browser/browser/tabbrowser.ftl` — Missing accusative ending on the object of “Húzzon”.
-    - Current: `Húzzon egy lap egy másikra`
-    - Source: `Drag one tab onto another or right-click a tab to start organizing. We’ll save your groups here so they’re easy to find later.`
-    - Suggest: `Húzzon egy lapot egy másikra`
-    - en-US “Drag one tab onto another”; the object requires the accusative “lapot”.
-- `existing-user-tou-message` — `browser/browser/termsofuse.ftl` — Object of “frissítettük” is left in the nominative instead of the accusative.
-    - Current: `frissítettük az <a data-l10n-name="privacy-notice-link">Adatvédelmi nyilatkozat</a>`
-    - Source: `<strong>Update</strong> We’ve introduced a { -brand-short-name } <a data-l10n-name="terms-of-use-link">Terms of Use</a> and updated our <a data-l10n-name="privacy-notice-link">Privacy Notice</a>. Please take a moment to…`
-    - Suggest: `frissítettük az <a data-l10n-name="privacy-notice-link">Adatvédelmi nyilatkozatot</a>`
-    - The sibling string existing-user-privacy-notice-update-message correctly uses the accusative “Adatvédelmi nyilatkozatot”.
-- `unblockInsecure2` — `browser/chrome/browser/downloads/downloads.properties` — Case-agreement error: accusative subject with a passive predicate.
-    - Current: `annak ellenére, hogy az aktuális dokumentumot biztonságos HTTPS-kapcsolaton keresztül lett kézbesítve`
-    - Source: `The download is offered over HTTP even though the current document was delivered over a secure HTTPS connection. If you proceed, the download may be corrupted or tampered with during the download process.`
-    - Suggest: `annak ellenére, hogy az aktuális dokumentum biztonságos HTTPS-kapcsolaton keresztül lett kézbesítve`
-    - “az aktuális dokumentumot” is accusative but “lett kézbesítve” requires a nominative subject; the clause is ungrammatical.
-- `CONTEXT_OPTIONS` — `browser/installer/custom.properties` — "Options" rendered as a verbal noun "setting it up" instead of the settings noun.
-    - Current: `$BrandShortName &beállítása`
-    - Source: `$BrandShortName &Options`
-    - Suggest: `$BrandShortName &beállításai`
-    - This is a shortcut context-menu entry naming the Options/Settings screen; "beállítása" reads as the act of configuring it, while the UI item is "beállításai".
-- `nsis-file-error` — `browser/installer/override.ftl` — The Retry button is called "Ismét" here but "Újra" in the sibling string and in the standard Windows dialog button.
-    - Current: `az újrapróbálkozáshoz az Ismét gombra`
-    - Source: `Error opening file for writing:  { $FilePath }  Click Abort to stop the installation, Retry to try again, or Ignore to skip this file.`
-    - Suggest: `az újrapróbálkozáshoz az Újra gombra`
-    - nsis-file-error-no-ignore refers to the same Retry button as "Újra", which is the Hungarian Windows label. "Ismét" names a button the user will not see.
-- `accessibility-checks-empty` — `devtools/client/accessibility.ftl` — "node" is rendered as "pont" here but as "csomópont" in the other node strings in this panel.
-    - Current: `ennél a pontnál`
-    - Source: `No checks for this node.`
-    - Suggest: `ennél a csomópontnál`
-    - The surrounding strings consistently translate DOM/tree node as "csomópont"; "pont" (point) is the wrong term here.
-- `accessibility-text-label-issue-dialog` — `devtools/client/accessibility.ftl` — Spelling error: "párbeszablakokat" instead of "párbeszédablakokat".
-    - Current: `A párbeszablakokat címkézni kell.`
-    - Source: `Dialogs should be labeled. <a>Learn more</a>`
-    - Suggest: `A párbeszédablakokat címkézni kell.`
-    - The same message in devtools/shared/accessibility.properties (accessibility.text.label.issue.dialog) is spelled "párbeszédablakokat".
-- `accessibility.enable.disabledTitle` — `devtools/client/accessibility.properties` — Truncated word: "akadálymentesít szolgáltatások" is missing its ending.
-    - Current: `az akadálymentesít szolgáltatások adatvédelmi beállításán keresztül`
-    - Source: `Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.`
-    - Suggest: `az akadálymentesítési szolgáltatások adatvédelmi beállításán keresztül`
-    - "akadálymentesít" is a verb form; the noun modifier used consistently elsewhere in this file is "akadálymentesítési".
-- `timeline.pausedButtonTooltip` — `devtools/client/animationinspector.properties` — Missing space between the two words: "Animációkfolytatása".
-    - Current: `timeline.pausedButtonTooltip = Animációkfolytatása`
-    - Source: `Resume the animations`
-    - Suggest: `timeline.pausedButtonTooltip = Animációk folytatása`
-    - Two words are run together; the parallel strings (timeline.resumedButtonTooltip, timeline.rewindButtonTooltip) are correctly spaced.
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Töréspont…” but the string it names, `watchpoints.submenu`, reads “Szüneteltetés…”
-    - Current: `Kattintson a jobb gombbal egy elemre a Vizsgálóban, és válassza a „Töréspont…” lehetőséget`
-    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
-    - Suggest: `Szüneteltetés…`
-    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `emptyPresetList` — `devtools/client/filterwidget.properties` — Typo: "előbeállítáokat" is missing an "s".
-    - Current: `Tárolhat szűrő-előbeállítáokat`
-    - Source: `You don’t have any saved presets. You can store filter presets by choosing a name and saving them. Presets are quickly accessible and you can reuse them with ease.`
-    - Suggest: `Tárolhat szűrő-előbeállításokat`
-    - The correct accusative plural is "előbeállításokat", as used in presetsToggleButton/newPresetPlaceholder.
-- `markupView.scrollableBadge.interactive.tooltip` — `devtools/client/inspector.properties` — Case agreement error: "azokat az elemek" instead of "azokat az elemeket".
-    - Current: `hogy felfedje azokat az elemek, melyek a túlcsordulást okozzák`
-    - Source: `This element has scrollable overflow. Click to reveal elements that are causing the overflow.`
-    - Suggest: `hogy felfedje azokat az elemeket, amelyek a túlcsordulást okozzák`
-    - The object of "felfedje" must be accusative; the demonstrative is accusative but the noun is not.
-- `responsive.reloadConditions.userAgent` — `devtools/client/responsive.properties` — Missing adjectival suffix: "felhasználó ügynök" instead of "felhasználói ügynök".
-    - Current: `responsive.reloadConditions.userAgent = Újratöltés, ha a felhasználó ügynök megváltozik`
-    - Source: `Reload when user agent is changed`
-    - Suggest: `responsive.reloadConditions.userAgent = Újratöltés, ha a felhasználói ügynök megváltozik`
-    - The rest of the file uses "felhasználói ügynök" (responsive.customUserAgent, responsive.userAgentList); "felhasználó ügynök" is ungrammatical.
-- `inactive-css-border-image` — `devtools/client/tooltips.ftl` — The sentence ends with a dangling, uninflected "szülő táblázatelem", losing the "on the parent table element" relation.
-    - Current: `<strong>collapse</strong> értékre van állítva szülő táblázatelem.`
-    - Source: `<strong>{ $property }</strong> has no effect on this element since it cannot be applied to internal table elements where <strong>border-collapse</strong> is set to <strong>collapse</strong> on the parent table element.`
-    - Suggest: `<strong>collapse</strong> értékre van állítva a szülő táblázatelemen.`
-    - en-US: "…where border-collapse is set to collapse on the parent table element"; the Hungarian leaves the noun phrase unattached and unmarked.
-- `inactive-text-overflow-when-no-overflow` — `devtools/client/tooltips.ftl` — Ungrammatical clause: "mivel nem megadva az overflow:hidden".
-    - Current: `mivel nem megadva az <strong>overflow:hidden</strong>`
-    - Source: `<strong>{ $property }</strong> has no effect on this element since <strong>overflow:hidden</strong> is not set.`
-    - Suggest: `mivel nincs megadva az <strong>overflow:hidden</strong>`
-    - "nem megadva" is not a valid predicate here; the negated existential form is "nincs megadva".
-- `screenshotFileManual` — `devtools/shared/screenshot.properties` — Broken clause: the subject "a képernyőkép" is paired with "mentse a fájlt".
-    - Current: `Igaz, ha a képernyőkép akkor is mentse a fájlt, ha más beállítások is be vannak kapcsolva`
-    - Source: `True if the screenshot should save the file even when other options are enabled (eg. clipboard).`
-    - Suggest: `Igaz, ha a képernyőképet fájlba is menteni kell, akkor is, ha más beállítások be vannak kapcsolva`
-    - The nominative subject cannot govern the subjunctive "mentse" with the accusative object "a fájlt"; the sentence is ungrammatical as written.
-- _…and 22 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `smartwindow-tasks-history-error-content-extraction` — `browser/browser/aiWindow.ftl` — An em dash is used where the locale's house dash is the spaced en dash.
-    - Current: `Az oldal nem olvasható — lehet`
-    - Source: `This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.`
-    - Suggest: `Az oldal nem olvasható – lehet`
-    - The hu conventions use the en dash (164 vs 2). The sibling string smartwindow-tasks-chat-page-not-watchable also uses " – ".
-- `smartwindow-tasks-history-error-model` — `browser/browser/aiWindow.ftl` — There is no space between the article "Az" and the brand name.
-    - Current: `Az{ -smart-window-brand-name }`
-    - Source: `{ -smart-window-brand-name } couldn’t reach the service that reads pages. Nothing was compared. This task will try again at its next scheduled time.`
-    - Suggest: `Az { -smart-window-brand-name }`
-    - The article and the brand name run together in the displayed text. Every sibling string uses "Az { -smart-window-brand-name }" with a space.
-- `onboarding-refresh-ai-killswitch-block-notice` — `browser/browser/newtab/onboarding.ftl` — There is an unnecessary comma before 'vagy' joining two objects of the same verb.
-    - Current: `találataira, vagy a`
-    - Source: `AI controls don’t affect Google search results or AI features on sites you visit.`
-    - Suggest: `találataira vagy a`
-    - Under Hungarian orthography, no comma goes before 'vagy' when it joins coordinated sentence parts rather than clauses.
-- `onboarding-refresh-primary-button-save-start` — `browser/browser/newtab/onboarding.ftl` — There is an unnecessary comma before 'és' joining two noun phrases.
-    - Current: `Mentés, és a böngészés megkezdése`
-    - Source: `Save and start browsing`
-    - Suggest: `Mentés és a böngészés megkezdése`
-    - Hungarian puts no comma before 'és' when it joins coordinated noun phrases.
-- `animation-inspector-resume-button-title` — `devtools/client/animation-inspector.ftl` — The space between "Animációk" and "folytatása" is missing.
-    - Current: `Animációkfolytatása`
-    - Source: `Resume the animations`
-    - Suggest: `Animációk folytatása`
-    - Two separate words have run together. The sibling strings ("Animációk megállítása", "Animációk visszatekerése") keep the words apart.
 - `markup-context-menu-remove-attribute` — `devtools/client/inspector.ftl` — The attribute name has lost its quotes and the "A(z)" article, unlike the source and the sibling attribute strings.
     - Current: `{ $name } attribútum eltávolítása`
     - Source: `accesskey: R label: Remove Attribute “{ $name }”`
     - Suggest: `A(z) „{ $name }” attribútum eltávolítása`
     - The en-US puts the name in quotes (“{ $name }”), and the sibling strings edit-attribute and copy-attribute-value both use „{ $name }” with "A(z)". Without the quotes the name runs into the text, and when $name is empty the label begins with a stray space.
-- `network-throttling-profile-description` — `devtools/client/network-throttling.ftl` — No space between the latency value and "ms", unlike the other values in the same string and the profile label.
-    - Current: `késés: { $latency }ms`
-    - Source: `download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms`
-    - Suggest: `késés: { $latency } ms`
-    - Hungarian puts a space between a number and its unit. This string already does so for download and upload, and network-throttling-profile-label writes "{ $latency } ms", so the latency value here is inconsistent.
 - `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — `GTK2Conflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el GTK2 alatt: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on GTK2: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1090 occurrences).
+    - The locale's quote convention is `polish-double` (1096 occurrences).
 - `WinConflict2` — `dom/chrome/dom/dom.properties` — `WinConflict2` uses straight double quotes
     - Current: `A billentyűesemény nem érhető el egyes billentyűzetkiosztások esetén: key="%S" modifiers="%S" id="%S"`
     - Source: `Key event not available on some keyboard layouts: key=“%S” modifiers=“%S” id=“%S”`
-    - The locale's quote convention is `polish-double` (1090 occurrences).
-- `csp-report-only-style-violation` — `dom/dom/csp.ftl` — Double space after "itt:" before the source variable.
-    - Current: `itt:  { $source }`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”`
-    - Suggest: `itt: { $source }`
-    - A doubled space appears in the visible message text; every sibling string uses a single space here.
-- `csp-strict-dynamic-without-hash-or-nonce` — `dom/dom/csp.ftl` — Double space between "nélküli" and the quoted keyword.
-    - Current: `nélküli  „strict-dynamic”`
-    - Source: `Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading`
-    - Suggest: `nélküli „strict-dynamic”`
-    - A doubled space appears in the text the user reads.
-- `dom-deprecated-rtc-peer-connection-get-streams` — `dom/dom/deprecations.ftl` — There is a double space between "az" and "RTCPeerConnection" in the visible text.
-    - Current: `az  RTCPeerConnection`
-    - Source: `RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead.`
-    - Suggest: `az RTCPeerConnection`
-    - The duplicated space is visible to users.
-- `css-type-selector-not-type` — `dom/dom/layout.ftl` — Doubled closing quotation mark after the snippet placeholder.
-    - Current: `„{ $snippet }”” található`
-    - Source: `Expected element name or ‘*’ but found ‘{ $snippet }’.`
-    - Suggest: `„{ $snippet }” található`
-    - The source has a single pair of quotes around the snippet; the translation shows an extra closing quote to the user.
-- `layout-compositor-animation-warning-has-rendering-observer` — `dom/dom/layout.ftl` — There is a double space before the parenthesis.
-    - Current: `vannak  (-moz-element`
-    - Source: `Animation cannot be run on the compositor because the element has rendering observers (-moz-element or SVG clipping/masking)`
-    - Suggest: `vannak (-moz-element`
-    - The extra space appears in the text the user reads.
+    - The locale's quote convention is `polish-double` (1096 occurrences).
 - `dom-manifest-image-url-is-invalid` — `dom/dom/manifest.ftl` — A final period was added after the URL value, which the developer comment explicitly forbids.
     - Current: `érvénytelen: { $value }.`
     - Source: `{ $memberName } item at index { $index } is invalid. The { $member } member is an invalid URL { $value }`
@@ -1421,9 +1375,9 @@ _Also listed under their own category below._
 
 _One line each in `locales/hu/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (1)
 
-_Nothing closed by the fixer._
+- `CONTEXT_OPTIONS` — `browser/installer/custom.properties` — auto-suggest (2026-12-23, string a7d2b2ab): unreliable finding: "$BrandShortName beállítása" is a plausible, common label for the settings entry; the suggested change is stylistic.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/hu/dismissed.txt` brings the finding back now._
 
@@ -1437,35 +1391,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (30)
+### Fixed to date (121)
 
-- `urlbar-result-menu-dont-show-flight-status` — `browser/browser/browser.ftl` — fixed 2026-12-21
-- `content-analysis-panel-text-styled2` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
-- `onboarding-refresh-terms-of-use-with-links` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
-- `fonts-langgroup-latin` — `browser/browser/preferences/fonts.ftl` — fixed 2026-12-02
-- `permissions-site-app-links-desc` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-02
-- `permissions-site-local-network-window` — `browser/browser/preferences/permissions.ftl` — fixed 2026-12-02
-- `privacy-segmentation-radio-off` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `fxa-menu-signed-out-description` — `browser/browser/sync.ftl` — fixed 2026-12-02
-- `keywordURIFixup.goTo` — `browser/chrome/browser/browser.properties` — fixed 2026-12-02
-- `Strings.InfoText` — `browser/updater/updater.ini` — fixed 2026-12-02
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `webconsole-input-editor-onboarding` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `heading` — `dom/chrome/accessibility/AccessFu.properties` — fixed 2026-12-02
-- `TooLargeDashedRadius` — `dom/chrome/layout/css.properties` — fixed 2026-12-02
-- `TooLargeDottedRadius` — `dom/chrome/layout/css.properties` — fixed 2026-12-02
-- `crashreporter-button-details` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
-- `crashreporter-resubmit-status` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
-- `crashreporter-submit-in-progress` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
-- `download-ui-confirm-quit-button` — `toolkit/toolkit/downloads/downloadUI.ftl` — fixed 2026-12-02
-- `neterror-dns-not-found-offline-hint-reconnect` — `toolkit/toolkit/neterror/netError.ftl` — fixed 2026-12-02
-- `backgroundupdate-task-description` — `toolkit/toolkit/updates/backgroundupdate.ftl` — fixed 2026-12-02
-- `splitview-onboarding-callout-subtitle-1` — `browser/browser/featureCallout.ftl` — fixed 2026-11-23
-- `customkeys-shortcut-unassigned` — `browser/browser/customkeys.ftl` — fixed 2026-11-02
-- `appmenu-search-history` — `browser/browser/appmenu.ftl` — fixed 2026-10-19
-- `pdfjs-editor-undo-bar-message-multiple` — `toolkit/toolkit/pdfviewer/viewer.ftl` — fixed 2026-09-14
-- `genai-settings-chat-gemini-links` — `browser/browser/genai.ftl` — fixed 2026-09-01
-- `onboarding-new-user-survey-legal-link-label` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-09-01
-- `tou-existing-user-spotlight-body` — `browser/browser/termsofuse.ftl` — fixed 2026-09-01
-- `tou-existing-user-spotlight-body` — `browser/browser/termsofuse.ftl` — fixed 2026-09-01
+- `smartwindow-tasks-delete-dialog-message` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-history-error-content-extraction` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-history-error-model` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `aiwindow-applied-memories-list` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-28
+- `keyword-uri-fixup-go-to-button` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `confirmation-hint-pin-tab-description` — `browser/browser/confirmationHints.ftl` — fixed 2026-12-28
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — fixed 2026-12-28
+- `menu-application-hide-other` — `browser/browser/menubar.ftl` — fixed 2026-12-28
+- `menu-application-touch-bar` — `browser/browser/menubar.ftl` — fixed 2026-12-28
+- `migration-chrome-windows-password-import-step1` — `browser/browser/migrationWizard.ftl` — fixed 2026-12-28
+- `spotlight-peace-mind-body` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `home-prefs-mission-message-learn-more-link-srd` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-privacy-empty-state-small-message` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-widget-section-feedback` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `fx-backup-opt-in-filepath-label` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-genai-sidebar-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-refresh-ai-killswitch-block-notice` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-refresh-primary-button-save-start` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-sign-up-description` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `managed-bookmarks` — `browser/browser/places.ftl` — fixed 2026-12-28
+- `policy-EnableTrackingProtection` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-EncryptedMediaExtensions` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-OverrideFirstRunPage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `containers-site-invalid-error` — `browser/browser/preferences/containers.ftl` — fixed 2026-12-28
+- `browser-language-heading` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `notifications-state-allow` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-data-migration-group` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-doh-description2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `privacy-segmentation-section-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `search-results-empty-message2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `security-privacy-status-update-needed-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `settings-tabs-show-image-in-preview` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `sitedata-delete-on-close-private-browsing4` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `site-data-settings-description` — `browser/browser/preferences/siteDataSettings.ftl` — fixed 2026-12-28
+- `preonboarding-manage-and-read-header` — `browser/browser/preonboarding.ftl` — fixed 2026-12-28
+- `preonboarding-privacy-notice-header-button-title` — `browser/browser/preonboarding.ftl` — fixed 2026-12-28
+- `fingerprinter-tab-content` — `browser/browser/protections.ftl` — fixed 2026-12-28

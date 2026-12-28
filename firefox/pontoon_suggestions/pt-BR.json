@@ -2145,8 +2145,8 @@
    "text": "Site com vazamento de dados",
    "full_original": ".title = Site vazado",
    "full_text": ".title = Site com vazamento de dados",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Aligned with the section header \"Sites com vazamento de dados\"; \"Site vazado\" reads as if the site itself leaked.",
    "pontoon_pk": 12706637,
@@ -2154,7 +2154,10 @@
     "id": 35292,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aboutLogins.ftl/?string=204341",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -2178,8 +2181,8 @@
    "source": "Created",
    "original": "Criação",
    "text": "Criada",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Changed the noun to a participle to match the other timeline labels (Atualizada, Usada).",
    "pontoon_pk": 12706638,
@@ -2187,7 +2190,11 @@
     "id": 35293,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "login-item-timeline-action-created @ browser/browser/aboutLogins.ftl — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aboutLogins.ftl/?string=268187",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2211,8 +2218,8 @@
    "source": "I don’t use multiple profiles or instances. Why is this happening?",
    "original": "Não uso vários profiles ou instâncias. Por que isso está acontecendo?",
    "text": "Não uso vários perfis ou instâncias. Por que isso está acontecendo?",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"profiles\" was left in English; neighboring strings translate it as \"perfis\".",
    "pontoon_pk": 12706639,
@@ -2220,7 +2227,10 @@
     "id": 35294,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aboutRestartRequired.ftl/?string=340817",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2246,8 +2256,8 @@
    "text": "Criar tarefa",
    "full_original": "Criar tarefa\n.title = Você atingiu o limite de tarefas ativas. Interrompa ou exclua uma para adicionar outra.",
    "full_text": "Criar tarefa\n.title = Você atingiu o limite de tarefas ativas. Pause ou exclua uma para adicionar outra.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"Interrompa\" means stop, but this feature uses pausar/pausada for pausing tasks. Changed it to \"Pause\".",
    "pontoon_pk": 12706640,
@@ -2255,7 +2265,10 @@
     "id": 35295,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/aiWindow.ftl/?string=347375",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2281,8 +2294,8 @@
    "text": "Abrir o painel do Analisador",
    "full_original": ".label = Abrir o painel do profiler\n.tooltiptext = Abrir o painel do profiler",
    "full_text": ".label = Abrir o painel do Analisador\n.tooltiptext = Abrir o painel do Analisador",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"profiler\" was left in English. Changed it to \"Analisador\" in the label and the tooltip, as in the profiler-popup-button strings.",
    "pontoon_pk": 12706641,
@@ -2290,7 +2303,11 @@
     "id": 35296,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "profiler-button-dropmarker @ browser/browser/appmenu.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/appmenu.ftl/?string=321113",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2314,8 +2331,8 @@
    "source": "Qualified as specified in Regulation (EU) 2024/1183.",
    "original": "Qualificado conforme especificado no Regulamento (EU) 2024/1183.",
    "text": "Qualificado conforme especificado no Regulamento (UE) 2024/1183.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "EU regulations are cited in Portuguese as \"Regulamento (UE)\", so \"(EU)\" is now \"(UE)\".",
    "pontoon_pk": 12706642,
@@ -2323,7 +2340,10 @@
     "id": 35297,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/browser.ftl/?string=328011",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2349,8 +2369,8 @@
    "text": "Procurar favoritos",
    "full_original": ".aria-label = Procurar favoritos\n.placeholder = Digite termos de busca",
    "full_text": ".aria-label = Procurar favoritos\n.placeholder = Digite termos de pesquisa",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The other search-mode placeholders say \"termos de pesquisa\". This one now matches.",
    "pontoon_pk": 12706643,
@@ -2358,7 +2378,10 @@
     "id": 35298,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/browser.ftl/?string=214703",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -2384,8 +2407,8 @@
    "source": "Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”",
    "original": "Descreva o que ele deve fazer e mostrar, por exemplo \"Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas\".",
    "text": "Descreva o que ele deve fazer e mostrar, por exemplo “Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas”.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Changed the straight quotes around the example to curly quotes. The source uses curly quotes, and so does pt-BR elsewhere.",
    "pontoon_pk": 12706644,
@@ -2393,7 +2416,10 @@
     "id": 35299,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/customWidgets.ftl/?string=348359",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2417,8 +2443,8 @@
    "source": "Key cannot be used",
    "original": "Não pode usar esta chave",
    "text": "Não pode usar esta tecla",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"chave\" means a key or password, not a keyboard key. Changed it to \"tecla\", as in customkeys-conflict-confirm-body.",
    "pontoon_pk": 12706646,
@@ -2426,7 +2452,10 @@
     "id": 35301,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/customkeys.ftl/?string=337250",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2450,8 +2479,8 @@
    "source": "Capture a Performance Profile",
    "original": "Capturar um profile de desempenho",
    "text": "Capturar um perfil de desempenho",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"profile\" was left in English. Changed it to \"perfil\".",
    "pontoon_pk": 12706645,
@@ -2459,7 +2488,11 @@
     "id": 35300,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "customkeys-dev-profiler-capture @ browser/browser/customkeys.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/customkeys.ftl/?string=326456",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2483,8 +2516,8 @@
    "source": "The { -brand-product-name } sidebar gives you quick access to your browsing history, tabs from other devices, and an AI chatbot — all without leaving your main view.",
    "original": "O painel lateral do { -brand-product-name } oferece acesso rápido ao histórico de navegação, abas de outros dispositivos e um robô de conversa de inteligência artificial, tudo sem sair da visão principal.",
    "text": "O painel lateral do { -brand-product-name } oferece acesso rápido ao histórico de navegação, abas de outros dispositivos e um chatbot de inteligência artificial, tudo sem sair da visão principal.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"AI chatbot\" is translated as \"chatbot de inteligência artificial\" in the other strings, including the next sentence of genai-onboarding-description; this changes \"robô de conversa\" to \"chatbot\" for consistency.",
    "pontoon_pk": 12706647,
@@ -2492,7 +2525,11 @@
     "id": 35302,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "sidebar-customization-callout-1-subtitle @ browser/browser/featureCallout.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/featureCallout.ftl/?string=316038",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2516,8 +2553,8 @@
    "source": "Add an AI chatbot to the { -brand-short-name } sidebar to quickly summarize pages.",
    "original": "Adicione um chatbot de inteligência artificial à barra lateral do { -brand-short-name } para resumir páginas rapidamente.",
    "text": "Adicione um chatbot de inteligência artificial ao painel lateral do { -brand-short-name } para resumir páginas rapidamente.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"Sidebar\" is translated as \"painel lateral\" in all other strings; changed \"à barra lateral\" to \"ao painel lateral\" (article adjusted for gender).",
    "pontoon_pk": 12706648,
@@ -2525,7 +2562,10 @@
     "id": 35303,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/genai.ftl/?string=320932",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2549,8 +2589,8 @@
    "source": "Every month, { -brand-short-name } blocks an average of 3,000+ trackers per user, giving you safe, speedy access to the good internet.",
    "original": "Todo mês, o { -brand-short-name } bloqueia em média mais de 3.000 rastreadores por usuário, oferecendo a vocês acesso rápido e seguro à boa internet.",
    "text": "Todo mês, o { -brand-short-name } bloqueia em média mais de 3.000 rastreadores por usuário, oferecendo a você acesso rápido e seguro à boa internet.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The user is addressed as plural \"vocês\" here, while the rest of the product uses singular \"você\"; changed to \"você\".",
    "pontoon_pk": 12706649,
@@ -2558,7 +2598,10 @@
     "id": 35304,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/asrouter.ftl/?string=267727",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2582,8 +2625,8 @@
    "source": "{ -brand-product-name } blocks cryptominers, social media trackers, and fingerprinters.",
    "original": "O { -brand-product-name } bloqueia mineração de criptomoedas, rastreadores de redes sociais e rastreadores de identidade digital.",
    "text": "O { -brand-product-name } bloqueia mineradores de criptomoedas, rastreadores de redes sociais e rastreadores de identidade digital.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"Cryptominers\" are agents like the trackers listed alongside; changed \"mineração\" to \"mineradores\", matching \"mineradores de criptomoedas\" in preferences.ftl.",
    "pontoon_pk": 12706650,
@@ -2591,7 +2634,10 @@
     "id": 35305,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/asrouter.ftl/?string=322467",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2650,8 +2696,8 @@
    "source": "Our latest version is built around you, making it easier than ever to zip around the web. It’s packed with features we think you’ll adore.",
    "original": "Nossa versão mais recente foi construída com base em vocês, tornando mais fácil do que nunca passear pela web. Está repleto de recursos que achamos que você vai adorar.",
    "text": "Nossa versão mais recente foi construída com base em você, tornando mais fácil do que nunca passear pela web. Está repleta de recursos que achamos que você vai adorar.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"Repleto\" should agree with the feminine \"versão\" (\"repleta\"), and the plural \"vocês\" is changed to singular \"você\", matching the rest of the string and the product.",
    "pontoon_pk": 12706652,
@@ -2659,7 +2705,10 @@
     "id": 35307,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/onboarding.ftl/?string=247425",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -2683,8 +2732,8 @@
    "source": "Skip",
    "original": "Ignorar",
    "text": "Pular",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Other \"Skip\" buttons in onboarding are translated as \"Pular\"; changed \"Ignorar\" to match.",
    "pontoon_pk": 12706651,
@@ -2692,7 +2741,11 @@
     "id": 35306,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "onboarding-live-language-skip-button-label @ browser/browser/newtab/onboarding.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/onboarding.ftl/?string=242889",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2716,8 +2769,8 @@
    "source": "Thank you for using { -brand-short-name }, the only major browser backed by a non-profit. With your support, we’re working to make the internet safer and more accessible for everyone.",
    "original": "Obrigado por usar o { -brand-short-name }, o único principal navegador respaldado por uma entidade sem fins lucrativos. Com seu apoio, estamos trabalhando para tornar a internet mais segura e acessível a todos.",
    "text": "Obrigado por usar o { -brand-short-name }, o único grande navegador respaldado por uma entidade sem fins lucrativos. Com seu apoio, estamos trabalhando para tornar a internet mais segura e acessível a todos.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"o único principal navegador\" is awkward; changed to \"o único grande navegador\", as used in welcome-back-spotlight-subtitle.",
    "pontoon_pk": 12706655,
@@ -2725,7 +2778,11 @@
     "id": 35310,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "onboarding-refresh-gratitude-subtitle @ browser/browser/newtab/onboarding.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/onboarding.ftl/?string=329397",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2749,8 +2806,8 @@
    "source": "Sync to mobile",
    "original": "Sincronização com dispositivos móveis",
    "text": "Sincronizar com dispositivos móveis",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The desktop-to-mobile subtitle tells users to select \"Sincronizar com dispositivos móveis\"; the button label now matches that text and the verb in the source.",
    "pontoon_pk": 12706654,
@@ -2758,7 +2815,10 @@
     "id": 35309,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/newtab/onboarding.ftl/?string=315343",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2784,8 +2844,8 @@
    "text": "Verificado por:",
    "full_original": ".value = Homologado por:",
    "full_text": ".value = Verificado por:",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"Verified by\" is translated as \"Verificado por:\" in browser.ftl (identity-verifier-label); \"Homologado\" changed to match.",
    "pontoon_pk": 12706656,
@@ -2793,7 +2853,10 @@
     "id": 35311,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/pageInfo.ftl/?string=195944",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2817,8 +2880,8 @@
    "source": "{ -brand-short-name } can’t update your languages right now. Check that you are connected to the internet or try again.",
    "original": "O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à Internet e tente novamente.",
    "text": "O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à internet e tente novamente.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"Internet\" is written in lowercase elsewhere in the pt-BR translation; changed to \"internet\" for consistency.",
    "pontoon_pk": 12706657,
@@ -2826,7 +2889,10 @@
     "id": 35312,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/languages.ftl/?string=191366",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -2852,8 +2918,8 @@
    "text": "Usar aplicativo padrão do sistema",
    "full_original": ".label = Usar aplicação padrão do sistema",
    "full_text": ".label = Usar aplicativo padrão do sistema",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"aplicação\" is the European Portuguese term; the rest of the pt-BR settings use \"aplicativo\". Changed in all three platform variants.",
    "pontoon_pk": 12706660,
@@ -2861,7 +2927,10 @@
     "id": 35315,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=210095",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2887,8 +2956,8 @@
    "text": "O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à internet e tente novamente.",
    "full_original": ".message = O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à Internet e tente novamente.",
    "full_text": ".message = O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à internet e tente novamente.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Lowercased \"internet\" to match how the rest of the pt-BR strings write it.",
    "pontoon_pk": 12706658,
@@ -2896,7 +2965,10 @@
     "id": 35313,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=333347",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -2920,8 +2992,8 @@
    "source": "You won’t see new or current AI enhancements in { -brand-short-name }, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.",
    "original": "Não aparecem melhorias de inteligência artificial novas ou atuais no { -brand-short-name }, nem notificações sobre elas. Depois, você pode desbloquear qualquer coisa que quiser continuar usando.",
    "text": "Não aparecem aprimoramentos de inteligência artificial novos ou atuais no { -brand-short-name }, nem notificações sobre eles. Depois, você pode desbloquear qualquer coisa que quiser continuar usando.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Used \"aprimoramentos\" for \"enhancements\", as in the rest of the AI section, and adjusted the agreement (\"novos\", \"eles\") to the masculine noun.",
    "pontoon_pk": 12706662,
@@ -2929,7 +3001,10 @@
     "id": 35317,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=328713",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3062,8 +3137,8 @@
    "text": "As sugestões de pesquisa não serão mostradas nos resultados da barra de endereços, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.",
    "full_original": ".message = As sugestões de pesquisa não serão mostradas nos resultados da barra de endereço, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.",
    "full_text": ".message = As sugestões de pesquisa não serão mostradas nos resultados da barra de endereços, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Most other strings use \"barra de endereços\" (plural); aligned to that.",
    "pontoon_pk": 12706661,
@@ -3071,7 +3146,10 @@
     "id": 35316,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=327715",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3095,8 +3173,8 @@
    "source": "Download in progress…",
    "original": "Transferência em andamento…",
    "text": "Download em andamento…",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The file uses \"Download\" for this concept elsewhere; \"Transferência\" is inconsistent.",
    "pontoon_pk": 12706659,
@@ -3104,7 +3182,11 @@
     "id": 35314,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "settings-translations-subpage-download-progress @ browser/browser/preferences/preferences.ftl — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox/browser/browser/preferences/preferences.ftl/?string=327960",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",

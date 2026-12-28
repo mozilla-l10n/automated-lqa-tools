@@ -842,7 +842,7 @@
    "source": "{$count ->} [1] This will remove the password saved to { -brand-short-name } and any breach alerts. You cannot undo this action. [other] This will remove the passwords saved to { -brand-short-name } and any breach alerts. You cannot undo this action.",
    "original": "Tímto odstraníte hesla uložená v aplikace { -brand-short-name } a všechna případná hlášení o jejich únicích. Tuto akci nelze vzít zpět.",
    "text": "Tímto odstraníte hesla uložená v aplikaci { -brand-short-name } a všechna případná hlášení o jejich únicích. Tuto akci nelze vzít zpět.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“v aplikace” uses the wrong case; after “v” the locative “v aplikaci” is required, as in the other no-cases variants in this file.",
@@ -851,7 +851,10 @@
     "id": 34583,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/aboutLogins.ftl/?string=291964",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -875,7 +878,7 @@
    "source": "{$count ->} [other] <span>Existing entries updated:</span> <span data-l10n-name=\"count\">{ $count }</span>",
    "original": "<span>Aktualizované hesla:</span><span data-l10n-name=\"count\">{ $count }</span>",
    "text": "<span>Aktualizovaná hesla:</span><span data-l10n-name=\"count\">{ $count }</span>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“hesla” is neuter plural, so the adjective must be “Aktualizovaná”, not “Aktualizované”. The edit corrects the few, many and other branches.",
@@ -884,7 +887,10 @@
     "id": 34584,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/aboutLogins.ftl/?string=291830",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -908,7 +914,7 @@
    "source": "{$count ->} [other] <div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">New passwords added</div>",
    "original": "<div data-l10n-name=\"count\">{ $count }</div><div data-l10n-name=\"details\">nových přidaných hesel</div>",
    "text": "<div data-l10n-name=\"count\">{ $count }</div><div data-l10n-name=\"details\">nových přidaných hesel</div>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "In the few branch the adjectives don't agree with the neuter plural “hesla”. The correct form is “nová přidaná hesla”.",
@@ -917,7 +923,10 @@
     "id": 34585,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/aboutLogins.ftl/?string=291818",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -941,7 +950,7 @@
    "source": "{$count ->} [other] <div data-l10n-name=\"count\">{ $count }</div> <div data-l10n-name=\"details\">Existing entries updated</div>",
    "original": "<div data-l10n-name=\"count\">{ $count }</div><div data-l10n-name=\"details\">aktualizovaných položek</div>",
    "text": "<div data-l10n-name=\"count\">{ $count }</div><div data-l10n-name=\"details\">aktualizovaných položek</div>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The few branch uses the singular “položka” with a plural adjective. For counts 2–4 it should be “položky”.",
@@ -950,7 +959,10 @@
     "id": 34586,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/aboutLogins.ftl/?string=291815",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -974,7 +986,7 @@
    "source": "Hide browsing activity and location with { -mozilla-vpn-brand-name }. One click creates a secure connection, even on public Wi-Fi.",
    "original": "Skryjte informace o svém prohlížením s { -mozilla-vpn-brand-name(case: \"ins\") }. Jediné klepnutí naváže bezpečné spojení, a to i na veřejných Wi-Fi sítích.",
    "text": "Skryjte informace o svém prohlížení s { -mozilla-vpn-brand-name(case: \"ins\") }. Jediné klepnutí naváže bezpečné spojení, a to i na veřejných Wi-Fi sítích.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "After “o” the locative is required: “o svém prohlížení”, not the instrumental “prohlížením”.",
@@ -983,7 +995,10 @@
     "id": 34587,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/aboutPrivateBrowsing.ftl/?string=232285",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1007,7 +1022,7 @@
    "source": "{$addonCount ->} [other] Caution: This site would like to install { $addonCount } add-ons in { -brand-short-name }, some of which are unverified. Proceed at your own risk.",
    "original": "Upozornění: Tato stránka chce do aplikace { -brand-short-name } nainstalovat { $addonCount } doplňků, z nichž některé jsou neověřené. Pokračujte na vlastní riziko.",
    "text": "Upozornění: Tato stránka chce do aplikace { -brand-short-name } nainstalovat { $addonCount } doplňků, z nichž některé jsou neověřené. Pokračujte na vlastní riziko.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: “nověřený” should be “neověřený” (unverified). This occurs in both one-branch variants.",
@@ -1016,7 +1031,10 @@
     "id": 34588,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/addonNotifications.ftl/?string=280357",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1040,7 +1058,7 @@
    "source": "Memories helped personalize this response.",
    "original": "Vzpomínky pomohli přizpůsobit tuto odpověď.",
    "text": "Vzpomínky pomohly přizpůsobit tuto odpověď.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“Vzpomínky” is feminine plural, so the verb must be “pomohly”, not “pomohli”.",
@@ -1049,7 +1067,10 @@
     "id": 34589,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/aiWindowContent.ftl/?string=336426",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1073,7 +1094,7 @@
    "source": "Qualified as specified in Regulation (EU) 2024/1183.",
    "original": "Klasifikovaný podle nařízení (EÚ) 2024/1183.",
    "text": "Klasifikovaný podle nařízení (EU) 2024/1183.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“EÚ” is the Slovak abbreviation; Czech uses “EU”.",
@@ -1082,7 +1103,10 @@
     "id": 34590,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/browser.ftl/?string=328011",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1106,7 +1130,7 @@
    "source": "{$count ->} [one] { $count } Cross-site tracking cookie [other] { $count } Cross-site tracking cookies",
    "original": "{ $count } sledovacích cookies třetích stran",
    "text": "{ $count } sledovacích cookies třetích stran",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The singular branch reads “třetí stran”, which mixes singular and plural. It should be “třetí strany”, as in trustpanel-tracking-cookies-blocking-tab-header.",
@@ -1115,7 +1139,10 @@
     "id": 34591,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/browser.ftl/?string=321703",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1139,7 +1166,7 @@
    "source": "New: { $added }, Updated: { $modified }, Duplicates: { $no_change }, Errors: { $error }",
    "original": "Nové: { $added }, aktualizováné: { $modified }, duplicity: { $no_change }, chyby: { $error }",
    "text": "Nové: { $added }, aktualizované: { $modified }, duplicity: { $no_change }, chyby: { $error }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: “aktualizováné” corrected to “aktualizované”, as in the earlier version of this string.",
@@ -1148,7 +1175,10 @@
     "id": 34592,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/contextual-manager.ftl/?string=321779",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1172,7 +1202,7 @@
    "source": "To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.",
    "original": "Chcete-li připnout libovolný panel, přetáhněte ji na začátek lišty panelů. Nebo klepněte pravým tlačítkem myši a vyberte možnost Připnout panel.",
    "text": "Chcete-li připnout libovolný panel, přetáhněte jej na začátek lišty panelů. Nebo klepněte pravým tlačítkem myši a vyberte možnost Připnout panel.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The pronoun referring to the masculine “panel” was feminine “ji”; changed to “jej”.",
@@ -1181,7 +1211,10 @@
     "id": 34594,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/featureCallout.ftl/?string=320915",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1205,7 +1238,7 @@
    "source": "Don’t lose everything you’ve saved when you move to Windows 11.",
    "original": "Nepřijďe při přechodu na Windows 11 o vše, co jste si uložili,",
    "text": "Nepřijďte při přechodu na Windows 11 o vše, co jste si uložili.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Corrected the misspelled imperative “Nepřijďe” to “Nepřijďte” and replaced the trailing comma with a period.",
@@ -1214,7 +1247,10 @@
     "id": 34593,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/featureCallout.ftl/?string=321650",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1238,7 +1274,7 @@
    "source": "{ -brand-short-name } isn’t saving your history right now. Change that any time in <a data-l10n-name=\"history-settings-url-two\">settings</a>.",
    "original": "{ -brand-short-name } momentálně neukládá vaši historii. Tuto nastavení můžete kdykoli změnit v <a data-l10n-name=\"history-settings-url-two\">nastavení</a>.",
    "text": "{ -brand-short-name } momentálně neukládá vaši historii. Toto nastavení můžete kdykoli změnit v <a data-l10n-name=\"history-settings-url-two\">nastavení</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“nastavení” is neuter, so the demonstrative should be “Toto”, not “Tuto”.",
@@ -1247,7 +1283,10 @@
     "id": 34595,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/firefoxView.ftl/?string=337865",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1271,7 +1310,7 @@
    "source": "Logging in to { $host } with a { $provider } account is subject to their <label data-l10n-name=\"privacy-url\">Privacy Policy</label> and <label data-l10n-name=\"tos-url\">Terms of Service</label>.",
    "original": "Přihlášení na stránku { $host } pomocí účtu { $provider } podléhá jejich <label data-l10n-name=\"privacy-url\">Zásadami ochrany osobních údajů</label> a <label data-l10n-name=\"tos-url\">Podmínkami poskytování služby</label>.",
    "text": "Přihlášení na stránku { $host } pomocí účtu { $provider } podléhá jejich <label data-l10n-name=\"privacy-url\">Zásadám ochrany osobních údajů</label> a <label data-l10n-name=\"tos-url\">Podmínkám poskytování služby</label>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“podléhá” requires the dative; changed “Zásadami/Podmínkami” to “Zásadám/Podmínkám”.",
@@ -1280,7 +1319,10 @@
     "id": 34596,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/identityCredentialNotification.ftl/?string=281049",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1304,7 +1346,7 @@
    "source": "<strong>This website may not work with a VPN.</strong> Try signing in or turning VPN off while you use this website.",
    "original": "<strong>Tento stránka nemusí fungovat s VPN.</strong> Zkuste se přihlásit nebo VPN během procházení na této stránce vypněte.",
    "text": "<strong>Tato stránka nemusí fungovat s VPN.</strong> Zkuste se přihlásit nebo VPN během procházení na této stránce vypněte.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“stránka” is feminine, so “Tento” is changed to “Tato”, as in the parallel turn-off warning string.",
@@ -1313,7 +1355,10 @@
     "id": 34598,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/ipProtection.ftl/?string=331274",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1337,7 +1382,7 @@
    "source": "Go farther with { -brand-product-name }’s built-in VPN: more locations, unlimited bandwidth. Now until August 31.",
    "original": "Využijte vestavěnou služby VPN aplikace { -brand-product-name } na maximum: více umístění, neomezená šířka pásma. Platí do 31. srpna.",
    "text": "Využijte vestavěnou službu VPN aplikace { -brand-product-name } na maximum: více umístění, neomezená šířka pásma. Platí do 31. srpna.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Case mismatch in both variants: “vestavěnou služby” changed to accusative “vestavěnou službu”.",
@@ -1346,7 +1391,10 @@
     "id": 34597,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/ipProtection.ftl/?string=335690",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1370,7 +1418,7 @@
    "source": "To continue importing data from another browser, grant { -brand-short-name } access to its profile folder.",
    "original": "Pokud chcete pokračovat v importování údajů z jiného prohlížeče, udělte aplikace { -brand-short-name } přístup ke složce jejího profilu.",
    "text": "Pokud chcete pokračovat v importování údajů z jiného prohlížeče, udělte aplikaci { -brand-short-name } přístup ke složce jejího profilu.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "In the fallback variant, “udělte” needs the dative “aplikaci” instead of “aplikace”.",
@@ -1379,7 +1427,10 @@
     "id": 34599,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/migrationWizard.ftl/?string=286086",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1405,7 +1456,7 @@
    "text": "Otevřít nabídku ochrany soukromí",
    "full_original": ".aria-label = Otevře nabídku ochrany soukromí\n.title = Otevře nabídku ochrany soukromí",
    "full_text": ".aria-label = Otevřít nabídku ochrany soukromí\n.title = Otevřít nabídku ochrany soukromí",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed “Otevře” to the infinitive “Otevřít” to match the parallel string newtab-picture-widget-open-menu-button.",
@@ -1414,7 +1465,10 @@
     "id": 34600,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/newtab/newtab.ftl/?string=341152",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1438,7 +1492,7 @@
    "source": "Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.",
    "original": "Naskenujte QR kód a stáhněte si aplikaci { -brand-product-name } pro mobily. Po instalaci vyberte možnost \"Synchronizovat s mobilním telefonem\" a získejte přístup ke svým heslům, záložkám a dalším údajům na cestách.",
    "text": "Naskenujte QR kód a stáhněte si aplikaci { -brand-product-name } pro mobily. Po instalaci vyberte možnost \"Synchronizace s mobilem\" a získejte přístup ke svým heslům, záložkám a dalším údajům na cestách.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The quoted option should match the actual button label, which is translated as “Synchronizace s mobilem” (sync-to-mobile-button-label); updated in both variants.",
@@ -1447,7 +1501,10 @@
     "id": 34601,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/newtab/onboarding.ftl/?string=315341",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1471,7 +1528,7 @@
    "source": "{$visits ->} [0] No [one] Yes, once [other] Yes, { $visits } times",
    "original": "Ano, { $visits } krát",
    "text": "Ano, { $visits }krát",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "In Czech a number and \"krát\" are written together (e.g. 5krát); the space before \"krát\" is removed in both plural forms.",
@@ -1480,7 +1537,10 @@
     "id": 34602,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/pageInfo.ftl/?string=195990",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1506,7 +1566,7 @@
    "text": "Připnout na hlavní panel",
    "full_original": ".label = Připnout na lištu",
    "full_text": ".label = Připnout na hlavní panel",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The Windows taskbar is officially \"hlavní panel\", which the same feature uses elsewhere; \"lišta\" is replaced for consistency.",
@@ -1515,7 +1575,10 @@
     "id": 34603,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/browserIcon.ftl/?string=337077",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1541,8 +1604,8 @@
    "text": "Získat návrhy z webu související s vaším vyhledáváním.",
    "full_original": ".description = Získat návrhy z webu souvisejícím s vaším vyhledáváním.\n.label = Návrhy od aplikace { -brand-short-name }",
    "full_text": ".description = Získat návrhy z webu související s vaším vyhledáváním.\n.label = Návrhy od aplikace { -brand-short-name }",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"souvisejícím\" does not agree with \"návrhy\"; changed to \"související\".",
    "pontoon_pk": 11600803,
@@ -1550,7 +1613,11 @@
     "id": 34607,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "addressbar-locbar-suggest-all-option-2 @ browser/browser/preferences/preferences.ftl — pontoon-rejected (2026-12-24): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=328019",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-23",
@@ -1576,7 +1643,7 @@
    "text": "b",
    "full_original": ".accesskey = b\n.label = Spravovat bezpečností zařízení",
    "full_text": ".accesskey = b\n.label = Spravovat bezpečnostní zařízení",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"bezpečností\" is the noun's instrumental; the adjective \"bezpečnostní\" is needed.",
@@ -1585,7 +1652,10 @@
     "id": 34608,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=330873",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1609,7 +1679,7 @@
    "source": "Custom Homepage",
    "original": "Vlastní domovskou stránku",
    "text": "Vlastní domovská stránka",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This is a heading, so it should be in the nominative: \"Vlastní domovská stránka\".",
@@ -1618,7 +1688,10 @@
     "id": 34605,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=325300",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1644,7 +1717,7 @@
    "text": "Nové panely",
    "full_original": ".label = V novém panelu",
    "full_text": ".label = Nové panely",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This label pairs with \"Nová okna\" (New windows), so it is changed to the matching noun phrase \"Nové panely\".",
@@ -1653,7 +1726,10 @@
     "id": 34604,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=338591",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1677,7 +1753,7 @@
    "source": "Only use your default DNS resolver if there is a problem with secure DNS",
    "original": "Výchozí překladač DNS se použijte jen v případě problému se zabezpečeným DNS",
    "text": "Výchozí překladač DNS se použije jen v případě problému se zabezpečeným DNS",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"se použijte\" is an imperative and ungrammatical here; changed to \"se použije\".",
@@ -1686,7 +1762,10 @@
     "id": 34609,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=278572",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1712,7 +1791,7 @@
    "text": "Pozor! Některé stránky nemusí fungovat podle očekávání.",
    "full_original": ".heading = Pozor! Některé stránky nemusí fungovat podle očekávání.\n.message = Některé webové stránky zabudovávají sledovače do svých funkcí nebo obsahu. Když je { -brand-short-name } zablokuje, web vypadá nefunkčně. Zkuste použít „Opravit problém s webem“ nebo na daném webu vypnout ochranu proti sledování.",
    "full_text": ".heading = Pozor! Některé stránky nemusí fungovat podle očekávání.\n.message = Některé webové stránky zabudovávají sledovače do svých funkcí nebo obsahu. Když je { -brand-short-name } zablokuje, web vypadá nefunkčně. Zkuste použít „Opravit problém se stránkou“ nebo na daném webu vypnout ochranu proti sledování.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The quoted label should match the button it refers to, which is translated as \"Opravit problém se stránkou\" (trustpanel-fix-site-issue-button).",
@@ -1721,7 +1800,10 @@
     "id": 34610,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=330923",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1747,7 +1829,7 @@
    "text": "Návrhy vyhledávání se nebudou v adresním řádku zobrazovat, protože jste aplikaci { -brand-short-name } nastavili, aby si nikdy nepamatovala historii.",
    "full_original": ".message = Návrhy vyhledávání se nebudou adresním řádku zobrazovat, protože jste aplikaci { -brand-short-name } nastavili, aby si nikdy nepamatovala historii.",
    "full_text": ".message = Návrhy vyhledávání se nebudou v adresním řádku zobrazovat, protože jste aplikaci { -brand-short-name } nastavili, aby si nikdy nepamatovala historii.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing preposition \"v\" before \"adresním řádku\" in both variants.",
@@ -1756,7 +1838,10 @@
     "id": 34606,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=327715",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1782,7 +1867,7 @@
    "text": "Cookies třetích stran se používají k tomu, aby vás sledovaly na různých webových stránkách.",
    "full_original": ".description = Cookies třetích stran se používají k tomu, aby vás sledovali na různých webových stránkách.\n.label = Cookies třetích stran jsou povoleny",
    "full_text": ".description = Cookies třetích stran se používají k tomu, aby vás sledovaly na různých webových stránkách.\n.label = Cookies třetích stran jsou povoleny",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The participle should agree with \"cookies\": \"sledovaly\" instead of \"sledovali\".",
@@ -1791,7 +1876,10 @@
     "id": 34611,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/preferences/preferences.ftl/?string=330940",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1817,7 +1905,7 @@
    "text": "Použít avatar s kladívkem",
    "full_original": ".tooltiptext = Použít avataru s kladívkem",
    "full_text": ".tooltiptext = Použít avatar s kladívkem",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Wrong case: \"Použít\" takes the accusative \"avatar\", as in the sibling tooltips.",
@@ -1826,7 +1914,10 @@
     "id": 34612,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/profiles.ftl/?string=323205",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1852,7 +1943,7 @@
    "text": "Zobrazit úniky dat známé { -monitor-brand-short-name(case: \"dat\") }",
    "full_original": ".title = Zobrazit uniky dat známé { -monitor-brand-short-name(case: \"dat\") }",
    "full_text": ".title = Zobrazit úniky dat známé { -monitor-brand-short-name(case: \"dat\") }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"uniky\" should be \"úniky\".",
@@ -1861,7 +1952,10 @@
     "id": 34613,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/protections.ftl/?string=210209",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1885,7 +1979,7 @@
    "source": "Turn off Cookie Banner Blocker for { $host }?",
    "original": "Vypnout blokování lišť cookie pro { $host }?",
    "text": "Vypnout blokování lišt cookie pro { $host }?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The genitive plural of \"lišta\" is \"lišt\", which is also the form used in the panel header.",
@@ -1894,7 +1988,10 @@
     "id": 34614,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/protectionsPanel.ftl/?string=286076",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1918,7 +2015,7 @@
    "source": "Learn more about deceptive sites and phishing at <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
    "original": "Zjistěte více o podvodných stránkách a phishingu na <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Zjistěte více ochraně proti phishingu a malwaru v aplikaci { -brand-short-name } na <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
    "text": "Zjistěte více o podvodných stránkách a phishingu na <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Zjistěte více o ochraně proti phishingu a malwaru v aplikaci { -brand-short-name } na <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing preposition \"o\" before \"ochraně\" in both variants, as in the parallel malware string.",
@@ -1927,7 +2024,10 @@
     "id": 34615,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/safebrowsing/blockedSite.ftl/?string=197170",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1951,7 +2051,7 @@
    "source": "Learn more about harmful and unwanted software at <a data-l10n-name='learn_more_link'>Unwanted Software Policy</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
    "original": "Zjistěte více o škodlivém a nežádoucím softwaru na stránce <a data-l10n-name='learn_more_link'>Unwanted Software Policy</a>. Zjistěte více ochraně proti phishingu a malwaru v aplikaci { -brand-short-name } na <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
    "text": "Zjistěte více o škodlivém a nežádoucím softwaru na stránce <a data-l10n-name='learn_more_link'>Unwanted Software Policy</a>. Zjistěte více o ochraně proti phishingu a malwaru v aplikaci { -brand-short-name } na <a data-l10n-name='firefox_support'>support.mozilla.org</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing preposition \"o\" before \"ochraně\" in both variants.",
@@ -1960,7 +2060,10 @@
     "id": 34616,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/safebrowsing/blockedSite.ftl/?string=197157",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1984,7 +2087,7 @@
    "source": "Please enter a URL.",
    "original": "Zadajte adresu URL.",
    "text": "Zadejte adresu URL.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Zadajte\" is the Slovak form; the Czech form is \"Zadejte\".",
@@ -1993,7 +2096,10 @@
     "id": 34617,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/search.ftl/?string=318948",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2019,7 +2125,7 @@
    "text": "Změnit velikost postranní lišty",
    "full_original": ".aria-label = Změnit velikosti postranní lišty",
    "full_text": ".aria-label = Změnit velikost postranní lišty",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Wrong form: this should be the accusative singular \"velikost\", as in \"Změnit velikost panelů\" elsewhere.",
@@ -2028,7 +2134,10 @@
     "id": 34618,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/sidebar.ftl/?string=336234",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2054,7 +2163,7 @@
    "text": "Blokována těžba kryptoměn",
    "full_original": ".title = Blokována těžba kryproměn",
    "full_text": ".title = Blokována těžba kryptoměn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"kryproměn\" corrected to \"kryptoměn\", as used elsewhere for cryptominers.",
@@ -2063,7 +2172,10 @@
     "id": 34619,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/siteProtections.ftl/?string=282396",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2089,7 +2201,7 @@
    "text": "Cookies třetích stran neblokovány",
    "full_original": ".title = Cookies třetích stan neblokovány",
    "full_text": ".title = Cookies třetích stran neblokovány",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"stan\" corrected to \"stran\" (third parties), matching the blocking variant in the same file.",
@@ -2098,7 +2210,10 @@
     "id": 34620,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/siteProtections.ftl/?string=282392",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2124,7 +2239,7 @@
    "text": "Šedá",
    "full_original": "Šedivý\n.title = Šedivý",
    "full_text": "Šedá\n.title = Šedá",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The other colour names in this selector are feminine (Modrá, Zelená, Červená…); changed \"Šedivý\" to \"Šedá\" to match, as also used in profiles.ftl.",
@@ -2133,7 +2248,10 @@
     "id": 34621,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/tabbrowser.ftl/?string=315120",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2157,7 +2275,7 @@
    "source": "Do you want this document to be your new home page?",
    "original": "Chcete nastavit tento dokument jako novou domovskou stánku?",
    "text": "Chcete nastavit tento dokument jako novou domovskou stránku?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"stánku\" corrected to \"stránku\" (home page).",
@@ -2166,7 +2284,10 @@
     "id": 34622,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/toolbarDropHandler.ftl/?string=316756",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2190,7 +2311,7 @@
    "source": "Allow { $origin } to use your camera and microphone?",
    "original": "Chcete serveru { $origin } povolit používat vaší webkameru a mikrofon?",
    "text": "Chcete serveru { $origin } povolit používat vaši webkameru a mikrofon?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Grammar: the accusative form \"vaši webkameru\" is required after \"používat\", as neighbouring strings write \"používat vaši kameru\".",
@@ -2199,7 +2320,10 @@
     "id": 34623,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/browser/browser/webrtcIndicator.ftl/?string=262170",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2223,7 +2347,7 @@
    "source": "{ $name } — CSS Animation",
    "original": "{ $name } - CSS Animace",
    "text": "{ $name } — CSS animace",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Replaced the hyphen with an em dash as in the source, and lowercased \"animace\" since it is a common noun mid-phrase.",
@@ -2232,7 +2356,10 @@
     "id": 34624,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/animation-inspector.ftl/?string=345961",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2256,7 +2383,7 @@
    "source": "{ $name } — CSS Transition",
    "original": "{ $name } - CSS Přechod",
    "text": "{ $name } — CSS přechod",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Replaced the hyphen with an em dash as in the source, and lowercased \"přechod\" since it is a common noun mid-phrase.",
@@ -2265,7 +2392,10 @@
     "id": 34625,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/animation-inspector.ftl/?string=345962",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2291,7 +2421,7 @@
    "source": "{ $name } — Script Animation",
    "original": "{ $name } - Skript animace",
    "text": "{ $name } — Skriptovaná animace",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Skript animace\" reads as \"the animation's script\"; changed to \"Skriptovaná animace\" (an animation created by script). The hyphen is also replaced with an em dash as in the source.",
@@ -2300,7 +2430,10 @@
     "id": 34626,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/animation-inspector.ftl/?string=345963",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2324,7 +2457,7 @@
    "source": "Box Model Properties",
    "original": "Vlastnosti box modelu",
    "text": "Vlastnosti modelu boxu",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The panel title translates \"Box Model\" as \"Model boxu\"; changed the half-English \"box modelu\" to \"modelu boxu\" for consistency.",
@@ -2333,7 +2466,10 @@
     "id": 34627,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/boxmodel.ftl/?string=345511",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2357,7 +2493,7 @@
    "source": "Filter DOM Panel",
    "original": "Filtr DOM Panel",
    "text": "Filtrovat DOM panel",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Filtr DOM Panel\" is an uninflected noun stack; changed to the verb form \"Filtrovat DOM panel\", like other filter placeholders (\"Filtrovat styly\").",
@@ -2366,7 +2502,10 @@
     "id": 34628,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/dom.properties/?string=152039",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2390,8 +2529,8 @@
    "source": "Request bodies are not included.",
    "original": "Těla požadavků nejsou zahrnuty.",
    "text": "Těla požadavků nejsou zahrnuta.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"Těla\" is neuter plural, so the participle should be \"zahrnuta\", not \"zahrnuty\".",
    "pontoon_pk": 12705955,
@@ -2399,7 +2538,10 @@
     "id": 34630,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/har.properties/?string=77138",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2423,8 +2565,8 @@
    "source": "Response bodies are not included.",
    "original": "Těla odpovědí nejsou zahrnuty.",
    "text": "Těla odpovědí nejsou zahrnuta.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"Těla\" is neuter plural, so the participle should be \"zahrnuta\", not \"zahrnuty\".",
    "pontoon_pk": 12705954,
@@ -2432,7 +2574,10 @@
     "id": 34629,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/har.properties/?string=77137",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2456,8 +2601,8 @@
    "source": "Toggle Flexbox Highlighter",
    "original": "Přepnout zvýrazněný Flexboxu",
    "text": "Přepnout zvýrazňovač Flexboxu",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"zvýrazněný\" is an adjective, which leaves the phrase without a noun. I replaced it with \"zvýrazňovač\", matching \"Přepnout zvýrazňovač mřížky\" for the grid highlighter.",
    "pontoon_pk": 12705956,
@@ -2465,7 +2610,10 @@
     "id": 34631,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/layout.properties/?string=195257",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2489,8 +2637,8 @@
    "source": "No matches.",
    "original": "Žádná shody.",
    "text": "Žádné shody.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"shody\" is plural, so the determiner should be \"Žádné\".",
    "pontoon_pk": 12705957,
@@ -2498,7 +2646,10 @@
     "id": 34632,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/memory.properties/?string=152165",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2522,8 +2673,8 @@
    "source": "No matching style sheet has been found.",
    "original": "Nebyly nalezeny žádná odpovídající kaskádové styly.",
    "text": "Nebyly nalezeny žádné odpovídající kaskádové styly.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"styly\" is masculine inanimate plural, so the determiner should be \"žádné\".",
    "pontoon_pk": 12705958,
@@ -2531,7 +2682,10 @@
     "id": 34633,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/styleeditor.ftl/?string=244508",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2557,8 +2711,8 @@
    "text": "Nastavit aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.",
    "full_original": ".title = Nastavení aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.",
    "full_text": ".title = Nastavit aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The noun \"Nastavení\" cannot take the accusative \"hodnotu\". I changed it to the infinitive \"Nastavit\", like the neighbouring tooltips (\"Upravit\", \"Obnovit\").",
    "pontoon_pk": 12705959,
@@ -2566,7 +2720,10 @@
     "id": 34634,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/toolbox-options.ftl/?string=336583",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2590,8 +2747,8 @@
    "source": "This button is only available on pages with several iframes",
    "original": "Toto tlačítko je dostupné jen nastánkách s několika iframy",
    "text": "Toto tlačítko je dostupné jen na stránkách s několika iframy",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Typo: \"nastánkách\" is missing a space and the letter \"r\"; it should read \"na stránkách\".",
    "pontoon_pk": 12705960,
@@ -2599,7 +2756,10 @@
     "id": 34635,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/client/toolbox.properties/?string=178947",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2623,8 +2783,8 @@
    "source": "Form elements should have a visible text label.",
    "original": "Prvky formuláře by měli mít viditelný textový štítek.",
    "text": "Prvky formuláře by měly mít viditelný textový štítek.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"Prvky\" is masculine inanimate, so the participle should be \"měly\", as in the parallel Fluent string.",
    "pontoon_pk": 12705961,
@@ -2632,7 +2792,10 @@
     "id": 34636,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/shared/accessibility.properties/?string=200242",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2656,8 +2819,8 @@
    "source": "console.clear() was prevented due to “Persist Logs”",
    "original": "Volání console.clear() bylo znemožněno kvůli zapnuté funkci “Protokol natvralo”",
    "text": "Volání console.clear() bylo znemožněno kvůli zapnuté funkci “Protokol natrvalo”",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Typo: “natvralo” should be “natrvalo”, matching the menu label “Protokol natrvalo” that this message refers to.",
    "pontoon_pk": 12705962,
@@ -2665,7 +2828,10 @@
     "id": 34637,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/devtools/shared/webconsole.properties/?string=332125",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2689,8 +2855,8 @@
    "source": "An invalid form control is not focusable.",
    "original": "Neplatný ovládací prvek formuláře není možné dosáhnout klávesnicí.",
    "text": "Neplatného ovládacího prvku formuláře není možné dosáhnout klávesnicí.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "“není možné dosáhnout” takes the genitive, so the noun phrase is changed to “Neplatného ovládacího prvku formuláře”.",
    "pontoon_pk": 12705965,
@@ -2698,7 +2864,10 @@
     "id": 34640,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/chrome/dom/dom.properties/?string=288377",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2722,8 +2891,8 @@
    "source": "The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘rs‘ parameter of the ‘Encryption‘ header must be between %2$S and 2^36-31, or omitted entirely. See https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 for more information.",
    "original": "ServiceWorker pro rozsah ‘%1$S’ nedokázal dešifrovat push zprávu. Paramter ‘rs‘ v hlavičce ‘Encryption‘ musí být mezi %2$S a 2^36-31, nebo vynechán. Pro více informací si přečtěte https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 .",
    "text": "ServiceWorker pro rozsah ‘%1$S’ nedokázal dešifrovat push zprávu. Parametr ‘rs‘ v hlavičce ‘Encryption‘ musí být mezi %2$S a 2^36-31, nebo vynechán. Pro více informací si přečtěte https://tools.ietf.org/html/draft-ietf-httpbis-encryption-encoding-02#section-3.1 .",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Spelling: “Paramter” corrected to “Parametr”.",
    "pontoon_pk": 12705964,
@@ -2731,7 +2900,10 @@
     "id": 34639,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/chrome/dom/dom.properties/?string=159764",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2755,8 +2927,8 @@
    "source": "Failed to register/update a ServiceWorker for scope ‘%S’: Storage access is restricted in this context due to user settings or private browsing mode.",
    "original": "Registrace/aktualizace ServiceWorkeru pro rozsah „%S“ se nezdařila: přístup k úložišti je v tomto kontextu omezený uživatelským nastavením nebo režim anonymního prohlížení.",
    "text": "Registrace/aktualizace ServiceWorkeru pro rozsah „%S“ se nezdařila: přístup k úložišti je v tomto kontextu omezený uživatelským nastavením nebo režimem anonymního prohlížení.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "“omezený” governs the instrumental, so the second conjunct should be “režimem”, not “režim”.",
    "pontoon_pk": 12705963,
@@ -2764,7 +2936,10 @@
     "id": 34638,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/chrome/dom/dom.properties/?string=174668",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2788,8 +2963,8 @@
    "source": "Reporting Header: ignoring duplicated group named “%S”.",
    "original": "Hlavička hlášení: ignoruje se duplicitní skupinu s názvem “%S”.",
    "text": "Hlavička hlášení: ignoruje se duplicitní skupina s názvem “%S”.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "With “ignoruje se” the noun must be nominative: “duplicitní skupina”.",
    "pontoon_pk": 12705966,
@@ -2797,7 +2972,10 @@
     "id": 34641,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/chrome/security/security.properties/?string=193361",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2821,8 +2999,8 @@
    "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using a hash ('sha256-{ $hash }') or a nonce.",
    "original": "Content-Security-Policy: (Politika Report-Only) Nastavení stránky by zablokovalo spuštění inline skriptu ({ $effectiveDirective }), protože porušuje následující směrnici: “{ $directive }”. Zvažte použití hashe ('sha256-{ $hash }') nebo nonce.",
    "text": "Content-Security-Policy: (Politika Report-Only) Nastavení stránky by zablokovalo spuštění inline skriptu ({ $effectiveDirective }), protože porušuje následující direktivu: “{ $directive }”. Zvažte použití hashe ('sha256-{ $hash }') nebo nonce.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The CSP term “directive” is translated as “direktiva” throughout this file; “směrnici” changed to “direktivu”.",
    "pontoon_pk": 12705967,
@@ -2830,7 +3008,10 @@
     "id": 34642,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/csp.ftl/?string=347887",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2854,8 +3035,8 @@
    "source": "OffscreenCanvas.toBlob() is deprecated. Use OffscreenCanvas.convertToBlob() instead.",
    "original": "OffscreenCanvas.toBlob() je zastaralé. Použijte místo toho OffscreenCanvas.convertToBlob() .",
    "text": "OffscreenCanvas.toBlob() je zastaralé. Použijte místo toho OffscreenCanvas.convertToBlob().",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Removed the stray space before the final period.",
    "pontoon_pk": 12705968,
@@ -2863,7 +3044,10 @@
     "id": 34643,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/deprecations.ftl/?string=347589",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2887,8 +3071,8 @@
    "source": "This page is in Almost Standards Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.",
    "original": "Tato stránka je v režimu Almost Standards. Rozložení stránky může být ovlivněno. Pro režim standardů použijte “<!DOCTYPE html>”.",
    "text": "Tato stránka je v režimu téměř platných standardů. Rozložení stránky může být ovlivněno. Pro režim standardů použijte “<!DOCTYPE html>”.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The mode name was left in English; the short version of this message uses “Režim téměř platných standardů”, so this now matches.",
    "pontoon_pk": 12705969,
@@ -2896,7 +3080,10 @@
     "id": 34644,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/htmlparser.ftl/?string=347728",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2920,8 +3107,8 @@
    "source": "Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.",
    "original": "Animace ’background-color’ nelze spustit v kompozitoru s klíčovým rámcem ’current-color’.",
    "text": "Animace ‘background-color’ nelze spustit v kompozitoru s klíčovým rámcem ‘current-color’.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Both quoted names opened with a closing quote mark; the opening marks are changed to ‘ so the pairs are ‘…’ as in the source.",
    "pontoon_pk": 12705973,
@@ -2929,7 +3116,10 @@
     "id": 34648,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/layout.ftl/?string=348160",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2953,8 +3143,8 @@
    "source": "Transform animation cannot be run on the compositor because transform-related properties are overridden by !important rules",
    "original": "Animaci vlastnosti ‘transform‘ nelze spustit v kompozitoru, protože vlastnosti související s transformací jsou přepsány pravidly !important",
    "text": "Animaci vlastnosti „transform“ nelze spustit v kompozitoru, protože vlastnosti související s transformací jsou přepsány pravidly !important",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The quotes around 'transform' were a broken pair (opening mark used on both sides); replaced with Czech „…“ quotes.",
    "pontoon_pk": 12705972,
@@ -2962,7 +3152,10 @@
     "id": 34647,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/layout.ftl/?string=348157",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2986,8 +3179,8 @@
    "source": "When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html> element’s own values. Consider setting these properties on the :root CSS pseudo-class. For more information see “The Principal Writing Mode” in { $url }",
    "original": "Při vykreslování prvku <html> se použité hodnoty vlastností CSS ”writing-mode”, ”direction” a ”text-orientation” prvku <html> přebírají z vypočtených hodnot prvku <body>, nikoli z vlastních hodnot prvku <html>. Zvažte nastavení těchto vlastností na pseudotřídě CSS :root. Další informace naleznete v části ”The Principal Writing Mode” na adrese { $url }.",
    "text": "Při vykreslování prvku <html> se použité hodnoty vlastností CSS „writing-mode“, „direction“ a „text-orientation“ prvku <html> přebírají z vypočtených hodnot prvku <body>, nikoli z vlastních hodnot prvku <html>. Zvažte nastavení těchto vlastností na pseudotřídě CSS :root. Další informace naleznete v části „The Principal Writing Mode“ na adrese { $url }.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "All quoted terms used ” as both opening and closing mark; replaced with Czech „…“ quotes.",
    "pontoon_pk": 12705970,
@@ -2995,7 +3188,10 @@
     "id": 34645,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/layout.ftl/?string=348149",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3019,8 +3215,8 @@
    "source": "Scroll anchoring was disabled in a scroll container because of too many consecutive adjustments ({ $adjustments }) with too little total distance ({ $average } px average, { $total } px total).",
    "original": "Ukotvení rolování bylo v kontejneru procházení zakázáno kvůli příliš mnoha po sobě jdoucím úpravám ({ $adjustments }) s příliš malou celkovou vzdáleností ({ $average } px průměr, { $total } px celkem).",
    "text": "Ukotvení rolování bylo v kontejneru rolování zakázáno kvůli příliš mnoha po sobě jdoucím úpravám ({ $adjustments }) s příliš malou celkovou vzdáleností ({ $average } px průměr, { $total } px celkem).",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"Scroll container\" was translated as \"kontejneru procházení\" (browsing); changed to \"kontejneru rolování\" to match \"Ukotvení rolování\" in the same sentence.",
    "pontoon_pk": 12705971,
@@ -3028,7 +3224,10 @@
     "id": 34646,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/layout.ftl/?string=348150",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3052,8 +3251,8 @@
    "source": "XSLT Stylesheet (possibly) contains a recursion.",
    "original": "XSLT stylu obsahuje (pravděpodobně) rekurzi.",
    "text": "XSLT styl obsahuje (pravděpodobně) rekurzi.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The subject was in the genitive (\"stylu\"); changed to the nominative \"styl\".",
    "pontoon_pk": 12705974,
@@ -3061,7 +3260,10 @@
     "id": 34649,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/dom/dom/xslt.ftl/?string=317646",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3085,8 +3287,8 @@
    "source": "Client’s SSL session ID not found in server’s session cache.",
    "original": "Identifikace klientovi relace protokolu SSL nebyla nalezena v mezipaměti serveru.",
    "text": "Identifikace klientské relace protokolu SSL nebyla nalezena v mezipaměti serveru.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"klientovi\" is a dative form and cannot modify \"relace\"; replaced with the adjective \"klientské\".",
    "pontoon_pk": 12705975,
@@ -3094,7 +3296,10 @@
     "id": 34650,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=70906",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3118,8 +3323,8 @@
    "source": "No sync logs have been recorded.",
    "original": "Nebyly zaznamenány žádné záznamy synchronizace.",
    "text": "Nebyly zaznamenány žádné protokoly synchronizace.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Sync logs are called \"protokoly synchronizace\" elsewhere on this page (title, clear button); this also removes the repetition \"zaznamenány žádné záznamy\".",
    "pontoon_pk": 12705976,
@@ -3127,7 +3332,10 @@
     "id": 34651,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/services/aboutSyncLog.ftl/?string=339332",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3153,8 +3361,8 @@
    "text": "Fialková",
    "full_original": ".label = Fialová",
    "full_text": ".label = Fialková",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The Purple colour is also translated \"Fialová\", so two different colours had the same label; changed Violet to \"Fialková\" to distinguish them.",
    "pontoon_pk": 12705977,
@@ -3162,7 +3370,10 @@
     "id": 34652,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/global/contextual-identity.ftl/?string=335284",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3188,8 +3399,8 @@
    "text": "Profil: „{ $name }“ — Cesta: „{ $path }“",
    "full_original": ".tooltiptext = Profil: „{ $name }“ - Cesta: „{ $path }“",
    "full_text": ".tooltiptext = Profil: „{ $name }“ — Cesta: „{ $path }“",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "A hyphen was used where the source has an em dash; replaced with an em dash.",
    "pontoon_pk": 12705978,
@@ -3197,7 +3408,10 @@
     "id": 34653,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=348120",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3221,8 +3435,8 @@
    "source": "Your organization requires that you have a Primary Password set in order to save logins and passwords.",
    "original": "Vaše organizace vyžaduje, abyste měli nastavené primární heslo, abyste mohli ukládat přihlašovací jména a hesla.",
    "text": "Vaše organizace vyžaduje, abyste měli nastavené hlavní heslo, abyste mohli ukládat přihlašovací jména a hesla.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Primary Password is translated \"hlavní heslo\" everywhere else in this file and in passwordmgr.ftl; aligned this string.",
    "pontoon_pk": 12705979,
@@ -3230,7 +3444,10 @@
     "id": 34654,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/cs/firefox/toolkit/toolkit/preferences/preferences.ftl/?string=301107",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

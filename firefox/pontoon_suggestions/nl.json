@@ -305,7 +305,7 @@
    "source": "{$maxUrls ->} [one] You can watch up to { $maxUrls } page. Delete it to add another. [other] You can watch up to { $maxUrls } pages. Delete one to add another.",
    "original": "U kunt maximaal { $maxUrls } pagina’s bekijken. Verwijder er een om een andere toe te voegen.",
    "text": "U kunt maximaal { $maxUrls } pagina’s volgen. Verwijder er een om een andere toe te voegen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Watch' here means monitoring a page for changes; the rest of this feature uses 'volgen' (e.g. 'Voeg ten minste één pagina toe om te volgen'), while 'bekijken' means to view. Changed in both variants.",
@@ -314,7 +314,10 @@
     "id": 35226,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/aiWindow.ftl/?string=347435",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -338,7 +341,7 @@
    "source": "{$pageCount ->} [1] { -smart-window-brand-name } found a match on a page you’re watching. [other] { -smart-window-brand-name } found a match on pages you’re watching.",
    "original": "{ -smart-window-brand-name } heeft een overeenkomst gevonden op pagina’s die u bekijkt.",
    "text": "{ -smart-window-brand-name } heeft een overeenkomst gevonden op pagina’s die u volgt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Pages being monitored are described with 'volgen' elsewhere in this feature ('wordt nu gevolgd', 'Te volgen pagina’s'); 'bekijkt' suggests the user is looking at the page. Changed in all variants.",
@@ -347,7 +350,10 @@
     "id": 35225,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/aiWindow.ftl/?string=347379",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -371,7 +377,7 @@
    "source": "No tab groups to suggest right now. Check again later.",
    "original": "Er zijn nu geen tabbladengroepen om voor te stellen. Probeer het later opnieuw.",
    "text": "Er zijn nu geen tabbladgroepen om voor te stellen. Probeer het later opnieuw.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Other strings in the same panel (e.g. smartwindow-group-tabs-view-tab-groups, confirmation-hint-tab-group-saved) use 'tabbladgroepen'; aligned the compound form.",
@@ -380,7 +386,10 @@
     "id": 35227,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/autoTabGrouping.ftl/?string=341337",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -406,7 +415,7 @@
    "text": "P",
    "full_original": ".accesskey = P\n.label = Openen in nieuw Privévenster",
    "full_text": ".accesskey = P\n.label = Openen in nieuw privévenster",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Capitalised 'Privévenster' mid-label breaks sentence case; the identical label in places.ftl reads 'Openen in nieuw privévenster'.",
@@ -415,7 +424,10 @@
     "id": 35228,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/browserContext.ftl/?string=345261",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -439,7 +451,7 @@
    "source": "Get web notifications with { -brand-short-name } closed",
    "original": "Webnotificaties ontvangen met gesloten { -brand-short-name }",
    "text": "Webmeldingen ontvangen met gesloten { -brand-short-name }",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The body of this callout translates notifications as 'meldingen'; changed the title's 'Webnotificaties' to 'Webmeldingen' for consistency.",
@@ -448,7 +460,11 @@
     "id": 35229,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "closed-browser-notifications-callout-title @ browser/browser/featureCallout.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/featureCallout.ftl/?string=345278",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -472,7 +488,7 @@
    "source": "This may take a moment. You’ll see key points more quickly next time.",
    "original": "Dit kan even duren. U ziet de belangrijkste punten de volgende keer sneller.",
    "text": "Dit kan even duren. U ziet de hoofdpunten de volgende keer sneller.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The key points feature is called \"hoofdpunten\" in the other link-preview strings (header, settings, setup message); aligned this one.",
@@ -481,7 +497,11 @@
     "id": 35230,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "link-preview-first-time-setup-message @ browser/browser/genai.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/genai.ftl/?string=326082",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -505,7 +525,7 @@
    "source": "Make { -brand-product-name } your go-to browser and get more than 20 extra places to browse from after August 31.",
    "original": "Maak van { -brand-product-name } uw favoriete browser en ontvang meer dan 20 extra plaatsen om van te surfen na 31 augustus.",
    "text": "Maak van { -brand-product-name } uw favoriete browser en ontvang meer dan 20 extra locaties om van te surfen na 31 augustus.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "These VPN places are called \"locaties\" elsewhere in this file; replaced \"plaatsen\" for consistency.",
@@ -514,7 +534,10 @@
     "id": 35231,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/ipProtection.ftl/?string=337210",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -540,7 +563,7 @@
    "text": "Alles tonen",
    "full_original": ".label = Toon alles",
    "full_text": ".label = Alles tonen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Menu commands use the infinitive form; other \"Show all\" strings (pocket panel, about:config) use \"Alles tonen\".",
@@ -549,7 +572,10 @@
     "id": 35232,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/menubar.ftl/?string=219665",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -573,7 +599,7 @@
    "source": "Picture of the day · Wikimedia Commons",
    "original": "Afbeelding van de dag · Wikimedia Commons",
    "text": "Foto van de dag · Wikimedia Commons",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The rest of this widget (main header, preferences, toggle, menu) says \"Foto van de dag\"; aligned this header.",
@@ -582,7 +608,11 @@
     "id": 35233,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "newtab-picture-header @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/newtab/newtab.ftl/?string=336550",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -606,7 +636,7 @@
    "source": "Wikimedia Commons picture of the day",
    "original": "Wikimedia Commons-afbeelding van de dag",
    "text": "Wikimedia Commons-foto van de dag",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The rest of this widget says \"Foto van de dag\"; aligned the alt text.",
@@ -615,7 +645,11 @@
     "id": 35234,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "newtab-picture-image-alt @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/newtab/newtab.ftl/?string=336558",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -641,7 +675,7 @@
    "text": "{ $homeTeam } – { $awayTeam }, onderbroken",
    "full_original": ".aria-label = { $homeTeam } – { $awayTeam }, opgeschort",
    "full_text": ".aria-label = { $homeTeam } – { $awayTeam }, onderbroken",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The visible label for a suspended match is \"Onderbroken\"; the screen-reader label now uses the same word.",
@@ -650,7 +684,11 @@
     "id": 35236,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "newtab-sports-widget-match-aria-label-upcoming-suspended @ browser/browser/newtab/newtab.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/newtab/newtab.ftl/?string=334398",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -674,7 +712,7 @@
    "source": "Suspended",
    "original": "Onderbroken",
    "text": "Opgeschort",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Onderbroken\" means interrupted. The aria-label for the same suspended-match state in this widget uses \"opgeschort\", so this edit uses \"Opgeschort\" here too.",
@@ -683,7 +721,10 @@
     "id": 35235,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/newtab/newtab.ftl/?string=333393",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -709,7 +750,7 @@
    "text": "{ $extensionTitle }",
    "full_original": ".label = { $extensionTitle }\n.tooltiptext = { $extensionTitle }\nMachtiging benodigd",
    "full_text": ".label = { $extensionTitle }\n.tooltiptext = { $extensionTitle }\nToestemming nodig",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The same message is translated \"Toestemming nodig\" in origin-controls-state-when-clicked. This changes \"Machtiging benodigd\" to match.",
@@ -718,7 +759,11 @@
     "id": 35237,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "origin-controls-toolbar-button-permission-needed @ browser/browser/originControls.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; likely reason (inferred): The suggestion is identical to the original label and never changes the tooltip wording that the finding is about, so it fixed nothing.",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/originControls.ftl/?string=266374",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -744,7 +789,7 @@
    "text": "v",
    "full_original": ".accesskey = v\n.label = Tag verwijderen",
    "full_text": ".accesskey = v\n.label = Label verwijderen",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Bookmark tags are called \"Labels\" elsewhere in places (sort column and sort-by menu). This uses \"Label\" here too. The access key v is unaffected.",
@@ -753,7 +798,10 @@
     "id": 35238,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/places.ftl/?string=263121",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -777,7 +825,7 @@
    "source": "Define domains allowed to access Google Workspace.",
    "original": "Definieer domeinen die toegang hebben tot Google Workspace.",
    "text": "Domeinen definiëren die toegang hebben tot Google Workspace.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The other policy descriptions start with an infinitive, not an imperative. This changes \"Definieer domeinen\" to \"Domeinen definiëren\".",
@@ -786,7 +834,11 @@
     "id": 35239,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "policy-AllowedDomainsForApps @ browser/browser/policies/policies-descriptions.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/policies/policies-descriptions.ftl/?string=223101",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -810,8 +862,8 @@
    "source": "Define a list of external protocols that can be used from listed origins without prompting the user.",
    "original": "Definieer een lijst met externe protocollen die vanuit vermelde bronnen kunnen worden gebruikt zonder de gebruiker te vragen.",
    "text": "Een lijst met externe protocollen definiëren die vanuit vermelde bronnen kunnen worden gebruikt zonder de gebruiker te vragen.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The other policy descriptions start with an infinitive, not an imperative. This changes \"Definieer een lijst …\" to \"Een lijst … definiëren\".",
    "pontoon_pk": 12706579,
@@ -819,7 +871,10 @@
     "id": 35240,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/policies/policies-descriptions.ftl/?string=223467",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -843,8 +898,8 @@
    "source": "Disable PDF.js, the built-in PDF viewer in { -brand-short-name }.",
    "original": "PDF.js uitschakelen, de ingebouwde PDF-viewer in { -brand-short-name }.",
    "text": "PDF.js uitschakelen, de ingebouwde PDF-lezer in { -brand-short-name }.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The neighbouring policy-PDFjs description calls the built-in viewer \"PDF-lezer\". This uses the same term here.",
    "pontoon_pk": 12706580,
@@ -852,7 +907,10 @@
     "id": 35241,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190078",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -876,8 +934,8 @@
    "source": "Disable the Refresh { -brand-short-name } button in Troubleshooting Information (about:support) and on support.mozilla.org, as well as the prompt offering to refresh { -brand-short-name } when it hasn’t been used for a while.",
    "original": "De knop { -brand-short-name } opfrissen in Probleemoplossingsinformatie (about:support) en op support.mozilla.org uitschakelen, evenals de vraag om { -brand-short-name } te verversen wanneer het enige tijd niet is gebruikt.",
    "text": "De knop { -brand-short-name } opfrissen in Probleemoplossingsinformatie (about:support) en op support.mozilla.org uitschakelen, evenals de vraag om { -brand-short-name } op te frissen wanneer het enige tijd niet is gebruikt.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The feature is called \"opfrissen\" in the button name earlier in the same sentence. This changes \"te verversen\" to \"op te frissen\" to match.",
    "pontoon_pk": 12706581,
@@ -885,7 +943,10 @@
     "id": 35242,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/policies/policies-descriptions.ftl/?string=341510",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -911,8 +972,8 @@
    "text": "{ permissions-window2.style }",
    "full_original": ".style = { permissions-window2.style }\n.title = Toegestane websites - pop-ups en doorleidingen van derden",
    "full_text": ".style = { permissions-window2.style }\n.title = Websites met toestemming - pop-ups en omleidingen van derden",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "permissions-exceptions-popup-window2 uses \"Websites met toestemming\". Third-party redirects are called \"omleidingen\" elsewhere, for example in site-permissions-unblock-redirect. This title now uses both terms.",
    "pontoon_pk": 12706582,
@@ -920,7 +981,10 @@
     "id": 35243,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/preferences/permissions.ftl/?string=323398",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -944,8 +1008,8 @@
    "source": "Use the provider you select",
    "original": "De aanbieder die u selecteert gebruiken",
    "text": "De provider die u selecteert gebruiken",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "Uses \"provider\" instead of \"aanbieder\" for consistency with the other DNS-over-HTTPS strings, which use \"provider\".",
    "pontoon_pk": 12706583,
@@ -953,7 +1017,10 @@
     "id": 35244,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/preferences/preferences.ftl/?string=278590",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -979,8 +1046,8 @@
    "text": "Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.",
    "full_original": ".description = Altijd veilige DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
    "full_text": ".description = Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"secure DNS\" is translated \"beveiligde DNS\" in the other DoH strings (e.g. preferences-doh-default-desc); aligned here.",
    "pontoon_pk": 12706585,
@@ -988,7 +1055,10 @@
     "id": 35246,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/preferences/preferences.ftl/?string=330876",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1016,8 +1086,8 @@
    "text": "Beveiligde DNS gebruiken in regio’s waar deze beschikbaar is.",
    "full_original": ".description = Veilige DNS gebruiken in regio’s waar deze beschikbaar is.\n.label = Standaard bescherming",
    "full_text": ".description = Beveiligde DNS gebruiken in regio’s waar deze beschikbaar is.\n.label = Standaardbescherming",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"Standaard bescherming\" is a compound and should be written as one word; \"Veilige DNS\" changed to \"Beveiligde DNS\" as used in the other DoH strings.",
    "pontoon_pk": 12706584,
@@ -1025,7 +1095,10 @@
     "id": 35245,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/preferences/preferences.ftl/?string=330875",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1051,8 +1124,8 @@
    "text": "Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.",
    "full_original": ".description = Altijd veilige DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
    "full_text": ".description = Altijd beveiligde DNS gebruiken met controle over uw provider en terugvalgedrag.\n.label = Aangepast",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "\"secure DNS\" is translated \"beveiligde DNS\" in the other DoH strings (e.g. preferences-doh-default-desc); aligned here.",
    "pontoon_pk": 12706586,
@@ -1060,7 +1133,10 @@
     "id": 35247,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/nl/firefox/browser/browser/preferences/preferences.ftl/?string=331169",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 10 of 15,383 |
+| **Strings reviewed this run** | 19 of 15,402 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,28 +18,9 @@ Also for id: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (0)
 
-- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — "tidak lagi berpengaruh" means "no longer has an effect", which adds a sense of change the source does not have.
-    - Current: `tidak lagi berpengaruh`
-    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
-    - Suggest: `tidak berpengaruh apa pun`
-    - The en-US says the instruction "does not have any effect" outside the prolog. "tidak lagi" means "no longer" and implies it used to have an effect.
-- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used where the source and the locale convention use curly quotes.
-    - Current: `'{ $value }' untuk atribut '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ untuk atribut ‘{ $attribute }’`
-    - The en-US uses curly single quotes ‘ ’, and the locale convention is curly quotes. The target uses straight ASCII apostrophes.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes used where the source and the locale convention use curly quotes.
-    - Current: `'{ $value }' untuk atribut '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `‘{ $value }’ untuk atribut ‘{ $attribute }’`
-    - The en-US uses curly single quotes ‘ ’, and the locale convention is curly quotes. The target uses straight ASCII apostrophes.
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used where the source and the locale convention use curly quotes.
-    - Current: `'{ $value }'`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `‘{ $value }’`
-    - The en-US uses curly single quotes ‘ ’, and the locale convention is curly quotes. The target uses straight ASCII apostrophes.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -63,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 357 |
-| Strings | 15,383 |
-| Missing strings | 3,649 |
+| Files | 358 |
+| Strings | 15,402 |
+| Missing strings | 3,653 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 9 |
 | Files with no en-US counterpart | 0 |
@@ -82,15 +63,15 @@ _Nothing retired._
 
 ### Completeness
 
-**3,649 strings** are not translated yet, concentrated in:
+**3,653 strings** are not translated yet, concentrated in:
 
 - `browser/browser/newtab/newtab.ftl` — 524
 - `browser/browser/preferences/preferences.ftl` — 509
 - `browser/browser/aiWindow.ftl` — 197
 - `browser/browser/ipProtection.ftl` — 180
 - `browser/browser/newtab/onboarding.ftl` — 168
+- `browser/browser/browser.ftl` — 90
 - `toolkit/toolkit/pdfviewer/viewer.ftl` — 89
-- `browser/browser/browser.ftl` — 89
 - `browser/browser/newtab/asrouter.ftl` — 87
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 68
 - `toolkit/toolkit/about/aboutAddons.ftl` — 63
@@ -132,13 +113,13 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (436)
+## 3. Open findings (434)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 65 |
-| 2 | Wrong content (says something other than the English) | 219 |
+| 2 | Wrong content (says something other than the English) | 217 |
 | 3 | Degraded language (grammar, spelling, terminology) | 98 |
 | 4 | Cosmetic (typography, spacing) | 53 |
 
@@ -1090,11 +1071,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `Show market updates and more from our partners when you share search query data with { -vendor-short-name }. <a data-l10n-name="learn-more-link">Learn more</a>`
     - Suggest: `data kueri pencarian`
     - "query" is spelled "kueri" in Indonesian and elsewhere in this tree (e.g. login-list.aria-label in aboutLogins.ftl); "kuiri" is not a word.
-- `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — `default-browser-guidance-notification-body-instruction-win10` quotes “Browser web” but the string it names, `desktop-entry-generic-name`, reads “Peramban Web”
-    - Current: `Langkah ke-1: Buka Pengaturan > Aplikasi default Langkah ke-2: Gulir ke bawah ke “Browser web” Langkah ke-3: Pilih { -brand-short-name }`
-    - Source: `Step 1: Go to Settings > Default apps Step 2: Scroll down to “Web browser” Step 3: Select and choose { -brand-short-name }`
-    - Suggest: `Peramban Web`
-    - In the source this string quotes “Web browser”, which is exactly the value of `desktop-entry-generic-name` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `genai-chatbot-summarize-footer-provider-subtitle` — `browser/browser/genai.ftl` — `genai-chatbot-summarize-footer-provider-subtitle` quotes “Ringkas halaman” but the string it names, `genai-chatbot-summarize-button`, reads “Ringkas laman”
     - Current: `Buka chatbot AI Anda di bilah samping dan pilih "Ringkas halaman" di bagian bawah.`
     - Source: `Open your AI chatbot in the sidebar and choose “Summarize page” at the bottom.`
@@ -1103,11 +1079,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 - `genai-chatbot-summarize-sidebar-generic-subtitle` — `browser/browser/genai.ftl` — `genai-chatbot-summarize-sidebar-generic-subtitle` quotes “Ringkas Halaman” but the string it names, `genai-chatbot-summarize-button`, reads “Ringkas laman”
     - Current: `Klik kanan tombol kelip di bilah sisi dan pilih "Ringkas Halaman". Pertama kali dijalankan, Anda juga akan memilih suatu chatbot AI.`
     - Source: `Right-click the sparkles button in the sidebar and choose “Summarize Page”. The first time, you’ll also choose an AI chatbot.`
-    - Suggest: `Ringkas laman`
-    - In the source this string quotes “Summarize Page”, which is exactly the value of `genai-chatbot-summarize-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `genai-chatbot-summarize-sidebar-provider-subtitle` — `browser/browser/genai.ftl` — `genai-chatbot-summarize-sidebar-provider-subtitle` quotes “Ringkas Laman” but the string it names, `genai-chatbot-summarize-button`, reads “Ringkas laman”
-    - Current: `Klik kanan pada chatbot AI Anda di bilah samping dan pilih “Ringkas Laman”.`
-    - Source: `Right-click on your AI chatbot in the sidebar and choose “Summarize Page”.`
     - Suggest: `Ringkas laman`
     - In the source this string quotes “Summarize Page”, which is exactly the value of `genai-chatbot-summarize-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `menu-tools-edit-pdf` — `browser/browser/menubar.ftl` — Spelling error in the menu label.
@@ -1335,7 +1306,17 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `To browse the list of data collected by { -glean-brand-name } per application, please consult the <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Dictionary</a>.`
     - Suggest: `<a data-l10n-name="glean-dictionary-link">Kamus { -glean-brand-name }</a>`
     - The term reference expands immediately after "Dictionary" with no separator, producing the run-together string "DictionaryGlean"; the parallel string about-glean-about-data-explanation renders it as "{ -glean-brand-name } Kamus".
-- _…and 12 more; see `state/` for the full list._
+- `about-reader-custom-colors-background2` — `toolkit/toolkit/about/aboutReader.ftl` — Stray colon added to a color-picker label.
+    - Current: `.label = Latar Belakang:`
+    - Source: `label: Background title: Edit color`
+    - Suggest: `.label = Latar Belakang`
+    - None of the sibling labels in this group (Teks, Tautan yang dikunjungi, …) carry a colon, and the en-US source has none.
+- `intl-title` — `toolkit/toolkit/about/aboutSupport.ftl` — "Internationalization" rendered with the adjective "Internasional".
+    - Current: `intl-title = Pelokalan dan Internasional`
+    - Source: `Internationalization & Localization`
+    - Suggest: `intl-title = Internasionalisasi dan Pelokalan`
+    - The heading pairs two process nouns; "Internasional" is an adjective and does not name the counterpart of "Pelokalan".
+- _…and 10 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
@@ -1625,9 +1606,10 @@ _Nothing dismissed._
 
 _One line each in `locales/id/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `default-browser-guidance-notification-body-instruction-win10` — `browser/browser/defaultBrowserNotification.ftl` — auto-suggest (2026-12-23, string 6143bc0e): unreliable finding: The quoted label names an entry in Windows Settings, not a Firefox string, so it should match Windows' own Indonesian wording rather than desktop-entry-generic-name.
+- `genai-chatbot-summarize-sidebar-provider-subtitle` — `browser/browser/genai.ftl` — auto-suggest (2026-12-23, string d3671387): unreliable finding: The difference is only capitalization, and the text refers to a right-click menu entry rather than the button, so the intended target wording is unclear.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/id/dismissed.txt` brings the finding back now._
 

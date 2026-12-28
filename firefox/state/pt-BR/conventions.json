@@ -1,12 +1,12 @@
 {
  "_meta": {
   "locale": "pt-BR",
-  "prose_chunks": 19865,
-  "strings": 18940
+  "prose_chunks": 19983,
+  "strings": 19055
  },
  "apostrophe": {
   "straight": 116,
-  "typographic": 193
+  "typographic": 194
  },
  "dash": {
   "em": 59,
@@ -30,12 +30,12 @@
   "total": 10
  },
  "quotes": {
-  "curly-double": 842,
-  "curly-single": 176,
-  "straight-double": 31
+  "curly-double": 848,
+  "curly-single": 177,
+  "straight-double": 30
  },
  "register": {
   "formal": 0,
-  "informal": 1700
+  "informal": 1713
  }
 }

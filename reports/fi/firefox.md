@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 11 of 17,830 |
+| **Strings reviewed this run** | 19 of 17,849 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -44,9 +44,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 363 |
-| Strings | 17,830 |
-| Missing strings | 1,202 |
+| Files | 364 |
+| Strings | 17,849 |
+| Missing strings | 1,206 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 3 |
 | Files with no en-US counterpart | 0 |
@@ -63,12 +63,12 @@ _Nothing retired._
 
 ### Completeness
 
-**1,202 strings** are not translated yet, concentrated in:
+**1,206 strings** are not translated yet, concentrated in:
 
 - `browser/browser/aiWindow.ftl` — 196
 - `dom/chrome/dom/dom.properties` — 77
 - `toolkit/toolkit/about/aboutGlean.ftl` — 63
-- `browser/browser/browser.ftl` — 59
+- `browser/browser/browser.ftl` — 60
 - `dom/dom/csp.ftl` — 57
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 51
 - `browser/browser/newtab/newtab.ftl` — 50
@@ -130,12 +130,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (181)
+## 3. Open findings (177)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 106 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 102 |
 | 2 | Wrong content (says something other than the English) | 46 |
 | 3 | Degraded language (grammar, spelling, terminology) | 17 |
 | 4 | Cosmetic (typography, spacing) | 12 |
@@ -775,11 +775,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
     - Suggest: `poista seurannan suojaus käytöstä kyseisellä sivustolla`
     - “poistaa pois käytöstä” doubles the particle; the correct form is “poistaa käytöstä” (or “ottaa pois käytöstä”).
-- `sitedata-cookies-exceptions2` — `browser/browser/preferences/preferences.ftl` — Agreement error in “voivat aina tai ei koskaan käyttää”.
-    - Current: `mitkä verkkosivustot voivat aina tai ei koskaan käyttää evästeitä ja sivustotietoa`
-    - Source: `accesskey: x description: You can specify which websites are always or never allowed to use cookies and site data. label: Manage exceptions`
-    - Suggest: `mitkä verkkosivustot saavat aina käyttää evästeitä ja sivustotietoa ja mitkä eivät koskaan`
-    - The negative verb must agree with the plural subject (“eivät koskaan”), and it cannot share the positive auxiliary “voivat” as written.
 - `graph-week-summary` — `browser/browser/protections.ftl` — Doubled space between "esti" and the count in the singular variant.
     - Current: `{ -brand-short-name } esti  { $count } seuraimen viime viikon aikana`
     - Source: `{$count ->} [one] { -brand-short-name } blocked { $count } tracker over the past week [other] { -brand-short-name } blocked { $count } trackers over the past week`
@@ -885,16 +880,6 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `heading: Your colorway theme(s) were removed. message: { -brand-product-name } updated its colorways collection. We removed the old version(s) from your “Saved Themes” list. Get new versions on the add-ons site.`
     - Suggest: `“Tallennetut teemat” -listalta`
     - The source says “from your ‘Saved Themes’ list”; “lisalta” is not a Finnish word — the ablative of “lista” is “listalta”.
-- `mlmodel-addon-detail-used-by-label` — `toolkit/toolkit/about/aboutAddons.ftl` — “Used by” rendered as an active past participle “Käyttänyt” (has used).
-    - Current: `Käyttänyt`
-    - Source: `Used by`
-    - Suggest: `Käyttökohteet`
-    - The comment says this label introduces the extensions or features that use the model; “Käyttänyt” is the active participle “has used” and does not work as a section label for what uses the model.
-- `about-httpsonly-title-site-not-available` — `toolkit/toolkit/about/aboutHttpsOnlyError.ftl` — Missing verb/case agreement in the error page title.
-    - Current: `Suojattu sivusto ei saatavilla`
-    - Source: `Secure Site Not Available`
-    - Suggest: `Suojattua sivustoa ei ole saatavilla`
-    - A Finnish negative existential clause requires the negated verb “ei ole” and a partitive subject; “Suojattu sivusto ei saatavilla” is ungrammatical as written.
 - `about-reader-color-sepia-theme` — `toolkit/toolkit/about/aboutReader.ftl` — Compound-word error: “Seepia teema” written as two words.
     - Current: `Seepia teema`
     - Source: `(value): Sepia title: Sepia theme`
@@ -915,12 +900,11 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
     - Source: `{ -brand-short-name } stores information about your settings and preferences in your personal profile.`
     - Suggest: `henkilökohtaiseen profiiliisi`
     - "tallentaa … henkilökohtaiseen profiili-" requires the illative (profiiliisi) to agree with the illative adjective "henkilökohtaiseen"; "profiilisi" is nominative with a possessive suffix and does not agree.
-- `webext-perms-description-data-short-personalCommunications` — `toolkit/toolkit/global/extensionPermissions.ftl` — This list item is in the genitive case while every other short-form item in the list is nominative.
-    - Current: `henkilökohtaisen yhteydenpidon`
-    - Source: `personal communications`
-    - Suggest: `henkilökohtainen yhteydenpito`
-    - These short forms are joined with Intl.ListFormat into one list (see the section comment and webext-perms-description-data-some); mixing a genitive item into a list of nominatives produces an ungrammatical enumeration.
-- _…and 1 more; see `state/` for the full list._
+- `pdfjs-editor-comments-sidebar-title` — `toolkit/toolkit/pdfviewer/viewer.ftl` — The plural variant of the sidebar title uses the partitive singular "Kommenttia" where a nominative plural title is needed.
+    - Current: `Kommenttia`
+    - Source: `{$count ->} [one] Comment [other] Comments`
+    - Suggest: `Kommentit`
+    - The message is a panel heading ("Comments") with no number displayed; "Kommenttia" is a partitive form that only works after a numeral and reads ungrammatically as a standalone heading.
 
 ### E. Typography, punctuation & spacing
 
@@ -1051,9 +1035,13 @@ _Nothing dismissed._
 
 _One line each in `locales/fi/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (1)
+### Closed by the fixer (5)
 
+- `about-httpsonly-title-site-not-available` — `toolkit/toolkit/about/aboutHttpsOnlyError.ftl` — auto-suggest (2026-12-23, string 333439af): unreliable finding: Elliptical headline style omitting “ole” (e.g. “Sivu ei saatavilla”) is common in Finnish titles, so this is plausibly acceptable.
+- `mlmodel-addon-detail-used-by-label` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string 0179bec0): unreliable finding: The proposed replacement rewords the label; whether “Käyttänyt” is unacceptable as a label is a stylistic judgement that cannot be confirmed here.
+- `sitedata-cookies-exceptions2` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string 7853a7df): unreliable finding: The shortened “aina tai ei koskaan” (always or never) works as a fixed adverbial phrase and is understandable; fixing it would mean restructuring the sentence for style, not correcting a clear error.
 - `user-context-color-purple` — `toolkit/toolkit/global/contextual-identity.ftl` — auto-suggest (2026-11-30, string 7dd73be2): unreliable finding: Cannot confirm a separate 'violet' swatch exists with the same label; 'Violetti' is a valid rendering of Purple.
+- `webext-perms-description-data-short-personalCommunications` — `toolkit/toolkit/global/extensionPermissions.ftl` — auto-suggest (2026-12-23, string e57eb8ec): unreliable finding: The case used by the other list items and the surrounding sentence cannot be verified from this string alone.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/fi/dismissed.txt` brings the finding back now._
 

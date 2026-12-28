@@ -1102,7 +1102,7 @@
    "source": "If one profile or instance updates while another is still open, the open one can be left on an older version. Restarting keeps everything on the same version.",
    "original": "Если один профиль или инстанс обновляются, в то время как другой всё ещё открыт, открытый можно оставить в более старой версии. Перезапуск оставляет всё на той же версии.",
    "text": "Если один профиль или экземпляр обновляются, в то время как другой всё ещё открыт, открытый может остаться в более старой версии. Перезапуск оставляет всё на той же версии.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«можно оставить» implies the user is allowed to leave it on an old version; the source means it may end up there, so it now reads «может остаться». «инстанс» is replaced with «экземпляр», as used in restart-required-multiple-instances-question.",
@@ -1111,7 +1111,10 @@
     "id": 35484,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/aboutRestartRequired.ftl/?string=340816",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1135,7 +1138,7 @@
    "source": "I don’t use multiple profiles or instances. Why is this happening?",
    "original": "Я не использую несколько профилей или инстансов. Почему это происходит?",
    "text": "Я не использую несколько профилей или экземпляров. Почему это происходит?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The jargon «инстансов» is replaced with «экземпляров», matching restart-required-multiple-instances-question in the same file.",
@@ -1144,7 +1147,10 @@
     "id": 35485,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/aboutRestartRequired.ftl/?string=340817",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1170,7 +1176,7 @@
    "text": "Организовать вкладки",
    "full_original": ".label = Организуйте вкладки\n.tooltiptext = Организуйте вкладки",
    "full_text": ".label = Организовать вкладки\n.tooltiptext = Организовать вкладки",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Button commands in this file use the infinitive (e.g. «Создать все группы», «Разгруппировать вкладки»), so the label and tooltip now read «Организовать вкладки».",
@@ -1179,7 +1185,10 @@
     "id": 35486,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/autoTabGrouping.ftl/?string=341334",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1203,7 +1212,7 @@
    "source": "Removing cookies and site data might log you out of websites and clear shopping carts.",
    "original": "Удаление кук и данных сайтов может привести к разлогину на веб-сайтах и очищению корзины покупок.",
    "text": "Удаление кук и данных сайтов может привести к выходу из аккаунтов на веб-сайтах и очищению корзины покупок.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«разлогину» is slang; it is replaced with «выходу из аккаунтов», in line with the wording used in clearDataForSite.ftl.",
@@ -1212,7 +1221,10 @@
     "id": 35487,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/browser.ftl/?string=321687",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1240,7 +1252,7 @@
    "text": "Журнал чтения книг",
    "full_original": ".label = Журнал чтения книг\n.prompt = Сделать журнал чтения книг, который начинается с \"Гордости и предубеждения\" на странице 120 из 432 и заканчивая \"Хоббитом\" с 5 звездами. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оценивать прочитанные книги.",
    "full_text": ".label = Журнал чтения книг\n.prompt = Сделать журнал чтения книг, который начинается с «Гордости и предубеждения» на странице 120 из 432 и «Хоббита», прочитанного и оценённого на 5 звёзд. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оценивать прочитанные книги.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The source says The Hobbit is already finished and rated 5 stars, not that the log ends with it, and «начинается… заканчивая» did not agree. The clause now reads «и «Хоббита», прочитанного и оценённого на 5 звёзд», and the straight quotes are replaced with guillemets.",
@@ -1249,7 +1261,10 @@
     "id": 35490,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/customWidgets.ftl/?string=348362",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1273,7 +1288,7 @@
    "source": "Start with these examples, or write your own…",
    "original": "Начните с этих примеров, или напишите свои собственные…",
    "text": "Начните с этих примеров или напишите свои собственные…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Russian puts no comma before a single «или» joining two verbs. The edit removes the comma.",
@@ -1282,7 +1297,10 @@
     "id": 35488,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/customWidgets.ftl/?string=348357",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1308,7 +1326,7 @@
    "source": "Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”",
    "original": "Опишите, что он должен делать и показывать, например, \"Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги\".",
    "text": "Опишите, что он должен делать и показывать, например, «Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги».",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Replaced the straight double quotes with guillemets, the Russian quote convention used elsewhere in the locale.",
@@ -1317,7 +1335,10 @@
     "id": 35489,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/customWidgets.ftl/?string=348359",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1341,7 +1362,7 @@
    "source": "Remove another shortcut?",
    "original": "Удалить другой ярлык?",
    "text": "Удалить другое сочетание клавиш?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«ярлык» means a desktop or file shortcut. Elsewhere, keyboard shortcuts are translated as «сочетание клавиш», so this edit uses that term.",
@@ -1350,7 +1371,10 @@
     "id": 35492,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/customkeys.ftl/?string=336206",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1374,7 +1398,7 @@
    "source": "Any custom keyboard shortcuts you’ve created will be removed.",
    "original": "Все созданные вами ярлыки будут удалены.",
    "text": "Все созданные вами сочетания клавиш будут удалены.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«ярлыки» means desktop or file shortcuts. Elsewhere, keyboard shortcuts are «сочетания клавиш».",
@@ -1383,7 +1407,10 @@
     "id": 35493,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/customkeys.ftl/?string=336211",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1407,7 +1434,7 @@
    "source": "Shortcut for: { $keyLabel }",
    "original": "Ярлык для: { $keyLabel }",
    "text": "Сочетание клавиш для: { $keyLabel }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Ярлык» means a desktop or file shortcut. Elsewhere, keyboard shortcuts are «сочетание клавиш».",
@@ -1416,7 +1443,10 @@
     "id": 35491,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/customkeys.ftl/?string=336201",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1440,7 +1470,7 @@
    "source": "Blocked by Parental Controls",
    "original": "Заблокирована Родительским Контролем",
    "text": "Заблокирована Родительским контролем",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "In Russian Windows the feature is «Родительский контроль». Only the first word is capitalised.",
@@ -1449,7 +1479,10 @@
     "id": 35494,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/downloads.ftl/?string=343595",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1473,7 +1506,7 @@
    "source": "By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name=\"link1\">Terms of Service</a> and <a data-l10n-name=\"link2\">Privacy Policy</a>.",
    "original": "Выбирая Le Chat Mistral, вы соглашаетесь с <a data-l10n-name=\"link1\">Условиями использования</a> и  <a data-l10n-name=\"link2\">Политикой конфиденциальности</a> Mistral AI.",
    "text": "Выбирая Le Chat Mistral, вы соглашаетесь с <a data-l10n-name=\"link1\">Условиями использования</a> и <a data-l10n-name=\"link2\">Политикой конфиденциальности</a> Mistral AI.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed a stray double space before the Privacy Policy link.",
@@ -1482,7 +1515,10 @@
     "id": 35495,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/genai.ftl/?string=309355",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1508,7 +1544,7 @@
    "text": "д",
    "full_original": ".accesskey = д\n.label = Поделиться идеями или оставить отзыв",
    "full_text": ".accesskey = д\n.label = Поделиться идеями или оставить отзыв…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The source label ends with an ellipsis, which the translation dropped; the edit appends the ellipsis character.",
@@ -1517,7 +1553,10 @@
     "id": 35496,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/menubar.ftl/?string=242902",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1541,7 +1580,7 @@
    "source": "Show me how",
    "original": "Показать мне как",
    "text": "Показать мне, как",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "A comma is required before «как» introducing the dependent clause («Показать мне, как»).",
@@ -1550,7 +1589,10 @@
     "id": 35498,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/asrouter.ftl/?string=341733",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1574,7 +1616,7 @@
    "source": "{$sel_1 ->} [macos] Make it your default and keep it in your Dock. [other] Get faster browsing and automatic privacy protection.",
    "original": "Получите более быстрый веб-сёрфинг и автоматическую защиту приватности.",
    "text": "Получите более быстрый веб-сёрфинг и автоматическую защиту приватности.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The macOS variant was missing the final period present in the source and in the other variant; the edit adds it.",
@@ -1583,7 +1625,10 @@
     "id": 35497,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/asrouter.ftl/?string=336041",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1609,7 +1654,7 @@
    "text": "Мошенничество или обман",
    "full_original": ".label = Скам или мошенничество",
    "full_text": ".label = Мошенничество или обман",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Скам» is internet slang and doesn't fit the neutral UI tone; replaced with «Мошенничество или обман».",
@@ -1618,7 +1663,10 @@
     "id": 35503,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/newtab.ftl/?string=344168",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1642,7 +1690,7 @@
    "source": "You have not followed any topics yet.",
    "original": "Вы пока не отслеживаете ни одну тему.",
    "text": "Вы пока не отслеживаете ни одной темы.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "After a negated verb with «ни одна», the genitive is the standard form: «ни одной темы».",
@@ -1651,7 +1699,10 @@
     "id": 35502,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/newtab.ftl/?string=315005",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1677,7 +1728,7 @@
    "text": "Теперь вы подписаны на { $topic }.",
    "full_original": ".message = Теперь вы читаете { $topic }.",
    "full_text": ".message = Теперь вы подписаны на { $topic }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The follow/unfollow buttons and labels use «подписаться/отписаться», so this confirmation now says «подписаны на» instead of «читаете».",
@@ -1686,7 +1737,10 @@
     "id": 35504,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/newtab.ftl/?string=332496",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1712,7 +1766,7 @@
    "text": "В подписках — отписаться от: { $topic }",
    "full_original": ".aria-label = В подписках – отписаться от: { $topic }",
    "full_text": ".aria-label = В подписках — отписаться от: { $topic }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Replaced the en dash with an em dash, which is the punctuation dash used across the Russian localization.",
@@ -1721,7 +1775,10 @@
     "id": 35501,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/newtab.ftl/?string=333109",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1745,7 +1802,7 @@
    "source": "The image exceeded the file size limit of { $file_size }MB. Please try uploading a smaller file.",
    "original": "Размер файла изображения превысил лимит в { $file_size }МБ. Пожалуйста, попробуйте загрузить файл меньшего размера.",
    "text": "Размер файла изображения превысил лимит в { $file_size } МБ. Пожалуйста, попробуйте загрузить файл меньшего размера.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added a space between the file-size number and «МБ», as Russian typography requires.",
@@ -1754,7 +1811,10 @@
     "id": 35500,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/newtab.ftl/?string=315576",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1778,7 +1838,7 @@
    "source": "Custom widgets",
    "original": "Настраиваемые виджеты",
    "text": "Пользовательские виджеты",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Настраиваемые» means configurable. The neighbouring button and dialog strings for this feature use «пользовательские виджеты», so this heading now matches them.",
@@ -1787,7 +1847,10 @@
     "id": 35499,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/newtab.ftl/?string=348298",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1811,7 +1874,7 @@
    "source": "From quick reminders to daily to-dos, focus sessions to stretch breaks — stay on task and on time.",
    "original": "От быстрых напоминаний до ежедневных задач, от фокус-сессий до длительных перерывов - выполняйте задачи вовремя.",
    "text": "От быстрых напоминаний до ежедневных задач, от фокус-сессий до длительных перерывов — выполняйте задачи вовремя.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Replaced the hyphen used as a dash with an em dash, matching the source and the Russian convention.",
@@ -1820,7 +1883,10 @@
     "id": 35505,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/newtab.ftl/?string=322726",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1844,7 +1910,7 @@
    "source": "Automatically protect your passwords, bookmarks, and more in 1–2 minutes.",
    "original": "Автоматически защитите свои пароли, закладки и другое за 1-2 минуты.",
    "text": "Автоматически защитите свои пароли, закладки и другое за 1–2 минуты.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The numeric range now uses an en dash instead of a hyphen, as in the source.",
@@ -1853,7 +1919,10 @@
     "id": 35506,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/onboarding.ftl/?string=324107",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1877,7 +1946,7 @@
    "source": "Bookmarks, history, settings, and more",
    "original": "Закладки, история, настройки и многое другое",
    "text": "Закладки, журнал, настройки и многое другое",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Browser history is called «журнал» in the related backup confirmation string, so this list now uses it too.",
@@ -1886,7 +1955,10 @@
     "id": 35507,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/onboarding.ftl/?string=324120",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1910,7 +1982,7 @@
    "source": "Use { -brand-short-name } AI features",
    "original": "Используйте функции ИИ { -brand-short-name }",
    "text": "Использовать функции ИИ { -brand-short-name }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed the imperative to the infinitive so this option matches its paired option «Блокировать функции ИИ».",
@@ -1919,7 +1991,10 @@
     "id": 35508,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/newtab/onboarding.ftl/?string=345817",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1943,7 +2018,7 @@
    "source": "Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.",
    "original": "Настраивает интегрированную авторизацию для веб-сайтов, которые это поддерживают, и какие схемы HTTP-аутентификации отключены.",
    "text": "Настраивает интегрированную аутентификацию для веб-сайтов, которые это поддерживают, и какие схемы HTTP-аутентификации отключены.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«авторизацию» means authorization, but the source says authentication. Changed it to «аутентификацию» to match «HTTP-аутентификации» in the same sentence.",
@@ -1952,7 +2027,10 @@
     "id": 35509,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/policies/policies-descriptions.ftl/?string=345472",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1976,7 +2054,7 @@
    "source": "Enable the CNSA 2.0 ML-KEM-1024 key agreement for TLS.",
    "original": "Включить соглашение о ключе CNSA 2.0 ML-KEM-1024 для TLS.",
    "text": "Включить согласование ключей CNSA 2.0 ML-KEM-1024 для TLS.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«соглашение о ключе» reads as a contract. The crypto term is «согласование ключей», which the post-quantum key agreement policy already uses.",
@@ -1985,7 +2063,10 @@
     "id": 35510,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/policies/policies-descriptions.ftl/?string=337227",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2011,7 +2092,7 @@
    "text": "Выберите свой значок для панели задач, рабочего стола и меню «Пуск».",
    "full_original": ".description = Выберите свой значок для панели задач, рабочего экрана и меню «Пуск».\n.label = Значок браузера",
    "full_text": ".description = Выберите свой значок для панели задач, рабочего стола и меню «Пуск».\n.label = Значок браузера",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The Windows desktop is «рабочий стол» in Russian, and «рабочий экран» is the mobile home-screen term. Changed it to «рабочего стола».",
@@ -2020,7 +2101,10 @@
     "id": 35511,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/browserIcon.ftl/?string=337070",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2044,7 +2128,7 @@
    "source": "Add Engine",
    "original": "Добавить поисковик",
    "text": "Добавить поисковую систему",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«поисковик» is casual and doesn't match «поисковая система», which is used elsewhere. Changed it to «поисковую систему».",
@@ -2053,7 +2137,10 @@
     "id": 35512,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/preferences/preferences.ftl/?string=333130",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2077,7 +2164,7 @@
    "source": "May sign you out of sites or empty shopping carts",
    "original": "Может привести к разлогину из сайтов или опустошению корзины покупок",
    "text": "Может привести к выходу из аккаунтов на сайтах или опустошению корзины покупок",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«разлогину» is slang. Changed it to «выходу из аккаунтов на сайтах», matching the wording in clearDataForSite.ftl.",
@@ -2086,7 +2173,10 @@
     "id": 35513,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/sanitize.ftl/?string=292254",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2112,7 +2202,7 @@
    "text": "Добавить устройство",
    "full_original": ".label = Добавление устройства",
    "full_text": ".label = Добавить устройство",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This is a clickable menu item, so it should be a command. Changed the noun phrase to «Добавить устройство».",
@@ -2121,7 +2211,10 @@
     "id": 35514,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/sharePanel.ftl/?string=339417",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2147,7 +2240,7 @@
    "text": "{ $tabGroupName } — свёрнутая группа вкладок",
    "full_original": ".aria-description = { $tabGroupName } — Свёрнутая группа вкладок\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } — Текущее окно",
    "full_text": ".aria-description = { $tabGroupName } — свёрнутая группа вкладок\n.label = { $tabGroupName }\n.tooltiptext = { $tabGroupName } — текущее окно",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Text after the em dash is capitalised; in Russian it continues the phrase and should be lowercase, matching the expanded-group string. Lowercased both the description and the tooltip.",
@@ -2156,7 +2249,10 @@
     "id": 35515,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/browser/browser/tabbrowser.ftl/?string=345865",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2180,7 +2276,7 @@
    "source": "Right click an element in the Inspector and select “Break on…” to add a breakpoint",
    "original": "Щёлкните правой кнопкой мыши по элементу в Инспекторе и выберите «Остановить на…», чтобы добавить точку останова",
    "text": "Щёлкните правой кнопкой мыши по элементу в Инспекторе и выберите «Приостанавливаться на…», чтобы добавить точку останова",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The quoted menu item names the \"Break on…\" submenu, which is labelled «Приостанавливаться на…» in the UI; updated the quote to match.",
@@ -2189,7 +2285,10 @@
     "id": 35516,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/debugger.properties/?string=333973",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2215,7 +2314,7 @@
    "source": "Opacity",
    "original": "Прозрачность",
    "text": "Непрозрачность",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The slider sets opacity (alpha), where the maximum means fully opaque; «Прозрачность» means the opposite. Changed to «Непрозрачность».",
@@ -2224,7 +2323,10 @@
     "id": 35517,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/inspector.ftl/?string=322039",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2248,7 +2350,7 @@
    "source": "Back to Flex Container",
    "original": "Вернуться в Flex-блок",
    "text": "Вернуться в Flex-контейнер",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed «Flex-блок» to «Flex-контейнер» to match the term used in the sibling string «Выберите Flex-контейнер или элемент…» in the same file.",
@@ -2257,7 +2359,10 @@
     "id": 35518,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/layout.properties/?string=212533",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2281,7 +2386,7 @@
    "source": "Flex Container",
    "original": "Flex-блок",
    "text": "Flex-контейнер",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed «Flex-блок» to «Flex-контейнер» to match the term used in the sibling string «Выберите Flex-контейнер или элемент…» in the same file.",
@@ -2290,7 +2395,10 @@
     "id": 35519,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/layout.properties/?string=190818",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2314,7 +2422,7 @@
    "source": "Toggle Grid Highlighter",
    "original": "Отображать/отключить сетку",
    "text": "Отобразить/отключить сетку",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The verb pair mixed aspects (imperfective «Отображать» with perfective «отключить»); changed to «Отобразить» so both are perfective.",
@@ -2323,7 +2431,10 @@
     "id": 35520,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/layout.properties/?string=291004",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2349,7 +2460,7 @@
    "text": "Чистый объём памяти (байт)",
    "full_original": "Чистый объём памяти (байт)\n.title = Объём памяти занимаемый самим объектом",
    "full_text": "Чистый объём памяти (байт)\n.title = Объём памяти, занимаемый самим объектом",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing comma before the participial phrase «занимаемый самим объектом».",
@@ -2358,7 +2469,10 @@
     "id": 35521,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/memory.ftl/?string=346664",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2382,7 +2496,7 @@
    "source": "download %1$S%2$S, upload %3$S%4$S, latency %5$Sms",
    "original": "закачка %1$S%2$S, выгрузка %3$S%4$S, задержка %5$S мс",
    "text": "загрузка %1$S%2$S, выгрузка %3$S%4$S, задержка %5$S мс",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«закачка» is colloquial; replaced with the neutral «загрузка», which pairs with «выгрузка» for upload.",
@@ -2391,7 +2505,10 @@
     "id": 35522,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/network-throttling.properties/?string=245264",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-23",
@@ -2415,7 +2532,7 @@
    "source": "Change device pixel ratio of the viewport",
    "original": "Изменить пиксельное соотношение устройства для viewport",
    "text": "Изменить пиксельное соотношение устройства для окна просмотра",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"viewport\" was left in English; other strings in this file (Rotate viewport, screenshot) use «окно просмотра», so it is translated the same way here.",
@@ -2424,7 +2541,10 @@
     "id": 35523,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/responsive.properties/?string=174661",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2448,7 +2568,7 @@
    "source": "Left-align Viewport",
    "original": "Viewport по левому краю",
    "text": "Окно просмотра по левому краю",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Viewport\" was left in English; other strings in this file (Rotate viewport, screenshot) use «окно просмотра», so it is translated the same way here.",
@@ -2457,7 +2577,10 @@
     "id": 35524,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/client/responsive.properties/?string=189614",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2481,7 +2604,7 @@
    "source": "Started tracing to the Profiler. The traces will be displayed in the profiler on stop.",
    "original": "Началась трассировка в Profiler. Трассировки будут отображаться в профайлере при остановке.",
    "text": "Началась трассировка в профайлер. Трассировки будут отображаться в профайлере при остановке.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The profiler was named once in English (Profiler) and once in Russian (профайлере) in the same message; the first mention is now Russian too.",
@@ -2490,7 +2613,10 @@
     "id": 35525,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/shared/webconsole-commands.ftl/?string=345494",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2514,7 +2640,7 @@
    "source": "Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.",
    "original": "Сопоставление имён исходных переменных в отладчике отключено. Результаты оценки могут быть неточными. Установите флажок «Показать исходные переменные» на панели областей отладчика, чтобы включить его.",
    "text": "Сопоставление имён исходных переменных в отладчике отключено. Результаты вычисления могут быть неточными. Установите флажок «Показать исходные переменные» на панели областей отладчика, чтобы включить его.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Оценка» means assessment/rating; code evaluation is rendered «вычисление» elsewhere in the console (e.g. «Вычисленный результат»).",
@@ -2523,7 +2649,10 @@
     "id": 35526,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/shared/webconsole.ftl/?string=345583",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2547,7 +2676,7 @@
    "source": "Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.",
    "original": "Сопоставление имён исходных переменных в отладчике отключено. Результаты оценки могут быть неточными. Установите флажок «Показать исходные переменные» на панели областей отладчика, чтобы включить его.",
    "text": "Сопоставление имён исходных переменных в отладчике отключено. Результаты вычисления могут быть неточными. Установите флажок «Показать исходные переменные» на панели областей отладчика, чтобы включить его.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Оценка» means assessment; JS evaluation is translated «вычисление» everywhere else in devtools.",
@@ -2556,7 +2685,10 @@
     "id": 35527,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/shared/webconsole.properties/?string=332137",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2580,7 +2712,7 @@
    "source": "Select evaluation context",
    "original": "Выберите контекст оценки",
    "text": "Выберите контекст вычисления",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Оценка» means assessment; JS evaluation is translated «вычисление» everywhere else in devtools.",
@@ -2589,7 +2721,10 @@
     "id": 35529,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/shared/webconsole.properties/?string=332254",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2613,7 +2748,7 @@
    "source": "Started tracing to the Profiler. The traces will be displayed in the profiler on stop.",
    "original": "Началась трассировка в Profiler. Трассировки будут отображаться в профайлере при остановке.",
    "text": "Началась трассировка в профайлер. Трассировки будут отображаться в профайлере при остановке.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The profiler was named once in English (Profiler) and once in Russian (профайлере) in the same message; the first mention is now Russian too.",
@@ -2622,7 +2757,10 @@
     "id": 35528,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/devtools/shared/webconsole.properties/?string=332230",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2646,7 +2784,7 @@
    "source": "<?{ $target }?> processing instruction does not have any effect outside the prolog.",
    "original": "Инструкция обработки <?{ $target }?> не действует за пределами prolog.",
    "text": "Инструкция обработки <?{ $target }?> не действует за пределами пролога.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The XML prolog is a concept, not an identifier; translated as «пролога» in the genitive required after «за пределами».",
@@ -2655,7 +2793,10 @@
     "id": 35530,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/dom/dom/dom.ftl/?string=348322",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2679,7 +2820,7 @@
    "source": "The id member did not resolve to a valid URL.",
    "original": "Участника id не удалось разрешить в действительный URL-адрес.",
    "text": "Свойство id не удалось разрешить в действительный URL-адрес.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Участник» means a person taking part; a manifest member is a JSON property, rendered «свойство» elsewhere in manifest.ftl.",
@@ -2688,7 +2829,10 @@
     "id": 35531,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/dom/dom/manifest.ftl/?string=344102",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2712,7 +2856,7 @@
    "source": "The id member must have the same origin as the start_url member.",
    "original": "Источник участника id должен совпадать с источником участника start_url.",
    "text": "Источник свойства id должен совпадать с источником свойства start_url.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Участник» means a person taking part; a manifest member is a JSON property, rendered «свойство» elsewhere in manifest.ftl.",
@@ -2721,7 +2865,10 @@
     "id": 35532,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/dom/dom/manifest.ftl/?string=344103",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2747,7 +2894,7 @@
    "text": "Удалить журналы",
    "full_original": ".label = Удалить логи",
    "full_text": ".label = Удалить журналы",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Colloquial «логи» is inconsistent with «журналы» used in the other strings on this about:sync-log page; replaced with «журналы».",
@@ -2756,7 +2903,10 @@
     "id": 35533,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/services/aboutSyncLog.ftl/?string=339327",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2784,7 +2934,7 @@
    "text": "Удалить сочетание клавиш",
    "full_original": ".aria-label = Удалить ярлык",
    "full_text": ".aria-label = Удалить сочетание клавиш",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This button removes a keyboard shortcut; «ярлык» means a desktop/app shortcut. Replaced with «сочетание клавиш», which the rest of the add-ons shortcuts UI uses.",
@@ -2793,7 +2943,10 @@
     "id": 35534,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/about/aboutAddons.ftl/?string=300108",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2819,7 +2972,7 @@
    "text": "Сертификаты: { $count }, { $bytes } Б ({ $percent }% от вместимости)",
    "full_original": ".title = Сертификаты: { $count }, { $bytes } B ({ $percent }% от вместимости)",
    "full_text": ".title = Сертификаты: { $count }, { $bytes } Б ({ $percent }% от вместимости)",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The byte unit was left as Latin \"B\"; changed to Cyrillic «Б» as in the sibling tooltips.",
@@ -2828,7 +2981,10 @@
     "id": 35535,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/about/aboutNetworking.ftl/?string=345934",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2854,7 +3010,7 @@
    "text": "Выгрузить вкладки и завершить процесс",
    "full_original": ".title = Выгрузить вкладки и убить процесс",
    "full_text": ".title = Выгрузить вкладки и завершить процесс",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Slang «убить процесс» replaced with «завершить процесс», the wording used for the same action elsewhere.",
@@ -2863,7 +3019,10 @@
     "id": 35536,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/about/aboutProcesses.ftl/?string=216139",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2887,7 +3046,7 @@
    "source": "Please select a profile to begin { -brand-short-name }, or create a new profile.",
    "original": "Выберите профиль для запуска { -brand-short-name }, или создайте новый.",
    "text": "Выберите профиль для запуска { -brand-short-name } или создайте новый.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed the comma before the single «или» joining two homogeneous verbs, which Russian punctuation does not require.",
@@ -2896,7 +3055,10 @@
     "id": 35537,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=348122",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2920,7 +3082,7 @@
    "source": "Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.",
    "original": "Не удалось загрузить ваш профиль «{ -brand-product-name }». Возможно, он отсутствует или недоступен.",
    "text": "Не удалось загрузить ваш профиль { -brand-product-name }. Возможно, он отсутствует или недоступен.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Guillemets around the brand name make it read as a profile called \"Firefox\"; removed them, matching sibling strings in this file.",
@@ -2929,7 +3091,10 @@
     "id": 35538,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/global/profileStartup.ftl/?string=348212",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2955,7 +3120,7 @@
    "text": "С",
    "full_original": ".accesskey = С\n.label = Снять выделение",
    "full_text": ".accesskey = С\n.label = Снять подсветку",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Снять выделение» reads as \"Deselect\"; this removes text highlighting, which the sibling string calls «Подсветить». Changed to «Снять подсветку», keeping the access key «С».",
@@ -2964,7 +3129,11 @@
     "id": 35539,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "text-action-remove-highlight-2 @ toolkit/toolkit/global/textActions.ftl — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; likely reason (inferred): Inferred: the suggestion is identical to the original (\"С\", apparently just the access key), so it changed nothing and didn't touch the label wording the finding is about.",
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/global/textActions.ftl/?string=342561",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2988,7 +3157,7 @@
    "source": "More options",
    "original": "Другие настройки",
    "text": "Больше настроек",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This button is translated as «Больше настроек» in the related string autocomplete-more-options-for-entry. The edit uses the same wording here so the two match.",
@@ -2997,7 +3166,10 @@
     "id": 35540,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox/toolkit/toolkit/main-window/autocomplete.ftl/?string=341187",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

@@ -300,13 +300,13 @@
    "source": "Use “alt” attribute to label “mglyph” elements.",
    "original": "Sử dụng thuộc tính “alt” để ghi nhãn các yếu tố “mglylyph”.",
    "text": "Sử dụng thuộc tính “alt” để ghi nhãn các yếu tố “mglyph”.",
-   "status": "approved",
-   "status_date": "2026-12-02",
+   "status": "rejected",
+   "status_date": "2026-12-23",
    "comment": "",
    "pontoon_pk": 12516607,
    "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/shared/accessibility.properties/?string=200229",
-   "outcome": "approved",
-   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-11-30",
@@ -1666,7 +1666,7 @@
    "source": "Want to help? <label data-l10n-name=\"helpus-donateLink\">Make a donation</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">share { -brand-product-name }</label>, or <label data-l10n-name=\"helpus-getInvolvedLink\">get involved!</label>",
    "original": "Bạn muốn giúp đỡ? <label data-l10n-name=\"helpus-donateLink\">Quyên gói tài chính</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Chia sẻ { -brand-product-name }</label>, hoặc <label data-l10n-name=\"helpus-getInvolvedLink\">trở thành cộng tác viên!</label>",
    "text": "Bạn muốn giúp đỡ? <label data-l10n-name=\"helpus-donateLink\">Quyên góp tài chính</label>, <label data-l10n-name=\"helpus-shareFirefoxLink\">Chia sẻ { -brand-product-name }</label>, hoặc <label data-l10n-name=\"helpus-getInvolvedLink\">trở thành cộng tác viên!</label>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Quyên gói' is a typo. Changed it to 'Quyên góp' (donate), which is what the sibling string 'helpus' uses.",
@@ -1675,7 +1675,10 @@
     "id": 35749,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/aboutDialog.ftl/?string=339273",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1699,7 +1702,7 @@
    "source": "You are currently not in a private window.",
    "original": "Hiện tại bạn không sử dụng cửa sổ riêng tư riêng tư.",
    "text": "Hiện tại bạn không sử dụng cửa sổ riêng tư.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed the repeated 'riêng tư'.",
@@ -1708,7 +1711,10 @@
     "id": 35750,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/aboutPrivateBrowsing.ftl/?string=197049",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1732,7 +1738,7 @@
    "source": "Your add-ons and customizations have been removed and your browser settings have been restored to their defaults. If this didn’t fix your issue, <a data-l10n-name=\"link-more\">learn more about what you can do.</a>",
    "original": "Tiện ích mở rộng và tùy biến của bạn đã xóa và các thiết lập của trình duyệt sẽ được khôi phục về trạng thái mặc định. Nếu điều này không giải quyết được vấn đề của bạn, <a data-l10n-name=\"link-more\">tìm hiểu thêm về những gì bạn có thể làm.</a>",
    "text": "Tiện ích mở rộng và tùy biến của bạn đã bị xóa và các thiết lập của trình duyệt sẽ được khôi phục về trạng thái mặc định. Nếu điều này không giải quyết được vấn đề của bạn, <a data-l10n-name=\"link-more\">tìm hiểu thêm về những gì bạn có thể làm.</a>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added 'bị' so the sentence is passive ('have been removed'). Without it, the add-ons seem to be the ones deleting.",
@@ -1741,7 +1747,10 @@
     "id": 35751,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/aboutSessionRestore.ftl/?string=192915",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1765,7 +1774,7 @@
    "source": "Crash report already submitted; thank you for helping make { -brand-short-name } better!",
    "original": "Thông báo về sự cố của bạn đã được gửi đi; cám ơn bạn đã giúp { -brand-short-name } trở lên tốt hơn!",
    "text": "Thông báo về sự cố của bạn đã được gửi đi; cám ơn bạn đã giúp { -brand-short-name } trở nên tốt hơn!",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Corrected the misspelling 'trở lên' to 'trở nên' (become).",
@@ -1774,7 +1783,10 @@
     "id": 35754,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/aboutTabCrashed.ftl/?string=195133",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1798,7 +1810,7 @@
    "source": "Crash reports help us diagnose problems and make { -brand-short-name } better.",
    "original": "Báo cáo lỗi giúp chúng tôi chuẩn đoán vấn đề và giúp { -brand-short-name } hoàn thiện hơn.",
    "text": "Báo cáo lỗi giúp chúng tôi chẩn đoán vấn đề và giúp { -brand-short-name } hoàn thiện hơn.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Corrected the common misspelling 'chuẩn đoán' to 'chẩn đoán' (diagnose).",
@@ -1807,7 +1819,10 @@
     "id": 35753,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/aboutTabCrashed.ftl/?string=195094",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1831,7 +1846,7 @@
    "source": "Restore All Crashed Tabs",
    "original": "Khôi phục toàn bổ thẻ bị sự cố",
    "text": "Khôi phục toàn bộ thẻ bị sự cố",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Fixed the tone mark: 'toàn bổ' should be 'toàn bộ' (all).",
@@ -1840,7 +1855,10 @@
     "id": 35752,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/aboutTabCrashed.ftl/?string=195162",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1864,7 +1882,7 @@
    "source": "{$tabCount ->} [one] { $tabCount } tab has arrived from your connected devices [other] { $tabCount } tabs have arrived from your connected devices",
    "original": "{ $tabCount } đã tới từ thiết bị đã kết nối của bạn",
    "text": "{ $tabCount } thẻ đã tới từ thiết bị đã kết nối của bạn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing noun 'thẻ' (tabs) after the count. The sibling strings include it.",
@@ -1873,7 +1891,10 @@
     "id": 35755,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/accounts.ftl/?string=279762",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1897,7 +1918,7 @@
    "source": "{ -smart-window-brand-name } picks the best model for your task",
    "original": "{ -smart-window-brand-name } chọn mẫu phù hợp nhất cho tác vụ của bạn",
    "text": "{ -smart-window-brand-name } chọn mô hình phù hợp nhất cho tác vụ của bạn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'mẫu' means template or sample. Changed it to 'mô hình', which the identical strings smart-window-model-auto and smartwindow-onboarding-model-auto-description use for the AI model.",
@@ -1906,7 +1927,10 @@
     "id": 35756,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/aiWindow.ftl/?string=344716",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1930,7 +1954,7 @@
    "source": "Information you share with this site could be viewed by others (like passwords, messages, credit cards, etc.).",
    "original": "Thông tin bạn chia sẻ với trang này có thể bị thấy bởi người khác (ví dụ: mật khẩu, tin nhắn, thẻ tín dụng, vâng vâng).",
    "text": "Thông tin bạn chia sẻ với trang này có thể bị thấy bởi người khác (ví dụ: mật khẩu, tin nhắn, thẻ tín dụng, vân vân).",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'vâng vâng' means 'yes, yes'. Changed it to 'vân vân' (etc.).",
@@ -1939,7 +1963,10 @@
     "id": 35759,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/browser.ftl/?string=207002",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1963,7 +1990,7 @@
    "source": "Parts of this page are not secure (such as images).",
    "original": "Có nhiều thành phân của trang không an toàn (ví dụ như ảnh).",
    "text": "Có nhiều thành phần của trang không an toàn (ví dụ như ảnh).",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing tone mark: 'thành phân' should be 'thành phần' (parts).",
@@ -1972,7 +1999,10 @@
     "id": 35758,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/browser.ftl/?string=207030",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1996,7 +2026,7 @@
    "source": "View add-ons",
    "original": "Xem tiện tích",
    "text": "Xem tiện ích",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'tiện tích' is not a word. Changed it to 'tiện ích', the term used for add-ons.",
@@ -2005,7 +2035,10 @@
     "id": 35757,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/browser.ftl/?string=246834",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2031,7 +2064,7 @@
    "text": "F",
    "full_original": ".accesskey = F\n.aria-label = Tiếc tục\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
    "full_text": ".accesskey = F\n.aria-label = Tiến\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Tiếc tục' is a misspelling of 'Tiếp tục' (continue), which is the wrong meaning anyway. Replaced it with 'Tiến', which the macOS menu item and custom keys use for Forward.",
@@ -2040,7 +2073,10 @@
     "id": 35760,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/browserContext.ftl/?string=219977",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2066,7 +2102,7 @@
    "text": "Tiến",
    "full_original": ".aria-label = Tiếc tục\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
    "full_text": ".aria-label = Tiến\n.tooltiptext = Tiến đến một trang ({ $shortcut })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Tiếc tục' is a misspelled non-word, so screen readers would read it out as written. Replaced it with 'Tiến', the term used for Forward elsewhere.",
@@ -2075,7 +2111,10 @@
     "id": 35762,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/browserContext.ftl/?string=341289",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2101,7 +2140,7 @@
    "text": "Tiến",
    "full_original": ".label = Tiếc tục",
    "full_text": ".label = Tiến",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Tiếc tục' is a misspelled non-word. Replaced it with 'Tiến', the term used for Forward elsewhere.",
@@ -2110,7 +2149,10 @@
     "id": 35761,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/browserContext.ftl/?string=341288",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2134,7 +2176,7 @@
    "source": "<strong>Part of this page crashed.</strong> To let { -brand-product-name } know about this issue and get it fixed faster, please submit a report.",
    "original": "<strong>Một phần của trang này đã bị vớ.</strong> Để { -brand-product-name } biết về lỗi này và sửa nó nhanh hơn, vui lòng báo cáo nó.",
    "text": "<strong>Một phần của trang này đã bị lỗi.</strong> Để { -brand-product-name } biết về lỗi này và sửa nó nhanh hơn, vui lòng báo cáo nó.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'bị vớ' is a misspelling ('vớ' means sock). Changed it to 'bị lỗi' to match the title string for the same crash.",
@@ -2143,7 +2185,10 @@
     "id": 35763,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/contentCrash.ftl/?string=262027",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2169,7 +2214,7 @@
    "text": "M",
    "full_original": ".accesskey = M\n.label = Muản lý mặt nạ",
    "full_text": ".accesskey = M\n.label = Quản lý mặt nạ",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'Muản lý' should be 'Quản lý' (manage).",
@@ -2178,7 +2223,10 @@
     "id": 35764,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/firefoxRelay.ftl/?string=267202",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2202,7 +2250,7 @@
    "source": "For your privacy, synced tabs are protected. Enter your { -brand-short-name } primary password to see tabs from your other devices.",
    "original": "Để bảo vệ quyền riêng tư của bạn, các ther đã đồng bộ hóa được bảo vệ. Nhập mật khẩu chính { -brand-short-name } của bạn để xem các thẻ từ các thiết bị khác.",
    "text": "Để bảo vệ quyền riêng tư của bạn, các thẻ đã đồng bộ hóa được bảo vệ. Nhập mật khẩu chính { -brand-short-name } của bạn để xem các thẻ từ các thiết bị khác.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'ther' should be 'thẻ' (tabs).",
@@ -2211,7 +2259,10 @@
     "id": 35765,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/firefoxView.ftl/?string=337859",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2235,7 +2286,7 @@
    "source": "{ $usageLeft } GB of { $maxUsage } GB left this month",
    "original": "{ $usageLeft } GB còn lại trong tổng só { $maxUsage } GB trong tháng này",
    "text": "{ $usageLeft } GB còn lại trong tổng số { $maxUsage } GB trong tháng này",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Wrong diacritic: 'tổng só' should be 'tổng số', as in the sibling strings.",
@@ -2244,7 +2295,10 @@
     "id": 35767,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/ipProtection.ftl/?string=329466",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2268,7 +2322,7 @@
    "source": "This site already has a rule.",
    "original": "Trạng này đã có quy tắc.",
    "text": "Trang này đã có quy tắc.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'Trạng' should be 'Trang' (site/page).",
@@ -2277,7 +2331,10 @@
     "id": 35766,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/ipProtection.ftl/?string=341494",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2301,7 +2358,7 @@
    "source": "{ -brand-product-name } isn’t preloaded like other Big Tech browsers. That’s the point.",
    "original": "{ -brand-product-name } không tải sẵn như các trình duyệt Big Tech khác. Đó chính là điểm nhắn.",
    "text": "{ -brand-product-name } không tải sẵn như các trình duyệt Big Tech khác. Đó chính là điểm nhấn.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'điểm nhắn' should be 'điểm nhấn'; 'nhắn' means to send a message.",
@@ -2310,7 +2367,10 @@
     "id": 35768,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/newtab/asrouter.ftl/?string=322462",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2336,7 +2396,7 @@
    "text": "Tiếp tục tự động phát",
    "full_original": ".aria-label = Tiêp tục tự động phát",
    "full_text": ".aria-label = Tiếp tục tự động phát",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Spelling: 'Tiêp' is missing its tone mark; corrected to 'Tiếp'.",
@@ -2345,7 +2405,10 @@
     "id": 35769,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/newtab/newtab.ftl/?string=339312",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2369,7 +2432,7 @@
    "source": "Choose two or more topics. Our expert curators prioritize stories tailored to your interests. Update anytime.",
    "original": "Chọn hai hoặc nhiều chủ đề. Các người chuyên gia giám tuyển của chúng tôi sẽ ưu tiên những câu chuyện phù hợp với sở thích của bạn. Cập nhật bất cứ lúc nào.",
    "text": "Chọn hai hoặc nhiều chủ đề. Các chuyên gia giám tuyển của chúng tôi sẽ ưu tiên những câu chuyện phù hợp với sở thích của bạn. Cập nhật bất cứ lúc nào.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Các người chuyên gia' is ungrammatical; removed the redundant 'người'.",
@@ -2378,7 +2441,10 @@
     "id": 35770,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/newtab/newtab.ftl/?string=309354",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2404,7 +2470,7 @@
    "text": "Hiện ít widget hơn",
    "full_original": ".label = Hiện ích widget hơn",
    "full_text": ".label = Hiện ít widget hơn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'ích' should be 'ít' (fewer).",
@@ -2413,7 +2479,10 @@
     "id": 35771,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/newtab/newtab.ftl/?string=334659",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2437,7 +2506,7 @@
    "source": "To use { -smart-window-brand-name }, please accept the <a data-l10n-name=\"terms_of_use\">Terms of Use</a> and updated <a data-l10n-name=\"privacy_notice\">Privacy Notice</a>.",
    "original": "Để sử dụng { -smart-window-brand-name }, vui lòng chấp nhận <a data-l10n-name=\"terms_of_use\">diều khoản sử dụng</a> và <a data-l10n-name=\"privacy_notice\">thông báo về quyền riêng tư</a> được cập nhật.",
    "text": "Để sử dụng { -smart-window-brand-name }, vui lòng chấp nhận <a data-l10n-name=\"terms_of_use\">điều khoản sử dụng</a> và <a data-l10n-name=\"privacy_notice\">thông báo về quyền riêng tư</a> được cập nhật.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'diều khoản' should be 'điều khoản'.",
@@ -2446,7 +2515,10 @@
     "id": 35773,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/newtab/onboarding.ftl/?string=336624",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2470,7 +2542,7 @@
    "source": "Switch between Smart and Classic Windows anytime.",
    "original": "Chuyển đổi giữa cửa sổ thông mình và thông thường bất cứ lúc nào.",
    "text": "Chuyển đổi giữa cửa sổ thông minh và thông thường bất cứ lúc nào.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'thông mình' should be 'thông minh' (smart).",
@@ -2479,7 +2551,10 @@
     "id": 35772,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/newtab/onboarding.ftl/?string=336622",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2503,7 +2578,7 @@
    "source": "Disable remote settings.",
    "original": "Vô hiệu hoá cài đặt tự xa.",
    "text": "Vô hiệu hoá cài đặt từ xa.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'tự xa' should be 'từ xa' (remote).",
@@ -2512,7 +2587,10 @@
     "id": 35774,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/policies/policies-descriptions.ftl/?string=334664",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2536,7 +2614,7 @@
    "source": "Do not display the Terms of Use and Privacy Notice upon startup. You represent that you accept and have the authority to accept the Terms of Use on behalf of all individuals to whom you provide access to this browser.",
    "original": "Không hiển thị điều khoản sử dụng và thông báo về quyền riêng tư khi khởi động. Bạn tuyên bố rằng bạn chấp nhận và có thẩm quyền chấp nhận diều khoản sử dụng thay mặt cho tất cả các cá nhân mà bạn cung cấp quyền truy cập vào trình duyệt này.",
    "text": "Không hiển thị điều khoản sử dụng và thông báo về quyền riêng tư khi khởi động. Bạn tuyên bố rằng bạn chấp nhận và có thẩm quyền chấp nhận điều khoản sử dụng thay mặt cho tất cả các cá nhân mà bạn cung cấp quyền truy cập vào trình duyệt này.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: the second 'diều khoản' should be 'điều khoản', as in the first mention.",
@@ -2545,7 +2623,10 @@
     "id": 35775,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/policies/policies-descriptions.ftl/?string=317057",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2571,7 +2652,7 @@
    "text": "Chỉ kích hoạt chế độ chỉ HTTPS trong các cửa sổ riêng tư",
    "full_original": ".label = Chỉ kích hoạt chế độ HTTPS trong các cửa sổ riêng tư",
    "full_text": ".label = Chỉ kích hoạt chế độ chỉ HTTPS trong các cửa sổ riêng tư",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The feature name lost its 'only'; sibling strings use 'chế độ chỉ HTTPS', so that name is restored here.",
@@ -2580,7 +2661,10 @@
     "id": 35776,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/preferences/preferences.ftl/?string=213336",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2606,7 +2690,7 @@
    "text": "Tùy chỉnh",
    "full_original": "Tùy chọn\n.label = Tùy chọn",
    "full_text": "Tùy chỉnh\n.label = Tùy chỉnh",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Tùy chọn\" means \"Options\". Settings calls this protection level \"Tùy chỉnh\", so I changed both the value and the label to match.",
@@ -2615,7 +2699,10 @@
     "id": 35777,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/protectionsPanel.ftl/?string=209505",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2641,7 +2728,7 @@
    "text": "Làm mới { -brand-short-name }",
    "full_original": ".label = Cài đặt lại { -brand-short-name }",
    "full_text": ".label = Làm mới { -brand-short-name }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Cài đặt lại\" suggests a reinstall. The next string in this dialog, resetProfile.ftl and browser.ftl all use \"làm mới\" for Refresh.",
@@ -2650,7 +2737,10 @@
     "id": 35778,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/browser/browser/safeMode.ftl/?string=194984",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2674,7 +2764,7 @@
    "source": "Main Process and Content Processes for the target browser",
    "original": "Quy trình chính và quy trình nội dung cho trình duyệt đích",
    "text": "Tiến trình chính và tiến trình nội dung cho trình duyệt đích",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Quy trình\" means a procedure. This file and the rest of DevTools use \"tiến trình\" for a process.",
@@ -2683,7 +2773,10 @@
     "id": 35779,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/aboutdebugging.ftl/?string=206652",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2707,7 +2800,7 @@
    "source": "{ $name } — CSS Animation",
    "original": "{ $name } - Hiệu ứng CSS",
    "text": "{ $name } — Hiệu ứng CSS",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "I replaced the hyphen with an em dash, as in en-US. The em dash is also the dash Vietnamese strings use most.",
@@ -2716,7 +2809,10 @@
     "id": 35781,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/animation-inspector.ftl/?string=345961",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2740,7 +2836,7 @@
    "source": "{ $name } — CSS Transition",
    "original": "{ $name } - Chuyển hình CSS",
    "text": "{ $name } — Chuyển hình CSS",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "I replaced the hyphen with an em dash, as in en-US. The em dash is also the dash Vietnamese strings use most.",
@@ -2749,7 +2845,10 @@
     "id": 35782,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/animation-inspector.ftl/?string=345962",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2773,7 +2872,7 @@
    "source": "{ $name } — Script Animation",
    "original": "{ $name } - Hiệu ứng Script",
    "text": "{ $name } — Hiệu ứng Script",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "I replaced the hyphen with an em dash, as in en-US. The em dash is also the dash Vietnamese strings use most.",
@@ -2782,7 +2881,10 @@
     "id": 35783,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/animation-inspector.ftl/?string=345963",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2806,7 +2908,7 @@
    "source": "Iteration start: { $iterationStart } ({ $time })",
    "original": "Vòng lặp bắt đầu: { $iterationStart }({ $time })",
    "text": "Vòng lặp bắt đầu: { $iterationStart } ({ $time })",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "I added the missing space before the opening parenthesis, as in en-US.",
@@ -2815,7 +2917,10 @@
     "id": 35780,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/animation-inspector.ftl/?string=345957",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2839,7 +2944,7 @@
    "source": "View source in Style Editor → { $url }",
    "original": "Xem nguồn trong trình chỉnh sửa kiểu mẫu →{ $url }",
    "text": "Xem nguồn trong trình chỉnh sửa kiểu mẫu → { $url }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "I added the missing space after the arrow, as in en-US and the matching Debugger string.",
@@ -2848,7 +2953,10 @@
     "id": 35784,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/components.ftl/?string=347617",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2872,7 +2980,7 @@
    "source": "No fonts used on the current element.",
    "original": "Không có phông chữ được sử dụng trên các yếu tố hiện tại.",
    "text": "Không có phông chữ được sử dụng trên phần tử hiện tại.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"các yếu tố\" means plural \"factors\". DevTools uses \"phần tử\" for an element (for example in changes-element-style-label), and the source refers to a single element.",
@@ -2881,7 +2989,10 @@
     "id": 35785,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/font-inspector.ftl/?string=345539",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2905,7 +3016,7 @@
    "source": "Browser Styles",
    "original": "Mẫu trình duyệt",
    "text": "Kiểu trình duyệt",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Mẫu' means template or sample. Nearby filter strings and the toolbox options use 'kiểu' for styles, so this now reads 'Kiểu trình duyệt'.",
@@ -2914,7 +3025,10 @@
     "id": 35786,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/inspector.properties/?string=159855",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2938,7 +3052,7 @@
    "source": "Fetching individuals in group…",
    "original": "Đang nạp các cá nhân trong nhóm…",
    "text": "Đang nạp các cá thể trong nhóm…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'cá nhân' means individual persons. The sibling error string (memory-individuals-state-error-full) uses 'cá thể' for these object instances.",
@@ -2947,7 +3061,10 @@
     "id": 35789,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/memory.ftl/?string=346652",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2973,7 +3090,7 @@
    "text": "Dán nhãn các đối tượng theo ngăn xếp JavaScript được ghi lại khi nó được phân bổ",
    "full_original": ".title = Dán nhãn các đối tượng theo JavaScript stack được ghi lại khi nó được phân bổ",
    "full_text": ".title = Dán nhãn các đối tượng theo ngăn xếp JavaScript được ghi lại khi nó được phân bổ",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'stack' was left in English. memory-census-display-call-stack translates the same phrase as 'ngăn xếp JavaScript'.",
@@ -2982,7 +3099,10 @@
     "id": 35788,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/memory.ftl/?string=346608",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3008,7 +3128,7 @@
    "text": "Chuyển đổi bản ghi của ngăn xếp lệnh gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.",
    "full_original": ".title = Chuyển đổi bản ghi của ngăn xếp cuộc gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.",
    "full_text": ".title = Chuyển đổi bản ghi của ngăn xếp lệnh gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'cuộc gọi' means a phone call. The rest of this string and its siblings use 'ngăn xếp lệnh gọi' for call stack.",
@@ -3017,7 +3137,10 @@
     "id": 35787,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/memory.ftl/?string=346594",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3041,7 +3164,7 @@
    "source": "Count",
    "original": "Tổng số",
    "text": "Số lượng",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Tổng số' means total, so this column can't be told apart from 'Total Count' (which excludes vs. includes subgroups). This now uses 'Số lượng'.",
@@ -3050,7 +3173,10 @@
     "id": 35790,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/memory.properties/?string=135920",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3074,7 +3200,7 @@
    "source": "This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.",
    "original": "Document này cũng có thể được tải từ “{ $url }” bằng “Local Mode” của DevTools, có thể bật trong bảng cài đặt.",
    "text": "Document này cũng có thể được tải từ “{ $url }” bằng “Chế độ cục bộ (local mode)” của DevTools, có thể bật trong bảng cài đặt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The quoted setting name should match the actual label in the settings panel (options-local-mode-label), which reads 'Chế độ cục bộ (local mode)'.",
@@ -3083,7 +3209,10 @@
     "id": 35791,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/toolbox.ftl/?string=336071",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3107,7 +3236,7 @@
    "source": "Process",
    "original": "Quá trình",
    "text": "Tiến trình",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Elsewhere, including this file ('đa tiến trình', 'tiến trình chính'), an OS process is 'tiến trình', not 'quá trình'.",
@@ -3116,7 +3245,10 @@
     "id": 35792,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/client/toolbox.properties/?string=197731",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3140,7 +3272,7 @@
    "source": "Use “alt” attribute to label “mglyph” elements.",
    "original": "Sử dụng thuộc tính “alt” để ghi nhãn các yếu tố “mglyph”.",
    "text": "Sử dụng thuộc tính “alt” để ghi nhãn các phần tử “mglyph”.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'yếu tố' means factor. A markup element is 'phần tử' elsewhere in the locale (e.g. 'phần tử meta' in csp.properties).",
@@ -3149,7 +3281,10 @@
     "id": 35793,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/shared/accessibility.properties/?string=200229",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3206,7 +3341,7 @@
    "source": "Requests to URL containing “{ $url }” are now blocked",
    "original": "Các yêu cầu gửi đến đường dẫn chứa “{ $url }” hiện đã bị khóa",
    "text": "Các yêu cầu gửi đến đường dẫn chứa “{ $url }” hiện đã bị chặn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"bị khóa\" means locked; changed to \"bị chặn\" to match the unblock message and the usual term for blocking requests.",
@@ -3215,7 +3350,10 @@
     "id": 35795,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/shared/webconsole-commands.ftl/?string=345488",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3239,7 +3377,7 @@
    "source": "Next Expression",
    "original": "Biểu hiện tiếp theo",
    "text": "Biểu thức tiếp theo",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Biểu hiện\" means manifestation/symptom; a code expression is \"biểu thức\", as in the toolbar's \"Chạy biểu thức\".",
@@ -3248,7 +3386,10 @@
     "id": 35797,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/shared/webconsole.ftl/?string=345661",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3272,7 +3413,7 @@
    "source": "Previous Expression",
    "original": "Biểu hiện trước đó",
    "text": "Biểu thức trước đó",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Biểu hiện\" means manifestation/symptom; a code expression is \"biểu thức\", as in the toolbar's \"Chạy biểu thức\".",
@@ -3281,7 +3422,10 @@
     "id": 35796,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/shared/webconsole.ftl/?string=345660",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3305,7 +3449,7 @@
    "source": "Requests to URL containing “%S” are now blocked",
    "original": "Các yêu cầu gửi đến đường dẫn chứa “%S” hiện đã bị khóa",
    "text": "Các yêu cầu gửi đến đường dẫn chứa “%S” hiện đã bị chặn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"bị khóa\" means locked; changed to \"bị chặn\", the term used for request blocking in the :block usage text and netmonitor strings.",
@@ -3314,7 +3458,10 @@
     "id": 35798,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/devtools/shared/webconsole.properties/?string=332234",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3338,7 +3485,7 @@
    "source": "Request for fullscreen was denied because requesting element is not in the currently focused tab.",
    "original": "Yêu cầu toàn màn hình đã bị từ chối vì yếu tố yêu cầu không nằm trong thẻ hiện đang chọn.",
    "text": "Yêu cầu toàn màn hình đã bị từ chối vì phần tử yêu cầu không nằm trong thẻ hiện đang chọn.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"yếu tố\" means factor; a DOM element is \"phần tử\", as in the other fullscreen messages.",
@@ -3347,7 +3494,10 @@
     "id": 35800,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/chrome/dom/dom.properties/?string=149713",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3371,7 +3521,7 @@
    "source": "Prevent the extension script from running on this page until it next reloads",
    "original": "Ngăn tập lệnh mở rộng chạy trên trang này cho đến khi tải lại lần sau",
    "text": "Ngăn tập lệnh của tiện ích mở rộng chạy trên trang này cho đến khi tải lại lần sau",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"tập lệnh mở rộng\" reads as \"extended script\"; changed to \"tập lệnh của tiện ích mở rộng\", using the locale's term for extension as in KillAddonScriptMessage.",
@@ -3380,7 +3530,10 @@
     "id": 35799,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/chrome/dom/dom.properties/?string=170063",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3404,7 +3557,7 @@
    "source": "Exited fullscreen because fullscreen element was removed from document.",
    "original": "Đã thoát toàn màn hình vì yếu tố toàn màn hình đã bị xóa khỏi tài liệu.",
    "text": "Đã thoát toàn màn hình vì phần tử toàn màn hình đã bị xóa khỏi tài liệu.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"yếu tố\" means factor; a DOM element is \"phần tử\", as in the other fullscreen messages.",
@@ -3413,7 +3566,10 @@
     "id": 35801,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/chrome/dom/dom.properties/?string=149730",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3437,7 +3593,7 @@
    "source": "browser.runtime.lastError value was not checked: %S",
    "original": "Giá trị browser.runtime.lastError không được check: %S",
    "text": "Giá trị browser.runtime.lastError không được kiểm tra: %S",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The English word \"check\" was left untranslated; replaced with \"kiểm tra\".",
@@ -3446,7 +3602,10 @@
     "id": 35802,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/chrome/dom/dom.properties/?string=232929",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3635,7 +3794,7 @@
    "source": "The document tree is too deep. The tree will be flattened to be 513 elements deep.",
    "original": "Cây tài liệu quá sâu. Cây được làm phẳng đến độ sâu 513 yếu tố.",
    "text": "Cây tài liệu quá sâu. Cây được làm phẳng đến độ sâu 513 phần tử.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Yếu tố\" means \"factor\"; HTML elements are translated as \"phần tử\" elsewhere in this file.",
@@ -3644,7 +3803,10 @@
     "id": 35812,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/htmlparser.ftl/?string=347719",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3668,7 +3830,7 @@
    "source": "Saw end of file without the previous tag ending with “>”. Ignoring tag.",
    "original": "Kết thúc tập tin trong khi thẻ trước đó không được kết thúc bởi \">\". Loại bỏ thẻ.",
    "text": "Kết thúc tập tin trong khi thẻ trước đó không được kết thúc bởi “>”. Loại bỏ thẻ.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight quotes replaced with curly double quotes, as in the source and the locale convention.",
@@ -3677,7 +3839,10 @@
     "id": 35809,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/htmlparser.ftl/?string=347704",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3701,7 +3866,7 @@
    "source": "No space between the doctype “PUBLIC” keyword and the quote.",
    "original": "Không có khoảng trắng giữa từ khóa doctype \"PUBLIC\" và dấu nháy.",
    "text": "Không có khoảng trắng giữa từ khóa doctype “PUBLIC” và dấu nháy.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight quotes replaced with curly double quotes, as in the source and the locale convention.",
@@ -3710,7 +3875,10 @@
     "id": 35811,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/htmlparser.ftl/?string=347718",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3734,7 +3902,7 @@
    "source": "No space between the doctype “SYSTEM” keyword and the quote.",
    "original": "Không có khoảng trắng giữa từ khóa doctype \"SYSTEM\" và dấu nháy.",
    "text": "Không có khoảng trắng giữa từ khóa doctype “SYSTEM” và dấu nháy.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight quotes replaced with curly double quotes, as in the source and the locale convention.",
@@ -3743,7 +3911,10 @@
     "id": 35810,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/htmlparser.ftl/?string=347716",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3767,7 +3938,7 @@
    "source": "Quirky doctype. Expected “<!DOCTYPE html>”.",
    "original": "Doctype què quặt. Lẽ ra nên là “<!DOCTYPE html>”.",
    "text": "Doctype ở chế độ Quirks. Lẽ ra nên là “<!DOCTYPE html>”.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Què quặt\" means \"crippled\" and is wrong here; \"Quirky\" refers to Quirks mode, called \"chế độ Quirks\" in the verbose string.",
@@ -3776,7 +3947,10 @@
     "id": 35813,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/htmlparser.ftl/?string=347727",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3800,7 +3974,7 @@
    "source": "“=” in an unquoted attribute value. Probable causes: Attributes running together or a URL query string in an unquoted attribute value.",
    "original": "“=Ký tự \" xuất hiện trong thuộc tính unquoted. Nguyên nhân có thể: Hai hay nhiều thuộc tính được truyền cùng nhau hoặc một chuỗi truy vấn URL (URL query string) xuất hiện trong giá trị của một thuộc tính unquote.",
    "text": "Ký tự “=” xuất hiện trong thuộc tính unquoted. Nguyên nhân có thể: Hai hay nhiều thuộc tính được truyền cùng nhau hoặc một chuỗi truy vấn URL (URL query string) xuất hiện trong giá trị của một thuộc tính unquote.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The opening quote, the \"=\" sign and \"Ký tự\" were jumbled; reordered to \"Ký tự “=” xuất hiện\".",
@@ -3809,7 +3983,10 @@
     "id": 35808,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/htmlparser.ftl/?string=347671",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3833,7 +4010,7 @@
    "source": "Expected identifier for attribute name but found ‘{ $snippet }’.",
    "original": "Cần định danh cho tên thuộc tính nhưng lại thấy '{ $snippet }'.",
    "text": "Cần định danh cho tên thuộc tính nhưng lại thấy ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ones, as in the source.",
@@ -3842,7 +4019,10 @@
     "id": 35821,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348191",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3866,7 +4046,7 @@
    "source": "Expected attribute name or namespace but found ‘{ $snippet }’.",
    "original": "Cần tên thuộc tính hoặc namespace nhưng lại thấy '{ $snippet }'.",
    "text": "Cần tên thuộc tính hoặc namespace nhưng lại thấy ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ones, as in the source.",
@@ -3875,7 +4055,10 @@
     "id": 35822,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348192",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3899,7 +4082,7 @@
    "source": "Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.",
    "original": "Cần định danh hoặc chuỗi cho giá trị trong attribute selector nhưng lại thấy '{ $snippet }'.",
    "text": "Cần định danh hoặc chuỗi cho giá trị trong attribute selector nhưng lại thấy ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -3908,7 +4091,10 @@
     "id": 35825,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348195",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3932,7 +4118,7 @@
    "source": "Expected ‘|’ but found ‘{ $snippet }’.",
    "original": "Cần '|' nhưng lại thấy '{ $snippet }'.",
    "text": "Cần ‘|’ nhưng lại thấy ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -3941,7 +4127,10 @@
     "id": 35823,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348193",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3967,7 +4156,7 @@
    "source": "Unexpected token in attribute selector: ‘{ $snippet }’.",
    "original": "Dấu thừa trong thuộc tính selector: '{ $snippet }'.",
    "text": "Dấu thừa trong selector thuộc tính: ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"thuộc tính selector\" reads as \"the selector's attribute\"; reordered to \"selector thuộc tính\" (attribute selector). Straight quotes also replaced with curly ‘ ’.",
@@ -3976,7 +4165,10 @@
     "id": 35824,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348194",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4002,7 +4194,7 @@
    "source": "Expected identifier for class selector but found ‘{ $snippet }’.",
    "original": "Cần định danh cho lớp selector nhưng lại thấy '{ $snippet }'.",
    "text": "Cần định danh cho selector lớp nhưng lại thấy ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"lớp selector\" reads as \"class of a selector\"; reordered to \"selector lớp\" (class selector). Straight quotes also replaced with curly ‘ ’.",
@@ -4011,7 +4203,10 @@
     "id": 35818,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348188",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4035,7 +4230,7 @@
    "source": "Unexpected token within @namespace: ‘{ $snippet }’.",
    "original": "Token lỗi trong @namespace: '{ $snippet }'.",
    "text": "Token lỗi trong @namespace: ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -4044,7 +4239,10 @@
     "id": 35817,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348170",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4068,7 +4266,7 @@
    "source": "Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.",
    "original": "Cần định danh cho pseudo-class hoặc pseudo-element nhưng lại thấy '{ $snippet }'.",
    "text": "Cần định danh cho pseudo-class hoặc pseudo-element nhưng lại thấy ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -4077,7 +4275,10 @@
     "id": 35826,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348196",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4101,7 +4302,7 @@
    "source": "Expected element name or ‘*’ but found ‘{ $snippet }’.",
    "original": "Cần tên thành phần hoặc '*' nhưng lại thấy '{ $snippet }'.",
    "text": "Cần tên thành phần hoặc ‘*’ nhưng lại thấy ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -4110,7 +4311,10 @@
     "id": 35819,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348189",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4134,7 +4338,7 @@
    "source": "Unrecognized at-rule or error parsing at-rule ‘{ $snippet }’.",
    "original": "Không nhận dạng at-rule hoặc lỗi phân tích at-rule '{ $snippet }'.",
    "text": "Không nhận dạng at-rule hoặc lỗi phân tích at-rule ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -4143,7 +4347,10 @@
     "id": 35816,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348169",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4167,7 +4374,7 @@
    "source": "Unknown namespace prefix ‘{ $snippet }’.",
    "original": "Không rõ tiền tố namespace '{ $snippet }'.",
    "text": "Không rõ tiền tố namespace ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -4176,7 +4383,10 @@
     "id": 35820,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348190",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4200,7 +4410,7 @@
    "source": "Unknown property ‘{ $snippet }’.",
    "original": "Không rõ thuộc tính '{ $snippet }'.",
    "text": "Không rõ thuộc tính ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ to match the source and the locale's typographic quotes.",
@@ -4209,7 +4419,10 @@
     "id": 35814,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348166",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4233,7 +4446,7 @@
    "source": "Error in parsing value for ‘{ $snippet }’.",
    "original": "Lỗi trong khi phân tích giá trị cho '{ $snippet }'.",
    "text": "Lỗi trong khi phân tích giá trị cho ‘{ $snippet }’.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ quotes, matching the source and the locale's typographic quote convention.",
@@ -4242,7 +4455,10 @@
     "id": 35815,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348167",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4266,7 +4482,7 @@
    "source": "Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.",
    "original": "Lỗi phân tích giá trị '{ $value }' cho thuộc tính '{ $attribute }'. Thuộc tính bị bỏ qua.",
    "text": "Lỗi phân tích giá trị ‘{ $value }’ cho thuộc tính ‘{ $attribute }’. Thuộc tính bị bỏ qua.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Straight single quotes replaced with curly ‘ ’ quotes, matching the source and the sibling mathml-attribute-parsing-error string.",
@@ -4275,7 +4491,10 @@
     "id": 35827,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/dom/dom/layout.ftl/?string=348329",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4299,7 +4518,7 @@
    "source": "Peer’s public key is invalid.",
    "original": "Khoá chung của máy ngang hàng không đúng.",
    "text": "Khoá công khai của máy ngang hàng không đúng.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Khoá chung\" reads as shared/common key; changed to \"khoá công khai\" (public key), as used in SSL_ERROR_WEAK_SERVER_CERT_KEY.",
@@ -4308,7 +4527,10 @@
     "id": 35833,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=70963",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4365,7 +4587,7 @@
    "source": "Unable to export. Private Key could not be located and exported.",
    "original": "Không thể xuất. Private key không thể tìm thấy và xuất.",
    "text": "Không thể xuất. Khóa riêng không thể tìm thấy và xuất.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Private key\" was left in English; translated as \"Khóa riêng\".",
@@ -4374,7 +4596,10 @@
     "id": 35837,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=71045",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -4398,7 +4623,7 @@
    "source": "Unable to import. Error attempting to import private key.",
    "original": "Không thể nhập. Lỗi khi cố nhập private key.",
    "text": "Không thể nhập. Lỗi khi cố nhập khóa riêng.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"private key\" was left in English; translated as \"khóa riêng\".",
@@ -4407,7 +4632,10 @@
     "id": 35835,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=71042",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -4431,7 +4659,7 @@
    "source": "The certificate provided cannot be used with the selected key exchange algorithm.",
    "original": "Chứng thực được cung cấp không thể được sử dụng với thuật toán chuyển đổi khoá lựa chọn.",
    "text": "Chứng thực được cung cấp không thể được sử dụng với thuật toán trao đổi khoá lựa chọn.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"chuyển đổi khoá\" means key conversion; changed to \"trao đổi khoá\" (key exchange), the term used elsewhere in this file.",
@@ -4440,7 +4668,10 @@
     "id": 35831,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=70904",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4530,7 +4761,7 @@
    "source": "Server has no key for the attempted key exchange algorithm.",
    "original": "Máy chủ không có khóa để thực hiện thuật toán chuyển đổi khoá.",
    "text": "Máy chủ không có khóa để thực hiện thuật toán trao đổi khóa.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"chuyển đổi khoá\" means key conversion; \"key exchange\" is \"trao đổi khóa\", as used in SSL_ERROR_DECRYPT_ERROR_ALERT in this file.",
@@ -4539,7 +4770,10 @@
     "id": 35830,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=70898",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4596,7 +4830,7 @@
    "source": "This principal doesn’t have a certificate",
    "original": "Principal này không có chứng nhận",
    "text": "Principal này không có chứng chỉ",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Every other string in this file uses \"chứng chỉ\" for certificate, not \"chứng nhận\".",
@@ -4605,7 +4839,10 @@
     "id": 35834,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=71023",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4629,7 +4866,7 @@
    "source": "The server might not be sending the appropriate intermediate certificates.",
    "original": "Máy chủ có thể không gửi các chứng thực trung gian thích hợp.",
    "text": "Máy chủ có thể không gửi các chứng chỉ trung gian thích hợp.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"chứng thực\" means authentication. The other certErrorTrust strings use \"chứng chỉ\" for certificate.",
@@ -4638,7 +4875,10 @@
     "id": 35838,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/pipnss.properties/?string=70768",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4662,7 +4902,7 @@
    "source": "An additional root certificate may need to be imported.",
    "original": "Có thể phải bổ sung một chứng thực gốc.",
    "text": "Có thể phải bổ sung một chứng chỉ gốc.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"chứng thực\" means authentication. The other certErrorTrust strings use \"chứng chỉ\" for certificate.",
@@ -4671,7 +4911,10 @@
     "id": 35839,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/chrome/pipnss/pipnss.properties/?string=70769",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4695,7 +4938,7 @@
    "source": "You have certificates on file that identify these certificate authorities",
    "original": "Bạn có những tập tin chứng thực để nhận biết các nhà thẩm định chứng thực này",
    "text": "Bạn có những tập tin chứng chỉ để nhận biết các nhà thẩm định chứng chỉ này",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"chứng thực\" means authentication. The Certificate Manager uses \"chứng chỉ\" for certificate (e.g. \"chứng chỉ CA\"), so both occurrences are changed.",
@@ -4704,7 +4947,10 @@
     "id": 35842,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/security/certificates/certManager.ftl/?string=193077",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4728,7 +4974,7 @@
    "source": "You have certificates from these organizations that identify you",
    "original": "Bạn có các chứng thực từ các tổ chức để nhận biết bạn",
    "text": "Bạn có các chứng chỉ từ các tổ chức để nhận biết bạn",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The Certificate Manager uses \"chứng chỉ\" for certificate (certmgr-title, certmgr-tab-mine) and \"chứng thực\" for authentication.",
@@ -4737,7 +4983,10 @@
     "id": 35840,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/security/certificates/certManager.ftl/?string=193076",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4761,7 +5010,7 @@
    "source": "You have certificates on file that identify these people",
    "original": "Bạn có các tập tin chứng thực để nhận biết những người này",
    "text": "Bạn có các tập tin chứng chỉ để nhận biết những người này",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"chứng thực\" means authentication. The Certificate Manager uses \"chứng chỉ\" for certificate.",
@@ -4770,7 +5019,10 @@
     "id": 35841,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/security/certificates/certManager.ftl/?string=193039",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4794,7 +5046,7 @@
    "source": "If you delete a person’s e-mail certificate, you will no longer be able to send encrypted e-mail to that person.",
    "original": "Nếu bạn xóa chứng chỉ email của một người, bạn sẽ không thể gửi e-mail mật hóa tới người đó được nữa.",
    "text": "Nếu bạn xóa chứng chỉ email của một người, bạn sẽ không thể gửi email mã hóa tới người đó được nữa.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"mật hóa\" is non-standard; the usual word for encrypted is \"mã hóa\". The edit also writes \"email\" to match the spelling earlier in the sentence.",
@@ -4803,7 +5055,10 @@
     "id": 35844,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/security/certificates/certManager.ftl/?string=193115",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -4829,7 +5084,7 @@
    "text": "G",
    "full_original": ".accesskey = G\n.label = Nhận chứng nhận",
    "full_text": ".accesskey = G\n.label = Nhận chứng chỉ",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "certManager.ftl uses \"chứng chỉ\" for certificate everywhere else, not \"chứng nhận\".",
@@ -4838,7 +5093,10 @@
     "id": 35843,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/security/manager/security/certificates/certManager.ftl/?string=193033",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-23",
@@ -5029,7 +5287,7 @@
    "source": "Add a comment (comments are publicly visible)",
    "original": "Thêm bình luận (bình luận sễ được hiển thị công khai)",
    "text": "Thêm bình luận (bình luận sẽ được hiển thị công khai)",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Spelling: \"sễ\" has the wrong tone mark; corrected to \"sẽ\".",
@@ -5038,7 +5296,10 @@
     "id": 35850,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/crashreporter/crashreporter.ftl/?string=302513",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5095,7 +5356,7 @@
    "source": "This only logs requests to the native CTAP implementation of { -brand-short-name }. It does not log requests to platform WebAuthn APIs or browser extensions.",
    "original": "Chức năng này chỉ ghi nhật ký các yêu cầu đến triển khai CTAP native của { -brand-short-name }. Nó không ghi nhật ký các yêu cầu đến API WebAuthn của nền tảng hoặc các tiện ích mở rộng trình duyệt.",
    "text": "Chức năng này chỉ ghi nhật ký các yêu cầu đến triển khai CTAP gốc của { -brand-short-name }. Nó không ghi nhật ký các yêu cầu đến API WebAuthn của nền tảng hoặc các tiện ích mở rộng trình duyệt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The English word \"native\" was left untranslated; replaced with \"gốc\".",
@@ -5104,7 +5365,10 @@
     "id": 35852,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/about/aboutWebauthn.ftl/?string=344591",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5231,7 +5495,7 @@
    "source": "The character “{ $character }” is not allowed in profile names. Please choose a different name.",
    "original": "Kí tự \"{ $character }\" không được phép dùng trong tên hồ sơ. Vui lòng chọn một tên khác.",
    "text": "Kí tự “{ $character }” không được phép dùng trong tên hồ sơ. Vui lòng chọn một tên khác.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed the straight double quotes around the character to curly quotes, matching the source and the usual vi style.",
@@ -5240,7 +5504,10 @@
     "id": 35856,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/global/createProfileWizard.ftl/?string=348116",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5264,7 +5531,7 @@
    "source": "Hide and show browser tabs",
    "original": "Ẩn và hiển thỉ các thẻ trình duyệt",
    "text": "Ẩn và hiển thị các thẻ trình duyệt",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Spelling fix: 'hiển thỉ' should be 'hiển thị'.",
@@ -5273,7 +5540,10 @@
     "id": 35857,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/global/extensionPermissions.ftl/?string=280324",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5297,7 +5567,7 @@
    "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
    "original": "Xóa một hồ sơ cũng sẽ gỡ bỏ nó ra khỏi danh sách các hồ sơ hiện tại, và không thể hoàn tác được.\nBạn có thể chọn xóa dữ liệu của hồ sơ, bao gồm thiết lập, chứng chỉ và các dữ liệu người dùng khác. Tùy chọn này sẽ xóa thư mục \"{ $path }\", và không thể hoàn tác được.\nBạn có muốn xóa các tập tin dữ liệu của hồ sơ không?",
    "text": "Xóa một hồ sơ cũng sẽ gỡ bỏ nó ra khỏi danh sách các hồ sơ hiện tại, và không thể hoàn tác được.\nBạn có thể chọn xóa dữ liệu của hồ sơ, bao gồm thiết lập, chứng chỉ và các dữ liệu người dùng khác. Tùy chọn này sẽ xóa thư mục “{ $path }”, và không thể hoàn tác được.\nBạn có muốn xóa các tập tin dữ liệu của hồ sơ không?",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed the straight double quotes around the folder path to curly quotes, matching the source and the usual vi style.",
@@ -5306,7 +5576,10 @@
     "id": 35860,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=348128",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5330,7 +5603,7 @@
    "source": "The profile name “{ $name }” is not allowed.",
    "original": "Không được phép đặt tên hồ sơ là \"{ $name }\".",
    "text": "Không được phép đặt tên hồ sơ là “{ $name }”.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed the straight double quotes around the name to curly quotes, matching the source and the usual vi style.",
@@ -5339,7 +5612,10 @@
     "id": 35859,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=348126",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5363,7 +5639,7 @@
    "source": "Rename the profile “{ $name }” to:",
    "original": "Đổi tên hồ sơ \"{ $name }\" thành:",
    "text": "Đổi tên hồ sơ “{ $name }” thành:",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed the straight double quotes around the name to curly quotes, matching the source and the usual vi style.",
@@ -5372,7 +5648,10 @@
     "id": 35858,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=348124",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5396,7 +5675,7 @@
    "source": "{$sel_1 ->} [macos] A copy of { -brand-product-name } is already open. Only one copy of { -brand-product-name } can be open at a time. [other] { -brand-product-name } is already running, but is not responding. To use { -brand-product-name }, you must first close the existing { -brand-product-name } process, restart your device, or use a different profile.",
    "original": "{ -brand-product-name } đang chạy, nhưng không phản hồi. Để sử dụng { -brand-product-name }, trước tiên bạn phải đóng tiến trình { -brand-product-name } hiện có, khởi động lại thiết bị của bạn hoặc sử dụng cấu hình khác.",
    "text": "{ -brand-product-name } đang chạy, nhưng không phản hồi. Để sử dụng { -brand-product-name }, trước tiên bạn phải đóng tiến trình { -brand-product-name } hiện có, khởi động lại thiết bị của bạn hoặc sử dụng hồ sơ khác.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "'Profile' was translated as 'cấu hình' (configuration). Changed it to 'hồ sơ', the term used for profile in the other profile strings.",
@@ -5405,7 +5684,10 @@
     "id": 35861,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/global/profileStartup.ftl/?string=348209",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5429,7 +5711,7 @@
    "source": "No video with supported format and MIME type found.",
    "original": "Không có video với định đạng được hỗ trợ.",
    "text": "Không có video với định dạng được hỗ trợ.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Spelling fix: 'định đạng' should be 'định dạng'.",
@@ -5438,7 +5720,10 @@
     "id": 35862,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/global/videocontrols.ftl/?string=243894",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5462,7 +5747,7 @@
    "source": "The certificate issuer’s certificate has expired. Check your system date and time.",
    "original": "Chúng nhận của nhà cung cấp đã quá thời hạn. Vui lòng kiểm tra lại ngày giờ hệ thống của bạn.",
    "text": "Chứng nhận của nhà cung cấp đã quá thời hạn. Vui lòng kiểm tra lại ngày giờ hệ thống của bạn.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'Chúng nhận' should be 'Chứng nhận' (certificate).",
@@ -5471,7 +5756,10 @@
     "id": 35865,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/neterror/nsserrors.ftl/?string=261998",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5495,7 +5783,7 @@
    "source": "SSL peer was unable to successfully decompress an SSL record it received.",
    "original": "SSL máy ngang hàng không thể giải nén thành công một hồ sơ SLL nhận được.",
    "text": "SSL máy ngang hàng không thể giải nén thành công một hồ sơ SSL nhận được.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'SLL' should be 'SSL', as in the source.",
@@ -5504,7 +5792,10 @@
     "id": 35864,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/neterror/nsserrors.ftl/?string=262082",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -5528,7 +5819,7 @@
    "source": "SSL received a malformed Handshake record.",
    "original": "SSL nhận một hồ sơ Handhshake có lỗi.",
    "text": "SSL nhận một hồ sơ Handshake có lỗi.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: 'Handhshake' should be 'Handshake', as in the source.",
@@ -5537,7 +5828,10 @@
     "id": 35863,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/vi/firefox/toolkit/toolkit/neterror/nsserrors.ftl/?string=261928",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

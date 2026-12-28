@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 12 of 18,851 |
+| **Strings reviewed this run** | 275 of 19,055 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,402 @@ Also for cs: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (18)
 
-_No new findings._
+- `experimental-features-copy-clean-link-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — A plain hyphen is used as a dash between the two parts of the sentence instead of the em dash.
+    - Current: `kopírování - učiňte`
+    - Source: `Automatically scrub clutter and trackers from your links as you copy them, making the Copy Clean Link feature the default copy.`
+    - Suggest: `kopírování — učiňte`
+    - The cs locale's established dash is the em dash (101 vs 30 en, hyphen not used as a dash); a spaced ASCII hyphen as a sentence dash deviates from that convention.
+- `places-history-local-files` — `toolkit/toolkit/places/places.ftl` — Plural "local files" translated as singular "místní soubor".
+    - Current: `(místní soubor)`
+    - Source: `(local files)`
+    - Suggest: `(místní soubory)`
+    - The container groups all local files; en-US is plural, Czech says a single file.
+- `smartwindow-tasks-details-schedule-weekly-wednesday` — `browser/browser/aiWindow.ftl` — Wednesday translated as Sunday ("neděli").
+    - Current: `každou neděli`
+    - Source: `Check weekly on Wednesday at { $time }`
+    - Suggest: `každou středu`
+    - en-US says Wednesday; "neděle" means Sunday, so the schedule shows the wrong day.
+- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — The [one] variant says "active watching of a task" instead of "active watch task".
+    - Current: `aktivní sledování úkolu`
+    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
+    - Suggest: `aktivní sledovací úkol`
+    - en-US "active watch task". "Sledování úkolu" means monitoring a task, which doesn't match the other variants ("sledovacích úkolů").
+- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — The [few] variant uses the genitive plural where the nominative plural is needed.
+    - Current: `aktivní sledovacích úkolů`
+    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
+    - Suggest: `aktivní sledovací úkoly`
+    - For 2–4, Czech needs the nominative plural ("2 aktivní sledovací úkoly"). The genitive "sledovacích úkolů" only goes with 5 and above.
+- `smartwindow-tasks-chat-watching-weekly` — `browser/browser/aiWindow.ftl` — Accusative "Stránku" used as the subject of a passive verb.
+    - Current: `Stránku { $monitorName } bude kontrolována`
+    - Source: `I’ll check { $monitorName } weekly on { $time } at { $time }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.`
+    - Suggest: `Stránka { $monitorName } bude kontrolována`
+    - The passive "bude kontrolována" needs a nominative subject, as in the daily variant ("Stránka … bude kontrolována").
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — "Příklady:" and the first example share one line, against the developer comment.
+    - Current: `Příklady: Nová sluchátka`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `Příklady: Nová sluchátka`
+    - The comment says to keep "Examples:" and each example on its own line, because line breaks are kept on display.
+- `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — The [one] variant uses the infinitive "Přidat" while the other variants use the imperative "Přidejte".
+    - Current: `Přidat až { $maxPages } stránku.`
+    - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
+    - Suggest: `Přidejte až { $maxPages } stránku.`
+    - Within one message, the plural variants should use the same verb form. The [few] and [other] variants address the user with "Přidejte".
+- `smartwindow-tasks-history-error-network` — `browser/browser/aiWindow.ftl` — The construction "se … nepodařilo připojit" needs the dative "Funkci", not the nominative "Funkce".
+    - Current: `Funkce { -smart-window-brand-name } se k této stránce nepodařilo připojit`
+    - Source: `{ -smart-window-brand-name } couldn’t connect to this page, so nothing was compared. This task will try again at its next scheduled time.`
+    - Suggest: `Funkci { -smart-window-brand-name } se k této stránce nepodařilo připojit`
+    - In Czech, "nepodařilo se" takes its experiencer in the dative. The sibling string error-model correctly uses "Funkci … se nepodařilo".
+- `smartwindow-tasks-history-error-prompt-load` — `browser/browser/aiWindow.ftl` — The feminine subject "Funkce" takes a masculine verb form, "nemohl".
+    - Current: `nemohl načíst`
+    - Source: `{ -smart-window-brand-name } couldn’t load the instructions for this check, so nothing was compared. This task will try again at its next scheduled time.`
+    - Suggest: `nemohla načíst`
+    - "Funkce" is a feminine noun, so the past participle must be "nemohla". All the other strings use feminine agreement, e.g. "vyčerpala" and "zablokovala".
+- `identity-extension-tooltip` — `browser/browser/browser.ftl` — "Extension" is rendered as "doplňkem" (add-on), while the label next to it uses "Rozšíření".
+    - Current: `Načteno doplňkem:`
+    - Source: `Loaded by extension: { $extensionName }`
+    - Suggest: `Načteno rozšířením:`
+    - Czech Firefox uses "rozšíření" for extension and "doplněk" for add-on. The sibling label identity-extension-label uses "Rozšíření" for the same thing.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The Czech says the log "ends with" The Hobbit; the English means The Hobbit is already finished and rated 5 stars.
+    - Current: `a který končí s Hobitem s 5 hvězdičkami`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `a Hobitem, který je dočtený a hodnocený 5 hvězdičkami`
+    - In en-US, "The Hobbit finished with 5 stars" means the book has been read and rated 5 stars. It does not mean the log ends with that book.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is rendered as "rules for your website", as if the user owned a site, instead of the user's per-site rules.
+    - Current: `Vždy platí prvně pravidla pro vaši webovou stránku.`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Vaše pravidla pro webové stránky mají vždy přednost.`
+    - In en-US, "Your website rules" means the per-site rules the user has set, which take priority over the browser rules. The Czech means rules for the user's own website. "Prvně" is also colloquial.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — Wrong case: "ve skupiny" instead of the locative "ve skupině".
+    - Current: `Kopírovat odkaz ve skupiny`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Kopírovat odkaz ve skupině`
+    - The preposition "ve" here needs the locative "skupině", and the other variants already use "ve skupině".
+- `containers-delete-alert-msg-with-tabs` — `browser/browser/preferences/preferences.ftl` — In the [few] variant the participle doesn't agree with "panely" (accusative plural).
+    - Current: `panely otevřených`
+    - Source: `{$tabCount ->} [one] { -brand-short-name } will close the tab open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there. [other] { -brand-short-name } will close the…`
+    - Suggest: `panely otevřené`
+    - With numbers 2–4, "panely" is accusative plural, so the participle must be "otevřené". "Otevřených" is the genitive form that only fits the [other] variant.
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — "Collapsed Tab Group" is rendered as "group of collapsed tabs".
+    - Current: `Skupina sbalených panelů`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `Sbalená skupina panelů`
+    - In the source it is the tab group that is collapsed, not the tabs. The Czech applies "collapsed" to the tabs instead.
+- `about-private-browsing-hide-activity-1` — `browser/browser/aboutPrivateBrowsing.ftl` — The translation leaves out "and location", so it no longer says that Mozilla VPN hides the user's location.
+    - Current: `Skryjte informace o svém prohlížení s`
+    - Source: `Hide browsing activity and location with { -mozilla-vpn-brand-name }. One click creates a secure connection, even on public Wi-Fi.`
+    - Suggest: `Skryjte informace o svém prohlížení a svou polohu s`
+    - The en-US says "Hide browsing activity and location". The Czech mentions only browsing activity and drops location, which is one of the two benefits the source names.
+- `identity-etsi` — `browser/browser/browser.ftl` — "Qualified" is translated as "Klasifikovaný" (classified) instead of "Kvalifikovaný".
+    - Current: `Klasifikovaný`
+    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
+    - Suggest: `Kvalifikovaný`
+    - The developer comment says "qualified" means the qualified website authentication certificate under eIDAS. The Czech legal term is "kvalifikovaný". "Klasifikovaný" means classified or categorized, which is a different word.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (72)
 
-_Nothing was fixed._
+- `about-logins-confirm-remove-all-dialog-message2` — `browser/browser/aboutLogins.ftl` — Wrong case after the preposition “v”: “v aplikace” instead of “v aplikaci”.
+    - Current: `Tímto odstraníte hesla uložená v aplikace { -brand-short-name }`
+    - Source: `{$count ->} [1] This will remove the password saved to { -brand-short-name } and any breach alerts. You cannot undo this action. [other] This will remove the passwords saved to { -brand-short-name } and any breach alert…`
+    - Suggest: `Tímto odstraníte hesla uložená v aplikaci { -brand-short-name }`
+    - “v” requires the locative “aplikaci”; every other no-cases variant in this file uses “v aplikaci”.
+- `about-logins-import-dialog-items-modified2` — `browser/browser/aboutLogins.ftl` — Adjective does not agree with neuter plural “hesla” in the [few]/[many] branches.
+    - Current: `[few] <span>Aktualizované hesla:</span>`
+    - Source: `{$count ->} [other] <span>Existing entries updated:</span> <span data-l10n-name="count">{ $count }</span>`
+    - Suggest: `[few] <span>Aktualizovaná hesla:</span>`
+    - “heslo” is neuter; the nominative plural adjective is “aktualizovaná”. The [many] branch additionally needs a genitive phrasing (“Aktualizovaných hesel”).
+- `about-logins-import-report-added2` — `browser/browser/aboutLogins.ftl` — Adjective agreement error in the [few] branch: “nové přidané hesla”.
+    - Current: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nové přidané hesla</div>`
+    - Source: `{$count ->} [other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">New passwords added</div>`
+    - Suggest: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nová přidaná hesla</div>`
+    - Neuter plural “hesla” requires “nová přidaná”.
+- `about-logins-import-report-modified2` — `browser/browser/aboutLogins.ftl` — Number mismatch in the [few] branch: plural adjective with singular noun.
+    - Current: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizované položka</div>`
+    - Source: `{$count ->} [other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Existing entries updated</div>`
+    - Suggest: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizované položky</div>`
+    - For counts 2–4 the noun must be nominative plural “položky”; the singular “položka” is left over from the [one] branch.
+- `about-private-browsing-hide-activity-1` — `browser/browser/aboutPrivateBrowsing.ftl` — Wrong case after “o”: instrumental “prohlížením” instead of locative “prohlížení”.
+    - Current: `Skryjte informace o svém prohlížením s { -mozilla-vpn-brand-name(case: "ins") }.`
+    - Source: `Hide browsing activity and location with { -mozilla-vpn-brand-name }. One click creates a secure connection, even on public Wi-Fi.`
+    - Suggest: `Skryjte informace o svém prohlížení s { -mozilla-vpn-brand-name(case: "ins") }.`
+    - The preposition “o” with the meaning “about” governs the locative case.
+- `addon-confirm-install-some-unsigned-message` — `browser/browser/addonNotifications.ftl` — Typo “nověřený” instead of “neověřený” (unverified) in the [one] branch.
+    - Current: `nainstalovat nověřený doplněk`
+    - Source: `{$addonCount ->} [other] Caution: This site would like to install { $addonCount } add-ons in { -brand-short-name }, some of which are unverified. Proceed at your own risk.`
+    - Suggest: `nainstalovat neověřený doplněk`
+    - Both branches of the [one] variant misspell the word; the same term is spelled “neověřený” everywhere else in the file.
+- `aiwindow-memories-callout-description` — `browser/browser/aiWindowContent.ftl` — Past-participle agreement: inanimate feminine plural requires “pomohly”, not “pomohli”.
+    - Current: `Vzpomínky pomohli přizpůsobit tuto odpověď.`
+    - Source: `Memories helped personalize this response.`
+    - Suggest: `Vzpomínky pomohly přizpůsobit tuto odpověď.`
+    - “vzpomínky” is feminine inanimate plural, so the participle ends in -y.
+- `identity-etsi` — `browser/browser/browser.ftl` — Slovak abbreviation “EÚ” used instead of Czech “EU”.
+    - Current: `Klasifikovaný podle nařízení (EÚ) 2024/1183.`
+    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
+    - Suggest: `Kvalifikovaný podle nařízení (EU) 2024/1183.`
+    - Czech spells the European Union as EU; EÚ is Slovak. (“Qualified” here also refers to a qualified certificate, i.e. “kvalifikovaný”, not “klasifikovaný”.)
+- `contextual-manager-passwords-import-success-message-2` — `browser/browser/contextual-manager.ftl` — Typo “aktualizováné” instead of “aktualizované”.
+    - Current: `aktualizováné: { $modified }`
+    - Source: `New: { $added }, Updated: { $modified }, Duplicates: { $no_change }, Errors: { $error }`
+    - Suggest: `aktualizované: { $modified }`
+    - The v1 string contextual-manager-passwords-import-success-message spells it correctly as “aktualizované”.
+- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — Pronoun does not agree with masculine “panel”.
+    - Current: `Chcete-li připnout libovolný panel, přetáhněte ji na začátek lišty panelů.`
+    - Source: `To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.`
+    - Suggest: `Chcete-li připnout libovolný panel, přetáhněte jej na začátek lišty panelů.`
+    - “panel” is masculine inanimate, so the accusative pronoun is “jej/ho”, not the feminine “ji”.
+- `windows-10-eos-sync-urgency-title-1` — `browser/browser/featureCallout.ftl` — Misspelled imperative “Nepřijďe” and a trailing comma instead of a period.
+    - Current: `Nepřijďe při přechodu na Windows 11 o vše, co jste si uložili,`
+    - Source: `Don’t lose everything you’ve saved when you move to Windows 11.`
+    - Suggest: `Nepřijďte při přechodu na Windows 11 o vše, co jste si uložili.`
+    - The 2nd person plural imperative is “nepřijďte”; “nepřijďe” is not a Czech word form, and the sentence ends with a stray comma.
+- `firefoxview-dont-remember-history-empty-description-2` — `browser/browser/firefoxView.ftl` — Gender agreement: “Tuto nastavení” instead of “Toto nastavení”.
+    - Current: `Tuto nastavení můžete kdykoli změnit`
+    - Source: `{ -brand-short-name } isn’t saving your history right now. Change that any time in <a data-l10n-name="history-settings-url-two">settings</a>.`
+    - Suggest: `Toto nastavení můžete kdykoli změnit`
+    - “nastavení” is neuter, so the demonstrative must be “toto”.
+- `identity-credential-policy-description` — `browser/browser/identityCredentialNotification.ftl` — “podléhá” takes the dative, but the objects are in the instrumental case.
+    - Current: `podléhá jejich <label data-l10n-name="privacy-url">Zásadami ochrany osobních údajů</label> a <label data-l10n-name="tos-url">Podmínkami poskytování služby</label>`
+    - Source: `Logging in to { $host } with a { $provider } account is subject to their <label data-l10n-name="privacy-url">Privacy Policy</label> and <label data-l10n-name="tos-url">Terms of Service</label>.`
+    - Suggest: `podléhá jejich <label data-l10n-name="privacy-url">Zásadám ochrany osobních údajů</label> a <label data-l10n-name="tos-url">Podmínkám poskytování služby</label>`
+    - “podléhat něčemu” requires the dative (Zásadám, Podmínkám); the current forms are instrumental.
+- `ipp-activator-breakage-sign-in-warning` — `browser/browser/ipProtection.ftl` — Gender agreement error: “Tento stránka” instead of “Tato stránka”.
+    - Current: `<strong>Tento stránka nemusí fungovat s VPN.</strong>`
+    - Source: `<strong>This website may not work with a VPN.</strong> Try signing in or turning VPN off while you use this website.`
+    - Suggest: `<strong>Tato stránka nemusí fungovat s VPN.</strong>`
+    - “stránka” is feminine; the parallel string ipp-activator-breakage-turn-off-warning correctly uses “Tato stránka”.
+- `ipprotection-feature-introduction-description-summer-promo` — `browser/browser/ipProtection.ftl` — Case mismatch: “vestavěnou služby VPN” (accusative adjective + genitive noun).
+    - Current: `Využijte vestavěnou služby VPN`
+    - Source: `Go farther with { -brand-product-name }’s built-in VPN: more locations, unlimited bandwidth. Now until August 31.`
+    - Suggest: `Využijte vestavěnou službu VPN`
+    - “využijte” governs the accusative; the adjective and noun must agree (“vestavěnou službu”). Both branches of the message contain the error.
+- `migration-no-permissions-instructions` — `browser/browser/migrationWizard.ftl` — Fallback variant uses nominative "aplikace" where the dative "aplikaci" is required.
+    - Current: `udělte aplikace { -brand-short-name } přístup`
+    - Source: `To continue importing data from another browser, grant { -brand-short-name } access to its profile folder.`
+    - Suggest: `udělte aplikaci { -brand-short-name } přístup`
+    - "udělit" requires the dative object; all parallel no-cases fallbacks in the tree write "aplikaci".
+- `newtab-privacy-widget-open-menu-button` — `browser/browser/newtab/newtab.ftl` — Button label rendered in 3rd person ("Otevře") instead of the infinitive used for the parallel strings.
+    - Current: `aria-label: Otevře nabídku ochrany soukromí`
+    - Source: `aria-label: Open privacy menu title: Open privacy menu`
+    - Suggest: `aria-label: Otevřít nabídku ochrany soukromí`
+    - The parallel string newtab-picture-widget-open-menu-button uses "Otevřít nabídku…"; "Open … menu" is an action label, so the inconsistent 3rd-person form is wrong here.
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Synchronizovat s mobilním telefonem” but the string it names, `sync-to-mobile-button-label`, reads “Synchronizace s mobilem”
+    - Current: `{$sel_1 ->} [with-cases] Naskenujte QR kód a stáhněte si { -brand-product-name } pro mobily. Po instalaci vyberte možnost "Synchronizovat s mobilním telefonem" a získejte přístup ke svým heslům, záložkám a dalším údajům…`
+    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
+    - Suggest: `Synchronizace s mobilem`
+    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `security-visits-number` — `browser/browser/pageInfo.ftl` — "krát" written as a separate word after a numeral; Czech orthography joins it to the number.
+    - Current: `Ano, { $visits } krát`
+    - Source: `{$visits ->} [0] No [one] Yes, once [other] Yes, { $visits } times`
+    - Suggest: `Ano, { $visits }krát`
+    - Numeral + krát is written as one word in Czech (e.g. "5krát").
+- `appearance-browser-icon-pin-button` — `browser/browser/preferences/browserIcon.ftl` — The Windows taskbar is called "lišta" here but "hlavní panel" in the same feature.
+    - Current: `Připnout na lištu`
+    - Source: `label: Pin to taskbar`
+    - Suggest: `Připnout na hlavní panel`
+    - appearance-browser-icon-entry-group uses the official Windows term "hlavní panel" for taskbar; "lišta" in the button on the same page names a different UI element.
+- `certs-devices2` — `browser/browser/preferences/preferences.ftl` — "bezpečností" should be the adjective "bezpečnostní".
+    - Current: `Spravovat bezpečností zařízení`
+    - Source: `accesskey: D label: Manage security devices`
+    - Suggest: `Spravovat bezpečnostní zařízení`
+    - "bezpečností" is the instrumental of the noun "bezpečnost"; the phrase needs the adjective, as used correctly in certs-devices ("Bezpečnostní zařízení…").
+- `home-custom-homepage-header` — `browser/browser/preferences/preferences.ftl` — Heading uses the accusative "Vlastní domovskou stránku" instead of the nominative.
+    - Current: `Vlastní domovskou stránku`
+    - Source: `Custom Homepage`
+    - Suggest: `Vlastní domovská stránka`
+    - "Custom Homepage" is a page title, which in Czech takes the nominative; the accusative reads as a sentence fragment. The same string is used for home-custom-homepage-subpage.
+- `home-homepage-new-tabs` — `browser/browser/preferences/preferences.ftl` — Label "V novém panelu" (prepositional phrase, singular) does not match its sibling "Nová okna".
+    - Current: `V novém panelu`
+    - Source: `label: New tabs`
+    - Suggest: `Nové panely`
+    - home-homepage-new-windows/new-tabs are a parallel pair of field labels ("New windows"/"New tabs"); one is a plural noun phrase and the other a locative phrase copied from the dropdown label home-newtabs-mode-label.
+- `preferences-doh-enabled-detailed-desc-2` — `browser/browser/preferences/preferences.ftl` — Verb form "se použijte" (imperative) instead of "se použije" (3rd person singular).
+    - Current: `Výchozí překladač DNS se použijte jen v případě problému se zabezpečeným DNS`
+    - Source: `Only use your default DNS resolver if there is a problem with secure DNS`
+    - Suggest: `Výchozí překladač DNS se použije jen v případě problému se zabezpečeným DNS`
+    - The subject is "překladač DNS", so the verb must be 3rd person singular; the imperative makes the descriptive bullet ungrammatical.
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Opravit problém s webem” but the string it names, `trustpanel-fix-site-issue-button`, reads “Opravit problém se stránkou”
+    - Current: `heading: Pozor! Některé stránky nemusí fungovat podle očekávání. message: Některé webové stránky zabudovávají sledovače do svých funkcí nebo obsahu. Když je { -brand-short-name } zablokuje, web vypadá nefunkčně. Zkuste…`
+    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
+    - Suggest: `Opravit problém se stránkou`
+    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — Missing preposition "v" before "adresním řádku".
+    - Current: `se nebudou adresním řádku zobrazovat`
+    - Source: `message: Search suggestions will not be shown in location bar results because you have configured { -brand-short-name } to never remember history.`
+    - Suggest: `se nebudou v adresním řádku zobrazovat`
+    - "adresním řádku" is locative and requires "v"; without it the sentence is ungrammatical. The same defect is in search-suggestions-cant-show.
+- `security-privacy-issue-warning-third-party-cookies` — `browser/browser/preferences/preferences.ftl` — Verb "sledovali" (masculine animate) does not agree with the subject "cookies".
+    - Current: `aby vás sledovali na různých webových stránkách`
+    - Source: `description: Third-party cookies are used to track you across websites. label: Third-party cookies are enabled`
+    - Suggest: `aby vás sledovaly na různých webových stránkách`
+    - The subject of the subordinate clause is "cookies třetích stran"; the participle must be inanimate plural "sledovaly".
+- `hammer-avatar-tooltip` — `browser/browser/profiles.ftl` — Wrong case: "Použít avataru" instead of "Použít avatar".
+    - Current: `Použít avataru s kladívkem`
+    - Source: `tooltiptext: Apply hammer avatar`
+    - Suggest: `Použít avatar kladiva`
+    - "Použít" takes the accusative; all sibling tooltips use "Použít avatar …".
+- `monitor-breaches-tooltip` — `browser/browser/protections.ftl` — Missing diacritic: "uniky" instead of "úniky".
+    - Current: `Zobrazit uniky dat známé`
+    - Source: `title: View known data breaches on { -monitor-brand-short-name }`
+    - Suggest: `Zobrazit úniky dat známé`
+    - Every other occurrence in the file uses "úniky dat".
+- `protections-panel-cookie-banner-blocker-view-turn-off-for-site` — `browser/browser/protectionsPanel.ftl` — Wrong genitive plural "lišť" for "lišta"; correct form is "lišt" (also used in the same panel).
+    - Current: `Vypnout blokování lišť cookie`
+    - Source: `Turn off Cookie Banner Blocker for { $host }?`
+    - Suggest: `Vypnout blokování lišt cookie`
+    - protections-panel-cookie-banner-blocker-header uses the correct "Blokování lišt cookie"; the same error is in the turn-on-for-site string.
+- `safeb-blocked-phishing-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — Missing preposition "o" before "ochraně".
+    - Current: `Zjistěte více ochraně proti phishingu a malwaru`
+    - Source: `Learn more about deceptive sites and phishing at <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_suppo…`
+    - Suggest: `Zjistěte více o ochraně proti phishingu a malwaru`
+    - "Zjistit více" requires the preposition "o" with the locative ("o ochraně"). The parallel string safeb-blocked-malware-page-learn-more-sumo in the same file correctly reads "Zjistěte více o ochraně proti phishingu a malwaru", confirming this is an omission, not a variant. Affects both the with-cases and no-cases variants.
+- `safeb-blocked-unwanted-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — Missing preposition "o" before "ochraně".
+    - Current: `Zjistěte více ochraně proti phishingu a malwaru`
+    - Source: `Learn more about harmful and unwanted software at <a data-l10n-name='learn_more_link'>Unwanted Software Policy</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_…`
+    - Suggest: `Zjistěte více o ochraně proti phishingu a malwaru`
+    - Same omission as in safeb-blocked-phishing-page-learn-more; "Zjistěte více" needs "o" + locative. Both the with-cases and no-cases variants are affected.
+- `add-engine-no-url` — `browser/browser/search.ftl` — Slovak verb form "Zadajte" instead of Czech "Zadejte".
+    - Current: `Zadajte adresu URL.`
+    - Source: `Please enter a URL.`
+    - Suggest: `Zadejte adresu URL.`
+    - "Zadajte" is Slovak; the neighbouring string add-engine-no-name uses the Czech "Zadejte".
+- `sidebar-resize-splitter` — `browser/browser/sidebar.ftl` — Wrong case/number: "velikosti" instead of accusative singular "velikost".
+    - Current: `Změnit velikosti postranní lišty`
+    - Source: `aria-label: Resize sidebar`
+    - Suggest: `Změnit velikost postranní lišty`
+    - en-US "Resize sidebar" is singular; tabbrowser.ftl uses "Změnit velikost panelů".
+- `protections-blocking-cryptominers` — `browser/browser/siteProtections.ftl` — Misspelling "kryproměn" instead of "kryptoměn".
+    - Current: `Blokována těžba kryproměn`
+    - Source: `title: Cryptominers Blocked`
+    - Suggest: `Blokována těžba kryptoměn`
+    - Everywhere else in the same surface the term is "těžba kryptoměn".
+- `protections-not-blocking-cookies-third-party` — `browser/browser/siteProtections.ftl` — Misspelling "stan" instead of "stran".
+    - Current: `Cookies třetích stan neblokovány`
+    - Source: `title: Not Blocking Third-Party Cookies`
+    - Suggest: `Cookies třetích stran neblokovány`
+    - Same file uses the correct "Cookies třetích stran" in the blocking variant.
+- `tab-group-editor-color-selector2-gray` — `browser/browser/tabbrowser.ftl` — Gray is given in masculine form while all other colour names in the list are feminine.
+    - Current: `Šedivý`
+    - Source: `(value): Gray title: Gray`
+    - Suggest: `Šedá`
+    - The surrounding colour labels are Modrá, Fialová, Azurová, Oranžová, Žlutá, Růžová, Zelená, Červená; profiles.ftl also uses "Šedá".
+- `toolbar-drop-on-home-msg` — `browser/browser/toolbarDropHandler.ftl` — Misspelling "stánku" instead of "stránku".
+    - Current: `novou domovskou stánku`
+    - Source: `Do you want this document to be your new home page?`
+    - Suggest: `novou domovskou stránku`
+    - The plural variant in the same file correctly uses "domovské stránky".
+- `webrtc-allow-share-camera-and-microphone` — `browser/browser/webrtcIndicator.ftl` — "vaší webkameru" uses the genitive/dative pronoun where the accusative "vaši" is required.
+    - Current: `používat vaší webkameru a mikrofon`
+    - Source: `Allow { $origin } to use your camera and microphone?`
+    - Suggest: `používat vaši webkameru a mikrofon`
+    - Neighbouring strings correctly write "používat vaši kameru"; the same error recurs in the -audio-capture and -unsafe-delegation variants.
+- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
+    - Current: `- CSS Animace`
+    - Source: `{ $name } — CSS Animation`
+    - Suggest: `— CSS animace`
+    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
+- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
+    - Current: `- CSS Přechod`
+    - Source: `{ $name } — CSS Transition`
+    - Suggest: `— CSS přechod`
+    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
+    - Current: `Skript animace`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `Skriptovaná animace`
+    - The source names a kind of animation created through script. The Czech names a script instead.
+- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash.
+    - Current: `- Skript animace`
+    - Source: `{ $name } — Script Animation`
+    - Suggest: `— Skript animace`
+    - The locale's house dash is the em dash, which the source also uses.
+- `boxmodel-properties-label` — `devtools/client/boxmodel.ftl` — "Box Model" is rendered as "box modelu" here but as "Model boxu" in the section header of the same panel.
+    - Current: `Vlastnosti box modelu`
+    - Source: `Box Model Properties`
+    - Suggest: `Vlastnosti modelu boxu`
+    - boxmodel-title translates 'Box Model' as 'Model boxu'. The properties header directly below it uses a half-English 'box modelu', which is inconsistent within the same surface.
+- `dom.filterDOMPanel` — `devtools/client/dom.properties` — Untinflected noun stack "Filtr DOM Panel"
+    - Current: `Filtr DOM Panel`
+    - Source: `Filter DOM Panel`
+    - Suggest: `Filtrovat DOM panel`
+    - Three nominatives in a row is not valid Czech; other filter placeholders in the same surface use either a verb ("Filtrovat styly") or a genitive ("Filtr vlastností").
+- `har.requestBodyNotIncluded` — `devtools/client/har.properties` — Participle does not agree with neuter plural "těla"
+    - Current: `Těla požadavků nejsou zahrnuty.`
+    - Source: `Request bodies are not included.`
+    - Suggest: `Těla požadavků nejsou zahrnuta.`
+    - Same agreement error as har.responseBodyNotIncluded: neuter plural subject requires "zahrnuta".
+- `har.responseBodyNotIncluded` — `devtools/client/har.properties` — Participle does not agree with neuter plural "těla"
+    - Current: `Těla odpovědí nejsou zahrnuty.`
+    - Source: `Response bodies are not included.`
+    - Suggest: `Těla odpovědí nejsou zahrnuta.`
+    - "tělo/těla" is neuter, so the passive participle must be "zahrnuta", not the feminine/masculine-inanimate "zahrnuty".
+- `flexbox.togglesFlexboxHighlighter2` — `devtools/client/layout.properties` — Ungrammatical tooltip: adjective used where the noun "zvýrazňovač" is needed
+    - Current: `Přepnout zvýrazněný Flexboxu`
+    - Source: `Toggle Flexbox Highlighter`
+    - Suggest: `Přepnout zvýrazňovač flexboxu`
+    - "zvýrazněný Flexboxu" is not a valid Czech phrase (adjective + genitive noun with no head noun); the parallel string layout.toggleGridHighlighter correctly uses "Přepnout zvýrazňovač mřížky".
+- `heapview.none-match` — `devtools/client/memory.properties` — Number/gender disagreement in "Žádná shody"
+    - Current: `Žádná shody.`
+    - Source: `No matches.`
+    - Suggest: `Žádné shody.`
+    - "shody" is nominative plural feminine, so the determiner must be "žádné"; "žádná" is singular.
+- `styleeditor-stylesheet-all-filtered` — `devtools/client/styleeditor.ftl` — Determiner/adjective disagreement in the no-results message
+    - Current: `Nebyly nalezeny žádná odpovídající kaskádové styly.`
+    - Source: `No matching style sheet has been found.`
+    - Suggest: `Nebyly nalezeny žádné odpovídající kaskádové styly.`
+    - "styly" is masculine inanimate plural, requiring "žádné"; "žádná" does not agree with the rest of the sentence.
+- `options-netmonitor-body-limit-set` — `devtools/client/toolbox-options.ftl` — Verbal noun used with an accusative object
+    - Current: `Nastavení aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.`
+    - Source: `title: Set the current input value as maximum request/response body size.`
+    - Suggest: `Nastaví aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.`
+    - "Nastavení" (a noun) cannot govern the accusative "hodnotu"; the neighbouring tooltips use finite verbs ("Upravit", "Obnovit").
+- `toolbox.frames.disabled.tooltip` — `devtools/client/toolbox.properties` — Missing space produces the non-word "nastánkách"
+    - Current: `jen nastánkách s několika iframy`
+    - Source: `This button is only available on pages with several iframes`
+    - Suggest: `jen na stránkách s několika iframy`
+    - "na stránkách" was run together and mistyped; "nastánkách" is not a Czech word.
+- `accessibility.text.label.issue.form.visible` — `devtools/shared/accessibility.properties` — Animate verb ending used with inanimate subject "prvky"
+    - Current: `Prvky formuláře by měli mít viditelný textový štítek.`
+    - Source: `Form elements should have a visible text label.`
+    - Suggest: `Prvky formuláře by měly mít viditelný textový popisek.`
+    - "prvky" is masculine inanimate, so the conditional participle is "měly"; the parallel Fluent string accessibility-text-label-issue-form-visible uses "by měly mít".
+- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Protokol natvralo” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Protokol natrvalo”
+    - Current: `Volání console.clear() bylo znemožněno kvůli zapnuté funkci “Protokol natvralo”`
+    - Source: `console.clear() was prevented due to “Persist Logs”`
+    - Suggest: `Protokol natrvalo`
+    - In the source this string quotes “Persist Logs”, which is exactly the value of `webconsole.console.settings.menu.item.enablePersistentLogs.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `InvalidFormControlUnfocusable` — `dom/chrome/dom/dom.properties` — Case mismatch: nominative subject with a verb requiring the genitive.
+    - Current: `Neplatný ovládací prvek formuláře není možné dosáhnout klávesnicí.`
+    - Source: `An invalid form control is not focusable.`
+    - Suggest: `Na neplatný ovládací prvek formuláře se nelze přepnout klávesnicí.`
+    - “není možné dosáhnout” requires a genitive object; the sentence as written is ungrammatical. The sibling InvalidNamedFormControlUnfocusable is phrased correctly.
+- `PushMessageBadRecordSize` — `dom/chrome/dom/dom.properties` — Misspelling “Paramter” for “Parametr”.
+    - Current: `Paramter ‘rs‘`
+    - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘rs‘ parameter of the ‘Encryption‘ header must be between %2$S and 2^36-31, or omitted entirely. See https://tools.ietf.org/html/draft-ietf-httpbi…`
+    - Suggest: `Parametr ‘rs‘`
+    - Plain spelling error; sibling strings use “Parametr”.
+- `ServiceWorkerRegisterStorageError` — `dom/chrome/dom/dom.properties` — Case error: coordinated noun after “nebo” left in nominative.
+    - Current: `omezený uživatelským nastavením nebo režim anonymního prohlížení`
+    - Source: `Failed to register/update a ServiceWorker for scope ‘%S’: Storage access is restricted in this context due to user settings or private browsing mode.`
+    - Suggest: `omezený uživatelským nastavením nebo režimem anonymního prohlížení`
+    - “omezený” governs the instrumental; the second conjunct must be “režimem”. The same error repeats in ServiceWorkerGetRegistrationStorageError, ServiceWorkerGetClientStorageError and ServiceWorkerPostMessageStorageError.
+- `ReportingHeaderDuplicateGroup` — `dom/chrome/security/security.properties` — Accusative object with a reflexive passive verb.
+    - Current: `ignoruje se duplicitní skupinu s názvem “%S”`
+    - Source: `Reporting Header: ignoring duplicated group named “%S”.`
+    - Suggest: `ignoruje se duplicitní skupina s názvem “%S”`
+    - With “ignoruje se” the noun must be nominative; the adjacent ReportingHeaderInvalidItem is formed correctly.
+- `csp-report-only-inline-script-violation` — `dom/dom/csp.ftl` — "directive" is translated as "směrnici" instead of "direktivu", the term used in every other message in the file.
+    - Current: `následující směrnici`
+    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block an inline script ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }”. Consider using…`
+    - Suggest: `následující direktivu`
+    - The CSP term "directive" is consistently "direktiva" in this file. "Směrnice" means a regulation or guideline, which is the wrong technical term here.
+- `dom-deprecated-offscreen-canvas-to-blob` — `dom/dom/deprecations.ftl` — There is a stray space before the final period.
+    - Current: `OffscreenCanvas.convertToBlob() .`
+    - Source: `OffscreenCanvas.toBlob() is deprecated. Use OffscreenCanvas.convertToBlob() instead.`
+    - Suggest: `OffscreenCanvas.convertToBlob().`
+    - The en-US has no space before the period, and Czech typography doesn't put one there either.
+- _…and 12 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -44,18 +433,18 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 365 |
-| Strings | 18,851 |
-| Missing strings | 181 |
+| Files | 367 |
+| Strings | 19,055 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
-| Files absent from the locale | 1 |
+| Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
 | Fluent / properties syntax errors | 0 |
 | Reference files that did not parse | 0 |
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 3 |
-| Plural variants (dead or missing forms) | 251 |
-| Text quoting a UI label that no longer matches | 4 |
+| Plural variants (dead or missing forms) | 150 |
+| Text quoting a UI label that no longer matches | 1 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 3 |
 | Markup & `data-l10n-name` defects | 0 |
@@ -63,26 +452,7 @@ _Nothing retired._
 
 ### Completeness
 
-**181 strings** are not translated yet, concentrated in:
-
-- `browser/browser/aiWindow.ftl` — 45
-- `browser/browser/customWidgets.ftl` — 45
-- `browser/browser/preferences/preferences.ftl` — 21
-- `browser/browser/newtab/newtab.ftl` — 14
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 8
-- `browser/browser/sidebar.ftl` — 7
-- `browser/browser/ipProtection.ftl` — 6
-- `devtools/client/toolbox.ftl` — 4
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 4
-- `browser/browser/aiFeatures.ftl` — 4
-- `toolkit/toolkit/about/aboutWebauthn.ftl` — 3
-- `dom/dom/layout.ftl` — 2
-
-**Files absent from the locale:**
-
-- `browser/browser/customWidgets.ftl`
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -90,22 +460,22 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `german-double` 678, `curly-double` 243, `curly-single` 77, `straight-double` 42, `polish-double` 1 | _mixed_ |
-| apostrophe | `typographic` 99, `straight` 13 | **typographic** |
-| ellipsis | `char` 448 | **char** |
-| dash | `em` 70, `en` 31 | _mixed_ |
-| nbsp | `total` 25, `before-punctuation` 4, `space-before-punctuation` 7 | **total** |
+| quotes | `german-double` 693, `curly-double` 243, `curly-single` 79, `straight-double` 42, `polish-double` 1 | _mixed_ |
+| apostrophe | `typographic` 97, `straight` 13 | **typographic** |
+| ellipsis | `char` 449 | **char** |
+| dash | `em` 78, `en` 31 | _mixed_ |
+| nbsp | `total` 28, `before-punctuation` 4, `space-before-punctuation` 7 | **total** |
 
 ---
 
 ## 2. Systemic items (decisions, not line items)
 
-- **plurals — 251 strings** — 251 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
-    - Affected: `about-logins-confirm-delete-all-sync-dialog-title`, `about-logins-confirm-remove-all-dialog-checkbox-label2`, `about-logins-confirm-remove-all-dialog-title2`, `about-logins-confirm-remove-all-sync-dialog-title2`, `about-logins-import-dialog-items-added2`, `about-logins-import-dialog-items-modified2`, `about-logins-import-dialog-items-no-change2`, `about-logins-import-report-added2`, `about-logins-import-report-modified2`, `about-logins-import-report-no-change2`, `about-networking-ssl-tokens-summary-certs-references`, `about-networking-ssl-tokens-summary-count` …and 239 more
+- **plurals — 150 strings** — 150 strings. The locale's plural variants differ from what the rest of its tree does. At this scale it is a convention to settle once, not a defect per string.
+    - Affected: `about-logins-confirm-remove-all-dialog-checkbox-label2`, `about-logins-confirm-remove-all-dialog-title2`, `about-logins-confirm-remove-all-sync-dialog-title2`, `about-logins-import-dialog-items-added2`, `about-logins-import-dialog-items-modified2`, `about-logins-import-dialog-items-no-change2`, `about-logins-import-report-added2`, `about-logins-import-report-modified2`, `about-logins-import-report-no-change2`, `about-networking-ssl-tokens-summary-count`, `about-networking-ssl-tokens-summary-expired`, `about-networking-ssl-tokens-token-list` …and 138 more
 
 ---
 
-## 3. Open findings (352)
+## 3. Open findings (293)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -119,10 +489,10 @@ _Also listed under their own category below._
 
 | Impact | Meaning | Count |
 |---|---|---|
-| 1 | Broken output (blank value, broken markup, wrong variable) | 23 |
-| 2 | Wrong content (says something other than the English) | 192 |
-| 3 | Degraded language (grammar, spelling, terminology) | 110 |
-| 4 | Cosmetic (typography, spacing) | 22 |
+| 1 | Broken output (blank value, broken markup, wrong variable) | 17 |
+| 2 | Wrong content (says something other than the English) | 158 |
+| 3 | Degraded language (grammar, spelling, terminology) | 98 |
+| 4 | Cosmetic (typography, spacing) | 15 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -143,6 +513,11 @@ _Also listed under their own category below._
     - Current: `Nové { -smart-window-brand-name }`
     - Source: `label: New { -smart-window-brand-name }`
     - The term falls back to its catch-all variant, so the intended form is never selected.
+- `smartwindow-tasks-form-condition` — `browser/browser/aiWindow.ftl` — "Příklady:" and the first example share one line, against the developer comment.
+    - Current: `Příklady: Nová sluchátka`
+    - Source: `description: Describe in detail the change you want to watch for. label: Notify me when placeholder: Examples: New JBL Tune 670NC headphones under $50 (not refurbished). Lasagna recipe appears on blog home.`
+    - Suggest: `Příklady: Nová sluchátka`
+    - The comment says to keep "Examples:" and each example on its own line, because line breaks are kept on display.
 - `action-log-searched-web-with-exa` — `browser/browser/aiWindowContent.ftl` — The completed-action label is identical to the in-progress one, losing the past tense.
     - Current: `Vyhledávání na webu pomocí <a data-l10n-name="exa-link">Exa</a>`
     - Source: `Searched the web with <a data-l10n-name="exa-link">Exa</a>`
@@ -415,20 +790,30 @@ _Also listed under their own category below._
     - Source: `(Report-Only policy) The page’s settings would block a JavaScript eval (%2$S) from being executed because it violates the following directive: “%1$S” (Missing 'unsafe-eval')`
     - Suggest: `by zablokovalo provedení eval JavaScriptu (%2$S)`
     - %2$S is the directive type (e.g. script-src), not an element; the non-RO sibling CSPEvalScriptViolation renders it correctly.
-- `CSPROScriptViolation` — `dom/chrome/security/csp.properties` — Report-only message states the script will be blocked instead of would be blocked.
-    - Current: `(Politika Report-Only) Tato nastavení zablokuje provedení skriptu (%3$S) na %2$S`
-    - Source: `(Report-Only policy) The page’s settings would block a script (%3$S) at %2$S from being executed because it violates the following directive: “%1$S”`
-    - Suggest: `(Politika Report-Only) Nastavení stránky by zablokovalo provedení skriptu (%3$S) na %2$S`
-    - A report-only policy never blocks; en-US uses “would block”. The same indicative-vs-conditional shift occurs in CSPROStyleViolation, CSPROWorkerViolation, CSPROGenericViolation and CSPROEvalScriptViolation, while other RO strings in the file correctly use “by zablokovalo”.
-- _…and 36 more; see `state/` for the full list._
+- _…and 37 more; see `state/` for the full list._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
+- `about-private-browsing-hide-activity-1` — `browser/browser/aboutPrivateBrowsing.ftl` — The translation leaves out "and location", so it no longer says that Mozilla VPN hides the user's location.
+    - Current: `Skryjte informace o svém prohlížení s`
+    - Source: `Hide browsing activity and location with { -mozilla-vpn-brand-name }. One click creates a secure connection, even on public Wi-Fi.`
+    - Suggest: `Skryjte informace o svém prohlížení a svou polohu s`
+    - The en-US says "Hide browsing activity and location". The Czech mentions only browsing activity and drops location, which is one of the two benefits the source names.
 - `aiwindow-starter-dismiss` — `browser/browser/aiWindow.ftl` — "Dismiss" (hide the suggestion) is rendered as "Zrušit" (cancel).
     - Current: `Zrušit { $text }`
     - Source: `aria-label: Dismiss { $text } title: Dismiss { $text }`
     - Suggest: `Skrýt { $text }`
     - Per the developer comment the control dismisses a suggestion pill; "Zrušit" means cancelling an action, not dismissing a suggestion.
+- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — The [one] variant says "active watching of a task" instead of "active watch task".
+    - Current: `aktivní sledování úkolu`
+    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
+    - Suggest: `aktivní sledovací úkol`
+    - en-US "active watch task". "Sledování úkolu" means monitoring a task, which doesn't match the other variants ("sledovacích úkolů").
+- `smartwindow-tasks-details-schedule-weekly-wednesday` — `browser/browser/aiWindow.ftl` — Wednesday translated as Sunday ("neděli").
+    - Current: `každou neděli`
+    - Source: `Check weekly on Wednesday at { $time }`
+    - Suggest: `každou středu`
+    - en-US says Wednesday; "neděle" means Sunday, so the schedule shows the wrong day.
 - `extension-classic-purple-name` — `browser/browser/appExtensionFields.ftl` — Purple is translated "Fialový", the same word used for Violet, so two themes share one name.
     - Current: `Fialový`
     - Source: `Purple`
@@ -444,11 +829,21 @@ _Also listed under their own category below._
     - Source: `To play audio, you may need to install the required PulseAudio software.`
     - Suggest: `Pro přehrávání zvuku`
     - en-US says audio in general; "hudba" means music only, which narrows the meaning. Elsewhere in the batch "audio" is rendered as "audia".
+- `identity-etsi` — `browser/browser/browser.ftl` — "Qualified" is translated as "Klasifikovaný" (classified) instead of "Kvalifikovaný".
+    - Current: `Klasifikovaný`
+    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
+    - Suggest: `Kvalifikovaný`
+    - The developer comment says "qualified" means the qualified website authentication certificate under eIDAS. The Czech legal term is "kvalifikovaný". "Klasifikovaný" means classified or categorized, which is a different word.
 - `toolbar-edit-controls` — `browser/browser/browser.ftl` — The title "Edit controls" (a noun phrase naming the edit button group) is translated as a verb phrase meaning "will edit the controls".
     - Current: `Upraví ovládání`
     - Source: `label: Edit controls title: Edit controls`
     - Suggest: `Ovládání úprav`
     - In en-US, "Edit controls" names the toolbar group holding Cut/Copy/Paste. "Upraví ovládání" reads as an action ("Edits the controls"), which says something different from the source.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The Czech says the log "ends with" The Hobbit; the English means The Hobbit is already finished and rated 5 stars.
+    - Current: `a který končí s Hobitem s 5 hvězdičkami`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - Suggest: `a Hobitem, který je dočtený a hodnocený 5 hvězdičkami`
+    - In en-US, "The Hobbit finished with 5 stars" means the book has been read and rated 5 stars. It does not mean the log ends with that book.
 - `downloads-content-analysis-invalid-agent-signature-error` — `browser/browser/downloads.ftl` — The Czech says the agent failed to verify a signature, not that the agent's own signature failed verification.
     - Current: `se agentu { $agent } nepodařilo ověřit podpis`
     - Source: `File was blocked because { $agent } failed signature verification.`
@@ -459,6 +854,11 @@ _Also listed under their own category below._
     - Source: `New Bookmarks`
     - Suggest: `Nové záložky`
     - The en-US is "New Bookmarks", and the comment says the title is used when bookmarking multiple tabs at once, not necessarily all of them. The Czech names a different action, "all tabs", which is wrong when only selected tabs are bookmarked. It looks like a stale translation of the older "Bookmark All Tabs" string.
+- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — "Your website rules" is rendered as "rules for your website", as if the user owned a site, instead of the user's per-site rules.
+    - Current: `Vždy platí prvně pravidla pro vaši webovou stránku.`
+    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
+    - Suggest: `Vaše pravidla pro webové stránky mají vždy přednost.`
+    - In en-US, "Your website rules" means the per-site rules the user has set, which take priority over the browser rules. The Czech means rules for the user's own website. "Prvně" is also colloquial.
 - `newtab-recent-searches-empty-recent` — `browser/browser/newtab/newtab.ftl` — "pick them up again" (resume/reuse the searches) is rendered as "znovu obnovit" (restore again), and the number disagrees with the pronoun.
     - Current: `Nedávné vyhledávání se zobrazí zde, takže je můžete kdykoli znovu obnovit.`
     - Source: `Recent searches will show here so you can pick them up again anytime.`
@@ -534,6 +934,11 @@ _Also listed under their own category below._
     - Source: `accesskey: x label: Duplicate Tabs`
     - Suggest: `Duplicitní panely`
     - The comment says this item sits in the "Close Multiple" submenu and closes the selected tab's duplicates. "Duplicate" here is an adjective. The Czech verb tells the user it will duplicate tabs.
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — "Collapsed Tab Group" is rendered as "group of collapsed tabs".
+    - Current: `Skupina sbalených panelů`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `Sbalená skupina panelů`
+    - In the source it is the tab group that is collapsed, not the tabs. The Czech applies "collapsed" to the tabs instead.
 - `un-survey-checkbox-label` — `browser/installer/custom.ftl` — The Czech asks why the user installed the app instead of why they uninstalled it.
     - Current: `proč jste si aplikaci { $BrandShortName } nainstalovali`
     - Source: `Tell Mozilla why you uninstalled { $BrandShortName }`
@@ -559,11 +964,6 @@ _Also listed under their own category below._
     - Source: `This animation is running on compositor thread`
     - Suggest: `vlákně kompozitoru`
     - In graphics, a compositor composes layers. "Skladatel" means a composer of music, so the technical meaning is lost.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
-    - Current: `Skript animace`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `Skriptovaná animace`
-    - The source names a kind of animation created through script. The Czech names a script instead.
 - `animation-inspector-script-animation-unnamed` — `devtools/client/animation-inspector.ftl` — "Script Animation" is rendered as "Skript animace" (the animation's script) instead of an animation created by a script.
     - Current: `Skript animace`
     - Source: `Script Animation`
@@ -694,37 +1094,7 @@ _Also listed under their own category below._
     - Source: `heading level { $level }`
     - Suggest: `nadpis úrovně { $level }`
     - Heading levels 1–6 are document headings (nadpis), not headers (záhlaví).
-- `a11y-android-role-flatequation` — `dom/dom/accessible.ftl` — 'Flat equation' is rendered as 'equation of a plane/area'.
-    - Current: `rovnice plochy`
-    - Source: `flat equation`
-    - Suggest: `plochá rovnice`
-    - The role means a flat (linear, non-structured) equation, not an equation of a surface.
-- `a11y-role-heading` — `dom/dom/accessible.ftl` — "heading" is rendered as "záhlaví" (header) instead of "nadpis" (heading).
-    - Current: `záhlaví`
-    - Source: `heading`
-    - Suggest: `nadpis`
-    - The ARIA heading role is a section title. Czech calls that "nadpis". "Záhlaví" means a page or document header, which is a different landmark.
-- `a11y-role-section-header` — `dom/dom/accessible.ftl` — "section header" is rendered as "nadpis oddílu" (section heading) rather than "záhlaví oddílu" (section header).
-    - Current: `nadpis oddílu`
-    - Source: `section header`
-    - Suggest: `záhlaví oddílu`
-    - The role is a section header, the counterpart of the section footer ("zápatí oddílu"). "Nadpis" means "heading", which is a separate accessibility role. "Záhlaví" is the standard Czech term for a header and pairs with "zápatí".
-- `csp-block-all-mixed-content` — `dom/dom/csp.ftl` — "insecure" is translated as "nebezpečné" (dangerous) instead of "nezabezpečené".
-    - Current: `nebezpečné žádosti`
-    - Source: `Content-Security-Policy: Blocking insecure request ‘{ $url }’.`
-    - Suggest: `nezabezpečeného požadavku`
-    - Here "insecure" means unencrypted (HTTP), not dangerous. The sibling string uses "nezabezpečených požadavků".
-- `csp-hostname-might-be-keyword` — `dom/dom/csp.ftl` — The keyword example is shown in double quotes, but the text tells the user to wrap it in single quotes.
-    - Current: `„{ $keyword }“ (obaleno do jednoduchých uvozovek)`
-    - Source: `Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).`
-    - Suggest: `‚{ $keyword }‘ (obaleno do jednoduchých uvozovek)`
-    - The en-US shows the keyword in single quotes on purpose, because CSP keywords must be single-quoted. Showing double quotes contradicts the instruction.
-- `csp-report-only-eval-violation` — `dom/dom/csp.ftl` — The eval is dropped and the directive is described as an "element in JavaScript".
-    - Current: `spuštění prvku „{ $effectiveDirective }“ v JavaScriptu`
-    - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a JavaScript eval ({ $effectiveDirective }) from being executed because it violates the following directive: “{ $directive }” (Missing 'unsaf…`
-    - Suggest: `spuštění eval JavaScriptu ({ $effectiveDirective })`
-    - The source says a JavaScript eval would be blocked. The Czech says an element named after the directive would be blocked in JavaScript, which is wrong.
-- _…and 40 more; see `state/` for the full list._
+- _…and 47 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -733,6 +1103,26 @@ _Also listed under their own category below._
     - Source: `Existing memories will be deleted. If you don’t want any new memories created, uncheck the options to “Learn from…” in { -smart-window-brand-name } settings.`
     - Suggest: `zrušte zaškrtnutí u možností „Učit se z…“`
     - The developer comment says the quoted text refers to ai-window-learn-from-chat-activity and ai-window-learn-from-browsing-activity, which are localized as “Učit se z chatu…” and “Učit se z prohlížení…”, so users will not find an option starting with “Učit se od”.
+- `smartwindow-tasks-chat-limit-reached` — `browser/browser/aiWindow.ftl` — The [few] variant uses the genitive plural where the nominative plural is needed.
+    - Current: `aktivní sledovacích úkolů`
+    - Source: `{$count ->} [one] You’ve got { $count } active watch task, which is the current limit. To create a new task, go to <a data-l10n-name="tasks">about:smartwindowtasks</a> and delete one you no longer need. [other] You’ve g…`
+    - Suggest: `aktivní sledovací úkoly`
+    - For 2–4, Czech needs the nominative plural ("2 aktivní sledovací úkoly"). The genitive "sledovacích úkolů" only goes with 5 and above.
+- `smartwindow-tasks-chat-watching-weekly` — `browser/browser/aiWindow.ftl` — Accusative "Stránku" used as the subject of a passive verb.
+    - Current: `Stránku { $monitorName } bude kontrolována`
+    - Source: `I’ll check { $monitorName } weekly on { $time } at { $time }. I’ll notify you when I find content matching your task. View or edit this task anytime at <a data-l10n-name="tasks">about:smartwindowtasks</a>.`
+    - Suggest: `Stránka { $monitorName } bude kontrolována`
+    - The passive "bude kontrolována" needs a nominative subject, as in the daily variant ("Stránka … bude kontrolována").
+- `smartwindow-tasks-history-error-network` — `browser/browser/aiWindow.ftl` — The construction "se … nepodařilo připojit" needs the dative "Funkci", not the nominative "Funkce".
+    - Current: `Funkce { -smart-window-brand-name } se k této stránce nepodařilo připojit`
+    - Source: `{ -smart-window-brand-name } couldn’t connect to this page, so nothing was compared. This task will try again at its next scheduled time.`
+    - Suggest: `Funkci { -smart-window-brand-name } se k této stránce nepodařilo připojit`
+    - In Czech, "nepodařilo se" takes its experiencer in the dative. The sibling string error-model correctly uses "Funkci … se nepodařilo".
+- `smartwindow-tasks-history-error-prompt-load` — `browser/browser/aiWindow.ftl` — The feminine subject "Funkce" takes a masculine verb form, "nemohl".
+    - Current: `nemohl načíst`
+    - Source: `{ -smart-window-brand-name } couldn’t load the instructions for this check, so nothing was compared. This task will try again at its next scheduled time.`
+    - Suggest: `nemohla načíst`
+    - "Funkce" is a feminine noun, so the past participle must be "nemohla". All the other strings use feminine agreement, e.g. "vyčerpala" and "zablokovala".
 - `default-browser-prompt-button-primary-set` — `browser/browser/defaultBrowserNotification.ftl` — “primary browser” rendered as “výchozí prohlížeč” here but as “hlavní prohlížeč” in the rest of the same prompt.
     - Current: `Nastavit jako výchozí prohlížeč`
     - Source: `Set as primary browser`
@@ -828,6 +1218,11 @@ _Also listed under their own category below._
     - Source: `accesskey: c label: Save security codes`
     - Suggest: `Ukládat bezpečnostní kódy`
     - "Security codes" is "bezpečnostní kódy"; "bezpečností" is the instrumental of the noun "bezpečnost" and is a spelling error here.
+- `containers-delete-alert-msg-with-tabs` — `browser/browser/preferences/preferences.ftl` — In the [few] variant the participle doesn't agree with "panely" (accusative plural).
+    - Current: `panely otevřených`
+    - Source: `{$tabCount ->} [one] { -brand-short-name } will close the tab open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there. [other] { -brand-short-name } will close the…`
+    - Suggest: `panely otevřené`
+    - With numbers 2–4, "panely" is accusative plural, so the participle must be "otevřené". "Otevřených" is the genitive form that only fits the [other] variant.
 - `notifications-entry-card-header` — `browser/browser/preferences/preferences.ftl` — "strány" is a misspelling of the plural "strany".
     - Current: `které strány mohou`
     - Source: `description: Choose which websites can send notifications, and how those alerts show up. label: Notifications`
@@ -858,6 +1253,11 @@ _Also listed under their own category below._
     - Source: `label: Date and site`
     - Suggest: `Datum a server`
     - sidebar-history-sort-option-site = "Server" for en-US "Site" in the same dropdown; "název" refers to something else.
+- `sidebar-syncedtabs-context-copy-tab-group-links` — `browser/browser/sidebar.ftl` — Wrong case: "ve skupiny" instead of the locative "ve skupině".
+    - Current: `Kopírovat odkaz ve skupiny`
+    - Source: `label: {$linkCount ->} [1] Copy link in group [other] Copy { $linkCount } links in group`
+    - Suggest: `Kopírovat odkaz ve skupině`
+    - The preposition "ve" here needs the locative "skupině", and the other variants already use "ve skupině".
 - `warn-disk-space-quit` — `browser/installer/nsisstrings.ftl` — The noun after the preposition "na" has the wrong case: "na instalace" should be the accusative singular "na instalaci".
     - Current: `na instalace aplikace`
     - Source: `It looks like you don’t have enough storage on your device to install { $BrandShortName }.`
@@ -998,404 +1398,67 @@ _Also listed under their own category below._
     - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block a worker script ({ $effectiveDirective }) at { $source } from being executed because it violates the following directive: “{ $directive }”`
     - Suggest: `Nastavení stránky by zablokovalo`
     - This is an agreement error, and "would block" was turned into "will block".
-- `dom-deprecated-draw-window` — `dom/dom/deprecations.ftl` — 'Na místo toho' is a spelling error and should be written as one word, 'Namísto toho'.
-    - Current: `Na místo toho`
-    - Source: `Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }`
-    - Suggest: `Namísto toho`
-    - In the sense of 'instead', Czech writes 'namísto' as one word.
-- `dom-deprecated-import-xul-into-content` — `dom/dom/deprecations.ftl` — The predicate adjective doesn't agree with the masculine subject "Import".
-    - Current: `je zastaralé`
-    - Source: `Importing XUL nodes into a content document is deprecated. This functionality may be removed soon.`
-    - Suggest: `je zastaralý`
-    - "Import" is masculine, so the adjective must be "zastaralý".
-- `dom-deprecated-mathml-mover-non-explicit-accent` — `dom/dom/deprecations.ftl` — 'operátora' uses the animate genitive, but this noun is inanimate and needs 'operátoru'.
-    - Current: `z operátora core`
-    - Source: `Inferring the accent property from the core operator is deprecated. Consider adding an explicit accent attribute to “{ $element }”.`
-    - Suggest: `z operátoru core`
-    - A mathematical operator is inanimate, so the genitive is 'operátoru'. The sibling string uses 'operátoru' correctly.
-- `dom-deprecated-testing-method` — `dom/dom/deprecations.ftl` — The possessive pronoun doesn't agree with the feminine noun "metoda".
-    - Current: `zpráva o jeho zastarání`
-    - Source: `TestingDeprecatedInterface.deprecatedMethod() is a testing-only method and this is its testing deprecation message.`
-    - Suggest: `zpráva o jejím zastarání`
-    - "metoda" is feminine, so the possessive must be "jejím". "jeho" was carried over from the interface/attribute strings.
-- `dom-slow-addon-script-dialog-message` — `dom/dom/dialogs.ftl` — A comma is missing before "nebo" in the "buď … nebo" construction.
-    - Current: `buď zaneprázdněn nebo přestal`
-    - Source: `A script from the extension “{ $extensionName }” is running on this page, and making { -brand-short-name } unresponsive.  It may be busy, or it may have stopped responding permanently. You can stop the script now, or yo…`
-    - Suggest: `buď zaneprázdněn, nebo přestal`
-    - Czech punctuation rules require a comma before the second part of the paired conjunction "buď – nebo".
-- `html-parser-error-quirky-doctype-verbose` — `dom/dom/htmlparser.ftl` — "Režimu" is capitalized mid-sentence, which is wrong in Czech.
-    - Current: `v Režimu zpětné kompatibility`
-    - Source: `This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.`
-    - Suggest: `v režimu zpětné kompatibility`
-    - Czech does not capitalize common nouns mid-sentence. The English capital comes from its title-cased mode name.
-- _…and 16 more; see `state/` for the full list._
+- _…and 22 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `about-logins-confirm-remove-all-dialog-message2` — `browser/browser/aboutLogins.ftl` — Wrong case after the preposition “v”: “v aplikace” instead of “v aplikaci”.
-    - Current: `Tímto odstraníte hesla uložená v aplikace { -brand-short-name }`
-    - Source: `{$count ->} [1] This will remove the password saved to { -brand-short-name } and any breach alerts. You cannot undo this action. [other] This will remove the passwords saved to { -brand-short-name } and any breach alert…`
-    - Suggest: `Tímto odstraníte hesla uložená v aplikaci { -brand-short-name }`
-    - “v” requires the locative “aplikaci”; every other no-cases variant in this file uses “v aplikaci”.
-- `about-logins-import-dialog-items-modified2` — `browser/browser/aboutLogins.ftl` — Adjective does not agree with neuter plural “hesla” in the [few]/[many] branches.
-    - Current: `[few] <span>Aktualizované hesla:</span>`
-    - Source: `{$count ->} [other] <span>Existing entries updated:</span> <span data-l10n-name="count">{ $count }</span>`
-    - Suggest: `[few] <span>Aktualizovaná hesla:</span>`
-    - “heslo” is neuter; the nominative plural adjective is “aktualizovaná”. The [many] branch additionally needs a genitive phrasing (“Aktualizovaných hesel”).
-- `about-logins-import-report-added2` — `browser/browser/aboutLogins.ftl` — Adjective agreement error in the [few] branch: “nové přidané hesla”.
-    - Current: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nové přidané hesla</div>`
-    - Source: `{$count ->} [other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">New passwords added</div>`
-    - Suggest: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nová přidaná hesla</div>`
-    - Neuter plural “hesla” requires “nová přidaná”.
-- `about-logins-import-report-modified2` — `browser/browser/aboutLogins.ftl` — Number mismatch in the [few] branch: plural adjective with singular noun.
-    - Current: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizované položka</div>`
-    - Source: `{$count ->} [other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Existing entries updated</div>`
-    - Suggest: `[few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizované položky</div>`
-    - For counts 2–4 the noun must be nominative plural “položky”; the singular “položka” is left over from the [one] branch.
-- `about-private-browsing-hide-activity-1` — `browser/browser/aboutPrivateBrowsing.ftl` — Wrong case after “o”: instrumental “prohlížením” instead of locative “prohlížení”.
-    - Current: `Skryjte informace o svém prohlížením s { -mozilla-vpn-brand-name(case: "ins") }.`
-    - Source: `Hide browsing activity and location with { -mozilla-vpn-brand-name }. One click creates a secure connection, even on public Wi-Fi.`
-    - Suggest: `Skryjte informace o svém prohlížení s { -mozilla-vpn-brand-name(case: "ins") }.`
-    - The preposition “o” with the meaning “about” governs the locative case.
-- `addon-confirm-install-some-unsigned-message` — `browser/browser/addonNotifications.ftl` — Typo “nověřený” instead of “neověřený” (unverified) in the [one] branch.
-    - Current: `nainstalovat nověřený doplněk`
-    - Source: `{$addonCount ->} [other] Caution: This site would like to install { $addonCount } add-ons in { -brand-short-name }, some of which are unverified. Proceed at your own risk.`
-    - Suggest: `nainstalovat neověřený doplněk`
-    - Both branches of the [one] variant misspell the word; the same term is spelled “neověřený” everywhere else in the file.
-- `aiwindow-memories-callout-description` — `browser/browser/aiWindowContent.ftl` — Past-participle agreement: inanimate feminine plural requires “pomohly”, not “pomohli”.
-    - Current: `Vzpomínky pomohli přizpůsobit tuto odpověď.`
-    - Source: `Memories helped personalize this response.`
-    - Suggest: `Vzpomínky pomohly přizpůsobit tuto odpověď.`
-    - “vzpomínky” is feminine inanimate plural, so the participle ends in -y.
-- `identity-etsi` — `browser/browser/browser.ftl` — Slovak abbreviation “EÚ” used instead of Czech “EU”.
-    - Current: `Klasifikovaný podle nařízení (EÚ) 2024/1183.`
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-    - Suggest: `Kvalifikovaný podle nařízení (EU) 2024/1183.`
-    - Czech spells the European Union as EU; EÚ is Slovak. (“Qualified” here also refers to a qualified certificate, i.e. “kvalifikovaný”, not “klasifikovaný”.)
-- `trustpanel-list-label-tracking-cookies` — `browser/browser/browser.ftl` — Singular branch reads “třetí stran”, mixing singular and plural.
-    - Current: `[one] { $count } sledovací cookie třetí stran`
-    - Source: `{$count ->} [one] { $count } Cross-site tracking cookie [other] { $count } Cross-site tracking cookies`
-    - Suggest: `[one] { $count } sledovací cookie třetí strany`
-    - Later strings in the same panel (trustpanel-tracking-cookies-blocking-tab-header) correctly use “sledovací cookie třetí strany”.
+- `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — The [one] variant uses the infinitive "Přidat" while the other variants use the imperative "Přidejte".
+    - Current: `Přidat až { $maxPages } stránku.`
+    - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
+    - Suggest: `Přidejte až { $maxPages } stránku.`
+    - Within one message, the plural variants should use the same verb form. The [few] and [other] variants address the user with "Přidejte".
+- `identity-extension-tooltip` — `browser/browser/browser.ftl` — "Extension" is rendered as "doplňkem" (add-on), while the label next to it uses "Rozšíření".
+    - Current: `Načteno doplňkem:`
+    - Source: `Loaded by extension: { $extensionName }`
+    - Suggest: `Načteno rozšířením:`
+    - Czech Firefox uses "rozšíření" for extension and "doplněk" for add-on. The sibling label identity-extension-label uses "Rozšíření" for the same thing.
 - `requested-crash-reports-message-new` — `browser/browser/contentCrash.ftl` — The [few]/[many] branches keep the singular “toto hlášení bude ignorováno”.
     - Current: `[few] Máte { $reportCount } neodeslaná hlášení o pádech týkající se pádu, který řešíme. Jejich odeslání nám pomůže { -brand-product-name } zlepšit. Zavřením tohoto oznámení bude toto hlášení ignorováno.`
     - Source: `{$reportCount ->} [one] You have an unsent crash report related to crashes being investigated, sending it will help us improve { -brand-product-name }. Closing this notification will ignore this report. [other] You have…`
     - Suggest: `[few] Máte { $reportCount } neodeslaná hlášení o pádech týkající se pádu, který řešíme. Jejich odeslání nám pomůže { -brand-product-name } zlepšit. Zavřením tohoto oznámení budou tato hlášení ignorována.`
     - en-US plural: “Closing this notification will ignore these reports.” The parallel string requested-crash-reports-message handles the plural branches correctly.
-- `contextual-manager-passwords-import-success-message-2` — `browser/browser/contextual-manager.ftl` — Typo “aktualizováné” instead of “aktualizované”.
-    - Current: `aktualizováné: { $modified }`
-    - Source: `New: { $added }, Updated: { $modified }, Duplicates: { $no_change }, Errors: { $error }`
-    - Suggest: `aktualizované: { $modified }`
-    - The v1 string contextual-manager-passwords-import-success-message spells it correctly as “aktualizované”.
-- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — Pronoun does not agree with masculine “panel”.
-    - Current: `Chcete-li připnout libovolný panel, přetáhněte ji na začátek lišty panelů.`
-    - Source: `To pin any tab, drag it to the start of the tab strip. Or right-click and choose Pin Tab.`
-    - Suggest: `Chcete-li připnout libovolný panel, přetáhněte jej na začátek lišty panelů.`
-    - “panel” is masculine inanimate, so the accusative pronoun is “jej/ho”, not the feminine “ji”.
-- `windows-10-eos-sync-urgency-title-1` — `browser/browser/featureCallout.ftl` — Misspelled imperative “Nepřijďe” and a trailing comma instead of a period.
-    - Current: `Nepřijďe při přechodu na Windows 11 o vše, co jste si uložili,`
-    - Source: `Don’t lose everything you’ve saved when you move to Windows 11.`
-    - Suggest: `Nepřijďte při přechodu na Windows 11 o vše, co jste si uložili.`
-    - The 2nd person plural imperative is “nepřijďte”; “nepřijďe” is not a Czech word form, and the sentence ends with a stray comma.
-- `firefoxview-dont-remember-history-empty-description-2` — `browser/browser/firefoxView.ftl` — Gender agreement: “Tuto nastavení” instead of “Toto nastavení”.
-    - Current: `Tuto nastavení můžete kdykoli změnit`
-    - Source: `{ -brand-short-name } isn’t saving your history right now. Change that any time in <a data-l10n-name="history-settings-url-two">settings</a>.`
-    - Suggest: `Toto nastavení můžete kdykoli změnit`
-    - “nastavení” is neuter, so the demonstrative must be “toto”.
-- `identity-credential-policy-description` — `browser/browser/identityCredentialNotification.ftl` — “podléhá” takes the dative, but the objects are in the instrumental case.
-    - Current: `podléhá jejich <label data-l10n-name="privacy-url">Zásadami ochrany osobních údajů</label> a <label data-l10n-name="tos-url">Podmínkami poskytování služby</label>`
-    - Source: `Logging in to { $host } with a { $provider } account is subject to their <label data-l10n-name="privacy-url">Privacy Policy</label> and <label data-l10n-name="tos-url">Terms of Service</label>.`
-    - Suggest: `podléhá jejich <label data-l10n-name="privacy-url">Zásadám ochrany osobních údajů</label> a <label data-l10n-name="tos-url">Podmínkám poskytování služby</label>`
-    - “podléhat něčemu” requires the dative (Zásadám, Podmínkám); the current forms are instrumental.
-- `ipp-activator-breakage-sign-in-warning` — `browser/browser/ipProtection.ftl` — Gender agreement error: “Tento stránka” instead of “Tato stránka”.
-    - Current: `<strong>Tento stránka nemusí fungovat s VPN.</strong>`
-    - Source: `<strong>This website may not work with a VPN.</strong> Try signing in or turning VPN off while you use this website.`
-    - Suggest: `<strong>Tato stránka nemusí fungovat s VPN.</strong>`
-    - “stránka” is feminine; the parallel string ipp-activator-breakage-turn-off-warning correctly uses “Tato stránka”.
-- `ipprotection-feature-introduction-description-summer-promo` — `browser/browser/ipProtection.ftl` — Case mismatch: “vestavěnou služby VPN” (accusative adjective + genitive noun).
-    - Current: `Využijte vestavěnou služby VPN`
-    - Source: `Go farther with { -brand-product-name }’s built-in VPN: more locations, unlimited bandwidth. Now until August 31.`
-    - Suggest: `Využijte vestavěnou službu VPN`
-    - “využijte” governs the accusative; the adjective and noun must agree (“vestavěnou službu”). Both branches of the message contain the error.
-- `migration-no-permissions-instructions` — `browser/browser/migrationWizard.ftl` — Fallback variant uses nominative "aplikace" where the dative "aplikaci" is required.
-    - Current: `udělte aplikace { -brand-short-name } přístup`
-    - Source: `To continue importing data from another browser, grant { -brand-short-name } access to its profile folder.`
-    - Suggest: `udělte aplikaci { -brand-short-name } přístup`
-    - "udělit" requires the dative object; all parallel no-cases fallbacks in the tree write "aplikaci".
-- `newtab-privacy-widget-open-menu-button` — `browser/browser/newtab/newtab.ftl` — Button label rendered in 3rd person ("Otevře") instead of the infinitive used for the parallel strings.
-    - Current: `aria-label: Otevře nabídku ochrany soukromí`
-    - Source: `aria-label: Open privacy menu title: Open privacy menu`
-    - Suggest: `aria-label: Otevřít nabídku ochrany soukromí`
-    - The parallel string newtab-picture-widget-open-menu-button uses "Otevřít nabídku…"; "Open … menu" is an action label, so the inconsistent 3rd-person form is wrong here.
-- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Synchronizovat s mobilním telefonem” but the string it names, `sync-to-mobile-button-label`, reads “Synchronizace s mobilem”
-    - Current: `{$sel_1 ->} [with-cases] Naskenujte QR kód a stáhněte si { -brand-product-name } pro mobily. Po instalaci vyberte možnost "Synchronizovat s mobilním telefonem" a získejte přístup ke svým heslům, záložkám a dalším údajům…`
-    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
-    - Suggest: `Synchronizace s mobilem`
-    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `onboarding-refresh-tou-pin-unchecked` — `browser/browser/newtab/onboarding.ftl` — "a click away" rendered as "na jedno klepnutí" using outdated terminology inconsistent with current Firefox cs usage ("kliknutí").
-    - Current: `na jedno klepnutí`
-    - Source: `Keep the only major independent browser a click away`
-    - Suggest: `na jedno kliknutí`
-    - Czech Firefox uses "kliknutí" for mouse clicks; "klepnutí" is the legacy/tap term.
-- `security-visits-number` — `browser/browser/pageInfo.ftl` — "krát" written as a separate word after a numeral; Czech orthography joins it to the number.
-    - Current: `Ano, { $visits } krát`
-    - Source: `{$visits ->} [0] No [one] Yes, once [other] Yes, { $visits } times`
-    - Suggest: `Ano, { $visits }krát`
-    - Numeral + krát is written as one word in Czech (e.g. "5krát").
-- `appearance-browser-icon-pin-button` — `browser/browser/preferences/browserIcon.ftl` — The Windows taskbar is called "lišta" here but "hlavní panel" in the same feature.
-    - Current: `Připnout na lištu`
-    - Source: `label: Pin to taskbar`
-    - Suggest: `Připnout na hlavní panel`
-    - appearance-browser-icon-entry-group uses the official Windows term "hlavní panel" for taskbar; "lišta" in the button on the same page names a different UI element.
-- `addressbar-locbar-suggest-all-option-2` — `browser/browser/preferences/preferences.ftl` — Case/agreement error: "z webu souvisejícím".
-    - Current: `Získat návrhy z webu souvisejícím s vaším vyhledáváním.`
-    - Source: `description: Get suggestions from the web related to your search. label: Suggestions from { -brand-short-name }`
-    - Suggest: `Získat návrhy z webu související s vaším vyhledáváním.`
-    - The participle is meant to modify "návrhy" (accusative plural) but is inflected as instrumental singular, agreeing with nothing in the sentence. Same text in addressbar-locbar-suggest-nonsponsored-desc.
-- `certs-devices2` — `browser/browser/preferences/preferences.ftl` — "bezpečností" should be the adjective "bezpečnostní".
-    - Current: `Spravovat bezpečností zařízení`
-    - Source: `accesskey: D label: Manage security devices`
-    - Suggest: `Spravovat bezpečnostní zařízení`
-    - "bezpečností" is the instrumental of the noun "bezpečnost"; the phrase needs the adjective, as used correctly in certs-devices ("Bezpečnostní zařízení…").
-- `content-blocking-cross-site-cookies-in-all-windows2` — `browser/browser/preferences/preferences.ftl` — "Cross-site cookies" rendered as "Cookies třetích stran" (third-party cookies) while neighbouring items keep "cross-site cookies".
-    - Current: `Cookies třetích stran ve všech oknech`
-    - Source: `Cross-site cookies in all windows`
-    - Suggest: `Cross-site cookies ve všech oknech`
-    - In the same blocked-items list content-blocking-all-cross-site-cookies uses "cross-site cookies"; third-party and cross-site are distinct concepts, so one of the two renderings is wrong on the same surface.
-- `home-custom-homepage-header` — `browser/browser/preferences/preferences.ftl` — Heading uses the accusative "Vlastní domovskou stránku" instead of the nominative.
-    - Current: `Vlastní domovskou stránku`
-    - Source: `Custom Homepage`
-    - Suggest: `Vlastní domovská stránka`
-    - "Custom Homepage" is a page title, which in Czech takes the nominative; the accusative reads as a sentence fragment. The same string is used for home-custom-homepage-subpage.
 - `home-custom-homepage-replace-with-prompt` — `browser/browser/preferences/preferences.ftl` — "Nahradit s" uses the wrong preposition/case for "Replace with".
     - Current: `Nahradit s`
     - Source: `label: Replace with`
     - Suggest: `Nahradit:`
     - In Czech "nahradit" takes a bare instrumental (nahradit něčím); "nahradit s" is a calque from English and is ungrammatical before the buttons that follow.
-- `home-homepage-new-tabs` — `browser/browser/preferences/preferences.ftl` — Label "V novém panelu" (prepositional phrase, singular) does not match its sibling "Nová okna".
-    - Current: `V novém panelu`
-    - Source: `label: New tabs`
-    - Suggest: `Nové panely`
-    - home-homepage-new-windows/new-tabs are a parallel pair of field labels ("New windows"/"New tabs"); one is a plural noun phrase and the other a locative phrase copied from the dropdown label home-newtabs-mode-label.
-- `preferences-doh-enabled-detailed-desc-2` — `browser/browser/preferences/preferences.ftl` — Verb form "se použijte" (imperative) instead of "se použije" (3rd person singular).
-    - Current: `Výchozí překladač DNS se použijte jen v případě problému se zabezpečeným DNS`
-    - Source: `Only use your default DNS resolver if there is a problem with secure DNS`
-    - Suggest: `Výchozí překladač DNS se použije jen v případě problému se zabezpečeným DNS`
-    - The subject is "překladač DNS", so the verb must be 3rd person singular; the imperative makes the descriptive bullet ungrammatical.
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Opravit problém s webem” but the string it names, `trustpanel-fix-site-issue-button`, reads “Opravit problém se stránkou”
-    - Current: `heading: Pozor! Některé stránky nemusí fungovat podle očekávání. message: Některé webové stránky zabudovávají sledovače do svých funkcí nebo obsahu. Když je { -brand-short-name } zablokuje, web vypadá nefunkčně. Zkuste…`
-    - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
-    - Suggest: `Opravit problém se stránkou`
-    - In the source this string quotes “Fix site issue”, which is exactly the value of `trustpanel-fix-site-issue-button` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — Missing preposition "v" before "adresním řádku".
-    - Current: `se nebudou adresním řádku zobrazovat`
-    - Source: `message: Search suggestions will not be shown in location bar results because you have configured { -brand-short-name } to never remember history.`
-    - Suggest: `se nebudou v adresním řádku zobrazovat`
-    - "adresním řádku" is locative and requires "v"; without it the sentence is ungrammatical. The same defect is in search-suggestions-cant-show.
-- `security-privacy-issue-warning-third-party-cookies` — `browser/browser/preferences/preferences.ftl` — Verb "sledovali" (masculine animate) does not agree with the subject "cookies".
-    - Current: `aby vás sledovali na různých webových stránkách`
-    - Source: `description: Third-party cookies are used to track you across websites. label: Third-party cookies are enabled`
-    - Suggest: `aby vás sledovaly na různých webových stránkách`
-    - The subject of the subordinate clause is "cookies třetích stran"; the participle must be inanimate plural "sledovaly".
-- `hammer-avatar-tooltip` — `browser/browser/profiles.ftl` — Wrong case: "Použít avataru" instead of "Použít avatar".
-    - Current: `Použít avataru s kladívkem`
-    - Source: `tooltiptext: Apply hammer avatar`
-    - Suggest: `Použít avatar kladiva`
-    - "Použít" takes the accusative; all sibling tooltips use "Použít avatar …".
-- `monitor-breaches-tooltip` — `browser/browser/protections.ftl` — Missing diacritic: "uniky" instead of "úniky".
-    - Current: `Zobrazit uniky dat známé`
-    - Source: `title: View known data breaches on { -monitor-brand-short-name }`
-    - Suggest: `Zobrazit úniky dat známé`
-    - Every other occurrence in the file uses "úniky dat".
-- `protections-panel-cookie-banner-blocker-view-turn-off-for-site` — `browser/browser/protectionsPanel.ftl` — Wrong genitive plural "lišť" for "lišta"; correct form is "lišt" (also used in the same panel).
-    - Current: `Vypnout blokování lišť cookie`
-    - Source: `Turn off Cookie Banner Blocker for { $host }?`
-    - Suggest: `Vypnout blokování lišt cookie`
-    - protections-panel-cookie-banner-blocker-header uses the correct "Blokování lišt cookie"; the same error is in the turn-on-for-site string.
-- `safeb-blocked-phishing-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — Missing preposition "o" before "ochraně".
-    - Current: `Zjistěte více ochraně proti phishingu a malwaru`
-    - Source: `Learn more about deceptive sites and phishing at <a data-l10n-name='learn_more_link'>www.antiphishing.org</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_suppo…`
-    - Suggest: `Zjistěte více o ochraně proti phishingu a malwaru`
-    - "Zjistit více" requires the preposition "o" with the locative ("o ochraně"). The parallel string safeb-blocked-malware-page-learn-more-sumo in the same file correctly reads "Zjistěte více o ochraně proti phishingu a malwaru", confirming this is an omission, not a variant. Affects both the with-cases and no-cases variants.
-- `safeb-blocked-unwanted-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — Missing preposition "o" before "ochraně".
-    - Current: `Zjistěte více ochraně proti phishingu a malwaru`
-    - Source: `Learn more about harmful and unwanted software at <a data-l10n-name='learn_more_link'>Unwanted Software Policy</a>. Learn more about { -brand-short-name }’s Phishing and Malware Protection at <a data-l10n-name='firefox_…`
-    - Suggest: `Zjistěte více o ochraně proti phishingu a malwaru`
-    - Same omission as in safeb-blocked-phishing-page-learn-more; "Zjistěte více" needs "o" + locative. Both the with-cases and no-cases variants are affected.
-- `add-engine-no-url` — `browser/browser/search.ftl` — Slovak verb form "Zadajte" instead of Czech "Zadejte".
-    - Current: `Zadajte adresu URL.`
-    - Source: `Please enter a URL.`
-    - Suggest: `Zadejte adresu URL.`
-    - "Zadajte" is Slovak; the neighbouring string add-engine-no-name uses the Czech "Zadejte".
-- `sidebar-resize-splitter` — `browser/browser/sidebar.ftl` — Wrong case/number: "velikosti" instead of accusative singular "velikost".
-    - Current: `Změnit velikosti postranní lišty`
-    - Source: `aria-label: Resize sidebar`
-    - Suggest: `Změnit velikost postranní lišty`
-    - en-US "Resize sidebar" is singular; tabbrowser.ftl uses "Změnit velikost panelů".
-- `protections-blocking-cryptominers` — `browser/browser/siteProtections.ftl` — Misspelling "kryproměn" instead of "kryptoměn".
-    - Current: `Blokována těžba kryproměn`
-    - Source: `title: Cryptominers Blocked`
-    - Suggest: `Blokována těžba kryptoměn`
-    - Everywhere else in the same surface the term is "těžba kryptoměn".
-- `protections-not-blocking-cookies-third-party` — `browser/browser/siteProtections.ftl` — Misspelling "stan" instead of "stran".
-    - Current: `Cookies třetích stan neblokovány`
-    - Source: `title: Not Blocking Third-Party Cookies`
-    - Suggest: `Cookies třetích stran neblokovány`
-    - Same file uses the correct "Cookies třetích stran" in the blocking variant.
-- `tab-group-editor-color-selector2-gray` — `browser/browser/tabbrowser.ftl` — Gray is given in masculine form while all other colour names in the list are feminine.
-    - Current: `Šedivý`
-    - Source: `(value): Gray title: Gray`
-    - Suggest: `Šedá`
-    - The surrounding colour labels are Modrá, Fialová, Azurová, Oranžová, Žlutá, Růžová, Zelená, Červená; profiles.ftl also uses "Šedá".
-- `toolbar-drop-on-home-msg` — `browser/browser/toolbarDropHandler.ftl` — Misspelling "stánku" instead of "stránku".
-    - Current: `novou domovskou stánku`
-    - Source: `Do you want this document to be your new home page?`
-    - Suggest: `novou domovskou stránku`
-    - The plural variant in the same file correctly uses "domovské stránky".
-- `webrtc-allow-share-camera-and-microphone` — `browser/browser/webrtcIndicator.ftl` — "vaší webkameru" uses the genitive/dative pronoun where the accusative "vaši" is required.
-    - Current: `používat vaší webkameru a mikrofon`
-    - Source: `Allow { $origin } to use your camera and microphone?`
-    - Suggest: `používat vaši webkameru a mikrofon`
-    - Neighbouring strings correctly write "používat vaši kameru"; the same error recurs in the -audio-capture and -unsafe-delegation variants.
-- `boxmodel-properties-label` — `devtools/client/boxmodel.ftl` — "Box Model" is rendered as "box modelu" here but as "Model boxu" in the section header of the same panel.
-    - Current: `Vlastnosti box modelu`
-    - Source: `Box Model Properties`
-    - Suggest: `Vlastnosti modelu boxu`
-    - boxmodel-title translates 'Box Model' as 'Model boxu'. The properties header directly below it uses a half-English 'box modelu', which is inconsistent within the same surface.
-- `dom.filterDOMPanel` — `devtools/client/dom.properties` — Untinflected noun stack "Filtr DOM Panel"
-    - Current: `Filtr DOM Panel`
-    - Source: `Filter DOM Panel`
-    - Suggest: `Filtrovat DOM panel`
-    - Three nominatives in a row is not valid Czech; other filter placeholders in the same surface use either a verb ("Filtrovat styly") or a genitive ("Filtr vlastností").
-- `har.requestBodyNotIncluded` — `devtools/client/har.properties` — Participle does not agree with neuter plural "těla"
-    - Current: `Těla požadavků nejsou zahrnuty.`
-    - Source: `Request bodies are not included.`
-    - Suggest: `Těla požadavků nejsou zahrnuta.`
-    - Same agreement error as har.responseBodyNotIncluded: neuter plural subject requires "zahrnuta".
-- `har.responseBodyNotIncluded` — `devtools/client/har.properties` — Participle does not agree with neuter plural "těla"
-    - Current: `Těla odpovědí nejsou zahrnuty.`
-    - Source: `Response bodies are not included.`
-    - Suggest: `Těla odpovědí nejsou zahrnuta.`
-    - "tělo/těla" is neuter, so the passive participle must be "zahrnuta", not the feminine/masculine-inanimate "zahrnuty".
-- `flexbox.togglesFlexboxHighlighter2` — `devtools/client/layout.properties` — Ungrammatical tooltip: adjective used where the noun "zvýrazňovač" is needed
-    - Current: `Přepnout zvýrazněný Flexboxu`
-    - Source: `Toggle Flexbox Highlighter`
-    - Suggest: `Přepnout zvýrazňovač flexboxu`
-    - "zvýrazněný Flexboxu" is not a valid Czech phrase (adjective + genitive noun with no head noun); the parallel string layout.toggleGridHighlighter correctly uses "Přepnout zvýrazňovač mřížky".
 - `memory-dominator-tree-state-fetching-full` — `devtools/client/memory.ftl` — The English term "retained sizes" is left untranslated inside the Czech sentence.
     - Current: `Výpočet retained sizes…`
     - Source: `Computing dominator’s retained sizes…`
     - Suggest: `Výpočet zadržených velikostí dominátoru…`
     - The sentence is half Czech, half English, and it also drops "dominator's" from the source "Computing dominator's retained sizes…".
-- `heapview.none-match` — `devtools/client/memory.properties` — Number/gender disagreement in "Žádná shody"
-    - Current: `Žádná shody.`
-    - Source: `No matches.`
-    - Suggest: `Žádné shody.`
-    - "shody" is nominative plural feminine, so the determiner must be "žádné"; "žádná" is singular.
-- `styleeditor-stylesheet-all-filtered` — `devtools/client/styleeditor.ftl` — Determiner/adjective disagreement in the no-results message
-    - Current: `Nebyly nalezeny žádná odpovídající kaskádové styly.`
-    - Source: `No matching style sheet has been found.`
-    - Suggest: `Nebyly nalezeny žádné odpovídající kaskádové styly.`
-    - "styly" is masculine inanimate plural, requiring "žádné"; "žádná" does not agree with the rest of the sentence.
-- `options-netmonitor-body-limit-set` — `devtools/client/toolbox-options.ftl` — Verbal noun used with an accusative object
-    - Current: `Nastavení aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.`
-    - Source: `title: Set the current input value as maximum request/response body size.`
-    - Suggest: `Nastaví aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.`
-    - "Nastavení" (a noun) cannot govern the accusative "hodnotu"; the neighbouring tooltips use finite verbs ("Upravit", "Obnovit").
-- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — `toolbox-local-mode-notice` quotes “lokálního režimu” but the string it names, `options-local-mode-label`, reads “Lokální režim”
-    - Current: `Tento dokument lze také načíst z adresy „{ $url }“ pomocí „lokálního režimu“ v Nástrojích pro vývojáře, který lze aktivovat v panelu nastavení.`
-    - Source: `This document could also be loaded from “{ $url }” using DevTools “Local Mode”, which can be enabled in the settings panel.`
-    - Suggest: `Lokální režim`
-    - In the source this string quotes “Local Mode”, which is exactly the value of `options-local-mode-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `toolbox.frames.disabled.tooltip` — `devtools/client/toolbox.properties` — Missing space produces the non-word "nastánkách"
-    - Current: `jen nastánkách s několika iframy`
-    - Source: `This button is only available on pages with several iframes`
-    - Suggest: `jen na stránkách s několika iframy`
-    - "na stránkách" was run together and mistyped; "nastánkách" is not a Czech word.
-- `accessibility.text.label.issue.form.visible` — `devtools/shared/accessibility.properties` — Animate verb ending used with inanimate subject "prvky"
-    - Current: `Prvky formuláře by měli mít viditelný textový štítek.`
-    - Source: `Form elements should have a visible text label.`
-    - Suggest: `Prvky formuláře by měly mít viditelný textový popisek.`
-    - "prvky" is masculine inanimate, so the conditional participle is "měly"; the parallel Fluent string accessibility-text-label-issue-form-visible uses "by měly mít".
-- `preventedConsoleClear` — `devtools/shared/webconsole.properties` — `preventedConsoleClear` quotes “Protokol natvralo” but the string it names, `webconsole.console.settings.menu.item.enablePersistentLogs.label`, reads “Protokol natrvalo”
-    - Current: `Volání console.clear() bylo znemožněno kvůli zapnuté funkci “Protokol natvralo”`
-    - Source: `console.clear() was prevented due to “Persist Logs”`
-    - Suggest: `Protokol natrvalo`
-    - In the source this string quotes “Persist Logs”, which is exactly the value of `webconsole.console.settings.menu.item.enablePersistentLogs.label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `InvalidFormControlUnfocusable` — `dom/chrome/dom/dom.properties` — Case mismatch: nominative subject with a verb requiring the genitive.
-    - Current: `Neplatný ovládací prvek formuláře není možné dosáhnout klávesnicí.`
-    - Source: `An invalid form control is not focusable.`
-    - Suggest: `Na neplatný ovládací prvek formuláře se nelze přepnout klávesnicí.`
-    - “není možné dosáhnout” requires a genitive object; the sentence as written is ungrammatical. The sibling InvalidNamedFormControlUnfocusable is phrased correctly.
-- `PushMessageBadRecordSize` — `dom/chrome/dom/dom.properties` — Misspelling “Paramter” for “Parametr”.
-    - Current: `Paramter ‘rs‘`
-    - Source: `The ServiceWorker for scope ‘%1$S’ failed to decrypt a push message. The ‘rs‘ parameter of the ‘Encryption‘ header must be between %2$S and 2^36-31, or omitted entirely. See https://tools.ietf.org/html/draft-ietf-httpbi…`
-    - Suggest: `Parametr ‘rs‘`
-    - Plain spelling error; sibling strings use “Parametr”.
-- _…and 11 more; see `state/` for the full list._
 
 ### E. Typography, punctuation & spacing
 
-- `animation-inspector-css-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
-    - Current: `- CSS Animace`
-    - Source: `{ $name } — CSS Animation`
-    - Suggest: `— CSS animace`
-    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
-- `animation-inspector-css-transition-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash, and the noun is capitalized mid-phrase.
-    - Current: `- CSS Přechod`
-    - Source: `{ $name } — CSS Transition`
-    - Suggest: `— CSS přechod`
-    - The locale's house dash is the em dash, which the source also uses. Czech does not capitalize a common noun in the middle of a phrase.
-- `animation-inspector-script-animation-name` — `devtools/client/animation-inspector.ftl` — A hyphen replaces the source's em dash.
-    - Current: `- Skript animace`
-    - Source: `{ $name } — Script Animation`
-    - Suggest: `— Skript animace`
-    - The locale's house dash is the em dash, which the source also uses.
 - `csp-ignoring-invalid-token` — `dom/dom/csp.ftl` — The quotes close with an opening quote mark (‘…‘) where the en-US uses ’.
     - Current: `‘{ $directive }‘`
     - Source: `Content-Security-Policy: Ignoring directive ‘{ $directive }’ because the token contains invalid characters ‘{ $token }’`
     - Suggest: `‘{ $directive }’`
     - The en-US uses ‘…’. In the Czech both quotes use the opening mark, so the pairing is wrong.
-- `dom-deprecated-offscreen-canvas-to-blob` — `dom/dom/deprecations.ftl` — There is a stray space before the final period.
-    - Current: `OffscreenCanvas.convertToBlob() .`
-    - Source: `OffscreenCanvas.toBlob() is deprecated. Use OffscreenCanvas.convertToBlob() instead.`
-    - Suggest: `OffscreenCanvas.convertToBlob().`
-    - The en-US has no space before the period, and Czech typography doesn't put one there either.
-- `layout-compositor-animation-warning-has-current-color` — `dom/dom/layout.ftl` — The quotes use ’ as the opening mark.
-    - Current: `’background-color’`
-    - Source: `Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.`
-    - Suggest: `„background-color“`
-    - ’…’ is a broken pair that uses the right quote mark at both ends. The file's Czech convention is „…“. The same problem affects ’current-color’ later in the string.
-- `layout-compositor-animation-warning-transform-blocked-by-important-rules` — `dom/dom/layout.ftl` — The quotes around 'transform' are wrong: ‘ is used as both the opening and the closing mark.
-    - Current: `‘transform‘`
-    - Source: `Transform animation cannot be run on the compositor because transform-related properties are overridden by !important rules`
-    - Suggest: `„transform“`
-    - ‘transform‘ uses the same left quote mark at both ends, which is a broken pair. The sibling strings use „transform“.
-- `layout-principal-writing-mode-propagation-warning` — `dom/dom/layout.ftl` — Quotes use ” as the opening mark instead of Czech „…“.
-    - Current: `”writing-mode”, ”direction” a ”text-orientation”`
-    - Source: `When rendering the <html> element, the used values of CSS properties “writing-mode”, “direction”, and “text-orientation” on the <html> element are taken from the computed values of the <body> element, not from the <html…`
-    - Suggest: `„writing-mode“, „direction“ a „text-orientation“`
-    - Czech quotes are „…“, and the rest of the file uses them. ”…” is wrong on both sides. The same problem affects ”The Principal Writing Mode” later in the string.
-- `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — A hyphen is used where the source has an em dash, and the em dash is the locale's house dash.
-    - Current: `“ - Cesta`
-    - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
-    - Suggest: `“ — Cesta`
-    - The en-US uses an em dash between the two parts of the tooltip, and the em dash is the established dash convention for cs.
+- `experimental-features-copy-clean-link-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — A plain hyphen is used as a dash between the two parts of the sentence instead of the em dash.
+    - Current: `kopírování - učiňte`
+    - Source: `Automatically scrub clutter and trackers from your links as you copy them, making the Copy Clean Link feature the default copy.`
+    - Suggest: `kopírování — učiňte`
+    - The cs locale's established dash is the em dash (101 vs 30 en, hyphen not used as a dash); a spaced ASCII hyphen as a sentence dash deviates from that convention.
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `addressbar-locbar-suggest-all-option-2` — `browser/browser/preferences/preferences.ftl` — pontoon-rejected (2026-12-24): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/cs/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (6)
 
+- `about-sync-log-open-raw` — `toolkit/services/aboutSyncLog.ftl` — auto-suggest (2026-12-23, string b318b44d): unreliable finding: "Surový" is commonly used in Czech for raw data/files; the change would be stylistic preference.
+- `content-blocking-cross-site-cookies-in-all-windows2` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string ce9020c6): unreliable finding: Czech Firefox commonly renders cross-site cookies as "cookies třetích stran"; the claimed inconsistency with neighbouring strings cannot be verified here.
 - `fxa-menu-signed-out-description` — `browser/browser/sync.ftl` — auto-suggest (2026-11-30, string bc58fe78): unreliable finding: A final period on a short status sentence is acceptable and not clearly a defect.
 - `more-from-moz-mozilla-monitor-card` — `browser/browser/preferences/moreFromMozilla.ftl` — auto-suggest (2026-11-30, string d115b593): unreliable finding: Czech orthography permits both capitalized and lowercase "internet"; this is a stylistic choice.
+- `onboarding-refresh-tou-pin-unchecked` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string e5333faf): unreliable finding: Czech Mozilla localization traditionally and widely uses "klepnout/klepnutí" for mouse clicks; the claim that it is outdated is not demonstrated.
+- `toolbox-local-mode-notice` — `devtools/client/toolbox.ftl` — auto-suggest (2026-12-23, string 89cda3dc): After "pomocí" Czech requires the genitive, so "lokálního režimu" is simply the correctly declined form of the label "Lokální režim" and still identifies it.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/cs/dismissed.txt` brings the finding back now._
 
@@ -1409,40 +1472,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (35)
+### Fixed to date (107)
 
-- `smart-window-opened-tabs-summary-group` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-02
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-12-02
-- `popup-trigger-redirect-menuitem` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `urlbar-result-explanation-last-visited-months` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `main-context-menu-audio-save-as` — `browser/browser/browserContext.ftl` — fixed 2026-12-02
-- `customkeys-conflict-unusable-body` — `browser/browser/customkeys.ftl` — fixed 2026-12-02
-- `launch-on-login-infobar-final-message` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-02
-- `windows-10-eos-global-infobar-title` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-02
-- `newtab-privacy-message-info-13` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
-- `newtab-stocks-search-no-results` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
-- `newtab-weather-sponsored` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-02
-- `places-add-bookmark` — `browser/browser/places.ftl` — fixed 2026-12-02
-- `content-blocking-rfp-incompatibility-warning` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `sync-button-switch-profile` — `browser/browser/sync.ftl` — fixed 2026-12-02
-- `serviceworker-empty-suggestions2` — `devtools/client/application.ftl` — fixed 2026-12-02
-- `netmonitor.context.perfTools` — `devtools/client/netmonitor.properties` — fixed 2026-12-02
-- `styleeditor-stylesheet-rule-count` — `devtools/client/styleeditor.ftl` — fixed 2026-12-02
-- `crashreporter-submit-waiting-hardware-tests` — `toolkit/crashreporter/crashreporter.ftl` — fixed 2026-12-02
-- `gpu-vendor-id` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
-- `webgl2-renderer` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
-- `about-telemetry-keyed-scalar-section` — `toolkit/toolkit/about/aboutTelemetry.ftl` — fixed 2026-12-02
-- `about-webrtc-ice-pair-bytes-received` — `toolkit/toolkit/about/aboutWebrtc.ftl` — fixed 2026-12-02
-- `contentanalysis-block-dialog-body-download-file` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — fixed 2026-12-02
-- `contentanalysis-slow-agent-notification` — `toolkit/toolkit/contentanalysis/contentanalysis.ftl` — fixed 2026-12-02
-- `download-ui-confirm-offline-title` — `toolkit/toolkit/downloads/downloadUI.ftl` — fixed 2026-12-02
-- `neterror-search-cta-hint-search-query` — `toolkit/toolkit/neterror/netError.ftl` — fixed 2026-12-02
-- `pdfjs-free-text2` — `toolkit/toolkit/pdfviewer/viewer.ftl` — fixed 2026-12-02
-- `backup-file-moz-browser-restore-step-2-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
-- `backup-file-other-browser-restore-step-3-1` — `browser/browser/backupSettings.ftl` — fixed 2026-11-23
-- `newtab-clock-widget-menu-switch-to-24h` — `browser/browser/newtab/newtab.ftl` — fixed 2026-11-23
-- `colorway-removal-notice-message` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-11-23
-- `urlbar-result-menu-remove-top-site` — `browser/browser/browser.ftl` — fixed 2026-10-12
-- `main-context-menu-reveal-password` — `browser/browser/browserContext.ftl` — fixed 2026-09-14
-- `webext-perms-update-list-intro-with-data-collection` — `toolkit/toolkit/global/extensions.ftl` — fixed 2026-09-02
-- `protections-panel-cookie-banner-blocker-view-turn-on-for-site` — `browser/browser/protectionsPanel.ftl` — fixed 2026-09-01
+- `about-logins-confirm-remove-all-dialog-message2` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-28
+- `about-logins-import-dialog-items-modified2` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-28
+- `about-logins-import-report-added2` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-28
+- `about-logins-import-report-modified2` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-28
+- `about-private-browsing-hide-activity-1` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-28
+- `addon-confirm-install-some-unsigned-message` — `browser/browser/addonNotifications.ftl` — fixed 2026-12-28
+- `aiwindow-memories-callout-description` — `browser/browser/aiWindowContent.ftl` — fixed 2026-12-28
+- `identity-etsi` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `trustpanel-list-label-tracking-cookies` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `contextual-manager-passwords-import-success-message-2` — `browser/browser/contextual-manager.ftl` — fixed 2026-12-28
+- `pin-tabs-callout-2-subtitle` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `windows-10-eos-sync-urgency-title-1` — `browser/browser/featureCallout.ftl` — fixed 2026-12-28
+- `firefoxview-dont-remember-history-empty-description-2` — `browser/browser/firefoxView.ftl` — fixed 2026-12-28
+- `identity-credential-policy-description` — `browser/browser/identityCredentialNotification.ftl` — fixed 2026-12-28
+- `ipp-activator-breakage-sign-in-warning` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `ipprotection-feature-introduction-description-summer-promo` — `browser/browser/ipProtection.ftl` — fixed 2026-12-28
+- `migration-no-permissions-instructions` — `browser/browser/migrationWizard.ftl` — fixed 2026-12-28
+- `newtab-privacy-widget-open-menu-button` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `security-visits-number` — `browser/browser/pageInfo.ftl` — fixed 2026-12-28
+- `appearance-browser-icon-pin-button` — `browser/browser/preferences/browserIcon.ftl` — fixed 2026-12-28
+- `certs-devices2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `home-custom-homepage-header` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `home-homepage-new-tabs` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-doh-enabled-detailed-desc-2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `security-privacy-issue-warning-third-party-cookies` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `hammer-avatar-tooltip` — `browser/browser/profiles.ftl` — fixed 2026-12-28
+- `monitor-breaches-tooltip` — `browser/browser/protections.ftl` — fixed 2026-12-28
+- `protections-panel-cookie-banner-blocker-view-turn-off-for-site` — `browser/browser/protectionsPanel.ftl` — fixed 2026-12-28
+- `safeb-blocked-phishing-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — fixed 2026-12-28
+- `safeb-blocked-unwanted-page-learn-more` — `browser/browser/safebrowsing/blockedSite.ftl` — fixed 2026-12-28
+- `add-engine-no-url` — `browser/browser/search.ftl` — fixed 2026-12-28
+- `sidebar-resize-splitter` — `browser/browser/sidebar.ftl` — fixed 2026-12-28
+- `protections-blocking-cryptominers` — `browser/browser/siteProtections.ftl` — fixed 2026-12-28
+- `protections-not-blocking-cookies-third-party` — `browser/browser/siteProtections.ftl` — fixed 2026-12-28
+- `tab-group-editor-color-selector2-gray` — `browser/browser/tabbrowser.ftl` — fixed 2026-12-28
+- `toolbar-drop-on-home-msg` — `browser/browser/toolbarDropHandler.ftl` — fixed 2026-12-28
+- `webrtc-allow-share-camera-and-microphone` — `browser/browser/webrtcIndicator.ftl` — fixed 2026-12-28

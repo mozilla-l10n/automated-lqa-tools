@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 101 of 17,967 |
+| **Strings reviewed this run** | 71 of 18,020 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,37 +18,100 @@ Also for es-MX: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (5)
+### 🆕 New findings (2)
 
-- `mathml-no-base` — `dom/dom/layout.ftl` — "invalido" lacks its accent, and "Código" departs from the "Marcado no válido" rendering used by every sibling MathML string.
-    - Current: `Código invalido`
-    - Source: `Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.`
-    - Suggest: `Marcado no válido`
-    - en-US "Invalid markup" is rendered "Marcado no válido" in all other MathML messages in this file; "invalido" is also misspelled (should be "inválido").
-- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — The placeholder is left dangling before a separate subject, making the sentence ungrammatical.
-    - Current: `<?{ $target }?> la instrucción de procesamiento no tiene`
-    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
-    - Suggest: `La instrucción de procesamiento <?{ $target }?> no tiene`
-    - In Spanish the processing instruction name must modify the noun ("la instrucción de procesamiento <?x?>"); as written, "<?x?> la instrucción..." reads as two juxtaposed subjects.
-- `mathml-attribute-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used where the source and locale convention use typographic quotes.
-    - Current: `'{ $value }' para el atributo '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.`
-    - Suggest: `“{ $value }” para el atributo “{ $attribute }”`
-    - The en-US uses ‘ ’ and the es-MX convention is curly-double quotes; straight ASCII quotes deviate.
-- `mathml-attribute-parsing-error-no-tag` — `dom/dom/layout.ftl` — Straight single quotes used where the source and locale convention use typographic quotes.
-    - Current: `'{ $value }' para el atributo '{ $attribute }'`
-    - Source: `Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.`
-    - Suggest: `“{ $value }” para el atributo “{ $attribute }”`
-    - The en-US uses ‘ ’ and the es-MX convention is curly-double quotes; straight ASCII quotes deviate.
-- `mathml-length-parsing-error` — `dom/dom/layout.ftl` — Straight single quotes used where the source and locale convention use typographic quotes.
-    - Current: `'{ $value }'`
-    - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
-    - Suggest: `“{ $value }”`
-    - The en-US uses ‘ ’ and the es-MX convention is curly-double quotes; straight ASCII quotes deviate.
+- `pdfjs-digital-signature-properties-banner-invalid` — `toolkit/toolkit/pdfviewer/viewer.ftl` — The singular variant puts a plural adjective after a singular noun: "firma digital no válidas".
+    - Current: `firma digital no válidas`
+    - Source: `{$count ->} [one] Document has { $count } invalid digital signature [other] Document has { $count } invalid digital signatures`
+    - Suggest: `firma digital no válida`
+    - In the [one] variant the noun is singular ("firma digital"), so the adjective must also be singular: "no válida".
+- `places-bookmarks-toolbar-folder-title` — `toolkit/toolkit/places/places.ftl` — "Bookmarks Toolbar" is translated as just "Barra de herramientas", which drops "Bookmarks".
+    - Current: `Barra de herramientas`
+    - Source: `Bookmarks Toolbar`
+    - Suggest: `Barra de herramientas de marcadores`
+    - The en-US names the Bookmarks Toolbar folder. "Barra de herramientas" just means "Toolbar", so it no longer says this is the bookmarks folder and could be any toolbar.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (17)
 
-_Nothing was fixed._
+- `about-private-browsing-spotlight-basics-activity-seen` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses the formal possessive "su", but the locale uses informal "tú".
+    - Current: `su empleador`
+    - Source: `Some activity may still be seen by sites, search engines, internet providers, or your employer.`
+    - Suggest: `tu empleador`
+    - The locale's register is informal, and the surrounding strings use "tu".
+- `about-private-browsing-spotlight-basics-no-sell-data` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses the formal possessive "sus", but the locale uses informal "tú".
+    - Current: `sus datos personales`
+    - Source: `{ -brand-short-name } automatically asks participating sites not to sell or share your personal data.`
+    - Suggest: `tus datos personales`
+    - The locale's register is informal, and the neighbouring string "te alerta" uses the informal form.
+- `restart-required-fix-answer` — `browser/browser/aboutRestartRequired.ftl` — Uses the plural "Pueden" (ustedes) instead of the informal singular.
+    - Current: `Pueden seguir`
+    - Source: `Yes. We know this is disruptive, and we’re working on a fix to prevent it. Follow our progress in Bugzilla bug 2072739.`
+    - Suggest: `Puedes seguir`
+    - The locale addresses the user with informal "tú".
+- `restart-required-intro2` — `browser/browser/aboutRestartRequired.ftl` — Uses the formal imperative "Reinícielo", but the locale uses informal "tú".
+    - Current: `Reinícielo`
+    - Source: `{ -brand-short-name } needs to finish an update. Restart to keep things secure and smooth.`
+    - Suggest: `Reinícialo`
+    - The locale's register is informal.
+- `appmenu-tab-hide-controlled-message` — `browser/browser/appMenuNotifications.ftl` — Formal "sus pestañas" mixed with informal "tus pestañas" in the same string.
+    - Current: `algunas de sus pestañas`
+    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, is hiding some of your tabs. You can still access all of your tabs from <img data-l10n-name="all-tabs-icon"/>.`
+    - Suggest: `algunas de tus pestañas`
+    - The locale uses the informal register, and the second sentence already uses "tus" and "puedes". Mixing the two is inconsistent.
+- `smartwindow-group-tabs-empty` — `browser/browser/autoTabGrouping.ftl` — Uses the formal 'Vuelva' where the locale uses informal address.
+    - Current: `Vuelva a intentarlo más tarde.`
+    - Source: `No tab groups to suggest right now. Check again later.`
+    - Suggest: `Vuelve a intentarlo más tarde.`
+    - The es-MX convention is informal address (tú), which appears elsewhere in this batch too, e.g. 'detén', 'tu computadora'.
+- `content-analysis-indicator-tooltip` — `browser/browser/browser.ftl` — Formal address ("Haga") used where the locale convention is informal, and "click" is left untranslated/misspelled.
+    - Current: `Haga click para saber más información.`
+    - Source: `tooltiptext: Data Loss Prevention (DLP) by { $agentName }. Click for more info.`
+    - Suggest: `Haz clic para saber más información.`
+    - es-MX convention is informal address (tú); also "click" should be "clic" in Spanish.
+- `menu-share-mac-picker-single` — `browser/browser/browser.ftl` — The macOS app name 'Messages' is rendered as lowercase generic 'mensajes' instead of the app name 'Mensajes'.
+    - Current: `AirDrop, mensajes y más…`
+    - Source: `accesskey: M label: AirDrop, Messages, and More…`
+    - Suggest: `AirDrop, Mensajes y más…`
+    - The comment says Messages is a macOS app name and should match the macOS translation, which is 'Mensajes' (capitalized).
+- `genai-selection-callout-title` — `browser/browser/genai.ftl` — Formal imperative "Resalte" breaks the locale's informal register.
+    - Current: `Resalte el texto`
+    - Source: `Highlight text to choose an action`
+    - Suggest: `Resalta el texto`
+    - es-MX uses informal address throughout (e.g. "Selecciona" in the same file); "Resalte" is the usted form.
+- `menu-edit-find-selection` — `browser/browser/menubar.ftl` — Menu label uses an imperative ("Utiliza") instead of the infinitive used for menu commands.
+    - Current: `Utiliza la selección para buscar`
+    - Source: `accesskey: S label: Use Selection for Find`
+    - Suggest: `Usar la selección para buscar`
+    - Menu command labels in the locale use the infinitive (e.g. "Abrir en una nueva ventana privada"). An imperative reads as an instruction rather than a command.
+- `newtab-widget-lists-input-menu-move-down` — `browser/browser/newtab/newtab.ftl` — "Descender" doesn't match its paired item "Mover hacia arriba" and reads as "go down" rather than "move this item down".
+    - Current: `Descender`
+    - Source: `Move Down`
+    - Suggest: `Mover hacia abajo`
+    - The paired item Move Up is rendered "Mover hacia arriba". Move Down should be its counterpart, "Mover hacia abajo". "Descender" is inconsistent with it and less clear as a menu action.
+- `user-context-shopping2` — `toolkit/toolkit/global/contextual-identity.ftl` — "Shopping" as a container label is rendered with the verb "Comprar" instead of a noun like "Compras".
+    - Current: `Comprar`
+    - Source: `label: Shopping`
+    - Suggest: `Compras`
+    - The sibling labels (Trabajo, Banca) are nouns naming a context; en-US "Shopping" is a noun here, not an action.
+- `create-profile-name-invalid-character` — `toolkit/toolkit/global/createProfileWizard.ftl` — Straight double quotes used instead of the locale's curly double quotes.
+    - Current: `"{ $character }"`
+    - Source: `The character “{ $character }” is not allowed in profile names. Please choose a different name.`
+    - Suggest: `“{ $character }”`
+    - The en-US uses curly quotes and the es-MX convention is curly-double.
+- `view-source-go-to-line-text` — `toolkit/toolkit/global/viewSource.ftl` — Uses the formal imperative 'Introduzca', which doesn't match the locale's informal form of address.
+    - Current: `Introduzca número de línea`
+    - Source: `Enter line number`
+    - Suggest: `Introduce el número de línea`
+    - The es-MX locale mostly uses informal address (1359 informal vs 237 formal). 'Introduzca' is the formal usted imperative.
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — The string addresses the user formally (su/Su), but the locale convention is informal tú.
+    - Current: `podría intentar robar su información. Su configuración de conexión`
+    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
+    - Suggest: `podría intentar robar tu información. Tu configuración de conexión`
+    - es-MX consistently uses the informal register (1359 vs 237), and the other neterror strings in this batch use tú (revisa, vuelve a intentarlo).
+- `detail-rating` — `toolkit/toolkit/about/aboutAddons.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
+    - Source: `value: Rating`
+- `certificate-viewer-subject-key-id` — `toolkit/toolkit/about/certviewer.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
+    - Source: `Subject Key ID`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -68,9 +131,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 363 |
-| Strings | 17,967 |
-| Missing strings | 1,065 |
+| Files | 364 |
+| Strings | 18,020 |
+| Missing strings | 1,035 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 3 |
 | Files with no en-US counterpart | 0 |
@@ -83,19 +146,19 @@ _Nothing retired._
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 151 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 131 |
+| Typography deviations from this locale's own norm | 129 |
 
 ### Completeness
 
-**1,065 strings** are not translated yet, concentrated in:
+**1,035 strings** are not translated yet, concentrated in:
 
-- `browser/browser/newtab/newtab.ftl` — 142
 - `browser/browser/aiWindow.ftl` — 135
+- `browser/browser/newtab/newtab.ftl` — 132
 - `browser/browser/preferences/preferences.ftl` — 92
 - `browser/browser/newtab/onboarding.ftl` — 54
 - `browser/browser/browser.ftl` — 44
 - `toolkit/toolkit/about/aboutNetworking.ftl` — 41
-- `browser/browser/customWidgets.ftl` — 30
+- `browser/browser/customWidgets.ftl` — 29
 - `toolkit/toolkit/about/aboutProcesses.ftl` — 28
 - `toolkit/services/aboutSyncLog.ftl` — 25
 - `browser/browser/sidebar.ftl` — 23
@@ -116,13 +179,13 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 620, `straight-double` 156, `curly-single` 104, `guillemet` 1 | **curly-double** |
+| quotes | `curly-double` 623, `straight-double` 154, `curly-single` 104, `guillemet` 1 | **curly-double** |
 | apostrophe | `typographic` 122, `straight` 46 | _mixed_ |
 | ellipsis | `char` 421, `ascii` 23 | **char** |
 | dash | `em` 54, `en` 1 | **em** |
 | nbsp | `total` 16, `narrow` 10, `before-punctuation` 12, `space-before-punctuation` 6 | _mixed_ |
 | inverted marks | `open-question` 369, `open-exclamation` 80 | **open-question** |
-| register | `informal` 1338, `formal` 249 | **informal** |
+| register | `informal` 1347, `formal` 243 | **informal** |
 
 ---
 
@@ -130,12 +193,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 - **accesskey — 151 strings** — 151 strings. The locale kept en-US access keys rather than remapping them to its own labels. Remapping is a single decision for the locale team; it is not tracked as individual defects.
     - Affected: `addressbar-locbar-clipboard-option`, `addressbar-locbar-openpage-option`, `addressbar-locbar-quickactions-option`, `appmenu-addon-post-install-pin-toolbarbutton-checkbox`, `appmenu-help-more-troubleshooting-info`, `appmenu-help-not-deceptive`, `appmenu-homepage-controlled-changes`, `appmenu-new-tab-controlled-changes`, `appmenu-tab-hide-controlled`, `appmenu-theme-installed`, `appmenu-update-available2`, `appmenu-update-manual2` …and 138 more
-- **typography — 131 strings** — 131 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
-    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 119 more
+- **typography — 129 strings** — 129 strings. These deviate from the convention the rest of the tree follows. Whether to normalize them is one decision.
+    - Affected: `BlockMixedActiveContent`, `BlockMixedDisplayContent`, `CORSPreflightDidNotSucceed3`, `CookieRejectedByPermissionManager`, `CookieRejectedInvalidCharName`, `CookieSameSiteValueInvalid2`, `FullscreenDeniedContainerNotAllowed`, `ImageMapCircleNegativeRadius`, `ImageMapCircleWrongNumberOfCoords`, `ImageMapPolyOddNumberOfCoords`, `ImageMapPolyWrongNumberOfCoords`, `ImageMapRectBoundsError` …and 117 more
 
 ---
 
-## 3. Open findings (275)
+## 3. Open findings (251)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -150,9 +213,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 96 |
-| 3 | Degraded language (grammar, spelling, terminology) | 123 |
-| 4 | Cosmetic (typography, spacing) | 56 |
+| 2 | Wrong content (says something other than the English) | 97 |
+| 3 | Degraded language (grammar, spelling, terminology) | 99 |
+| 4 | Cosmetic (typography, spacing) | 55 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -464,7 +527,7 @@ _Also listed under their own category below._
     - Source: `Log`
     - Suggest: `Registro`
     - This is the name of a console message level, alongside Warning and Info. It is not the action of logging in.
-- _…and 49 more; see `state/` for the full list._
+- _…and 50 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -765,76 +828,17 @@ _Also listed under their own category below._
     - Source: `Your { -brand-product-name } profile has encrypted databases, but this build of { -brand-product-name } is configured to open them unencrypted. To avoid corrupting the profile, { -brand-product-name } will not start. En…`
     - Suggest: `bases de datos cifradas`
     - "Bases de datos" is feminine plural, so the adjective must agree. The same sentence later says "abrirlas", which is correctly feminine.
-- _…and 4 more; see `state/` for the full list._
+- _…and 5 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
-- `about-private-browsing-spotlight-basics-activity-seen` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses the formal possessive "su", but the locale uses informal "tú".
-    - Current: `su empleador`
-    - Source: `Some activity may still be seen by sites, search engines, internet providers, or your employer.`
-    - Suggest: `tu empleador`
-    - The locale's register is informal, and the surrounding strings use "tu".
-- `about-private-browsing-spotlight-basics-no-sell-data` — `browser/browser/aboutPrivateBrowsing.ftl` — Uses the formal possessive "sus", but the locale uses informal "tú".
-    - Current: `sus datos personales`
-    - Source: `{ -brand-short-name } automatically asks participating sites not to sell or share your personal data.`
-    - Suggest: `tus datos personales`
-    - The locale's register is informal, and the neighbouring string "te alerta" uses the informal form.
-- `restart-required-fix-answer` — `browser/browser/aboutRestartRequired.ftl` — Uses the plural "Pueden" (ustedes) instead of the informal singular.
-    - Current: `Pueden seguir`
-    - Source: `Yes. We know this is disruptive, and we’re working on a fix to prevent it. Follow our progress in Bugzilla bug 2072739.`
-    - Suggest: `Puedes seguir`
-    - The locale addresses the user with informal "tú".
-- `restart-required-intro2` — `browser/browser/aboutRestartRequired.ftl` — Uses the formal imperative "Reinícielo", but the locale uses informal "tú".
-    - Current: `Reinícielo`
-    - Source: `{ -brand-short-name } needs to finish an update. Restart to keep things secure and smooth.`
-    - Suggest: `Reinícialo`
-    - The locale's register is informal.
-- `appmenu-tab-hide-controlled-message` — `browser/browser/appMenuNotifications.ftl` — Formal "sus pestañas" mixed with informal "tus pestañas" in the same string.
-    - Current: `algunas de sus pestañas`
-    - Source: `An extension, <img data-l10n-name="addon-icon"/> { $addonName }, is hiding some of your tabs. You can still access all of your tabs from <img data-l10n-name="all-tabs-icon"/>.`
-    - Suggest: `algunas de tus pestañas`
-    - The locale uses the informal register, and the second sentence already uses "tus" and "puedes". Mixing the two is inconsistent.
-- `smartwindow-group-tabs-empty` — `browser/browser/autoTabGrouping.ftl` — Uses the formal 'Vuelva' where the locale uses informal address.
-    - Current: `Vuelva a intentarlo más tarde.`
-    - Source: `No tab groups to suggest right now. Check again later.`
-    - Suggest: `Vuelve a intentarlo más tarde.`
-    - The es-MX convention is informal address (tú), which appears elsewhere in this batch too, e.g. 'detén', 'tu computadora'.
-- `content-analysis-indicator-tooltip` — `browser/browser/browser.ftl` — Formal address ("Haga") used where the locale convention is informal, and "click" is left untranslated/misspelled.
-    - Current: `Haga click para saber más información.`
-    - Source: `tooltiptext: Data Loss Prevention (DLP) by { $agentName }. Click for more info.`
-    - Suggest: `Haz clic para saber más información.`
-    - es-MX convention is informal address (tú); also "click" should be "clic" in Spanish.
-- `menu-share-mac-picker-single` — `browser/browser/browser.ftl` — The macOS app name 'Messages' is rendered as lowercase generic 'mensajes' instead of the app name 'Mensajes'.
-    - Current: `AirDrop, mensajes y más…`
-    - Source: `accesskey: M label: AirDrop, Messages, and More…`
-    - Suggest: `AirDrop, Mensajes y más…`
-    - The comment says Messages is a macOS app name and should match the macOS translation, which is 'Mensajes' (capitalized).
-- `genai-selection-callout-title` — `browser/browser/genai.ftl` — Formal imperative "Resalte" breaks the locale's informal register.
-    - Current: `Resalte el texto`
-    - Source: `Highlight text to choose an action`
-    - Suggest: `Resalta el texto`
-    - es-MX uses informal address throughout (e.g. "Selecciona" in the same file); "Resalte" is the usted form.
-- `menu-edit-find-selection` — `browser/browser/menubar.ftl` — Menu label uses an imperative ("Utiliza") instead of the infinitive used for menu commands.
-    - Current: `Utiliza la selección para buscar`
-    - Source: `accesskey: S label: Use Selection for Find`
-    - Suggest: `Usar la selección para buscar`
-    - Menu command labels in the locale use the infinitive (e.g. "Abrir en una nueva ventana privada"). An imperative reads as an instruction rather than a command.
-- `newtab-widget-lists-input-menu-move-down` — `browser/browser/newtab/newtab.ftl` — "Descender" doesn't match its paired item "Mover hacia arriba" and reads as "go down" rather than "move this item down".
-    - Current: `Descender`
-    - Source: `Move Down`
-    - Suggest: `Mover hacia abajo`
-    - The paired item Move Up is rendered "Mover hacia arriba". Move Down should be its counterpart, "Mover hacia abajo". "Descender" is inconsistent with it and less clear as a menu action.
 - `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Sincronizar con el móvil” but the string it names, `sync-to-mobile-button-label`, reads “Sincronización con el móvil”
-    - Current: `Escanea el código QR para descargar { -brand-product-name } para móvil. Una vez instalado, seleccione "Sincronizar con el móvil" para acceder a sus contraseñas, marcadores y mucho más sobre la marcha.`
+    - Current: `Escanea el código QR para descargar { -brand-product-name } para dispositivos móviles. Una vez instalado, selecciona “Sincronizar con el móvil” para acceder a tus contraseñas, marcadores y mucho más estés donde estés.`
     - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
     - Suggest: `Sincronización con el móvil`
     - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
 - `content-blocking-fingerprinters` — `browser/browser/preferences/preferences.ftl` — Fingerprinters: "Huellas dactilares" (content-blocking-fingerprinters, content-blocking-fingerprinters-label) vs "Detectores de huellas digitales" (content-blocking-known-and-suspected-fingerprinters, content-blocking-known-fingerprinters-label).
     - Source: `Fingerprinters`
-- `content-blocking-known-and-suspected-fingerprinters` — `browser/browser/preferences/preferences.ftl` — Fingerprinters: "Huellas dactilares" (content-blocking-fingerprinters, content-blocking-fingerprinters-label) vs "Detectores de huellas digitales" (content-blocking-known-and-suspected-fingerprinters, content-blocking-known-fingerprinters-label).
-    - Source: `Known and suspected fingerprinters`
-- `content-blocking-known-fingerprinters-label` — `browser/browser/preferences/preferences.ftl` — Fingerprinters: "Huellas dactilares" (content-blocking-fingerprinters, content-blocking-fingerprinters-label) vs "Detectores de huellas digitales" (content-blocking-known-and-suspected-fingerprinters, content-blocking-known-fingerprinters-label).
-    - Source: `accesskey: K label: Known fingerprinters`
 - `extension-controlling-privacy-containers-noicon` — `browser/browser/preferences/preferences.ftl` — Container Tabs is rendered "contenedor de pestañas" (a container of tabs), not the locale's term "pestañas contenedoras".
     - Current: `requiere contenedor de pestañas`
     - Source: `<strong>{ $name }</strong> requires Container Tabs.`
@@ -865,8 +869,6 @@ _Also listed under their own category below._
     - Source: `End delay: { $endDelay }`
     - Suggest: `Retraso final`
     - "End delay" is the delay applied at the end, not the end of a delay. The neighbouring tooltip translates Delay as "Retraso".
-- `sidebar-item-session-history` — `devtools/client/application.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
-    - Source: `(value): Session History alt: Session History Icon title: Session History`
 - `debugger-editor-add-breakpoint` — `devtools/client/debugger.ftl` — 'Breakpoint' is rendered as 'punto de quiebre', while sibling strings in the same menu use 'punto de interrupción'.
     - Current: `punto de quiebre`
     - Source: `accesskey: B label: Add breakpoint`
@@ -897,16 +899,6 @@ _Also listed under their own category below._
     - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block assigning to an injection sink because it violates the following directive: “require-trusted-types-for ’script’“`
     - Suggest: `un punto de inyección`
     - csp-trusted-types-sink-violation renders the same term as "punto de inyección"; leaving it in English here is inconsistent.
-- `dom-deprecated-init-mouse-event` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
-    - Current: `Utilice el constructor`
-    - Source: `initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
-    - Suggest: `Utiliza el constructor`
-    - The locale's convention is informal (tú).
-- `dom-deprecated-init-ns-mouse-event` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
-    - Current: `Utilice el constructor`
-    - Source: `initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.`
-    - Suggest: `Utiliza el constructor`
-    - The locale's convention is informal (tú).
 - `dom-deprecated-mouse-event-moz-input-source` — `dom/dom/deprecations.ftl` — Formal imperative 'Utilice' goes against the locale's informal register.
     - Current: `Utilice PointerEvent.pointerType`
     - Source: `MouseEvent.mozInputSource is deprecated. Use PointerEvent.pointerType instead.`
@@ -932,8 +924,6 @@ _Also listed under their own category below._
     - Source: `This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see { $url } for further details and to join the discussion on related tools and features!`
     - Suggest: `únete a la discusión`
     - es-MX uses the informal form of address, and this same sentence already says "mira".
-- `fips-nonempty-primary-password-required` — `security/manager/security/certificates/deviceManager.ftl` — Primary Password: "contraseña primaria" vs "principal" vs "maestra" (pippki.ftl, fips-nonempty-primary-password-required, settings-pp-erased-ok, primary-password-required-by-policy).
-    - Source: `FIPS mode requires that you have a Primary Password set for each security device. Please set the password before trying to enable FIPS mode.`
 - `pipnss-user-cert-imported` — `security/manager/security/pipnss/pipnss.ftl` — The string mixes formal 'Su' with informal 'Deberías', and the locale uses informal address.
     - Current: `Su certificado personal`
     - Source: `Your personal certificate has been installed. You should keep a backup copy of this certificate.`
@@ -944,33 +934,8 @@ _Also listed under their own category below._
     - Source: `This application has not been configured to display crash reports. The preference <code>breakpad.reportURL</code> must be set.`
     - Suggest: `Se debe establecer la preferencia`
     - es-MX uses informal address. "Debe establecer" speaks to the user as usted, so it should be impersonal or use tú.
-- `addon-detail-rating-label` — `toolkit/toolkit/about/aboutAddons.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
-    - Source: `Rating`
-- `detail-rating` — `toolkit/toolkit/about/aboutAddons.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
-    - Source: `value: Rating`
-- `certificate-viewer-subject-alt-names` — `toolkit/toolkit/about/certviewer.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
-    - Source: `Subject Alt Names`
-- `certificate-viewer-subject-key-id` — `toolkit/toolkit/about/certviewer.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
-    - Source: `Subject Key ID`
 - `certificate-viewer-subject-name` — `toolkit/toolkit/about/certviewer.ftl` — click: "haz clic" vs "da clic" (permissions.ftl); Subject (cert) certificate-viewer-subject-name "interesado" / certificate-viewer-subject-alt-names "sujeto" / certificate-viewer-subject-key-id "asunto"; Rating detail-rating "Clasificación" vs addon-detail-rating-label "Calificación"; Icon "Icono" vs "Ícono" (sidebar-item-session-history and siblings).
     - Source: `Subject Name`
-- `user-context-shopping2` — `toolkit/toolkit/global/contextual-identity.ftl` — "Shopping" as a container label is rendered with the verb "Comprar" instead of a noun like "Compras".
-    - Current: `Comprar`
-    - Source: `label: Shopping`
-    - Suggest: `Compras`
-    - The sibling labels (Trabajo, Banca) are nouns naming a context; en-US "Shopping" is a noun here, not an action.
-- `view-source-go-to-line-text` — `toolkit/toolkit/global/viewSource.ftl` — Uses the formal imperative 'Introduzca', which doesn't match the locale's informal form of address.
-    - Current: `Introduzca número de línea`
-    - Source: `Enter line number`
-    - Suggest: `Introduce el número de línea`
-    - The es-MX locale mostly uses informal address (1359 informal vs 237 formal). 'Introduzca' is the formal usted imperative.
-- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — The string addresses the user formally (su/Su), but the locale convention is informal tú.
-    - Current: `podría intentar robar su información. Su configuración de conexión`
-    - Source: `Someone pretending to be the site could try to steal your info. Your connection settings could also be set up incorrectly.`
-    - Suggest: `podría intentar robar tu información. Tu configuración de conexión`
-    - es-MX consistently uses the informal register (1359 vs 237), and the other neterror strings in this batch use tú (revisa, vuelve a intentarlo).
-- `settings-pp-erased-ok` — `toolkit/toolkit/preferences/preferences.ftl` — Primary Password: "contraseña primaria" vs "principal" vs "maestra" (pippki.ftl, fips-nonempty-primary-password-required, settings-pp-erased-ok, primary-password-required-by-policy).
-    - Source: `You have deleted your Primary Password. Stored passwords and certificate private keys managed by { -brand-short-name } will not be protected.`
 
 ### E. Typography, punctuation & spacing
 
@@ -1219,11 +1184,6 @@ _Also listed under their own category below._
     - Source: `Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.`
     - Suggest: `“{ $value }”`
     - The en-US uses ‘ ’ and the es-MX convention is curly-double quotes; straight ASCII quotes deviate.
-- `create-profile-name-invalid-character` — `toolkit/toolkit/global/createProfileWizard.ftl` — Straight double quotes used instead of the locale's curly double quotes.
-    - Current: `"{ $character }"`
-    - Source: `The character “{ $character }” is not allowed in profile names. Please choose a different name.`
-    - Suggest: `“{ $character }”`
-    - The en-US uses curly quotes and the es-MX convention is curly-double.
 - `profile-selection-delete-message` — `toolkit/toolkit/global/profileSelection.ftl` — Uses straight double quotes where the source and the locale convention use curly quotes.
     - Current: `"{ $path }"`
     - Source: `Deleting a profile will remove the profile from the list of available profiles and cannot be undone. You may also choose to delete the profile data files, including your settings, certificates and other user-related dat…`
@@ -1255,9 +1215,18 @@ _Nothing dismissed._
 
 _One line each in `locales/es-MX/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (1)
+### Closed by the fixer (10)
 
 - `about-glean-profiler-explanation` — `toolkit/toolkit/about/aboutGlean.ftl` — auto-suggest (2026-11-30, string 927d305d): The translation already ends with a period after <q>Telemetría</q>, the same as the source.
+- `addon-detail-rating-label` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string e9e70458): "Calificación" is the correct rendering of "Rating"; the inconsistency lies in detail-rating, which uses "Clasificación".
+- `certificate-viewer-subject-alt-names` — `toolkit/toolkit/about/certviewer.ftl` — auto-suggest (2026-12-23, string 93cc1084): unreliable finding: "sujeto" is a standard Spanish rendering of the certificate Subject; which term to unify on is a team decision.
+- `content-blocking-known-and-suspected-fingerprinters` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string 5d06c22b): "Detectores de huellas digitales" correctly renders fingerprinters; the inconsistency lies in content-blocking-fingerprinters, which is fixed there.
+- `content-blocking-known-fingerprinters-label` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string 5267e7a1): "Detectores de huellas digitales" correctly renders fingerprinters; the inconsistency lies in content-blocking-fingerprinters, which is fixed there.
+- `dom-deprecated-init-mouse-event` — `dom/dom/deprecations.ftl` — auto-suggest (2026-12-23, string 28b66bd8): unreliable finding: This is a developer console message, and formal register is used in a sizeable share of es-MX strings (249). Without seeing the rest of deprecations.ftl, changing only this string may break consistency within the file.
+- `dom-deprecated-init-ns-mouse-event` — `dom/dom/deprecations.ftl` — auto-suggest (2026-12-23, string 0e2aed2c): unreliable finding: This is a developer console message, and formal register is used in a sizeable share of es-MX strings (249). Without seeing the rest of deprecations.ftl, changing only this string may break consistency within the file.
+- `fips-nonempty-primary-password-required` — `security/manager/security/certificates/deviceManager.ftl` — auto-suggest (2026-12-23, string 34eb75cf): unreliable finding: This string already uses "contraseña principal", the common es-MX term; nothing shows this string is the inconsistent one.
+- `settings-pp-erased-ok` — `toolkit/toolkit/preferences/preferences.ftl` — auto-suggest (2026-12-23, string 7edd0a39): unreliable finding: This string uses 'contraseña principal', a sound rendering; any inconsistency would lie in the other listed strings, and nothing shows this one is wrong.
+- `sidebar-item-session-history` — `devtools/client/application.ftl` — auto-suggest (2026-12-23, string fb484afb): unreliable finding: Both "Icono" and "Ícono" are accepted Spanish spellings, and the finding names no concrete defect in this string.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-MX/dismissed.txt` brings the finding back now._
 
@@ -1271,8 +1240,25 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (220)
+### Fixed to date (237)
 
+- `about-private-browsing-spotlight-basics-activity-seen` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-28
+- `about-private-browsing-spotlight-basics-no-sell-data` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-28
+- `restart-required-fix-answer` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-12-28
+- `restart-required-intro2` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-12-28
+- `appmenu-tab-hide-controlled-message` — `browser/browser/appMenuNotifications.ftl` — fixed 2026-12-28
+- `smartwindow-group-tabs-empty` — `browser/browser/autoTabGrouping.ftl` — fixed 2026-12-28
+- `content-analysis-indicator-tooltip` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `menu-share-mac-picker-single` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `genai-selection-callout-title` — `browser/browser/genai.ftl` — fixed 2026-12-28
+- `menu-edit-find-selection` — `browser/browser/menubar.ftl` — fixed 2026-12-28
+- `newtab-widget-lists-input-menu-move-down` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `detail-rating` — `toolkit/toolkit/about/aboutAddons.ftl` — fixed 2026-12-28
+- `certificate-viewer-subject-key-id` — `toolkit/toolkit/about/certviewer.ftl` — fixed 2026-12-28
+- `user-context-shopping2` — `toolkit/toolkit/global/contextual-identity.ftl` — fixed 2026-12-28
+- `create-profile-name-invalid-character` — `toolkit/toolkit/global/createProfileWizard.ftl` — fixed 2026-12-28
+- `view-source-go-to-line-text` — `toolkit/toolkit/global/viewSource.ftl` — fixed 2026-12-28
+- `neterror-short-desc-basic-http-auth-disabled` — `toolkit/toolkit/neterror/netError.ftl` — fixed 2026-12-28
 - `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-21
 - `about-private-browsing-spotlight-basics-strict-tracking` — `browser/browser/aboutPrivateBrowsing.ftl` — fixed 2026-12-21
 - `urlbar-searchmode-dropmarker2` — `browser/browser/browser.ftl` — fixed 2026-12-21
@@ -1296,20 +1282,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `smartwindow-messages-document-title` — `browser/browser/aiWindowContent.ftl` — fixed 2026-08-24
 - `extension-firefox-compact-dark-description` — `browser/browser/appExtensionFields.ftl` — fixed 2026-08-24
 - `browser-tab-audio-blocked` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `identity-description-weak-cipher-intro` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `popup-warning-exceeded-with-redirect-message` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `redirect-warning-with-popup-message` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `urlbar-result-search-with` — `browser/browser/browser.ftl` — fixed 2026-08-24
-- `main-context-menu-edit-bookmark-with-shortcut` — `browser/browser/browserContext.ftl` — fixed 2026-08-24
-- `firefox-relay-offer-legal-notice-control` — `browser/browser/firefoxRelay.ftl` — fixed 2026-08-24
-- `firefox-relay-offer-legal-notice-control` — `browser/browser/firefoxRelay.ftl` — fixed 2026-08-24
-- `genai-onboarding-gemini-tooltip` — `browser/browser/genai.ftl` — fixed 2026-08-24
-- `genai-prompts-quiz` — `browser/browser/genai.ftl` — fixed 2026-08-24
-- `genai-settings-chat-chatgpt-links` — `browser/browser/genai.ftl` — fixed 2026-08-24
-- `ipprotection-location-selection-callout-primary-button` — `browser/browser/ipProtection.ftl` — fixed 2026-08-24
-- `vpn-paused-alert-title` — `browser/browser/ipProtection.ftl` — fixed 2026-08-24
-- `import-close-source-browser` — `browser/browser/migration.ftl` — fixed 2026-08-24
-- `cfr-doorhanger-bookmark-fxa-body` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24
-- `colorways-cfr-header-today` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24
-- `firefoxview-cfr-primarybutton` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24
-- `fxa-adoption-primary-button-label` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-08-24

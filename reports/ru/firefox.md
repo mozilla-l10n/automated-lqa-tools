@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 93 of 19,032 |
+| **Strings reviewed this run** | 84 of 19,055 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,60 +18,248 @@ Also for ru: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (10)
+### 🆕 New findings (1)
 
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
-    - Current: `Опишите, что он должен делать и показывать, например, "Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги".`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - The locale's quote convention is `guillemet` (1394 occurrences).
-- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — `widget-composer-example-books` uses straight double quotes
-    - Current: `Сделать журнал чтения книг, который начинается с "Гордости и предубеждения" на странице 120 из 432 и заканчивая "Хоббитом" с 5 звездами. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оцениват…`
-    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
-    - The locale's quote convention is `guillemet` (1394 occurrences).
-- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — The XML term "prolog" is left in English instead of being translated and declined as «пролога».
-    - Current: `за пределами prolog`
-    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
-    - Suggest: `за пределами пролога`
-    - The developer comment explains that the prolog is a concept (the part of an XML document before its root element), not a code identifier. Russian has an established term for it, «пролог». Leaving the English word here also breaks the grammar, because it needs the genitive case after «за пределами».
-- `widget-composer-disclaimer` — `browser/browser/customWidgets.ftl` — The second sentence has no subject, so «у вас работает» is ungrammatical.
-    - Current: `Убедитесь, что у вас работает так, как ожидалось.`
-    - Source: `Widgets are built with AI. Check that yours works as expected.`
-    - Suggest: `Убедитесь, что ваш виджет работает так, как ожидалось.`
-    - The en-US says 'Check that yours works as expected'. The Russian drops 'yours' (the widget), which leaves the verb with no subject.
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — Straight double quotes are used where the locale uses guillemets.
-    - Current: `"Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги"`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - Suggest: `«Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги»`
-    - The ru convention is guillemets.
+- `newtab-widget-message-copy` — `browser/browser/newtab/newtab.ftl` — "stretch breaks" (breaks for stretching) is mistranslated as "длительных перерывов" (long breaks).
+    - Current: `до длительных перерывов`
+    - Source: `From quick reminders to daily to-dos, focus sessions to stretch breaks — stay on task and on time.`
+    - Suggest: `до перерывов на разминку`
+    - In en-US, "stretch breaks" are short breaks taken to stretch. "Длительных" means "long", so the Russian names a different kind of break.
+
+### ✅ Fixed since the last run (64)
+
+- `restart-required-multiple-instances-answer` — `browser/browser/aboutRestartRequired.ftl` — "the open one can be left on an older version" mistranslated as a permission/action "the open one can be left" addressed to the user.
+    - Current: `открытый можно оставить в более старой версии`
+    - Source: `If one profile or instance updates while another is still open, the open one can be left on an older version. Restarting keeps everything on the same version.`
+    - Suggest: `открытый может остаться на более старой версии`
+    - The en-US describes an unwanted outcome (the still-open instance ends up running an older version); the Russian impersonal "можно оставить" says it is permissible to leave it on the older version.
+- `restart-required-multiple-instances-answer` — `browser/browser/aboutRestartRequired.ftl` — "instances" transliterated as "инстанс", inconsistent with "экземпляры" used in the sibling string.
+    - Current: `Если один профиль или инстанс обновляются`
+    - Source: `If one profile or instance updates while another is still open, the open one can be left on an older version. Restarting keeps everything on the same version.`
+    - Suggest: `Если один профиль или экземпляр обновляется`
+    - restart-required-multiple-instances-question renders "instances" as "экземплярами"; the jargon "инстанс" in the same surface is inconsistent terminology.
+- `restart-required-single-instance-question` — `browser/browser/aboutRestartRequired.ftl` — "instances" transliterated as "инстансов", inconsistent with "экземпляры" used elsewhere in the same file.
+    - Current: `Я не использую несколько профилей или инстансов.`
+    - Source: `I don’t use multiple profiles or instances. Why is this happening?`
+    - Suggest: `Я не использую несколько профилей или экземпляров.`
+    - The same surface renders "instances" as "экземплярами" in restart-required-multiple-instances-question; the jargon "инстансов" is inconsistent.
+- `smartwindow-organize-tabs-button` — `browser/browser/autoTabGrouping.ftl` — Button label "Organize Tabs" rendered as an imperative addressed to the user instead of the noun-style action used for toolbar commands.
+    - Current: `label: Организуйте вкладки`
+    - Source: `label: Organize Tabs tooltiptext: Organize Tabs`
+    - Suggest: `label: Организовать вкладки`
+    - en-US "Organize Tabs" is a command label; Russian UI commands use the infinitive (compare "Создать все группы", "Разгруппировать вкладки" in the same file), not the imperative "Организуйте".
 - `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — 'The Hobbit finished with 5 stars' is mistranslated as the log ending with The Hobbit, and the clause mixes «который начинается» with «заканчивая».
     - Current: `и заканчивая "Хоббитом" с 5 звездами`
     - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
     - Suggest: `и «Хоббита», прочитанного и оценённого на 5 звёзд`
     - The source means The Hobbit is a book already read and rated 5 stars, not the end of the log. The mismatched verb forms are also ungrammatical, and the straight quotes go against the guillemet convention.
-- `widget-composer-example-word` — `browser/browser/customWidgets.ftl` — 'Word of the day widget' is rendered as 'widget of the day'.
-    - Current: `Виджет дня, который`
-    - Source: `label: A word of the day prompt: Make a word of the day widget that picks a new word each day from a built-in list of 30 words and shows its meaning and an example sentence, with arrows to go back through the past week’…`
-    - Suggest: `Создай виджет «Слово дня», который`
-    - The source asks for a widget showing a word of the day. «Виджет дня» means something else, and the 'Make' instruction is dropped.
-- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — 'Your website rules' is rendered as rules of the user's own website.
-    - Current: `Правила вашего веб-сайта всегда применяются в первую очередь.`
-    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
-    - Suggest: `Ваши правила для веб-сайтов всегда применяются в первую очередь.`
-    - The source means the per-site VPN rules the user has set, not a website the user owns.
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — `widget-composer-example-books` uses straight double quotes
+    - Current: `Сделать журнал чтения книг, который начинается с "Гордости и предубеждения" на странице 120 из 432 и заканчивая "Хоббитом" с 5 звездами. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оцениват…`
+    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
+    - The locale's quote convention is `guillemet` (1394 occurrences).
 - `widget-composer-examples-intro` — `browser/browser/customWidgets.ftl` — There is a comma before a single «или» that joins two verbs sharing one subject.
     - Current: `Начните с этих примеров, или напишите`
     - Source: `Start with these examples, or write your own…`
     - Suggest: `Начните с этих примеров или напишите`
     - In Russian punctuation, a single «или» joining two verbs is not preceded by a comma.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — Straight double quotes are used where the locale uses guillemets.
+    - Current: `"Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги"`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - Suggest: `«Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги»`
+    - The ru convention is guillemets.
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
+    - Current: `Опишите, что он должен делать и показывать, например, "Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги".`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - The locale's quote convention is `guillemet` (1394 occurrences).
+- `customkeys-conflict-confirm-title` — `browser/browser/customkeys.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
+    - Current: `ярлык`
+    - Source: `Remove another shortcut?`
+- `customkeys-reset-all-confirm-body` — `browser/browser/customkeys.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
+    - Current: `ярлык`
+    - Source: `Any custom keyboard shortcuts you’ve created will be removed.`
+- `customkeys-shortcut-input` — `browser/browser/customkeys.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
+    - Current: `ярлык`
+    - Source: `Shortcut for: { $keyLabel }`
+- `downloads-state-blocked-parental-controls` — `browser/browser/downloads.ftl` — The feature name is written with English-style capitals instead of the Windows Russian name «Родительский контроль».
+    - Current: `Родительским Контролем`
+    - Source: `Blocked by Parental Controls`
+    - Suggest: `Родительским контролем`
+    - The developer comment asks for the name as Windows displays it. Windows in Russian uses «Родительский контроль», capitalising only the first word.
+- `restore-session-startup-suggestion-button` — `browser/browser/newtab/asrouter.ftl` — There is no comma before the subordinate clause starting with «как».
+    - Current: `Показать мне как`
+    - Source: `Show me how`
+    - Suggest: `Показать мне, как`
+    - Russian punctuation requires a comma before «как» when it introduces a dependent clause ("show me how [to do it]").
+- `newtab-report-ads-reason-scam` — `browser/browser/newtab/newtab.ftl` — The slang loanword «Скам» is too colloquial for the UI's neutral, formal tone.
+    - Current: `Скам или мошенничество`
+    - Source: `label: Scam or fraudulent`
+    - Suggest: `Мошенничество или обман`
+    - «Скам» is internet slang. The other report reasons, and the locale in general, use neutral, formal vocabulary.
+- `newtab-section-unfollow-button-label` — `browser/browser/newtab/newtab.ftl` — An en dash is used as a punctuation dash where the locale convention is an em dash.
+    - Current: `В подписках – отписаться`
+    - Source: `aria-label: Following: Unfollow { $topic }`
+    - Suggest: `В подписках — отписаться`
+    - The ru convention is the em dash (168 em vs 5 en).
 - `newtab-widget-manage-custom-widgets-title` — `browser/browser/newtab/newtab.ftl` — "Custom widgets" is rendered as «Настраиваемые виджеты» ("configurable widgets"), but the same feature uses «пользовательские виджеты» everywhere else.
     - Current: `Настраиваемые виджеты`
     - Source: `Custom widgets`
     - Suggest: `Пользовательские виджеты`
     - In this feature, "custom widgets" are widgets the user created. «Настраиваемые» means configurable, which is a different concept. The neighbouring strings (newtab-widget-manage-custom-widgets-button, newtab-widget-about-title) use «пользовательские виджеты», so this section heading doesn't match the button and dialog that sit right next to it.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `create-backup-screen-1-subtitle` — `browser/browser/newtab/onboarding.ftl` — 1-2 минуты → 1–2 минуты (a numeric range takes an en dash; en-US has 1–2)
+    - Current: `1-2 минуты`
+    - Source: `Automatically protect your passwords, bookmarks, and more in 1–2 minutes.`
+    - Suggest: `1–2 минуты`
+- `onboarding-refresh-ai-killswitch-use-label` — `browser/browser/newtab/onboarding.ftl` — The option label uses the imperative «Используйте», while its paired option uses the infinitive «Блокировать».
+    - Current: `Используйте функции ИИ`
+    - Source: `Use { -brand-short-name } AI features`
+    - Suggest: `Использовать функции ИИ`
+    - These are two parallel choice labels. The paired label is «Блокировать функции ИИ …», and choice labels in ru take the infinitive.
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — "Authentication" is rendered as «авторизацию» (authorization), while the same sentence correctly uses «аутентификации».
+    - Current: `интегрированную авторизацию`
+    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
+    - Suggest: `интегрированную аутентификацию`
+    - en-US says "integrated authentication". Authorization is a different concept from authentication, and the second half of the same string already uses «HTTP-аутентификации», so the string is inconsistent with itself.
+- `appearance-browser-icon-entry-group` — `browser/browser/preferences/browserIcon.ftl` — The Windows desktop is rendered as «рабочий экран» instead of the standard «рабочий стол».
+    - Current: `рабочего экрана`
+    - Source: `description: Choose a custom icon for your taskbar, desktop and start menu. label: Browser icon`
+    - Suggest: `рабочего стола`
+    - The developer comment says this is the Windows desktop. In Windows terminology that is «рабочий стол»; «рабочий экран» is the mobile home-screen term.
+- `share-panel-connect-device-2` — `browser/browser/sharePanel.ftl` — Menu item rendered as a noun phrase instead of an action verb.
+    - Current: `label: Добавление устройства`
+    - Source: `label: Add a Device`
+    - Suggest: `label: Добавить устройство`
+    - The en-US "Add a Device" is a clickable action that opens the device-connection flow; Russian UI convention for such commands is the imperative/infinitive "Добавить устройство", consistent with the sibling label "Поделиться…"/"Сгенерировать QR-код".
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — Text after the dash is capitalised here, but the matching expanded-group string uses lowercase.
+    - Current: `Свёрнутая группа вкладок`
+    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
+    - Suggest: `свёрнутая группа вкладок`
+    - In Russian the text after a dash in the middle of a phrase is lowercase, and the sibling string uses "группа вкладок" and "текущее окно". The tooltip "Текущее окно" needs the same fix.
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Остановить на…” but the string it names, `watchpoints.submenu`, reads “Приостанавливаться на…”
+    - Current: `Щёлкните правой кнопкой мыши по элементу в Инспекторе и выберите «Остановить на…», чтобы добавить точку останова`
+    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
+    - Suggest: `Приостанавливаться на…`
+    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/inspector.ftl` — the slider is CSS opacity; transparency is its inverse. Current: Прозрачность → Suggest: Непрозрачность
+    - Current: `Прозрачность`
+    - Source: `Opacity`
+    - Suggest: `Непрозрачность`
+- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/inspector.ftl` — 10. Прозрачность for opacity — colorpicker-tooltip-alpha-slider-title and editorinkopacity (see §3.B).
+    - Current: `Прозрачность`
+    - Source: `Opacity`
+- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — The comma before the participial phrase is missing.
+    - Current: `Объём памяти занимаемый`
+    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
+    - Suggest: `Объём памяти, занимаемый`
+    - In Russian, a participial phrase that follows its noun is set off with a comma.
+- `throttling.profile.description` — `devtools/client/network-throttling.properties` — закачка (colloquial) does not pair with выгрузка
+    - Current: `закачка`
+    - Source: `download %1$S%2$S, upload %3$S%4$S, latency %5$Sms`
+    - Suggest: `выгрузка`
+- `webconsole-commands-start-tracing-to-profiler` — `devtools/shared/webconsole-commands.ftl` — The Profiler tool's name is left in English and then translated as «профайлере» in the same string.
+    - Current: `Началась трассировка в Profiler`
+    - Source: `Started tracing to the Profiler. The traces will be displayed in the profiler on stop.`
+    - Suggest: `Началась трассировка в Профайлер`
+    - The same en-US term "Profiler" is rendered two ways within one message: once in English, once in Russian. The locale translates the tool name, so the English form is the inconsistent one.
+- `webconsole-evaluation-notification-no-original-variable-mapping` — `devtools/shared/webconsole.ftl` — Code evaluation is rendered as «оценки» (assessment), inconsistent with «Вычисленный» used for evaluation elsewhere in the console.
+    - Current: `Результаты оценки`
+    - Source: ``Original variables name mapping in the debugger is disabled. Evaluation results might not be accurate. Click the `Show original variables` checkbox in the debugger scopes panel to enable.``
+    - Suggest: `Результаты вычисления`
+    - In this context, "evaluation" means executing or computing code. The same file translates it as «Вычисленный код» and «Вычисленный результат». «Оценка» means assessment or rating, which is the wrong sense here.
+- `dom-xul-processing-instruction-not-in-prolog` — `dom/dom/dom.ftl` — The XML term "prolog" is left in English instead of being translated and declined as «пролога».
+    - Current: `за пределами prolog`
+    - Source: `<?{ $target }?> processing instruction does not have any effect outside the prolog.`
+    - Suggest: `за пределами пролога`
+    - The developer comment explains that the prolog is a concept (the part of an XML document before its root element), not a code identifier. Russian has an established term for it, «пролог». Leaving the English word here also breaks the grammar, because it needs the genitive case after «за пределами».
+- `dom-manifest-id-is-invalid` — `dom/dom/manifest.ftl` — The manifest "member" is rendered as «участник» (a participant) rather than a property or key.
+    - Current: `Участника id`
+    - Source: `The id member did not resolve to a valid URL.`
+    - Suggest: `Свойство id`
+    - "Member" here means a JSON object member, i.e. a property. «Участник» means a person who takes part in something. Other strings in the same file (dom-manifest-invalid-type) use «свойство».
+- `dom-manifest-id-not-same-origin` — `dom/dom/manifest.ftl` — The manifest "member" is rendered as «участник» rather than «свойство».
+    - Current: `Источник участника id должен совпадать с источником участника start_url.`
+    - Source: `The id member must have the same origin as the start_url member.`
+    - Suggest: `Источник свойства id должен совпадать с источником свойства start_url.`
+    - "Member" here means a JSON object property. Elsewhere in manifest.ftl it is translated «свойство», so «участник» is both the wrong word and inconsistent with the rest of the file.
+- `about-sync-log-clear-button` — `toolkit/services/aboutSyncLog.ftl` — Inconsistent rendering of "logs" within the same surface: «логи» here vs «журналы» in neighbouring strings.
+    - Current: `label: Удалить логи`
+    - Source: `label: Clear logs`
+    - Suggest: `label: Удалить журналы`
+    - The same page uses «журналы» (about-sync-log-page-header description, about-sync-log-empty-filtered, about-sync-log-view-error, about-sync-log-count) and the colloquial «логи» elsewhere; one term should be used consistently.
+- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — this is the trashcan next to a keyboard shortcut. Current: Удалить ярлык → Suggest: Удалить сочетание клавиш
+    - Current: `Удалить ярлык`
+    - Source: `aria-label: Remove shortcut`
+    - Suggest: `Удалить сочетание клавиш`
+- `shortcuts-remove-button` — `toolkit/toolkit/about/aboutAddons.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
+    - Current: `ярлык`
+    - Source: `aria-label: Remove shortcut`
+- `about-networking-ssl-tokens-capacity-certs-details` — `toolkit/toolkit/about/aboutNetworking.ftl` — The byte unit is left as Latin "B" instead of Cyrillic "Б".
+    - Current: `{ $bytes } B (`
+    - Source: `title: Certs: { $count }, { $bytes } B ({ $percent }% of capacity)`
+    - Suggest: `{ $bytes } Б (`
+    - Every other byte figure in this surface uses "Б", including the sibling tooltips; this one keeps the English unit.
+- `profile-selection-no-profile-selected-message` — `toolkit/toolkit/global/profileSelection.ftl` — There is an unnecessary comma before a single «или» joining two parallel verbs.
+    - Current: `{ -brand-short-name }, или создайте новый`
+    - Source: `Please select a profile to begin { -brand-short-name }, or create a new profile.`
+    - Suggest: `{ -brand-short-name } или создайте новый`
+    - In Russian, a single «или» joining parallel parts of a sentence (here «Выберите… или создайте…») takes no comma.
+- `profile-missing-message` — `toolkit/toolkit/global/profileStartup.ftl` — The brand name is in quotes, so it reads as a profile named after the product instead of "your Firefox profile".
+    - Current: `ваш профиль «{ -brand-product-name }»`
+    - Source: `Your { -brand-product-name } profile cannot be loaded. It may be missing or inaccessible.`
+    - Suggest: `ваш профиль { -brand-product-name }`
+    - en-US says "Your { -brand-product-name } profile". Putting the brand in guillemets after «профиль» makes it look like the profile's name. Sibling strings in this file write «Ваш профиль { -brand-product-name }» without quotes.
+- `autocomplete-more-options` — `toolkit/toolkit/main-window/autocomplete.ftl` — "More options" tooltip rendered as "Другие настройки" (other settings), inconsistent with the related string's "Больше настроек" and with the menu being edit/delete actions.
+    - Current: `Другие настройки`
+    - Source: `More options`
+    - Suggest: `Больше настроек`
+    - The comment says it opens the edit/delete menu; the sibling string autocomplete-more-options-for-entry uses "Больше настроек", so "Другие настройки" is inconsistent.
+- `trustpanel-clear-cookies-description` — `browser/browser/browser.ftl` — trustpanel-clear-cookies-description and item-cookies-site-data-description use the slang разлогин where clearDataForSite.ftl uses выход из аккаунта
+    - Source: `Removing cookies and site data might log you out of websites and clear shopping carts.`
+- `main-context-menu-bidi-switch-text` — `browser/browser/browserContext.ftl` — translated identically to main-context-menu-bidi-switch-page, losing the text/page distinction. Same defect in menu-edit-bidi-switch-text-direction (menubar.ftl). Suggest: Переключить направление текста
+    - Source: `accesskey: w label: Switch Text Direction`
+    - Suggest: `.label`
+- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — Locale-only double spaces: community-exp (aboutDialog.ftl), inactive-css-no-size-containment-fix and -fix-1 (tooltips.ftl), rights-intro-point-1 (aboutRights.ftl), settings-pp-not-wanted (toolkit/preferences/preferences.ftl), perftools-onboarding-message (double space after the colon), genai-settings-chat-lechat-links (genai.ftl), languages-code-format (.label, languages.ftl), CSPROTrustedTypesPo…
+    - Source: `By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name="link1">Terms of Service</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
+- `menu-help-share-ideas` — `browser/browser/menubar.ftl` — Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…
+    - Source: `accesskey: S label: Share Ideas and Feedback…`
+- `set-default-menu-message-split-layout-subtitle` — `browser/browser/newtab/asrouter.ftl` — Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…
+    - Source: `{$sel_1 ->} [macos] Make it your default and keep it in your Dock. [other] Get faster browsing and automatic privacy protection.`
+- `newtab-section-mangage-topics-followed-topics-empty-state` — `browser/browser/newtab/newtab.ftl` — genitive-under-negation, and see §3.J for the follow terminology
+    - Source: `You have not followed any topics yet.`
+- `newtab-section-mangage-topics-followed-topics-empty-state` — `browser/browser/newtab/newtab.ftl` — newtab-section-toast-follow/-unfollow and newtab-section-mangage-topics-followed-topics-empty-state use читаете/отслеживаете while every button and aria-label uses подписаться/отписаться, per the dev comment
+    - Source: `You have not followed any topics yet.`
+    - Suggest: `-unfollow`
+- `newtab-section-toast-follow` — `browser/browser/newtab/newtab.ftl` — newtab-section-toast-follow/-unfollow and newtab-section-mangage-topics-followed-topics-empty-state use читаете/отслеживаете while every button and aria-label uses подписаться/отписаться, per the dev comment
+    - Source: `message: You’re now following { $topic }.`
+    - Suggest: `-unfollow`
+- `newtab-wallpaper-error-max-file-size` — `browser/browser/newtab/newtab.ftl` — Missing space between number and unit: timer.end (mobile/android/chrome/browser.properties), console-timer-end (geckoViewConsole.ftl), throttling.profile.label (network-throttling.properties — spaced in …description, unspaced here), newtab-wallpaper-error-max-file-size ({ $filesize }МБ), printprogresspercent (browser/pdfviewer/viewer.properties — space added before %), pdfjs-print-progress-percen…
+    - Source: `The image exceeded the file size limit of { $file_size }MB. Please try uploading a smaller file.`
+- `newtab-widget-message-copy` — `browser/browser/newtab/newtab.ftl` — same
+    - Source: `From quick reminders to daily to-dos, focus sessions to stretch breaks — stay on task and on time.`
+- `create-backup-screen-2-easy-list-1` — `browser/browser/newtab/onboarding.ftl` — fx-backup-confirmation-screen-easy-setup-item-text-1 журнал vs create-backup-screen-2-easy-list-1 история
+    - Source: `Bookmarks, history, settings, and more`
+    - Suggest: `журнал`
+- `policy-CNSA2KeyAgreementEnabled` — `browser/browser/policies/policies-descriptions.ftl` — policy-CNSA2KeyAgreementEnabled соглашение о ключе (a legal agreement) vs согласование ключей in policy-PostQuantumKeyAgreementEnabled
+    - Source: `Enable the CNSA 2.0 ML-KEM-1024 key agreement for TLS.`
+    - Suggest: `соглашение о ключе`
+- `search-filtering-for-add-engine` — `browser/browser/preferences/preferences.ftl` — "поисковик" (colloquial) in search-filtering-for-add-engine vs поисковая система everywhere else
+    - Source: `Add Engine`
+    - Suggest: `поисковая система`
+- `item-cookies-site-data-description` — `browser/browser/sanitize.ftl` — trustpanel-clear-cookies-description and item-cookies-site-data-description use the slang разлогин where clearDataForSite.ftl uses выход из аккаунта
+    - Source: `May sign you out of sites or empty shopping carts`
+- `flexbox.backButtonLabel` — `devtools/client/layout.properties` — flexbox.flexContainer / flexbox.backButtonLabel use Flex-блок where flexbox.noFlexboxeOnThisPage uses Flex-контейнер
+    - Source: `Back to Flex Container`
+- `flexbox.flexContainer` — `devtools/client/layout.properties` — flexbox.flexContainer / flexbox.backButtonLabel use Flex-блок where flexbox.noFlexboxeOnThisPage uses Flex-контейнер
+    - Source: `Flex Container`
+- `layout.toggleGridHighlighter` — `devtools/client/layout.properties` — a mismatched verb pair (imperfective + perfective) and "Highlighter" dropped
+    - Source: `Toggle Grid Highlighter`
+- `layout.toggleGridHighlighter` — `devtools/client/layout.properties` — layout.toggleGridHighlighter is the only place CSS Grid becomes сетка/grade in devtools
+    - Source: `Toggle Grid Highlighter`
+    - Suggest: `сетка`
+- `responsive.changeDevicePixelRatio` — `devtools/client/responsive.properties` — responsive.leftAlignViewport / responsive.changeDevicePixelRatio leave viewport Latin while responsive.rotate / responsive.screenshot use окно просмотра
+    - Source: `Change device pixel ratio of the viewport`
+- `responsive.leftAlignViewport` — `devtools/client/responsive.properties` — responsive.leftAlignViewport / responsive.changeDevicePixelRatio leave viewport Latin while responsive.rotate / responsive.screenshot use окно просмотра
+    - Source: `Left-align Viewport`
+- _…and 4 more._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -91,8 +279,8 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 366 |
-| Strings | 19,032 |
+| Files | 367 |
+| Strings | 19,055 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -102,11 +290,11 @@ _Nothing retired._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 0 |
-| Text quoting a UI label that no longer matches | 1 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 180 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 2 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
@@ -118,12 +306,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `guillemet` 1394, `straight-double` 31, `curly-single` 6, `curly-double` 1 | **guillemet** |
+| quotes | `guillemet` 1396, `straight-double` 28, `curly-single` 6, `curly-double` 1 | **guillemet** |
 | apostrophe | `typographic` 14, `straight` 20 | _mixed_ |
-| ellipsis | `char` 467 | **char** |
-| dash | `em` 155, `en` 3 | **em** |
+| ellipsis | `char` 468 | **char** |
+| dash | `em` 157, `en` 3 | **em** |
 | nbsp | `total` 5, `before-punctuation` 2, `space-before-punctuation` 7 | _mixed_ |
-| register | `informal` 1104, `formal` 3720 | **formal** |
+| register | `informal` 1104, `formal` 3726 | **formal** |
 
 ---
 
@@ -134,7 +322,7 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 ---
 
-## 3. Open findings (666)
+## 3. Open findings (562)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -149,9 +337,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 43 |
-| 2 | Wrong content (says something other than the English) | 318 |
-| 3 | Degraded language (grammar, spelling, terminology) | 286 |
-| 4 | Cosmetic (typography, spacing) | 19 |
+| 2 | Wrong content (says something other than the English) | 314 |
+| 3 | Degraded language (grammar, spelling, terminology) | 203 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -277,11 +465,6 @@ _Also listed under their own category below._
     - Source: `Private Windows help keep your browsing private from others on this device. They don’t make you anonymous or clear all of your data.`
     - Suggest: `не удаляют все ваши данные`
     - The en-US says private windows do not clear *all* of your data (i.e. some data is cleared); the Russian asserts that no data at all is deleted, which contradicts the product's behaviour.
-- `restart-required-multiple-instances-answer` — `browser/browser/aboutRestartRequired.ftl` — "the open one can be left on an older version" mistranslated as a permission/action "the open one can be left" addressed to the user.
-    - Current: `открытый можно оставить в более старой версии`
-    - Source: `If one profile or instance updates while another is still open, the open one can be left on an older version. Restarting keeps everything on the same version.`
-    - Suggest: `открытый может остаться на более старой версии`
-    - The en-US describes an unwanted outcome (the still-open instance ends up running an older version); the Russian impersonal "можно оставить" says it is permissible to leave it on the older version.
 - `restart-required-single-instance-answer-2` — `browser/browser/aboutRestartRequired.ftl` — The Russian makes { -brand-short-name } the operating system being updated instead of the object of the OS update.
     - Current: `при обновлении вашей операционной системы { -brand-short-name }`
     - Source: `This can happen during a long browsing session, or when your operating system updates { -brand-short-name }. Restarting keeps { -brand-short-name } secure and working normally.`
@@ -416,9 +599,6 @@ _Also listed under their own category below._
     - Source: `Final`
     - Suggest: `Завершён`
     - This is a game status label next to "Live", so "Final" here means the game is over. "Финал" names a championship final, which is a different meaning.
-- `main-context-menu-bidi-switch-text` — `browser/browser/browserContext.ftl` — translated identically to main-context-menu-bidi-switch-page, losing the text/page distinction. Same defect in menu-edit-bidi-switch-text-direction (menubar.ftl). Suggest: Переключить направление текста
-    - Source: `accesskey: w label: Switch Text Direction`
-    - Suggest: `.label`
 - `main-context-menu-save-link` — `browser/browser/browserContext.ftl` — en-US "Save Link As…". Current: Сохранить объект как… → Suggest: Сохранить ссылку как…
     - Current: `Сохранить объект как…`
     - Source: `accesskey: k label: Save Link As…`
@@ -437,11 +617,6 @@ _Also listed under their own category below._
     - Current: `Мы сделали страницу со ссылками лёгкой для передачи.`
     - Source: `We made an easy to share page with your links. It can’t be edited or deleted and expires after 7 days.`
     - Suggest: `Мы создали страницу с вашими ссылками, которой легко поделиться.`
-- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — 'The Hobbit finished with 5 stars' is mistranslated as the log ending with The Hobbit, and the clause mixes «который начинается» with «заканчивая».
-    - Current: `и заканчивая "Хоббитом" с 5 звездами`
-    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
-    - Suggest: `и «Хоббита», прочитанного и оценённого на 5 звёзд`
-    - The source means The Hobbit is a book already read and rated 5 stars, not the end of the log. The mismatched verb forms are also ungrammatical, and the straight quotes go against the guillemet convention.
 - `widget-composer-example-word` — `browser/browser/customWidgets.ftl` — 'Word of the day widget' is rendered as 'widget of the day'.
     - Current: `Виджет дня, который`
     - Source: `label: A word of the day prompt: Make a word of the day widget that picks a new word each day from a built-in list of 30 words and shows its meaning and an example sentence, with arrows to go back through the past week’…`
@@ -497,7 +672,16 @@ _Also listed under their own category below._
 - `link-preview-optin-message` — `browser/browser/genai.ftl` — "key points" as "ключевые точки" — genai.ftl — a geometric term. Affects link-preview-key-points-header, link-preview-key-points-disclaimer, link-preview-settings-key-points, link-preview-optin-message, link-preview-generation-error-missing-data-v2, link-preview-setup-faster-next-time, link-preview-first-time-setup-message (7 strings) → Suggest: ключевые моменты / основные тезисы
     - Source: `{ -brand-short-name } uses AI to read the beginning of the page and generate a few key points. To prioritize your privacy, this happens on your device.`
     - Suggest: `ключевые моменты`
-- _…and 272 more; see `state/` for the full list._
+- `link-preview-settings-key-points` — `browser/browser/genai.ftl` — "key points" as "ключевые точки" — genai.ftl — a geometric term. Affects link-preview-key-points-header, link-preview-key-points-disclaimer, link-preview-settings-key-points, link-preview-optin-message, link-preview-generation-error-missing-data-v2, link-preview-setup-faster-next-time, link-preview-first-time-setup-message (7 strings) → Suggest: ключевые моменты / основные тезисы
+    - Source: `label: Allow AI to read the beginning of the page and generate key points`
+    - Suggest: `ключевые моменты`
+- `link-preview-setup-faster-next-time` — `browser/browser/genai.ftl` — "key points" as "ключевые точки" — genai.ftl — a geometric term. Affects link-preview-key-points-header, link-preview-key-points-disclaimer, link-preview-settings-key-points, link-preview-optin-message, link-preview-generation-error-missing-data-v2, link-preview-setup-faster-next-time, link-preview-first-time-setup-message (7 strings) → Suggest: ключевые моменты / основные тезисы
+    - Source: `You’ll see key points more quickly next time.`
+    - Suggest: `ключевые моменты`
+- `ip-protection-bandwidth-warning-infobar-message-75` — `browser/browser/ipProtection.ftl` — several: ipprotection-summer-promo-offramp-generic-title ("built-in" modifies VPN, not the limits → Лимиты встроенного VPN…); ipprotection-feature-introduction-link-text-privacy-2 and ipprotection-location-selection-callout-description-1 hardcode "5 местоположений" where en-US says "multiple"/"several"; ipprotection-feature-introduction-link-text-captive-portal-1 drops and inverts the "hide where…
+    - Source: `<strong>Getting close to your VPN limit.</strong> You have { $usageLeft } GB left. Your data will reset at the start of next month.`
+    - Suggest: `Лимиты встроенного VPN…`
+- _…and 268 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -714,8 +898,6 @@ _Also listed under their own category below._
     - Source: `Pick your vibe for soaking up the sun or ringing in the new year.`
     - Suggest: `встретить Новый год`
     - The comment says this refers to the New Year celebration, so the holiday name is capitalised: «Новый год». It also needs the perfective, parallel to «понежиться».
-- `newtab-section-mangage-topics-followed-topics-empty-state` — `browser/browser/newtab/newtab.ftl` — genitive-under-negation, and see §3.J for the follow terminology
-    - Source: `You have not followed any topics yet.`
 - `newtab-stocks-watchlist-full` — `browser/browser/newtab/newtab.ftl` — Plural forms use ungrammatical "Удалите одни, чтобы добавить другие" instead of the singular "одну/другую".
     - Current: `Удалите одни, чтобы добавить другие.`
     - Source: `{$limit ->} [one] You can add up to { $limit } stock. Remove one to add another. [other] You can add up to { $limit } stocks. Remove one to add another.`
@@ -744,7 +926,10 @@ _Also listed under their own category below._
 - `origin-controls-state-no-access` — `browser/browser/originControls.ftl` — origin-controls-option-all-domains (.label), origin-controls-state-no-access, origin-controls-state-always-on — originControls.ftl — en-US "site(s)" rendered as страницах, while origin-controls-state-quarantined and the toolbar tooltip in the same file correctly use сайт
     - Source: `Can’t read and change data on this site`
     - Suggest: `.label`
-- _…and 129 more; see `state/` for the full list._
+- `policy-Bookmarks` — `browser/browser/policies/policies-descriptions.ftl` — Spurious comma: before a single или in elevation-more-elevated, pleaseSelect, policy-Bookmarks, safeb-blocked-phishing-page-error-desc-override, helpus-referrals, aiwindow-firstrun-memories-subtitle; before и in mr2022-onboarding-mobile-download-subtitle, newtab-wallpaper-feature-highlight-subtitle, details-notification-hard-blocked-other; after a leading prepositional phrase in abuse-report-sett…
+    - Current: `или`
+    - Source: `Create bookmarks in the Bookmarks toolbar, Bookmarks menu, or a specified folder inside them.`
+- _…and 127 more; see `state/` for the full list._
 
 ### D. Terminology, register & consistency
 
@@ -753,293 +938,75 @@ _Also listed under their own category below._
     - Source: `{$count ->} [1] This deletes it from { -brand-short-name } on every device that syncs your passwords. You can’t undo this. [other] This deletes them from { -brand-short-name } on every device that syncs your passwords.…`
     - Suggest: `на всех устройствах, которые синхронизируют ваши пароли`
     - The same en-US phrase 'on every device that syncs your passwords' is worded two ways in the same dialog family; it should be consistent.
-- `restart-required-multiple-instances-answer` — `browser/browser/aboutRestartRequired.ftl` — "instances" transliterated as "инстанс", inconsistent with "экземпляры" used in the sibling string.
-    - Current: `Если один профиль или инстанс обновляются`
-    - Source: `If one profile or instance updates while another is still open, the open one can be left on an older version. Restarting keeps everything on the same version.`
-    - Suggest: `Если один профиль или экземпляр обновляется`
-    - restart-required-multiple-instances-question renders "instances" as "экземплярами"; the jargon "инстанс" in the same surface is inconsistent terminology.
-- `restart-required-single-instance-question` — `browser/browser/aboutRestartRequired.ftl` — "instances" transliterated as "инстансов", inconsistent with "экземпляры" used elsewhere in the same file.
-    - Current: `Я не использую несколько профилей или инстансов.`
-    - Source: `I don’t use multiple profiles or instances. Why is this happening?`
-    - Suggest: `Я не использую несколько профилей или экземпляров.`
-    - The same surface renders "instances" as "экземплярами" in restart-required-multiple-instances-question; the jargon "инстансов" is inconsistent.
-- `smartwindow-group-tabs-panel-heading` — `browser/browser/autoTabGrouping.ftl` — Panel heading "Organize Tabs" rendered as an imperative sentence instead of an action/heading form.
-    - Current: `Организуйте вкладки`
-    - Source: `Organize Tabs`
-    - Suggest: `Организовать вкладки`
-    - The en-US is a heading/command, consistent with other infinitive action strings in the same panel; the imperative "Организуйте вкладки" addresses the user as instruction.
-- `smartwindow-organize-tabs-button` — `browser/browser/autoTabGrouping.ftl` — Button label "Organize Tabs" rendered as an imperative addressed to the user instead of the noun-style action used for toolbar commands.
-    - Current: `label: Организуйте вкладки`
-    - Source: `label: Organize Tabs tooltiptext: Organize Tabs`
-    - Suggest: `label: Организовать вкладки`
-    - en-US "Organize Tabs" is a command label; Russian UI commands use the infinitive (compare "Создать все группы", "Разгруппировать вкладки" in the same file), not the imperative "Организуйте".
-- `firefox-relay-offer-legal-notice` — `browser/browser/browser.ftl` — firefox-relay-offer-legal-notice Примечанием о конфиденциальности vs Уведомлением… in -notice-1 right below
-    - Source: `By clicking “Use email mask”, you agree to the <label data-l10n-name="tos-url">Terms of Service</label> and <label data-l10n-name="privacy-url">Privacy Notice</label>.`
-    - Suggest: `Примечанием о конфиденциальности`
-- `quickactions-cmd-clearrecenthistory2` — `browser/browser/browser.ftl` — 3. кеш (46) vs кэш — the locale's choice is кеш; the one straggler is sitedata-heading (.description). (quickactions-cmd-clearrecenthistory2 listing both is intentional.)
-    - Current: `кеш`
-    - Source: `cookies, clear cookies, cache, clear cache, browsing data, clear browsing data, history, clear recent history`
-    - Suggest: `кэш`
-- `trustpanel-clear-cookies-description` — `browser/browser/browser.ftl` — trustpanel-clear-cookies-description and item-cookies-site-data-description use the slang разлогин where clearDataForSite.ftl uses выход из аккаунта
-    - Source: `Removing cookies and site data might log you out of websites and clear shopping carts.`
-- `contextual-manager-passwords-import-success-message-2` — `browser/browser/contextual-manager.ftl` — contextual-manager-passwords-import-success-message-2 Новое: vs Добавлено: in -import-success-message
-    - Source: `New: { $added }, Updated: { $modified }, Duplicates: { $no_change }, Errors: { $error }`
-    - Suggest: `Новое:`
-- `customkeys-conflict-confirm-title` — `browser/browser/customkeys.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
-    - Current: `ярлык`
-    - Source: `Remove another shortcut?`
-- `customkeys-reset-all-confirm-body` — `browser/browser/customkeys.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
-    - Current: `ярлык`
-    - Source: `Any custom keyboard shortcuts you’ve created will be removed.`
-- `customkeys-shortcut-input` — `browser/browser/customkeys.ftl` — 9. ярлык for keyboard shortcuts — customkeys.ftl (customkeys-shortcut-unassigned, customkeys-shortcut-input, customkeys-conflict-confirm-title, customkeys-reset-all-confirm-body) and shortcuts-remove-button, where the rest uses сочетание клавиш. Worse, customkeys-conflict-confirm-body, -unusable-title, -unusable-body use ключ (a cryptographic key) for a keyboard key.
-    - Current: `ярлык`
-    - Source: `Shortcut for: { $keyLabel }`
-- `downloads-state-blocked-parental-controls` — `browser/browser/downloads.ftl` — The feature name is written with English-style capitals instead of the Windows Russian name «Родительский контроль».
-    - Current: `Родительским Контролем`
-    - Source: `Blocked by Parental Controls`
-    - Suggest: `Родительским контролем`
-    - The developer comment asks for the name as Windows displays it. Windows in Russian uses «Родительский контроль», capitalising only the first word.
 - `genai-more-actions-all-off-notice` — `browser/browser/genai.ftl` — The settings path's section name is declined ("вкладок и просмотра") instead of matching the actual section label.
     - Current: `Посетите настройки <span data-l10n-name="chevron"></span> вкладок и просмотра`
     - Source: `You won’t see this menu when you select text. Visit Settings <span data-l10n-name="chevron"></span> Tabs and browsing to show it again.`
     - Suggest: `Перейдите в «Настройки» <span data-l10n-name="chevron"></span> «Вкладки и просмотр»`
     - The chevron marks a navigation path (Settings > Tabs and browsing). Declining the section name into the genitive means the text no longer matches the UI label the user has to find.
-- `ipprotecion-locations-subview-recommended-label` — `browser/browser/ipProtection.ftl` — ipprotection-location-country-button Местонахождение vs Местоположение; ipprotecion-locations-subview-recommended-label Рекомендуемые (plural) vs Рекомендуемое
-    - Source: `Recommended`
-    - Suggest: `Местонахождение`
-- `ipprotection-location-country-button` — `browser/browser/ipProtection.ftl` — ipprotection-location-country-button Местонахождение vs Местоположение; ipprotecion-locations-subview-recommended-label Рекомендуемые (plural) vs Рекомендуемое
-    - Source: `Location: { $country }`
-    - Suggest: `Местонахождение`
-- `lapsed-user-toast-whats-new-button` — `browser/browser/newtab/asrouter.ftl` — Button label rendered as an imperative sentence rather than a short label matching «See what’s new».
-    - Current: `Ознакомьтесь с новинками`
-    - Source: `See what’s new`
-    - Suggest: `Что нового`
-    - This is a button label; the en-US is a compact call to action, and Russian UI buttons use a short noun phrase rather than a polite imperative sentence, which also duplicates the subtitle wording «Ознакомьтесь с новыми…».
-- `set-default-menu-message-row-layout-subtitle` — `browser/browser/newtab/asrouter.ftl` — set-default-menu-message-row-layout-subtitle uses конфиденциальность where the scope uses приватность
-    - Source: `Get speed, safety and privacy every time you browse.`
-    - Suggest: `конфиденциальность`
-- `newtab-privacy-message-milestone-year` — `browser/browser/newtab/newtab.ftl` — newtab-privacy-message-milestone-year (all variants) — same
-    - Source: `{$count ->} [one] { $count } tracker blocked this year. That’s a powerful year of protecting your privacy. [other] { $count } trackers blocked this year. That’s a powerful year of protecting your privacy.`
-- `newtab-report-ads-reason-scam` — `browser/browser/newtab/newtab.ftl` — The slang loanword «Скам» is too colloquial for the UI's neutral, formal tone.
-    - Current: `Скам или мошенничество`
-    - Source: `label: Scam or fraudulent`
-    - Suggest: `Мошенничество или обман`
-    - «Скам» is internet slang. The other report reasons, and the locale in general, use neutral, formal vocabulary.
-- `newtab-section-mangage-topics-followed-topics-empty-state` — `browser/browser/newtab/newtab.ftl` — newtab-section-toast-follow/-unfollow and newtab-section-mangage-topics-followed-topics-empty-state use читаете/отслеживаете while every button and aria-label uses подписаться/отписаться, per the dev comment
-    - Source: `You have not followed any topics yet.`
-    - Suggest: `-unfollow`
-- `newtab-section-toast-follow` — `browser/browser/newtab/newtab.ftl` — newtab-section-toast-follow/-unfollow and newtab-section-mangage-topics-followed-topics-empty-state use читаете/отслеживаете while every button and aria-label uses подписаться/отписаться, per the dev comment
-    - Source: `message: You’re now following { $topic }.`
-    - Suggest: `-unfollow`
-- `newtab-widget-manage-custom-widgets-title` — `browser/browser/newtab/newtab.ftl` — "Custom widgets" is rendered as «Настраиваемые виджеты» ("configurable widgets"), but the same feature uses «пользовательские виджеты» everywhere else.
-    - Current: `Настраиваемые виджеты`
-    - Source: `Custom widgets`
-    - Suggest: `Пользовательские виджеты`
-    - In this feature, "custom widgets" are widgets the user created. «Настраиваемые» means configurable, which is a different concept. The neighbouring strings (newtab-widget-manage-custom-widgets-button, newtab-widget-about-title) use «пользовательские виджеты», so this section heading doesn't match the button and dialog that sit right next to it.
-- `create-backup-screen-2-easy-list-1` — `browser/browser/newtab/onboarding.ftl` — fx-backup-confirmation-screen-easy-setup-item-text-1 журнал vs create-backup-screen-2-easy-list-1 история
-    - Source: `Bookmarks, history, settings, and more`
-    - Suggest: `журнал`
-- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — sync-to-mobile-button-label vs desktop-to-mobile-subtitle — the subtitle instructs the user to select a label that doesn't match the actual button
-    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
-- `fx-backup-confirmation-screen-easy-setup-item-text-1` — `browser/browser/newtab/onboarding.ftl` — fx-backup-confirmation-screen-easy-setup-item-text-1 журнал vs create-backup-screen-2-easy-list-1 история
-    - Source: `Bookmarks, history, settings, and other data included`
-    - Suggest: `журнал`
-- `onboarding-refresh-ai-killswitch-use-label` — `browser/browser/newtab/onboarding.ftl` — The option label uses the imperative «Используйте», while its paired option uses the infinitive «Блокировать».
-    - Current: `Используйте функции ИИ`
-    - Source: `Use { -brand-short-name } AI features`
-    - Suggest: `Использовать функции ИИ`
-    - These are two parallel choice labels. The paired label is «Блокировать функции ИИ …», and choice labels in ru take the infinitive.
-- `sync-to-mobile-button-label` — `browser/browser/newtab/onboarding.ftl` — sync-to-mobile-button-label vs desktop-to-mobile-subtitle — the subtitle instructs the user to select a label that doesn't match the actual button
-    - Source: `Sync to mobile`
-- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — "Authentication" is rendered as «авторизацию» (authorization), while the same sentence correctly uses «аутентификации».
-    - Current: `интегрированную авторизацию`
-    - Source: `Configure integrated authentication for websites that support it, and which HTTP authentication schemes are disabled.`
-    - Suggest: `интегрированную аутентификацию`
-    - en-US says "integrated authentication". Authorization is a different concept from authentication, and the second half of the same string already uses «HTTP-аутентификации», so the string is inconsistent with itself.
-- `policy-CNSA2KeyAgreementEnabled` — `browser/browser/policies/policies-descriptions.ftl` — policy-CNSA2KeyAgreementEnabled соглашение о ключе (a legal agreement) vs согласование ключей in policy-PostQuantumKeyAgreementEnabled
-    - Source: `Enable the CNSA 2.0 ML-KEM-1024 key agreement for TLS.`
-    - Suggest: `соглашение о ключе`
-- `policy-PostQuantumKeyAgreementEnabled` — `browser/browser/policies/policies-descriptions.ftl` — policy-CNSA2KeyAgreementEnabled соглашение о ключе (a legal agreement) vs согласование ключей in policy-PostQuantumKeyAgreementEnabled
-    - Source: `Enable post-quantum key agreement for TLS.`
-    - Suggest: `соглашение о ключе`
-- `appearance-browser-icon-entry-group` — `browser/browser/preferences/browserIcon.ftl` — The Windows desktop is rendered as «рабочий экран» instead of the standard «рабочий стол».
-    - Current: `рабочего экрана`
-    - Source: `description: Choose a custom icon for your taskbar, desktop and start menu. label: Browser icon`
-    - Suggest: `рабочего стола`
-    - The developer comment says this is the Windows desktop. In Windows terminology that is «рабочий стол»; «рабочий экран» is the mobile home-screen term.
-- `search-filtering-for-add-engine` — `browser/browser/preferences/preferences.ftl` — "поисковик" (colloquial) in search-filtering-for-add-engine vs поисковая система everywhere else
-    - Source: `Add Engine`
-    - Suggest: `поисковая система`
-- `item-cookies-site-data-description` — `browser/browser/sanitize.ftl` — trustpanel-clear-cookies-description and item-cookies-site-data-description use the slang разлогин where clearDataForSite.ftl uses выход из аккаунта
-    - Source: `May sign you out of sites or empty shopping carts`
-- `screenshot-toolbar-button` — `browser/browser/screenshots.ftl` — 8. скриншот vs снимок экрана — mixed inside devtools/shared/screenshot.properties (6 vs 3 entries) and between screenshots.ftl's screenshot-toolbarbutton and screenshot-toolbar-button.
-    - Current: `скриншот`
-    - Source: `label: Screenshot tooltiptext: Take a screenshot ({ $shortcut })`
-    - Suggest: `снимок экрана`
-- `share-panel-connect-device-2` — `browser/browser/sharePanel.ftl` — Menu item rendered as a noun phrase instead of an action verb.
-    - Current: `label: Добавление устройства`
-    - Source: `label: Add a Device`
-    - Suggest: `label: Добавить устройство`
-    - The en-US "Add a Device" is a clickable action that opens the device-connection flow; Russian UI convention for such commands is the imperative/infinitive "Добавить устройство", consistent with the sibling label "Поделиться…"/"Сгенерировать QR-код".
-- `fxa-menu-sign-in-promo-heading` — `browser/browser/sync.ftl` — "Sync": Синхронизацию capitalized vs lowercase, inside syncSetup.properties (2 strings) and between fxa-menu-sign-in-promo-heading and sync-setup-verify-heading
-    - Current: `Синхронизацию`
-    - Source: `Sign in to sync`
-- `sync-setup-verify-heading` — `browser/browser/sync.ftl` — "Sync": Синхронизацию capitalized vs lowercase, inside syncSetup.properties (2 strings) and between fxa-menu-sign-in-promo-heading and sync-setup-verify-heading
-    - Current: `Синхронизацию`
-    - Source: `Are you sure you want to sign in to sync?`
 - `changes.contextmenu.copyDeclaration` — `devtools/client/changes.properties` — styleinspector.contextmenu.copyDeclaration and changes.contextmenu.copyDeclaration use декларацию where rule.jumpDeclaration.title uses объявление
     - Source: `Copy Declaration`
-- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Остановить на…” but the string it names, `watchpoints.submenu`, reads “Приостанавливаться на…”
-    - Current: `Щёлкните правой кнопкой мыши по элементу в Инспекторе и выберите «Остановить на…», чтобы добавить точку останова`
-    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
-    - Suggest: `Приостанавливаться на…`
-    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `skipPausingTooltip.label` — `devtools/client/debugger.properties` — skipPausingTooltip.label / undoSkipPausingTooltip.label collapse the global Deactivate/Activate toggle onto the same strings as the per-breakpoint Disable/Enable commands, making them indistinguishable
-    - Source: `Deactivate breakpoints`
-- `undoSkipPausingTooltip.label` — `devtools/client/debugger.properties` — skipPausingTooltip.label / undoSkipPausingTooltip.label collapse the global Deactivate/Activate toggle onto the same strings as the per-breakpoint Disable/Enable commands, making them indistinguishable
-    - Source: `Activate breakpoints`
-- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/inspector.ftl` — 10. Прозрачность for opacity — colorpicker-tooltip-alpha-slider-title and editorinkopacity (see §3.B).
-    - Current: `Прозрачность`
-    - Source: `Opacity`
-- `eventsTooltip.Bubbling` — `devtools/client/inspector.properties` — storage-tree-labels-session-storage-class and eventsTooltip.Capturing vs eventsTooltip.Bubbling (participle vs noun)
-    - Source: `Bubbling`
-- `eventsTooltip.Capturing` — `devtools/client/inspector.properties` — storage-tree-labels-session-storage-class and eventsTooltip.Capturing vs eventsTooltip.Bubbling (participle vs noun)
-    - Source: `Capturing`
-- `inspector.colorSchemeSimulationLight.tooltip` — `devtools/client/inspector.properties` — inspector.colorSchemeSimulationLight.tooltip / ...Dark.tooltip render "color scheme" as тема (a distinct Firefox concept) and "simulation" as имитация, unlike rule.colorSchemeSimulation.tooltip
-    - Source: `Toggle light color scheme simulation for the page`
-    - Suggest: `...Dark.tooltip`
-- `flexbox.backButtonLabel` — `devtools/client/layout.properties` — flexbox.flexContainer / flexbox.backButtonLabel use Flex-блок where flexbox.noFlexboxeOnThisPage uses Flex-контейнер
-    - Source: `Back to Flex Container`
-- `flexbox.flexContainer` — `devtools/client/layout.properties` — flexbox.flexContainer / flexbox.backButtonLabel use Flex-блок where flexbox.noFlexboxeOnThisPage uses Flex-контейнер
-    - Source: `Flex Container`
-- `flexbox.noFlexboxeOnThisPage` — `devtools/client/layout.properties` — flexbox.flexContainer / flexbox.backButtonLabel use Flex-блок where flexbox.noFlexboxeOnThisPage uses Flex-контейнер
-    - Source: `Select a Flex container or item to continue.`
-- `layout.toggleGridHighlighter` — `devtools/client/layout.properties` — layout.toggleGridHighlighter is the only place CSS Grid becomes сетка/grade in devtools
-    - Source: `Toggle Grid Highlighter`
-    - Suggest: `сетка`
-- `eyedropper.label` — `devtools/client/menus.properties` — eyedropper.label (menus.properties) uses the term reserved for the colour picker
-    - Source: `Eyedropper`
-- `netmonitor.headers.status` — `devtools/client/netmonitor.properties` — webconsole.logsFilterButton.label singular Лог vs plural siblings; netmonitor.headers.status Состояние vs Статус in adjacent labels; netmonitor.toolbar.resetColumns Восстановить колонки vs Сбросить сортировку/столбца; netmonitor.ws.context.copyFrameAsHex breaks the Копировать как X pattern
-    - Source: `Status`
-    - Suggest: `Лог`
-- `netmonitor.toolbar.resetColumns` — `devtools/client/netmonitor.properties` — webconsole.logsFilterButton.label singular Лог vs plural siblings; netmonitor.headers.status Состояние vs Статус in adjacent labels; netmonitor.toolbar.resetColumns Восстановить колонки vs Сбросить сортировку/столбца; netmonitor.ws.context.copyFrameAsHex breaks the Копировать как X pattern
-    - Source: `Reset Columns`
-    - Suggest: `Лог`
-- `netmonitor.ws.context.copyFrameAsHex` — `devtools/client/netmonitor.properties` — webconsole.logsFilterButton.label singular Лог vs plural siblings; netmonitor.headers.status Состояние vs Статус in adjacent labels; netmonitor.toolbar.resetColumns Восстановить колонки vs Сбросить сортировку/столбца; netmonitor.ws.context.copyFrameAsHex breaks the Копировать как X pattern
-    - Source: `Copy as Hex`
-    - Suggest: `Лог`
-- `throttling.profile.description` — `devtools/client/network-throttling.properties` — закачка (colloquial) does not pair with выгрузка
-    - Current: `закачка`
-    - Source: `download %1$S%2$S, upload %3$S%4$S, latency %5$Sms`
-    - Suggest: `выгрузка`
-- `responsive.changeDevicePixelRatio` — `devtools/client/responsive.properties` — responsive.leftAlignViewport / responsive.changeDevicePixelRatio leave viewport Latin while responsive.rotate / responsive.screenshot use окно просмотра
-    - Source: `Change device pixel ratio of the viewport`
-- `responsive.leftAlignViewport` — `devtools/client/responsive.properties` — responsive.leftAlignViewport / responsive.changeDevicePixelRatio leave viewport Latin while responsive.rotate / responsive.screenshot use окно просмотра
-    - Source: `Left-align Viewport`
-- `responsive.rotate` — `devtools/client/responsive.properties` — responsive.leftAlignViewport / responsive.changeDevicePixelRatio leave viewport Latin while responsive.rotate / responsive.screenshot use окно просмотра
-    - Source: `Rotate viewport`
-- `responsive.screenshot` — `devtools/client/responsive.properties` — responsive.leftAlignViewport / responsive.changeDevicePixelRatio leave viewport Latin while responsive.rotate / responsive.screenshot use окно просмотра
-    - Source: `Take a screenshot of the viewport`
-- `storage-tree-labels-session-storage` — `devtools/client/storage.ftl` — storage-tree-labels-session-storage-class and eventsTooltip.Capturing vs eventsTooltip.Bubbling (participle vs noun)
-    - Source: `Session Storage`
-- _…and 25 more; see `state/` for the full list._
+- `about-sync-log-open-raw` — `toolkit/services/aboutSyncLog.ftl` — "Open raw" translated as a dangling adjective "Открыть необработанное" without the noun it refers to (the raw log file).
+    - Current: `label: Открыть необработанное`
+    - Source: `label: Open raw`
+    - Suggest: `label: Открыть исходный файл`
+    - Per the developer comment the button opens the raw log file; the neuter adjective «необработанное» agrees with nothing and reads as an incomplete phrase in Russian.
 
 ### E. Typography, punctuation & spacing
 
-- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — `widget-composer-example-books` uses straight double quotes
-    - Current: `Сделать журнал чтения книг, который начинается с "Гордости и предубеждения" на странице 120 из 432 и заканчивая "Хоббитом" с 5 звездами. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оцениват…`
-    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
-    - The locale's quote convention is `guillemet` (1394 occurrences).
-- `widget-composer-examples-intro` — `browser/browser/customWidgets.ftl` — There is a comma before a single «или» that joins two verbs sharing one subject.
-    - Current: `Начните с этих примеров, или напишите`
-    - Source: `Start with these examples, or write your own…`
-    - Suggest: `Начните с этих примеров или напишите`
-    - In Russian punctuation, a single «или» joining two verbs is not preceded by a comma.
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
-    - Current: `Опишите, что он должен делать и показывать, например, "Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги".`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - The locale's quote convention is `guillemet` (1394 occurrences).
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — Straight double quotes are used where the locale uses guillemets.
-    - Current: `"Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги"`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - Suggest: `«Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги»`
-    - The ru convention is guillemets.
-- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — Locale-only double spaces: community-exp (aboutDialog.ftl), inactive-css-no-size-containment-fix and -fix-1 (tooltips.ftl), rights-intro-point-1 (aboutRights.ftl), settings-pp-not-wanted (toolkit/preferences/preferences.ftl), perftools-onboarding-message (double space after the colon), genai-settings-chat-lechat-links (genai.ftl), languages-code-format (.label, languages.ftl), CSPROTrustedTypesPo…
-    - Source: `By choosing Le Chat Mistral, you agree to the Mistral AI <a data-l10n-name="link1">Terms of Service</a> and <a data-l10n-name="link2">Privacy Policy</a>.`
-- `ip-protection-not-opted-in-button` — `browser/browser/ipProtection.ftl` — nova-early-access-infobar-primary-button-class: ip-protection-not-opted-in-button and device-migration-fxa-spotlight--primary-button render "Get started" as the noun Начало работы where the siblings use Начать
-    - Source: `Get started`
-- `menu-help-share-ideas` — `browser/browser/menubar.ftl` — Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…
-    - Source: `accesskey: S label: Share Ideas and Feedback…`
-- `nova-early-access-infobar-primary-button` — `browser/browser/newtab/asrouter.ftl` — nova-early-access-infobar-primary-button-class: ip-protection-not-opted-in-button and device-migration-fxa-spotlight--primary-button render "Get started" as the noun Начало работы where the siblings use Начать
-    - Source: `(value): Got it accesskey: G`
-- `restore-session-startup-suggestion-button` — `browser/browser/newtab/asrouter.ftl` — There is no comma before the subordinate clause starting with «как».
-    - Current: `Показать мне как`
-    - Source: `Show me how`
-    - Suggest: `Показать мне, как`
-    - Russian punctuation requires a comma before «как» when it introduces a dependent clause ("show me how [to do it]").
-- `set-default-menu-message-split-layout-subtitle` — `browser/browser/newtab/asrouter.ftl` — Trailing period added or dropped vs en-US: dropped in policy-GenerativeAI, policy-LegacyProfiles, multi-profile-spotlight-body, set-default-menu-message-split-layout-subtitle ([macos]), security-privacy-issue-warning-ech2, blocked-mismatched-version, menu-help-share-ideas (.label, missing the source's ellipsis), permission-dialog-set-change-app-link; added in browsing-use-full-keyboard-navigation…
-    - Source: `{$sel_1 ->} [macos] Make it your default and keep it in your Dock. [other] Get faster browsing and automatic privacy protection.`
-- `newtab-section-unfollow-button-label` — `browser/browser/newtab/newtab.ftl` — An en dash is used as a punctuation dash where the locale convention is an em dash.
-    - Current: `В подписках – отписаться`
-    - Source: `aria-label: Following: Unfollow { $topic }`
-    - Suggest: `В подписках — отписаться`
-    - The ru convention is the em dash (168 em vs 5 en).
-- `newtab-wallpaper-error-max-file-size` — `browser/browser/newtab/newtab.ftl` — Missing space between number and unit: timer.end (mobile/android/chrome/browser.properties), console-timer-end (geckoViewConsole.ftl), throttling.profile.label (network-throttling.properties — spaced in …description, unspaced here), newtab-wallpaper-error-max-file-size ({ $filesize }МБ), printprogresspercent (browser/pdfviewer/viewer.properties — space added before %), pdfjs-print-progress-percen…
-    - Source: `The image exceeded the file size limit of { $file_size }MB. Please try uploading a smaller file.`
-- `newtab-widget-message-copy` — `browser/browser/newtab/newtab.ftl` — same
-    - Source: `From quick reminders to daily to-dos, focus sessions to stretch breaks — stay on task and on time.`
-- `create-backup-screen-1-subtitle` — `browser/browser/newtab/onboarding.ftl` — 1-2 минуты → 1–2 минуты (a numeric range takes an en dash; en-US has 1–2)
-    - Current: `1-2 минуты`
-    - Source: `Automatically protect your passwords, bookmarks, and more in 1–2 minutes.`
-    - Suggest: `1–2 минуты`
-- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — Text after the dash is capitalised here, but the matching expanded-group string uses lowercase.
-    - Current: `Свёрнутая группа вкладок`
-    - Source: `aria-description: { $tabGroupName } — Collapsed Tab Group label: { $tabGroupName } tooltiptext: { $tabGroupName } — Current window`
-    - Suggest: `свёрнутая группа вкладок`
-    - In Russian the text after a dash in the middle of a phrase is lowercase, and the sibling string uses "группа вкладок" and "текущее окно". The tooltip "Текущее окно" needs the same fix.
-- `memory-heap-field-shallow-size` — `devtools/client/memory.ftl` — The comma before the participial phrase is missing.
-    - Current: `Объём памяти занимаемый`
-    - Source: `(value): Shallow Size (Bytes) title: The size of the object itself`
-    - Suggest: `Объём памяти, занимаемый`
-    - In Russian, a participial phrase that follows its noun is set off with a comma.
-- `profile-selection-no-profile-selected-message` — `toolkit/toolkit/global/profileSelection.ftl` — There is an unnecessary comma before a single «или» joining two parallel verbs.
-    - Current: `{ -brand-short-name }, или создайте новый`
-    - Source: `Please select a profile to begin { -brand-short-name }, or create a new profile.`
-    - Suggest: `{ -brand-short-name } или создайте новый`
-    - In Russian, a single «или» joining parallel parts of a sentence (here «Выберите… или создайте…») takes no comma.
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `text-action-remove-highlight-2` — `toolkit/toolkit/global/textActions.ftl` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; likely reason (inferred): Inferred: the suggestion is identical to the original ("С", apparently just the access key), so it changed nothing and didn't touch the label wording the finding is about.
 
 _One line each in `locales/ru/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (20)
+### Closed by the fixer (60)
 
 - `blocked-mismatched-version` — `toolkit/toolkit/about/aboutSupport.ftl` — auto-suggest (2026-11-30, string 29ac2c5e): Both source and translation end with a period.
 - `charts.totalSecondsNonBlocking` — `devtools/client/netmonitor.properties` — auto-suggest (2026-11-30, string 96d96c0c): No space precedes any punctuation in this translation; the semicolons are plural separators with no spaces.
 - `console-timer-end` — `mobile/android/mobile/android/geckoViewConsole.ftl` — auto-suggest (2026-11-30, string 3b36b82e): unreliable finding: en-US likewise has no space between the number and unit; the compact form is plausibly acceptable here.
 - `contextual-manager-password-login-line-with-alert` — `browser/browser/contextual-manager.ftl` — auto-suggest (2026-11-30, string 07d63ef4): unreliable finding: Lowercase inside parentheses is correct Russian, and the sibling strings it is compared with were not provided.
+- `contextual-manager-passwords-import-success-message-2` — `browser/browser/contextual-manager.ftl` — auto-suggest (2026-12-23, string db1bfb21): unreliable finding: «Новое:» correctly translates 'New:' and the suggestion is the current text, so I can't confirm a defect.
+- `crashreporter-plea` — `toolkit/crashreporter/crashreporter.ftl` — auto-suggest (2026-12-23, string d6be1028): unreliable finding: The suggested wording «отчёт о сбое» is identical to the current translation, so no actionable inconsistency is shown.
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string 647bba9b): unreliable finding: The actual button label text is not shown, so the claimed mismatch cannot be verified.
+- `devmgr-button-enable-fips` — `security/manager/security/certificates/deviceManager.ftl` — auto-suggest (2026-12-23, string 41328545): unreliable finding: The finding gives no specifics, and «Использовать FIPS» is an acceptable rendering of Enable FIPS.
+- `devmgr-button-login` — `security/manager/security/certificates/deviceManager.ftl` — auto-suggest (2026-12-23, string 4c809e17): unreliable finding: The finding gives no quote, rationale or suggestion; «Начать сеанс» is a valid rendering of Log In and nothing shows a defect.
 - `editorNotificationFooter.noOriginalScopes` — `devtools/client/debugger.properties` — auto-suggest (2026-11-30, string 6202dff3): unreliable finding: 'Сопоставление имён исходных переменных' is a plausible rendering of the ambiguous source 'Original variables name mapping'; the mismatch cannot be confirmed from what is shown.; This translation contains no space before any punctuation mark; the finding lists other strings.
 - `editorNotificationFooter.noOriginalScopes` — `devtools/client/debugger.properties` — auto-suggest (2026-11-30, string 6202dff3): unreliable finding: 'Сопоставление имён исходных переменных' is a plausible rendering of the ambiguous source 'Original variables name mapping'; the mismatch cannot be confirmed from what is shown.; This translation contains no space before any punctuation mark; the finding lists other strings.
+- `eventsTooltip.Bubbling` — `devtools/client/inspector.properties` — auto-suggest (2026-12-23, string b6fa30c5): «Всплытие» and «Захват» are both nouns, the standard Russian terms for the event phases, so there is no participle/noun mismatch.
+- `eventsTooltip.Capturing` — `devtools/client/inspector.properties` — auto-suggest (2026-12-23, string 678e11d9): «Захват» and «Всплытие» are both nouns, the standard Russian terms for the event phases, so there is no participle/noun mismatch.
 - `extension-controlled-enable` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-30, string 9092d7c1): The space precedes the menu-icon <img> element, and the period follows the image directly; there is no space before punctuation.
+- `eyedropper.label` — `devtools/client/menus.properties` — auto-suggest (2026-12-23, string 58a84c53): unreliable finding: «Пипетка» is the standard Russian term for an eyedropper tool; no conflicting term is shown.
+- `firefox-relay-offer-legal-notice` — `browser/browser/browser.ftl` — auto-suggest (2026-12-23, string a46d638f): unreliable finding: The suggestion is identical to the current text, so I can't confirm what change is intended.
 - `firefoxview-opentabs-bookmarked-pinned-tab` — `browser/browser/firefoxView.ftl` — auto-suggest (2026-11-30, string 1deba70e): unreliable finding: Lowercase «(закладки)» inside parentheses is acceptable, and the sibling string it is compared with was not provided.
+- `flexbox.noFlexboxeOnThisPage` — `devtools/client/layout.properties` — auto-suggest (2026-12-23, string 030eee53): This string already uses Flex-контейнер, the literal rendering of 'Flex container'; the inconsistency is fixed in the other two strings.
+- `fx-backup-confirmation-screen-easy-setup-item-text-1` — `browser/browser/newtab/onboarding.ftl` — auto-suggest (2026-12-23, string f08a03b9): This string already uses «журнал», the standard ru Firefox term for history; the inconsistency is in the other string.
+- `fxa-menu-sign-in-promo-heading` — `browser/browser/sync.ftl` — auto-suggest (2026-12-23, string e6b87bff): unreliable finding: Capitalizing the Sync feature name as «Синхронизация» is used in the locale, and usage is split, so no clear convention to enforce.
+- `inspector.colorSchemeSimulationLight.tooltip` — `devtools/client/inspector.properties` — auto-suggest (2026-12-23, string 3e8aca74): unreliable finding: The compared rule.colorSchemeSimulation.tooltip wording is not visible, and «имитация темы» is an understandable rendering; the change would be a terminology preference.
+- `ip-protection-not-opted-in-button` — `browser/browser/ipProtection.ftl` — auto-suggest (2026-12-23, string ed8a6fb6): unreliable finding: «Начало работы» is a common, acceptable Russian label for a "Get started" button. Changing it to «Начать» would be a style choice.
+- `ipprotecion-locations-subview-recommended-label` — `browser/browser/ipProtection.ftl` — auto-suggest (2026-12-23, string 38d3cae6): unreliable finding: The plural «Рекомендуемые» fits a heading over a list of locations, and the suggested replacement is unrelated to this string.
+- `ipprotection-location-country-button` — `browser/browser/ipProtection.ftl` — auto-suggest (2026-12-23, string 8d8567d2): unreliable finding: The suggested wording is identical to the current translation and no evidence shows which term the scope actually uses; «Местонахождение» is a correct rendering of "Location".
+- `lapsed-user-toast-whats-new-button` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-12-23, string b49a3a2e): unreliable finding: «Ознакомьтесь с новинками» is an accurate, grammatical call to action; preferring a shorter label is a stylistic choice.
+- `netmonitor.headers.status` — `devtools/client/netmonitor.properties` — auto-suggest (2026-12-23, string fff7e1f6): unreliable finding: The finding bundles unrelated strings and suggests «Лог»; «Состояние» is a valid rendering of Status.
 - `netmonitor.timings.handledByServiceWorker` — `devtools/client/netmonitor.properties` — auto-suggest (2026-11-30, string 10385472): 'Обработка запроса:' has no space before the colon.
+- `netmonitor.toolbar.resetColumns` — `devtools/client/netmonitor.properties` — auto-suggest (2026-12-23, string 1c11f02d): unreliable finding: The finding bundles unrelated strings with an irrelevant suggestion; «Восстановить колонки» is understandable and the change would be stylistic.
+- `netmonitor.ws.context.copyFrameAsHex` — `devtools/client/netmonitor.properties` — auto-suggest (2026-12-23, string e0678c48): unreliable finding: «Копировать в 16-ричном формате» correctly conveys 'Copy as Hex'; the pattern difference is stylistic.
 - `networkMenu.ws.summary.framesCount2` — `devtools/client/netmonitor.properties` — auto-suggest (2026-11-30, string 73b88125): No space precedes any punctuation in this translation; the semicolons are plural separators.
+- `newtab-privacy-message-milestone-year` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string 485cbe63): unreliable finding: The finding only says "same" with no stated defect, so nothing can be verified in this string.
+- `nova-early-access-infobar-primary-button` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-12-23, string 53429f6d): The finding concerns "Get started" in other strings; this string is "Got it", correctly translated as «Понятно» with a matching access key.
 - `panic-button-open-new-window` — `browser/browser/panicButton.ftl` — auto-suggest (2026-11-30, string 93412314): The en-US source also capitalizes "Window" mid-phrase, so the capital copies the source.
 - `pdfjs-print-progress-percent` — `toolkit/toolkit/pdfviewer/viewer.ftl` — auto-suggest (2026-11-30, string 3d88bc61): unreliable finding: The translation is identical to the en-US source, and usage of a space before % is mixed across the tree, so this isn't clearly a defect.
 - `permission-dialog-set-change-app-link` — `toolkit/toolkit/global/handlerDialog.ftl` — auto-suggest (2026-11-30, string ff8b4f4a): Both source and translation end with a period.
 - `policy-GenerativeAI` — `browser/browser/policies/policies-descriptions.ftl` — auto-suggest (2026-11-30, string d8051b72): The translation ends with a period, just as en-US does.
-- `settings-translations-subpage-never-translate-sites-description` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-30, string 9ed3d523): The space precedes the translations-icon <img> element and the comma follows the image directly; no space before punctuation.
-- `sidebar-callout-survey-features-question` — `browser/browser/featureCallout.ftl` — auto-suggest (2026-11-30, string 62e0269f): unreliable finding: The finding only says "same" and does not name a defect, so it cannot be checked.
-- `tabbrowser-tab-label-tab-split-view-right` — `browser/browser/tabbrowser.ftl` — auto-suggest (2026-11-30, string 91d71f60): unreliable finding: The -left string is not visible to confirm, and the capitalization matches en-US "Split view right".
-- `throttling.profile.label` — `devtools/client/network-throttling.properties` — auto-suggest (2026-11-30, string fe7095f6): en-US writes '%6$Sms' with no space as well, so the unspaced 'мс' follows the source.
-- `urlbar-translations-button-intro` — `browser/browser/translations.ftl` — auto-suggest (2026-11-30, string 053222fb): unreliable finding: The finding gives no detail beyond 'same'; if it targets the hyphen in '- Beta', en-US uses the identical hyphen.
-- `urlbar-translations-button2` — `browser/browser/translations.ftl` — auto-suggest (2026-11-30, string 01d22ba4): unreliable finding: The finding gives no detail beyond 'same'; if it targets the hyphen in '- Beta', en-US uses the identical hyphen.
+- `policy-PostQuantumKeyAgreementEnabled` — `browser/browser/policies/policies-descriptions.ftl` — auto-suggest (2026-12-23, string 3575df8e): «согласование ключей» is the correct cryptographic term for key agreement; the inconsistency is in the CNSA2 string, not this one.
+- `quickactions-cmd-clearrecenthistory2` — `browser/browser/browser.ftl` — auto-suggest (2026-12-23, string fcda98b6): This is a search-keyword list that deliberately includes both spellings «кеш» and «кэш».
+- `responsive.rotate` — `devtools/client/responsive.properties` — auto-suggest (2026-12-23, string 559bb635): This string already uses the consistent term «окно просмотра»; the inconsistency lies in the other strings.
+- `responsive.screenshot` — `devtools/client/responsive.properties` — auto-suggest (2026-12-23, string 2c8afa5c): This string already uses the consistent term «окно просмотра»; the inconsistency lies in the other strings.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ru/dismissed.txt` brings the finding back now._
 
@@ -1053,45 +1020,45 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (231)
+### Fixed to date (295)
 
-- `item-formdata-prefs` — `browser/browser/sanitize.ftl` — fixed 2026-12-21
-- `customkeys-shortcut-unassigned` — `browser/browser/customkeys.ftl` — fixed 2026-12-07
-- `newtab-clock-widget-input-nickname2` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
-- `webauthn-device-blocked-prompt` — `toolkit/toolkit/webauthnDialog.ftl` — fixed 2026-12-07
-- `webauthn-pin-auth-blocked-prompt` — `toolkit/toolkit/webauthnDialog.ftl` — fixed 2026-12-07
-- `community-exp` — `browser/browser/aboutDialog.ftl` — fixed 2026-12-02
-- `helpus-referrals2` — `browser/browser/aboutDialog.ftl` — fixed 2026-12-02
-- `ai-smart-form-fill-error-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
-- `ai-smart-form-fill-review-description` — `browser/browser/aiWindow.ftl` — fixed 2026-12-02
-- `default-browser-agent-task-description` — `browser/browser/backgroundtasks/defaultagent.ftl` — fixed 2026-12-02
-- `settings-data-backup-in-progress-button` — `browser/browser/backupSettings.ftl` — fixed 2026-12-02
-- `content-analysis-panel-text-styled2` — `browser/browser/browser.ftl` — fixed 2026-12-02
-- `multi-profile-spotlight-body` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-02
-- `security-technical-encrypted-description` — `browser/browser/pageInfo.ftl` — fixed 2026-12-02
-- `policy-DisableFeedbackCommands` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-02
-- `policy-LegacyProfiles` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-02
-- `languages-code-format` — `browser/browser/preferences/languages.ftl` — fixed 2026-12-02
-- `browsing-use-full-keyboard-navigation` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `certs-thirdparty-toggle` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `content-blocking-etp-standard-tcp-title` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `security-privacy-issue-warning-ech2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `security-privacy-issue-warning-ech2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `sync-syncing-across-devices-empty-state2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-02
-- `protections-vpn-header-content-subscribed` — `browser/browser/protections.ftl` — fixed 2026-12-02
-- `protections-vpn-header-content-subscribed` — `browser/browser/protections.ftl` — fixed 2026-12-02
-- `auto-safe-mode-description` — `browser/browser/safeMode.ftl` — fixed 2026-12-02
-- `sidebar-history-date-today` — `browser/browser/sidebar.ftl` — fixed 2026-12-02
-- `sidebar-history-date-yesterday` — `browser/browser/sidebar.ftl` — fixed 2026-12-02
-- `network-menu-summary-tooltip-load` — `devtools/client/netmonitor.ftl` — fixed 2026-12-02
-- `perftools-onboarding-message` — `devtools/client/perftools.ftl` — fixed 2026-12-02
-- `toolbox-mode-parent-process-sub-label` — `devtools/client/toolbox.ftl` — fixed 2026-12-02
-- `inactive-css-no-size-containment-fix` — `devtools/client/tooltips.ftl` — fixed 2026-12-02
-- `webconsole-time-end` — `devtools/shared/webconsole.ftl` — fixed 2026-12-02
-- `about-glean-profiler-explanation` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-02
-- `about-glean-profiler-explanation` — `toolkit/toolkit/about/aboutGlean.ftl` — fixed 2026-12-02
-- `a11y-handler-used` — `toolkit/toolkit/about/aboutSupport.ftl` — fixed 2026-12-02
-- `experimental-features-ime-search-description` — `toolkit/toolkit/firefoxlabs/features.ftl` — fixed 2026-12-02
-- `fp-certerror-not-yet-valid-why-dangerous-body` — `toolkit/toolkit/neterror/certError.ftl` — fixed 2026-12-02
-- `neterror-load-error-connection` — `toolkit/toolkit/neterror/netError.ftl` — fixed 2026-12-02
+- `restart-required-multiple-instances-answer` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-12-28
+- `restart-required-multiple-instances-answer` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-12-28
+- `restart-required-single-instance-question` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-12-28
+- `smartwindow-organize-tabs-button` — `browser/browser/autoTabGrouping.ftl` — fixed 2026-12-28
+- `trustpanel-clear-cookies-description` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `main-context-menu-bidi-switch-text` — `browser/browser/browserContext.ftl` — fixed 2026-12-28
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-examples-intro` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `customkeys-conflict-confirm-title` — `browser/browser/customkeys.ftl` — fixed 2026-12-28
+- `customkeys-reset-all-confirm-body` — `browser/browser/customkeys.ftl` — fixed 2026-12-28
+- `customkeys-shortcut-input` — `browser/browser/customkeys.ftl` — fixed 2026-12-28
+- `downloads-state-blocked-parental-controls` — `browser/browser/downloads.ftl` — fixed 2026-12-28
+- `genai-settings-chat-lechat-links` — `browser/browser/genai.ftl` — fixed 2026-12-28
+- `menu-help-share-ideas` — `browser/browser/menubar.ftl` — fixed 2026-12-28
+- `restore-session-startup-suggestion-button` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `set-default-menu-message-split-layout-subtitle` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `newtab-report-ads-reason-scam` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-section-mangage-topics-followed-topics-empty-state` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-section-mangage-topics-followed-topics-empty-state` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-section-toast-follow` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-section-unfollow-button-label` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-wallpaper-error-max-file-size` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-widget-manage-custom-widgets-title` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `newtab-widget-message-copy` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-28
+- `create-backup-screen-1-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `create-backup-screen-2-easy-list-1` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `onboarding-refresh-ai-killswitch-use-label` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `policy-Authentication2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `policy-CNSA2KeyAgreementEnabled` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-28
+- `appearance-browser-icon-entry-group` — `browser/browser/preferences/browserIcon.ftl` — fixed 2026-12-28
+- `search-filtering-for-add-engine` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `item-cookies-site-data-description` — `browser/browser/sanitize.ftl` — fixed 2026-12-28
+- `share-panel-connect-device-2` — `browser/browser/sharePanel.ftl` — fixed 2026-12-28
+- `tabbrowser-manager-current-window-tab-group-collapsed` — `browser/browser/tabbrowser.ftl` — fixed 2026-12-28
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — fixed 2026-12-28
+- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/inspector.ftl` — fixed 2026-12-28
+- `colorpicker-tooltip-alpha-slider-title` — `devtools/client/inspector.ftl` — fixed 2026-12-28

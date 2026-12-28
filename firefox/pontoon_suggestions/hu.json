@@ -634,7 +634,7 @@
    "source": "{ -smart-window-brand-name } won’t watch these pages anymore. To stop watching temporarily, pause instead.",
    "original": "Az { -smart-window-brand-name(case: \"lower\") } többé nem fogja követni ezeket az oldalakat. A megtekintés ideiglenes leállításához inkább szüneteltesse.",
    "text": "Az { -smart-window-brand-name(case: \"lower\") } többé nem fogja követni ezeket az oldalakat. A figyelés ideiglenes leállításához inkább szüneteltesse.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Megtekintés\" means viewing a page, but here \"watching\" means monitoring the pages. The edit uses \"figyelés\", which other strings in this feature reportedly use.",
@@ -643,7 +643,10 @@
     "id": 34977,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/aiWindow.ftl/?string=347464",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -667,7 +670,7 @@
    "source": "This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.",
    "original": "Az oldal nem olvasható — lehet, hogy áthelyezték vagy törölték. Ellenőrizze a feladathoz mentett címet.",
    "text": "Az oldal nem olvasható – lehet, hogy áthelyezték vagy törölték. Ellenőrizze a feladathoz mentett címet.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Replaced the em dash with a spaced en dash. Hungarian strings use the en dash almost everywhere.",
@@ -676,7 +679,10 @@
     "id": 34978,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/aiWindow.ftl/?string=347484",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -700,7 +706,7 @@
    "source": "{ -smart-window-brand-name } couldn’t reach the service that reads pages. Nothing was compared. This task will try again at its next scheduled time.",
    "original": "Az{ -smart-window-brand-name(case: \"lower\") } nem érte el az oldalakat beolvasó szolgáltatást, ezért nem történt összehasonlítás. A feladat a következő ütemezett időpontban újra megpróbálja.",
    "text": "Az { -smart-window-brand-name(case: \"lower\") } nem érte el az oldalakat beolvasó szolgáltatást, ezért nem történt összehasonlítás. A feladat a következő ütemezett időpontban újra megpróbálja.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing space between \"Az\" and the brand name. As it stands, they run together when displayed.",
@@ -709,7 +715,10 @@
     "id": 34979,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/aiWindow.ftl/?string=347487",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -735,7 +744,7 @@
    "text": "Memóriák",
    "full_original": ".aria-label = Emlékek",
    "full_text": ".aria-label = Memóriák",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Other Memories strings in this feature, including the popover label in the same block, reportedly use \"Memóriák\". The edit makes this label match.",
@@ -744,7 +753,10 @@
     "id": 34980,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/aiWindowContent.ftl/?string=336437",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -770,7 +782,7 @@
    "text": "I",
    "full_original": ".accesskey = I\n.label = Igen, vigyél ide: { $hostName }",
    "full_text": ".accesskey = I\n.label = Igen, vigyen ide: { $hostName }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"vigyél\" is the informal form. Changed it to the formal \"vigyen\" used elsewhere in Firefox.",
@@ -779,7 +791,10 @@
     "id": 34981,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/browser.ftl/?string=344736",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -803,7 +818,7 @@
    "source": "Right-click the tab to unpin it.",
    "original": "A feloldáshoz kattintson a fülre jobb egérgombbal.",
    "text": "A feloldáshoz kattintson a lapra jobb egérgombbal.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Other tab-related strings use \"lap\" for tab. Changed \"fülre\" to \"lapra\" to match.",
@@ -812,7 +827,10 @@
     "id": 34982,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/confirmationHints.ftl/?string=266211",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -836,7 +854,7 @@
    "source": "Key cannot be used",
    "original": "A kulcs nem használható",
    "text": "A billentyű nem használható",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"kulcs\" means a lock or crypto key. This file is about keyboard keys, which it elsewhere calls \"billentyű\" (e.g. \"Nyomja meg az új billentyűt\").",
@@ -845,7 +863,10 @@
     "id": 34983,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/customkeys.ftl/?string=337250",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -871,7 +892,7 @@
    "text": "A többi elrejtése",
    "full_original": ".label = A több elrejtése",
    "full_text": ".label = A többi elrejtése",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"A több\" means \"the more\", which is ungrammatical here. \"Others\" is \"a többi\".",
@@ -880,7 +901,10 @@
     "id": 34984,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/menubar.ftl/?string=219673",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -906,7 +930,7 @@
    "text": "Érintősáv testreszabása…",
    "full_original": ".label = Érintősár testreszabása…",
    "full_text": ".label = Érintősáv testreszabása…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Fixed a typo: \"Érintősár\" should be \"Érintősáv\" (\"sár\" means mud).",
@@ -915,7 +939,10 @@
     "id": 34985,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/menubar.ftl/?string=219658",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -939,7 +966,7 @@
    "source": "Open the main menu <img data-l10n-name=\"chrome-icon-3dots\"/> and go to Passwords and Autofill > Google Password Manager.",
    "original": "Nyissa meg a főmenüt <img data-l10n-name=\"chrome-icon-3dots\"/> és ugorjon a Automatikus kitöltés és jelszavak > Google jelszókezelő menüponthoz.",
    "text": "Nyissa meg a főmenüt <img data-l10n-name=\"chrome-icon-3dots\"/> és ugorjon az Automatikus kitöltés és jelszavak > Google jelszókezelő menüponthoz.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The article has to be \"az\" before the vowel-initial \"Automatikus\".",
@@ -948,7 +975,10 @@
     "id": 34986,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/migrationWizard.ftl/?string=317849",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -972,7 +1002,7 @@
    "source": "Every month, { -brand-short-name } blocks an average of over 3,000 trackers per user. Because nothing, especially privacy nuisances like trackers, should stand between you and the good internet.",
    "original": "Minden hónapban, a { -brand-short-name } átlagosan 3.000 nyomkövetőt blokkol felhasználónként. Mert semmi nem állhat Ön és a jó internet közé, az adatvédelmi szempontból aggályos követők különösen nem.",
    "text": "Minden hónapban, a { -brand-short-name } átlagosan 3000 nyomkövetőt blokkol felhasználónként. Mert semmi nem állhat Ön és a jó internet közé, az adatvédelmi szempontból aggályos követők különösen nem.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "In Hungarian \"3.000\" reads as a decimal number. Changed it to \"3000\", which is how july-jam-body in the same file writes it.",
@@ -981,7 +1011,10 @@
     "id": 34987,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/asrouter.ftl/?string=242895",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1005,7 +1038,7 @@
    "source": "Find out how",
    "original": "Tudja meg hogyan",
    "text": "Tudja meg, hogyan",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the comma that is required before \"hogyan\". The same file writes \"Tudja meg, hogyan működik…\".",
@@ -1014,7 +1047,10 @@
     "id": 34988,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/newtab.ftl/?string=335470",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1038,7 +1074,7 @@
    "source": "Browse to start blocking.",
    "original": "Kezdj el böngészni a blokkolás elkezdéséhez.",
    "text": "Kezdjen el böngészni a blokkolás elkezdéséhez.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed the informal imperative \"Kezdj el\" to the formal \"Kezdjen el\", which matches the Ön form used elsewhere.",
@@ -1047,7 +1083,10 @@
     "id": 34989,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/newtab.ftl/?string=344003",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1071,7 +1110,7 @@
    "source": "Tell us what you think",
    "original": "Mondja el nekünk mit gondol",
    "text": "Mondja el nekünk, mit gondol",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the comma that is required before the embedded question \"mit gondol\".",
@@ -1080,7 +1119,10 @@
     "id": 34990,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/newtab.ftl/?string=331166",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1104,7 +1146,7 @@
    "source": "Pick a place you plan to transfer to a new device, like OneDrive.",
    "original": "Válasszon egy helyet, amelyet tervez átmásolni egy új eszközre, például a OneDrive-re.",
    "text": "Válasszon egy helyet, amelyet tervez átmásolni egy új eszközre, például a OneDrive-ra.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Corrected the suffix to \"OneDrive-ra\" to fit the back-vowel pronunciation. Another string in the same file already writes it this way.",
@@ -1113,7 +1155,10 @@
     "id": 34993,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/onboarding.ftl/?string=324129",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1137,7 +1182,7 @@
    "source": "Summarize web content, brainstorm ideas, draft messages — all as you browse. Choose from multiple providers. Switch anytime. <a data-l10n-name=\"learn-more\">Learn more</a>",
    "original": "Foglalja össze a webes tartalmakat, ötleteljen, írjon összes piszkozatokat – mindezt böngészés közben. Válasszon több szolgáltató közül. Váltson bármikor. <a data-l10n-name=\"learn-more\">További információk</a>",
    "text": "Foglalja össze a webes tartalmakat, ötleteljen, írjon üzenetpiszkozatokat – mindezt böngészés közben. Válasszon több szolgáltató közül. Váltson bármikor. <a data-l10n-name=\"learn-more\">További információk</a>",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"írjon összes piszkozatokat\" is ungrammatical and does not convey \"draft messages\". Replaced it with \"írjon üzenetpiszkozatokat\".",
@@ -1146,7 +1191,10 @@
     "id": 34992,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/onboarding.ftl/?string=310626",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -1170,7 +1218,7 @@
    "source": "AI controls don’t affect Google search results or AI features on sites you visit.",
    "original": "Az MI-vezérlők nincsenek hatással a Google keresési találataira, vagy a felkeresett oldalakon lévő MI-funkciókra.",
    "text": "Az MI-vezérlők nincsenek hatással a Google keresési találataira vagy a felkeresett oldalakon lévő MI-funkciókra.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed the comma before \"vagy\". Here it joins two objects of the same verb, not two clauses.",
@@ -1179,7 +1227,10 @@
     "id": 34994,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/onboarding.ftl/?string=345825",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1203,7 +1254,7 @@
    "source": "Save and start browsing",
    "original": "Mentés, és a böngészés megkezdése",
    "text": "Mentés és a böngészés megkezdése",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed the comma before \"és\", because it joins two noun phrases.",
@@ -1212,7 +1263,10 @@
     "id": 34995,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/onboarding.ftl/?string=345827",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1236,7 +1290,7 @@
    "source": "Sign up for an account and all of your important info — passwords, bookmarks, and more — will be securely stored and available when you sign in to any device.",
    "original": "Regisztráljon egy fiókot, és minden fontos információja – jelszavak, könyvjelzők és egyeket – biztonságosan lesz tárolva, és elérhető lesz, ha bejelentkezik bármely eszközön.",
    "text": "Regisztráljon egy fiókot, és minden fontos információja – jelszavak, könyvjelzők és egyebek – biztonságosan lesz tárolva, és elérhető lesz, ha bejelentkezik bármely eszközön.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"egyeket\" is a misspelling. Changed it to \"egyebek\" (\"and more\").",
@@ -1245,7 +1299,10 @@
     "id": 34991,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/newtab/onboarding.ftl/?string=313310",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1271,7 +1328,7 @@
    "text": "Menedzselt könyvjelzők",
    "full_original": ".label = Menedzsel könyvjelzők",
    "full_text": ".label = Menedzselt könyvjelzők",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Menedzsel\" is a finite verb form and cannot modify \"könyvjelzők\". Changed it to the participle \"Menedzselt\".",
@@ -1280,7 +1337,10 @@
     "id": 34996,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/places.ftl/?string=215073",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1304,7 +1364,7 @@
    "source": "Enable or disable Content Blocking and optionally lock it.",
    "original": "A Tartalomblokkolás engedélyezése vagy letiltása, és válaszható módon, annak zárolása.",
    "text": "A Tartalomblokkolás engedélyezése vagy letiltása, és választható módon, annak zárolása.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"válaszható\" should be \"választható\" (optionally), as spelled in policy-Homepage.",
@@ -1313,7 +1373,10 @@
     "id": 34997,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190083",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1337,7 +1400,7 @@
    "source": "Enable or disable Encrypted Media Extensions and optionally lock it.",
    "original": "A Titkosított médiakiterjesztések engedélyezése vagy letiltása, és válaszható módon, annak zárolása.",
    "text": "A Titkosított médiakiterjesztések engedélyezése vagy letiltása, és választható módon, annak zárolása.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"válaszható\" should be \"választható\" (optionally), as spelled in policy-Homepage.",
@@ -1346,7 +1409,10 @@
     "id": 34998,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/policies/policies-descriptions.ftl/?string=209502",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1370,7 +1436,7 @@
    "source": "Override the first run page. Set this policy to blank if you want to disable the first run page.",
    "original": "Az első indítás oldal felülbírálása. Állítsa üres értékre ezt a házirendet, ha le akarja tiltani a az első indítás oldalt.",
    "text": "Az első indítás oldal felülbírálása. Állítsa üres értékre ezt a házirendet, ha le akarja tiltani az első indítás oldalt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The definite article appeared twice (\"a az\"); removed the extra \"a\".",
@@ -1379,7 +1445,10 @@
     "id": 34999,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190041",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1403,7 +1472,7 @@
    "source": "Override the post-update “What’s New” page. Set this policy to blank if you want to disable the post-update page.",
    "original": "A frissítés utáni „Újdonságok” oldal felülbírálása. Állítsa üres ezt a házirendet, ha azt szeretné, hogy ne legyen frissítés utáni oldal.",
    "text": "A frissítés utáni „Újdonságok” oldal felülbírálása. Állítsa üresre ezt a házirendet, ha azt szeretné, hogy ne legyen frissítés utáni oldal.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Állítsa üres\" is ungrammatical; added the -re suffix (\"üresre\").",
@@ -1412,7 +1481,10 @@
     "id": 35000,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/policies/policies-descriptions.ftl/?string=190045",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1436,7 +1508,7 @@
    "source": "Enter a valid, secure website",
    "original": "Adjon meg egy érvényes, biztonságos weboldalt",
    "text": "Adjon meg egy érvényes, biztonságos webhelyet",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"website\" is translated \"webhely\" in the other container strings (containers-site-label, containers-site-duplicate-error); changed \"weboldalt\" to \"webhelyet\" for consistency.",
@@ -1445,7 +1517,10 @@
     "id": 35001,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/containers.ftl/?string=339240",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1471,7 +1546,7 @@
    "text": "Válasszon nyelvet a { -brand-short-name } menüinek, üzeneteinek és értesítéseinek megjelenítéséhez.",
    "full_original": ".description = Válasszon nyelvet a { -brand-short-name } menüijeinek, üzeneteinek és értesítéseinek megjelenítéséhez.\n.label = Böngésző nyelve",
    "full_text": ".description = Válasszon nyelvet a { -brand-short-name } menüinek, üzeneteinek és értesítéseinek megjelenítéséhez.\n.label = Böngésző nyelve",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Misspelling: \"menüijeinek\" should be \"menüinek\".",
@@ -1480,7 +1555,10 @@
     "id": 35005,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=333344",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -1504,7 +1582,7 @@
    "source": "Allow",
    "original": "Engedélyezés",
    "text": "Engedélyezve",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This is a read-only state shown in the notifications column, so \"Engedélyezés\" (an action) is replaced with the state form \"Engedélyezve\".",
@@ -1513,7 +1591,10 @@
     "id": 35008,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=342548",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1539,7 +1620,7 @@
    "text": "Hozza át a könyvjelzőit, jelszavait, előzményeit, kiegészítőit és automatikus kitöltési adatait egy másik böngészőből.",
    "full_original": ".description = Hozzá át a könyvjelzőit, jelszavait, előzményeit, kiegészítőit és automatikus kitöltési adatait egy másik böngészőből.\n.label = Böngészőadatok importálása",
    "full_text": ".description = Hozza át a könyvjelzőit, jelszavait, előzményeit, kiegészítőit és automatikus kitöltési adatait egy másik böngészőből.\n.label = Böngészőadatok importálása",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Misspelled imperative: \"Hozzá át\" should be \"Hozza át\".",
@@ -1548,7 +1629,10 @@
     "id": 35003,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=327286",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1572,7 +1656,7 @@
    "source": "Domain Name System (DNS) over HTTPS sends your request for a domain name through an encrypted connection, providing a secure DNS and making it harder for others to see which website you’re about to access.",
    "original": "A HTTPS feletti domainnévrendszer (DNS) a domain nevek lekérését titkosított kapcsolaton keresztül küldi el, biztonságos DNS-t biztosítva, így nehezebbé téve mások számára, hogy lássak, hogy melyik weboldalakat éri el.",
    "text": "A HTTPS feletti domainnévrendszer (DNS) a domain nevek lekérését titkosított kapcsolaton keresztül küldi el, biztonságos DNS-t biztosítva, így nehezebbé téve mások számára, hogy lássák, hogy melyik weboldalakat éri el.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The subject is \"mások\", so the verb must be \"lássák\", not \"lássak\".",
@@ -1581,7 +1665,10 @@
     "id": 35010,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=291512",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1607,16 +1694,19 @@
    "text": "Figyelem! Előfordulhat, hogy egyes webhelyek nem a várt módon működnek.",
    "full_original": ".heading = Figyelem! Előfordulhat, hogy egyes webhelyek nem a várt módon működnek.\n.message = Egyes webhelyek a funkcióikba vagy tartalmaikba építik a nyomkövetőket. Ha a { -brand-short-name } blokkolja ezeket, akkor az oldal hibásan néz ki. Próbálja meg a „Webhelyproblémák javítása” funkciót, vagy kapcsolja ki a követés elleni védelmet az adott oldalon.",
    "full_text": ".heading = Figyelem! Előfordulhat, hogy egyes webhelyek nem a várt módon működnek.\n.message = Egyes webhelyek a funkcióikba vagy tartalmaikba építik a nyomkövetőket. Ha a { -brand-short-name } blokkolja ezeket, akkor az oldal hibásan néz ki. Próbálja meg a „Oldalhiba javítása” funkciót, vagy kapcsolja ki a követés elleni védelmet az adott oldalon.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
-   "comment": "",
+   "comment": "DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>Fixed that string, now it's consistent</p>",
    "reviewer_note": "The quoted button name should match the actual \"Fix site issue\" button, which is translated \"Oldalhiba javítása\" (trustpanel-fix-site-issue-button).",
    "pontoon_pk": 12706337,
    "posted_comment": {
     "id": 35012,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=330923",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -1640,7 +1730,7 @@
    "source": "When we offer features that use your data to give you a more personal experience:",
    "original": "Amikor olyan funkciókat kínálunk, amelyek az Ön adatait használja, akkor a személyesebb élmény biztosítására használjuk fel:",
    "text": "Amikor olyan funkciókat kínálunk, amelyek az Ön adatait használják, akkor a személyesebb élmény biztosítására használjuk fel:",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The verb must agree with the plural \"amelyek\" (features), so \"használja\" is changed to \"használják\".",
@@ -1649,7 +1739,10 @@
     "id": 35009,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=247840",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1673,7 +1766,7 @@
    "source": "Sorry! There are no results in Settings for “<span data-l10n-name=\"query\"></span>”.",
    "original": "Elnézését, nincs találat a Beállítások közt erre: „<span data-l10n-name=\"query\"></span>”.",
    "text": "Elnézést, nincs találat a Beállítások közt erre: „<span data-l10n-name=\"query\"></span>”.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Elnézését\" is a typo for the fixed apology phrase \"Elnézést\".",
@@ -1682,7 +1775,10 @@
     "id": 35002,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=222650",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1706,7 +1802,7 @@
    "source": "Update for the latest speed, stability, and security updates.",
    "original": "Frissítés a legfrissebb sebességbelii, stabilitási és biztonsági frissítésekért.",
    "text": "Frissítés a legfrissebb sebességbeli, stabilitási és biztonsági frissítésekért.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"sebességbelii\" has a doubled final i; corrected to \"sebességbeli\".",
@@ -1715,7 +1811,10 @@
     "id": 35011,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=330904",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1741,7 +1840,7 @@
    "text": "E",
    "full_original": ".accessKey = E\n.label = Előnézeti kép megjelenítése, ha az egérmutatót egy lap fülé húzza",
    "full_text": ".accessKey = E\n.label = Előnézeti kép megjelenítése, ha az egérmutatót egy lap fölé húzza",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"fülé\" (to its ear) should be the postposition \"fölé\" (over), matching \"hover on a tab\".",
@@ -1750,7 +1849,10 @@
     "id": 35004,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=300091",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1776,7 +1878,7 @@
    "text": "Az előzmények nem lesznek mentve.",
    "full_original": ".heading = Az előzmények nem lesznek mentve.\n.message = A { -brand-short-name } törli a sütiket és az webhelyadatokat, ha bezárja a böngészőt.",
    "full_text": ".heading = Az előzmények nem lesznek mentve.\n.message = A { -brand-short-name } törli a sütiket és a webhelyadatokat, ha bezárja a böngészőt.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The article before the consonant-initial \"webhelyadatokat\" must be \"a\", not \"az\".",
@@ -1785,7 +1887,10 @@
     "id": 35007,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=330862",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1809,7 +1914,7 @@
    "source": "{ -brand-short-name } encountered an error and didn’t save this change. Note that changing this update setting requires permission to write to the file below. You or a system administrator may be able to resolve the error by granting the Users group full control to this file.\n\nCould not write to file: { $path }",
    "original": "A { -brand-short-name } hibát észlelt, és nem mentette ezt a változtatást. Ne feledje, hogy ezen frissítési beállítás megadásához írási engedély szükségesen a lenti fájlon. Ön vagy a rendszergazdája megoldhatja a hibát azzal, hogy a Felhasználók csoportnak teljes jogosultságot ad a fájlhoz.\n\nNem sikerült a fájlba írni: { $path }",
    "text": "A { -brand-short-name } hibát észlelt, és nem mentette ezt a változtatást. Ne feledje, hogy ezen frissítési beállítás megadásához írási engedély szükséges a lenti fájlon. Ön vagy a rendszergazdája megoldhatja a hibát azzal, hogy a Felhasználók csoportnak teljes jogosultságot ad a fájlhoz.\n\nNem sikerült a fájlba írni: { $path }",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The adverb \"szükségesen\" makes the clause ungrammatical; it is replaced with the predicate \"szükséges\".",
@@ -1818,7 +1923,10 @@
     "id": 35006,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/preferences.ftl/?string=222625",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1842,7 +1950,7 @@
    "source": "The following websites store cookies and site data on your computer. { -brand-short-name } keeps data from websites with persistent storage until you delete it, and deletes data from websites with non-persistent storage as space is needed.",
    "original": "A következő webhelyek tárolnak sütiket és oldaladatok a számítógépén. A { -brand-short-name } addig tárol adatokat a tartós tárolóban, amíg Ön törli azokat, és addig tárol adatokat a nem tartós tárolóban, amíg szükség nem lesz a helyre.",
    "text": "A következő webhelyek tárolnak sütiket és oldaladatokat a számítógépén. A { -brand-short-name } addig tárol adatokat a tartós tárolóban, amíg Ön törli azokat, és addig tárol adatokat a nem tartós tárolóban, amíg szükség nem lesz a helyre.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"oldaladatok\" lacks the accusative ending required as the object of \"tárolnak\"; changed to \"oldaladatokat\".",
@@ -1851,7 +1959,10 @@
     "id": 35013,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preferences/siteDataSettings.ftl/?string=178960",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1875,7 +1986,7 @@
    "source": "Manage data collection settings and read our Terms of Use and Privacy Notice",
    "original": "Adatgyűjtési beállítások kezelése, valamint a felhasználási feltételeinket és az adatvédelmi nyilatkozat elolvasása",
    "text": "Adatgyűjtési beállítások kezelése, valamint a felhasználási feltételeink és az adatvédelmi nyilatkozat elolvasása",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"feltételeinket\" is accusative, which does not fit the possessive \"… elolvasása\" construction; changed to nominative \"feltételeink\" to match \"nyilatkozat\".",
@@ -1884,7 +1995,10 @@
     "id": 35014,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preonboarding.ftl/?string=315048",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1908,7 +2022,7 @@
    "source": "Read our Privacy Notice",
    "original": "Adatvédelmi nyilatkozat felolvasása",
    "text": "Adatvédelmi nyilatkozat elolvasása",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"felolvasása\" means reading aloud; \"elolvasása\" (reading) is correct, as in the parallel Terms of Use button.",
@@ -1917,7 +2031,10 @@
     "id": 35015,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/preonboarding.ftl/?string=315050",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1941,7 +2058,7 @@
    "source": "Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites. <a data-l10n-name=\"learn-more-link\">Learn more</a>",
    "original": "A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között. <a data-l10n-name=\"learn-more-link\">További tudnivalók</a>",
    "text": "Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között. <a data-l10n-name=\"learn-more-link\">További tudnivalók</a>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The article before the vowel-initial \"ujjlenyomat-készítők\" must be \"Az\", and the object of \"követhetik\" needs the accusative \"Önt\".",
@@ -1950,7 +2067,10 @@
     "id": 35017,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/protections.ftl/?string=201535",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1974,7 +2094,7 @@
    "source": "Trackers { -brand-short-name } blocked this week",
    "original": "Követők, melyet a { -brand-short-name } blokkolt a héten",
    "text": "Követők, melyeket a { -brand-short-name } blokkolt a héten",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The relative pronoun must agree with the plural \"Követők\"; changed \"melyet\" to \"melyeket\".",
@@ -1983,7 +2103,10 @@
     "id": 35016,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/protections.ftl/?string=207065",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2007,7 +2130,7 @@
    "source": "Resolve the rest of your breaches on { -monitor-brand-short-name }.",
    "original": "Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }.",
    "text": "Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }on.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The brand name needs a case suffix (\"on … Monitoron\"); added \"on\" after the term, as other strings in this file do.",
@@ -2016,7 +2139,10 @@
     "id": 35018,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/protections.ftl/?string=211050",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2040,7 +2166,7 @@
    "source": "These cookies follow you from site to site to gather data about what you do online. They are set by third parties such as advertisers and analytics companies.",
    "original": "Ezek a sütik követik Ön oldalról oldalra, és adatokat gyűjtenek az online tevékenységéről. Ezeket olyan harmadik felek állítják be, mint a hirdetők és az elemző cégek.",
    "text": "Ezek a sütik követik Önt oldalról oldalra, és adatokat gyűjtenek az online tevékenységéről. Ezeket olyan harmadik felek állítják be, mint a hirdetők és az elemző cégek.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The object of \"követik\" must be in the accusative: \"Önt\".",
@@ -2049,7 +2175,10 @@
     "id": 35019,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/protectionsPanel.ftl/?string=209996",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2073,7 +2202,7 @@
    "source": "Fingerprinters collect settings from your browser and computer to create a profile of you. Using this digital fingerprint, they can track you across different websites.",
    "original": "A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között.",
    "text": "Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Article must be \"Az\" before a vowel, and the object of \"követhetik\" must be accusative \"Önt\".",
@@ -2082,7 +2211,10 @@
     "id": 35020,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/protectionsPanel.ftl/?string=209991",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2108,7 +2240,7 @@
    "text": "Mi történt? Mire számított? Adja meg a lépéseket a probléma reprodukálásához.",
    "full_original": ".placeholder = Mi történt? Mire számított? Adjon meg a lépéseket a probléma reprodukálásához.",
    "full_text": ".placeholder = Mi történt? Mire számított? Adja meg a lépéseket a probléma reprodukálásához.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "With the definite object \"a lépéseket\" the verb needs the definite conjugation: \"Adja meg\".",
@@ -2117,7 +2249,10 @@
     "id": 35021,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/reportBrokenSite.ftl/?string=334246",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2141,7 +2276,7 @@
    "source": "<span data-l10n-name='sitename'>{ $sitename }</span> has been <a data-l10n-name='error_desc_link'>reported as containing a potentially harmful application</a>.",
    "original": "A(z) <span data-l10n-name='sitename'>{ $sitename }</span> oldal<a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>.",
    "text": "A(z) <span data-l10n-name='sitename'>{ $sitename }</span> oldalt <a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"jelentették\" needs the accusative \"oldalt\"; also added the missing space before the link.",
@@ -2150,7 +2285,10 @@
     "id": 35022,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/safebrowsing/blockedSite.ftl/?string=197189",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2176,7 +2314,7 @@
    "text": "Nem blokkolja az ujjlenyomat-készítőket",
    "full_original": ".title = Nem blokkolja az ujjlenyomatok-készítőket",
    "full_text": ".title = Nem blokkolja az ujjlenyomat-készítőket",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Compound misspelled with a plural first member; the term is \"ujjlenyomat-készítő\" elsewhere in this file and protections.ftl.",
@@ -2185,7 +2323,10 @@
     "id": 35023,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/siteProtections.ftl/?string=282395",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2209,7 +2350,7 @@
    "source": "Drag one tab onto another or right-click a tab to start organizing. We’ll save your groups here so they’re easy to find later.",
    "original": "Húzzon egy lap egy másikra, vagy kattintson jobb egérgombbal egy lapra a rendszerezés megkezdéséhez. A csoportjait ide fogjuk menteni, hogy később könnyen megtalálja őket.",
    "text": "Húzzon egy lapot egy másikra, vagy kattintson jobb egérgombbal egy lapra a rendszerezés megkezdéséhez. A csoportjait ide fogjuk menteni, hogy később könnyen megtalálja őket.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The object of \"Húzzon\" must be in the accusative: \"lapot\".",
@@ -2218,7 +2359,10 @@
     "id": 35024,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/tabbrowser.ftl/?string=334323",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2242,7 +2386,7 @@
    "source": "<strong>Update</strong> We’ve introduced a { -brand-short-name } <a data-l10n-name=\"terms-of-use-link\">Terms of Use</a> and updated our <a data-l10n-name=\"privacy-notice-link\">Privacy Notice</a>. Please take a moment to review and accept.",
    "original": "<strong>Frissítés</strong> Bevezettük a { -brand-short-name } <a data-l10n-name=\"terms-of-use-link\">Felhasználási feltételeit</a>, és frissítettük az <a data-l10n-name=\"privacy-notice-link\">Adatvédelmi nyilatkozat</a>. Szánjon egy kis időt az áttekintésére, és fogadja el.",
    "text": "<strong>Frissítés</strong> Bevezettük a { -brand-short-name } <a data-l10n-name=\"terms-of-use-link\">Felhasználási feltételeit</a>, és frissítettük az <a data-l10n-name=\"privacy-notice-link\">Adatvédelmi nyilatkozatot</a>. Szánjon egy kis időt az áttekintésére, és fogadja el.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The object of \"frissítettük\" must be accusative \"Adatvédelmi nyilatkozatot\", as in existing-user-privacy-notice-update-message.",
@@ -2251,7 +2395,10 @@
     "id": 35025,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/browser/termsofuse.ftl/?string=321064",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2275,7 +2422,7 @@
    "source": "The download is offered over HTTP even though the current document was delivered over a secure HTTPS connection. If you proceed, the download may be corrupted or tampered with during the download process.",
    "original": "A letöltés HTTP-n keresztül történik, annak ellenére, hogy az aktuális dokumentumot biztonságos HTTPS-kapcsolaton keresztül lett kézbesítve. Ha folytatja, előfordulhat, hogy a letöltés megsérül vagy manipulálható a letöltési folyamat során.",
    "text": "A letöltés HTTP-n keresztül történik, annak ellenére, hogy az aktuális dokumentum biztonságos HTTPS-kapcsolaton keresztül lett kézbesítve. Ha folytatja, előfordulhat, hogy a letöltés megsérül vagy manipulálható a letöltési folyamat során.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"az aktuális dokumentumot\" is accusative, but it is the subject of \"lett kézbesítve\", so it is ungrammatical; changed it to the nominative \"dokumentum\".",
@@ -2284,7 +2431,10 @@
     "id": 35026,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/chrome/browser/downloads/downloads.properties/?string=266365",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2308,7 +2458,7 @@
    "source": "Error opening file for writing:\n\n{ $FilePath }\n\nClick Abort to stop the installation,\nRetry to try again, or\nIgnore to skip this file.",
    "original": "Hiba a fájl írásra megnyitása közben:\n\n{ $FilePath }\n\nA telepítés leállításához kattintson a Megszakítás gombra,\naz újrapróbálkozáshoz az Ismét gombra és\na Kihagyás gombra a fájl átugrásához.",
    "text": "Hiba a fájl írásra megnyitása közben:\n\n{ $FilePath }\n\nA telepítés leállításához kattintson a Megszakítás gombra,\naz újrapróbálkozáshoz az Újra gombra és\na Kihagyás gombra a fájl átugrásához.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The Retry button is called \"Újra\" in the sibling string nsis-file-error-no-ignore, so this string now uses the same button name.",
@@ -2317,7 +2467,10 @@
     "id": 35027,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/browser/installer/override.ftl/?string=344910",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2341,7 +2494,7 @@
    "source": "No checks for this node.",
    "original": "Nincs ellenőrzés ennél a pontnál.",
    "text": "Nincs ellenőrzés ennél a csomópontnál.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"node\" is translated as \"csomópont\" in the other strings of this panel; \"pont\" means \"point\".",
@@ -2350,7 +2503,10 @@
     "id": 35028,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/accessibility.ftl/?string=347831",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2374,7 +2530,7 @@
    "source": "Dialogs should be labeled. <a>Learn more</a>",
    "original": "A párbeszablakokat címkézni kell. <a>További tudnivalók</a>",
    "text": "A párbeszédablakokat címkézni kell. <a>További tudnivalók</a>",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Fixed the misspelling \"párbeszablakokat\" to \"párbeszédablakokat\", which is how the same message is spelled in accessibility.properties.",
@@ -2383,7 +2539,10 @@
     "id": 35029,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/accessibility.ftl/?string=200259",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2407,7 +2566,7 @@
    "source": "Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.",
    "original": "Az akadálymentesítési szolgáltatás nem kapcsolható be. Kikapcsolásra került az akadálymentesít szolgáltatások adatvédelmi beállításán keresztül.",
    "text": "Az akadálymentesítési szolgáltatás nem kapcsolható be. Kikapcsolásra került az akadálymentesítési szolgáltatások adatvédelmi beállításán keresztül.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"akadálymentesít\" was missing its ending; changed it to \"akadálymentesítési\", matching the first sentence.",
@@ -2416,7 +2575,10 @@
     "id": 35030,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/accessibility.properties/?string=177744",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2440,7 +2602,7 @@
    "source": "Resume the animations",
    "original": "Animációkfolytatása",
    "text": "Animációk folytatása",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing space between \"Animációk\" and \"folytatása\".",
@@ -2449,7 +2611,10 @@
     "id": 35031,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/animation-inspector.ftl/?string=345971",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2473,7 +2638,7 @@
    "source": "Resume the animations",
    "original": "Animációkfolytatása",
    "text": "Animációk folytatása",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing space between \"Animációk\" and \"folytatása\".",
@@ -2482,7 +2647,10 @@
     "id": 35032,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/animationinspector.properties/?string=149714",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2506,16 +2674,20 @@
    "source": "Right click an element in the Inspector and select “Break on…” to add a breakpoint",
    "original": "Kattintson a jobb gombbal egy elemre a Vizsgálóban, és válassza a „Töréspont…” lehetőséget",
    "text": "Kattintson a jobb gombbal egy elemre a Vizsgálóban, és válassza a „Szüneteltetés…” lehetőséget",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
-   "comment": "",
+   "comment": "DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>That one was in error, I've fixed it</p>",
    "reviewer_note": "The quoted menu item \"Break on…\" (watchpoints.submenu) is translated as \"Szüneteltetés…\", so the quote now matches what the user actually sees.",
    "pontoon_pk": 12706358,
    "posted_comment": {
     "id": 35033,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "noDomMutationBreakpoints.notice @ devtools/client/debugger.properties — pontoon-rejected (2026-12-23): rejected in Pontoon: DNfnigf7oVvQ9Lxoi8ZOKJWZClM: <p>That one was in error, I've fixed it</p>",
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/debugger.properties/?string=333973",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -2539,7 +2711,7 @@
    "source": "You don’t have any saved presets. You can store filter presets by choosing a name and saving them. Presets are quickly accessible and you can reuse them with ease.",
    "original": "Nincsenek mentett előbeállítások. Tárolhat szűrő-előbeállítáokat egy név megadásával és mentéssel. Az előbeállítások gyorsan elérhetők, és egyszerűen újrafelhasználhatók.",
    "text": "Nincsenek mentett előbeállítások. Tárolhat szűrő-előbeállításokat egy név megadásával és mentéssel. Az előbeállítások gyorsan elérhetők, és egyszerűen újrafelhasználhatók.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Fixed the typo \"előbeállítáokat\" to \"előbeállításokat\".",
@@ -2548,7 +2720,10 @@
     "id": 35034,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/filterwidget.properties/?string=90353",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2572,7 +2747,7 @@
    "source": "This element has scrollable overflow. Click to reveal elements that are causing the overflow.",
    "original": "Ennek az elemnek görgethető túlcsordulása van. Kattintson, hogy felfedje azokat az elemek, melyek a túlcsordulást okozzák.",
    "text": "Ennek az elemnek görgethető túlcsordulása van. Kattintson, hogy felfedje azokat az elemeket, melyek a túlcsordulást okozzák.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"azokat az elemek\" lacks the accusative ending on the noun; changed to \"azokat az elemeket\".",
@@ -2581,7 +2756,10 @@
     "id": 35035,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/inspector.properties/?string=214819",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2605,7 +2783,7 @@
    "source": "download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms",
    "original": "letöltés: { $downloadValue } { $downloadUnit }, feltöltés: { $uploadValue } { $uploadUnit }, késés: { $latency }ms",
    "text": "letöltés: { $downloadValue } { $downloadUnit }, feltöltés: { $uploadValue } { $uploadUnit }, késés: { $latency } ms",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added a space between the latency value and \"ms\", consistent with the download/upload values in this string and with the profile label.",
@@ -2614,7 +2792,10 @@
     "id": 35036,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/network-throttling.ftl/?string=347256",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2638,7 +2819,7 @@
    "source": "Reload when user agent is changed",
    "original": "Újratöltés, ha a felhasználó ügynök megváltozik",
    "text": "Újratöltés, ha a felhasználói ügynök megváltozik",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"felhasználó ügynök\" changed to \"felhasználói ügynök\", the form used in other strings of this file (e.g. responsive.customUserAgent).",
@@ -2647,7 +2828,10 @@
     "id": 35037,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/responsive.properties/?string=176139",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2671,7 +2855,7 @@
    "source": "<strong>{ $property }</strong> has no effect on this element since it cannot be applied to internal table elements where <strong>border-collapse</strong> is set to <strong>collapse</strong> on the parent table element.",
    "original": "A(z) <strong>{ $property }</strong> nincs hatással erre az elemre, mivel nem alkalmazható olyan belső táblázatelemekre, ahol a <strong>border-collapse</strong> <strong>collapse</strong> értékre van állítva szülő táblázatelem.",
    "text": "A(z) <strong>{ $property }</strong> nincs hatással erre az elemre, mivel nem alkalmazható olyan belső táblázatelemekre, ahol a <strong>border-collapse</strong> <strong>collapse</strong> értékre van állítva a szülő táblázatelemen.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The sentence ended with an unattached \"szülő táblázatelem\"; changed to \"a szülő táblázatelemen\" to express \"on the parent table element\".",
@@ -2680,7 +2864,10 @@
     "id": 35039,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/tooltips.ftl/?string=246332",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2704,7 +2891,7 @@
    "source": "<strong>{ $property }</strong> has no effect on this element since <strong>overflow:hidden</strong> is not set.",
    "original": "A(z) <strong>{ $property }</strong> nem befolyásolja ezt az elemet, mivel nem megadva az <strong>overflow:hidden</strong>.",
    "text": "A(z) <strong>{ $property }</strong> nem befolyásolja ezt az elemet, mivel nincs megadva az <strong>overflow:hidden</strong>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"mivel nem megadva\" is ungrammatical; changed to \"mivel nincs megadva\".",
@@ -2713,7 +2900,10 @@
     "id": 35038,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/client/tooltips.ftl/?string=208083",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2737,7 +2927,7 @@
    "source": "True if the screenshot should save the file even when other options are enabled (eg. clipboard).",
    "original": "Igaz, ha a képernyőkép akkor is mentse a fájlt, ha más beállítások is be vannak kapcsolva (például a vágólap).",
    "text": "Igaz, ha a képernyőképet akkor is fájlba kell menteni, ha más beállítások is be vannak kapcsolva (például a vágólap).",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The clause \"a képernyőkép akkor is mentse a fájlt\" is ungrammatical; rewritten as \"a képernyőképet akkor is fájlba kell menteni\".",
@@ -2746,7 +2936,10 @@
     "id": 35040,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/shared/screenshot.properties/?string=179963",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2770,7 +2963,7 @@
    "source": "The maximum allowed number of timers in this page was exceeded.",
    "original": "Ezen az oldalon nem indítható el több óra.",
    "text": "Ezen az oldalon nem indítható el több időzítő.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"óra\" means clock/hour; changed to \"időzítő\", the term used for timers in the related console strings (e.g. webconsole-timer-already-exists).",
@@ -2779,7 +2972,10 @@
     "id": 35041,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/devtools/shared/webconsole.ftl/?string=345575",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2803,7 +2999,7 @@
    "source": "Non-space character after body.",
    "original": "Nem szóköz karakter a tözs után.",
    "text": "Nem szóköz karakter a törzs után.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: “tözs” is not a word; corrected to “törzs”.",
@@ -2812,7 +3008,10 @@
     "id": 35042,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/chrome/layout/htmlparser.properties/?string=69971",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2836,7 +3035,7 @@
    "source": "Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at %1$S. (Reason: CORS disabled).",
    "original": "Cross-Origin kérés blokkolva: Az azonos eredet házirend nem engedélyezi a távoli erőforrás olvasását innen: %1$S. (O: a CORS kikapcsolva).",
    "text": "Cross-Origin kérés blokkolva: Az azonos eredet házirend nem engedélyezi a távoli erőforrás olvasását innen: %1$S. (Ok: a CORS kikapcsolva).",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "“O:” is truncated; the other CORS strings in this file use “(Ok: …)” for “(Reason: …)”.",
@@ -2845,7 +3044,10 @@
     "id": 35043,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/chrome/security/security.properties/?string=70180",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2869,7 +3071,7 @@
    "source": "Content-Security-Policy: Ignoring source “{ $source }” (Only supported within script-src).",
    "original": "Content-Security-Policy: „{ $source }” forrás figyelmen kívül hagyása (Csak script-src attribútumban támogatott).",
    "text": "Content-Security-Policy: „{ $source }” forrás figyelmen kívül hagyása (Csak script-src direktívában támogatott).",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "script-src is a CSP directive, not an attribute; other strings in this file use “direktíva”.",
@@ -2878,7 +3080,10 @@
     "id": 35046,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/dom/csp.ftl/?string=347928",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2902,7 +3107,7 @@
    "source": "Content-Security-Policy: (Report-Only policy) The page’s settings would block a style ({ $effectiveDirective }) at { $source } from being applied because it violates the following directive: “{ $directive }”",
    "original": "Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy stílus ({ $effectiveDirective }) alkalmazását itt:  { $source }, mert az sérti a következő direktívát: „{ $directive }”",
    "text": "Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy stílus ({ $effectiveDirective }) alkalmazását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed a doubled space after “itt:”.",
@@ -2911,7 +3116,10 @@
     "id": 35044,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/dom/csp.ftl/?string=347899",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2935,7 +3143,7 @@
    "source": "Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading",
    "original": "Content-Security-Policy: A(z) „{ $directive }” CSP-ben szereplő, érvényes nonce vagy ujjlenyomat nélküli  „strict-dynamic” kulcsszó blokkolhatja az összes parancsfájl betöltését",
    "text": "Content-Security-Policy: A(z) „{ $directive }” CSP-ben szereplő, érvényes nonce vagy ujjlenyomat nélküli „strict-dynamic” kulcsszó blokkolhatja az összes parancsfájl betöltését",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed a doubled space after “nélküli”.",
@@ -2944,7 +3152,10 @@
     "id": 35045,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/dom/csp.ftl/?string=347921",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -2968,7 +3179,7 @@
    "source": "RTCPeerConnection.getLocalStreams/getRemoteStreams are deprecated. Use RTCPeerConnection.getSenders/getReceivers instead.",
    "original": "Az RTCPeerConnection.getLocalStreams/getRemoteStreams hívás elavult. Használja helyette az  RTCPeerConnection.getSenders/getReceivers hívásokat.",
    "text": "Az RTCPeerConnection.getLocalStreams/getRemoteStreams hívás elavult. Használja helyette az RTCPeerConnection.getSenders/getReceivers hívásokat.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed a doubled space after “az”.",
@@ -2977,7 +3188,10 @@
     "id": 35047,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/dom/deprecations.ftl/?string=347576",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3001,7 +3215,7 @@
    "source": "Expected element name or ‘*’ but found ‘{ $snippet }’.",
    "original": "A várt elemnév vagy „*” helyett „{ $snippet }”” található.",
    "text": "A várt elemnév vagy „*” helyett „{ $snippet }” található.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed a duplicated closing quotation mark after the snippet.",
@@ -3010,7 +3224,10 @@
     "id": 35049,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/dom/layout.ftl/?string=348189",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3034,7 +3251,7 @@
    "source": "Animation cannot be run on the compositor because the element has rendering observers (-moz-element or SVG clipping/masking)",
    "original": "Az animáció nem futtatható a kompozitálón, mert az elemnek megjelenítésfigyelői vannak  (-moz-element vagy SVG vágás/maszkolás)",
    "text": "Az animáció nem futtatható a kompozitálón, mert az elemnek megjelenítésfigyelői vannak (-moz-element vagy SVG vágás/maszkolás)",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Removed a doubled space before the parenthesis.",
@@ -3043,7 +3260,10 @@
     "id": 35048,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/dom/dom/layout.ftl/?string=348159",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3067,7 +3287,7 @@
    "source": "Cookie “%1$S” has been rejected because its expiration date is over the limit.",
    "original": "A(z) „%1$S” süti elutasítva, mert az lejáratidátum-attribútuma túl nagy.",
    "text": "A(z) „%1$S” süti elutasítva, mert a lejáratidátum-attribútuma túl nagy.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The article before the consonant-initial “lejáratidátum…” must be “a”, not “az”.",
@@ -3076,7 +3296,10 @@
     "id": 35050,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/netwerk/necko.properties/?string=320584",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3100,7 +3323,7 @@
    "source": "Certificate nickname already in use.",
    "original": "Ha tanúsítvány neve már használatban van.",
    "text": "A tanúsítvány neve már használatban van.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The sentence began with \"Ha\" (if), which makes it a dangling conditional; replaced it with the article \"A\".",
@@ -3109,7 +3332,10 @@
     "id": 35055,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=71052",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3133,7 +3359,7 @@
    "source": "New KRL is not later than the current one.",
    "original": "Az KRL régebbi mint a jelenlegi.",
    "text": "Az új KRL régebbi, mint a jelenlegi.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Az KRL\" used the wrong article and dropped \"New\" from the source; changed it to \"Az új KRL\" and added the required comma before \"mint\".",
@@ -3142,7 +3368,10 @@
     "id": 35056,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=71059",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3166,7 +3395,7 @@
    "source": "Unable to export. Private Key could not be located and exported.",
    "original": "Nem lehet exportálni. A személyes kulcs nem található és exportálható.",
    "text": "Nem lehet exportálni. A személyes kulcs nem található és nem exportálható.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Without a second \"nem\", the sentence says the key cannot be found but can be exported; repeated the negation before \"exportálható\".",
@@ -3175,7 +3404,10 @@
     "id": 35054,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=71045",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3199,7 +3431,7 @@
    "source": "SSL peer was unable to get an OCSP response for its certificate.",
    "original": "Az SSL-patner nem kapott OCSP-választ a tanúsítványára.",
    "text": "Az SSL-partner nem kapott OCSP-választ a tanúsítványára.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"SSL-patner\" corrected to \"SSL-partner\", as written in the other strings of this file.",
@@ -3208,7 +3440,10 @@
     "id": 35053,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=70923",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3232,7 +3467,7 @@
    "source": "Peer reports it experienced an internal error.",
    "original": "A partner saját belső hibát jelet.",
    "text": "A partner saját belső hibát jelez.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"jelet\" is a noun form, which leaves the sentence without a verb; corrected to \"jelez\".",
@@ -3241,7 +3476,10 @@
     "id": 35052,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=70916",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3265,7 +3503,7 @@
    "source": "Peer only supports SSL version 2, which is locally disabled.",
    "original": "A partnert csak az SSL 2-es verzióját támogatja, ami helyileg le van tiltva.",
    "text": "A partner csak az SSL 2-es verzióját támogatja, ami helyileg le van tiltva.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The subject \"partnert\" had an accusative ending; changed it to the nominative \"partner\".",
@@ -3274,7 +3512,10 @@
     "id": 35051,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/security/manager/chrome/pipnss/nsserrors.properties/?string=70830",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -3298,7 +3539,7 @@
    "source": "If you delete one of your own certificates, you can no longer use it to identify yourself.",
    "original": "Ha valamely saját tanúsítványodat törli, akkor többé nem használhatja saját maga azonosítására.",
    "text": "Ha valamely saját tanúsítványát törli, akkor többé nem használhatja saját maga azonosítására.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"tanúsítványodat\" is the informal possessive while the verbs use the formal form; changed it to \"tanúsítványát\".",
@@ -3307,7 +3548,10 @@
     "id": 35057,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/security/manager/security/certificates/certManager.ftl/?string=193110",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3331,7 +3575,7 @@
    "source": "The <a data-l10n-name=\"glean-sdk-doc-link\">{ glean-sdk-brand-name }</a>\nis a data collection library used in { -vendor-short-name } projects.\nThis interface is designed to be used by developers and testers to manually\n<a data-l10n-name=\"fog-link\">test instrumentation</a>.",
    "original": "A <a data-l10n-name=\"glean-sdk-doc-link\">{ glean-sdk-brand-name }</a>\negy a { -vendor-short-name } projekjeiben használt adatgyűjtő programkönyvtár.\nEz a felület arra lett tervezve, hogy a fejlesztők és tesztelők kézileg\n<a data-l10n-name=\"fog-link\">teszteljék a mérőeszközöket</a>.",
    "text": "A <a data-l10n-name=\"glean-sdk-doc-link\">{ glean-sdk-brand-name }</a>\negy a { -vendor-short-name } projektjeiben használt adatgyűjtő programkönyvtár.\nEz a felület arra lett tervezve, hogy a fejlesztők és tesztelők kézileg\n<a data-l10n-name=\"fog-link\">teszteljék a mérőeszközöket</a>.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"projekjeiben\" corrected to \"projektjeiben\".",
@@ -3340,7 +3584,10 @@
     "id": 35058,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=268519",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3364,7 +3611,7 @@
    "source": "Full instructions are documented in the\n<a data-l10n-name=\"fog-instrumentation-test-doc-link\">{ -fog-brand-name } instrumentation testing docs</a>\nand in the <a data-l10n-name=\"glean-sdk-doc-link\">{ glean-sdk-brand-name } documentation</a>,\nbut, in short, to manually test that your instrumentation works, you should:",
    "original": "A teljes utasítások a\n<a data-l10n-name=\"fog-instrumentation-test-doc-link\">{ -fog-brand-name } műszertesztelési dokumentációjában</a>\nés a <a data-l10n-name=\"glean-sdk-doc-link\">{ glean-sdk-brand-name } dokumentációjában</a> találhatók,\nde röviden ezeket kell tennie az mérőeszközök kézi teszteléséhez:",
    "text": "A teljes utasítások a\n<a data-l10n-name=\"fog-instrumentation-test-doc-link\">{ -fog-brand-name } műszertesztelési dokumentációjában</a>\nés a <a data-l10n-name=\"glean-sdk-doc-link\">{ glean-sdk-brand-name } dokumentációjában</a> találhatók,\nde röviden ezeket kell tennie a mérőeszközök kézi teszteléséhez:",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The article before the consonant-initial \"mérőeszközök\" must be \"a\", not \"az\".",
@@ -3373,7 +3620,10 @@
     "id": 35059,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/about/aboutGlean.ftl/?string=268499",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3397,7 +3647,7 @@
    "source": "If you continue, HTTPS-Only Mode will be turned off temporarily for this site.",
    "original": "Ha folytatja, a Csak HTTPS mód ideglenesen ki lesz kapcsolva ennél a webhelynél.",
    "text": "Ha folytatja, a Csak HTTPS mód ideiglenesen ki lesz kapcsolva ennél a webhelynél.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"ideglenesen\" corrected to \"ideiglenesen\".",
@@ -3406,7 +3656,10 @@
     "id": 35060,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/about/aboutHttpsOnlyError.ftl/?string=215703",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3430,7 +3683,7 @@
    "source": "This page shows the third-party modules which were injected into your\n{ -brand-short-name }. Any module that is not signed by Microsoft or\n{ -vendor-short-name } is considered to be a third-party module.",
    "original": "Az oldal azokat a harmadik féltől származó modulokat mutatja, melyek\na { -brand-short-name } épültek. Minden olyan modul, amelyet nem a\nMicrosoft vagy a { -vendor-short-name } írt alá, harmadik féltől\nszármazónak számít.",
    "text": "Az oldal azokat a harmadik féltől származó modulokat mutatja, melyek\na { -brand-short-name }ba épültek. Minden olyan modul, amelyet nem a\nMicrosoft vagy a { -vendor-short-name } írt alá, harmadik féltől\nszármazónak számít.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The brand name had no case ending before \"épültek\", so the sentence was ungrammatical. Added the illative suffix \"ba\" after the brand name.",
@@ -3439,7 +3692,10 @@
     "id": 35061,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/about/aboutThirdParty.ftl/?string=224208",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3463,7 +3719,7 @@
    "source": "Max size of large blob array",
    "original": "A nagy blobtömg legnagyobb mérete",
    "text": "A nagy blobtömb legnagyobb mérete",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Typo: \"blobtömg\" should be \"blobtömb\" (array).",
@@ -3472,7 +3728,10 @@
     "id": 35062,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/about/aboutWebauthn.ftl/?string=288366",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3496,7 +3755,7 @@
    "source": "{$sel_1 ->} [macos] Click Done to create this new profile. [other] Click Finish to create this new profile.",
    "original": "A profil létrehozásához kattintson a Befejezés gombra.",
    "text": "A profil létrehozásához kattintson a Befejezés gombra.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The macOS variant used the English button name \"Done\". Replaced it with the Hungarian label \"Kész\", matching how the other variant uses \"Befejezés\".",
@@ -3505,7 +3764,10 @@
     "id": 35063,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/global/createProfileWizard.ftl/?string=348114",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3529,7 +3791,7 @@
    "source": "More options",
    "original": "További beállítások",
    "text": "További lehetőségek",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"beállítások\" means settings, but this button opens a menu of actions. Changed to \"lehetőségek\", consistent with the sibling string autocomplete-more-options-for-entry (\"lehetőségei\").",
@@ -3538,7 +3800,10 @@
     "id": 35064,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/main-window/autocomplete.ftl/?string=341187",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3562,7 +3827,7 @@
    "source": "SSL peer reports incorrect Message Authentication Code.",
    "original": "Az SSL-partner helytelen üzenetazonosító kódot jelentett.",
    "text": "Az SSL-partner helytelen üzenethitelesítő kódot jelentett.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"üzenetazonosító\" means message identifier. Changed to \"üzenethitelesítő kód\" (authentication), as in ssl-error-bad-mac-read in the same file.",
@@ -3571,7 +3836,10 @@
     "id": 35065,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/neterror/nsserrors.ftl/?string=261893",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3595,7 +3863,7 @@
    "source": "{ $origin } wants to create a passkey for { $rpId }.",
    "original": "A(z) { $origin } jelkódot akar létrehozni a következőhöz: { $rpId }.",
    "text": "A(z) { $origin } jelkulcsot akar létrehozni a következőhöz: { $rpId }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"jelkód\" means passcode, which clashes with the PIN strings in this dialog. Changed to \"jelkulcs\", as used for passkey elsewhere in this file (e.g. webauthn-a-passkey-label).",
@@ -3604,7 +3872,10 @@
     "id": 35066,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/webauthnDialog.ftl/?string=334710",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -3628,7 +3899,7 @@
    "source": "{ $origin } wants to use a passkey for { $rpId }.",
    "original": "A(z) { $origin } jelkódot akar használni a következőhöz: { $rpId }.",
    "text": "A(z) { $origin } jelkulcsot akar használni a következőhöz: { $rpId }.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"jelkód\" means passcode. Changed to \"jelkulcs\", as used for passkey elsewhere in this file (e.g. webauthn-a-passkey-label).",
@@ -3637,7 +3908,10 @@
     "id": 35067,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/hu/firefox/toolkit/toolkit/webauthnDialog.ftl/?string=334711",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
  "_meta": {
   "locale": "uk",
-  "prose_chunks": 18026,
-  "strings": 17293
+  "prose_chunks": 18202,
+  "strings": 17454
  },
  "apostrophe": {
-  "straight": 845,
+  "straight": 850,
   "typographic": 182
  },
  "dash": {
   "em": 14,
-  "en": 110
+  "en": 115
  },
  "ellipsis": {
   "ascii": 4,
@@ -32,6 +32,6 @@
  "quotes": {
   "curly-double": 672,
   "curly-single": 162,
-  "straight-double": 149
+  "straight-double": 150
  }
 }

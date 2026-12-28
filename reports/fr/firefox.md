@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 92 of 19,197 |
+| **Strings reviewed this run** | 23 of 19,220 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,78 +18,9 @@ Also for fr: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.md) 
 
 ## Changes in this run
 
-### 🆕 New findings (14)
+### 🆕 New findings (0)
 
-- `widget-studio-move-to-sidebar-button` — `browser/browser/customWidgets.ftl` — “Sidebar” is rendered as « panneau latéral » here but as « barre latérale » elsewhere in the same feature.
-    - Current: `Déplacer vers le panneau latéral`
-    - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
-    - Suggest: `Déplacer vers la barre latérale`
-    - The group heading (widget-studio-group-sidebar) and the AI controls description use « barre latérale », which is the established Firefox fr term for sidebar. Using « panneau latéral » gives the same destination two names in one surface.
-- `widget-studio-card-menu-move-to-sidebar` — `browser/browser/customWidgets.ftl` — “Sidebar” is rendered as « panneau latéral », which conflicts with « barre latérale » in the same feature.
-    - Current: `Déplacer vers le panneau latéral`
-    - Source: `Move to Sidebar`
-    - Suggest: `Déplacer vers la barre latérale`
-    - This is the same inconsistency: « Dans la barre latérale » in the group heading and « barre latérale » in the settings description are the established Firefox fr term.
-- `mathml-sub-sup-mismatch` — `dom/dom/layout.ftl` — The English words “subscript/superscript” were left untranslated.
-    - Current: `la paire subscript/superscript est incomplète`
-    - Source: `Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.`
-    - Suggest: `la paire indice/exposant est incomplète`
-    - These are ordinary English words, not MathML element names, and French has standard equivalents: indice and exposant.
-- `toolbox-onboarding-page-accept-button` — `devtools/client/toolbox.ftl` — The button label uses an imperative instead of the infinitive Firefox fr uses for buttons.
-    - Current: `Acceptez le risque et ouvrez les outils de développement`
-    - Source: `Accept the risk and open Developer Tools`
-    - Suggest: `Accepter le risque et ouvrir les outils de développement`
-    - Firefox fr writes action buttons in the infinitive (e.g. « Accepter le risque et poursuivre »), and the checkbox in this same dialog already uses the infinitive « M’avertir… ».
-- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The label translates "plant" as "factory" and "watering" as "water", so it doesn't make sense.
-    - Current: `Un programme d’eau d’usine`
-    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
-    - Suggest: `Un calendrier d’arrosage des plantes`
-    - en-US: 'A plant watering schedule'. « Usine » means an industrial plant (factory), not a plant you grow.
-- `widget-composer-example-plants` — `browser/browser/customWidgets.ftl` — The example prompt is badly mistranslated: trees and flowers instead of plants, basilica instead of basil, and « aronde » isn't a word.
-    - Current: `Établissez un programme d’arbres qui commence avec trois fleurs aujourd’hui : un monstère tous les 7 jours, du basilique tous les 2 jours et un cactée toutes les 3 semaines. Je peux ajouter, modifier et enlever des plan…`
-    - Source: `label: A plant watering schedule prompt: Make a plant watering schedule that starts with three plants due today: a monstera every 7 days, basil every 2 days and a cactus every 3 weeks. I can add, edit and remove plants…`
-    - Suggest: `Créez un calendrier d’arrosage qui commence avec trois plantes à arroser aujourd’hui : un monstera tous les 7 jours, du basilic tous les 2 jours et un cactus toutes les 3 semaines. Je peux ajouter, modifier et supprimer…`
-    - en-US describes a watering schedule for three plants due today. « basilique » means a basilica, « un cactée » has the wrong gender, and « aronde » doesn't exist.
-- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The book titles are mistranslated, and "finished" became « court » (runs).
-    - Current: `Oreilles et préjugés à la page 120 sur 432 et Le Bilboz court avec 5 étoiles`
-    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
-    - Suggest: `Orgueil et préjugés à la page 120 sur 432 et Le Hobbit terminé avec 5 étoiles`
-    - en-US 'Pride and Prejudice' is « Orgueil et préjugés » in French, and 'The Hobbit finished with 5 stars' means the book was finished and rated 5 stars.
-- `widget-studio-sign-in-calendar-title` — `browser/browser/customWidgets.ftl` — The plural variant says « Séance » (session) instead of « Série » (streak).
-    - Current: `Séance d’entraînement du matin : { $days } jours`
-    - Source: `{$days ->} [one] Morning workout streak: { $days } day [other] Morning workout streak: { $days } days`
-    - Suggest: `Série d’entraînements du matin : { $days } jours`
-    - en-US means 'streak' in both variants. The singular variant uses « Série » correctly, but the plural one changes the meaning.
-- `widget-composer-tip` — `browser/browser/customWidgets.ftl` — The heading drops the idea that more details make widgets better.
-    - Current: `Plus de détails pour les widgets`
-    - Source: `heading: More details make better widgets`
-    - Suggest: `Plus de détails pour de meilleurs widgets`
-    - en-US: 'More details make better widgets'. The French only says 'more details for widgets'.
-- `widget-placeholder-building` — `browser/browser/customWidgets.ftl` — The aria-label reads as an action ("Create the widget") when it should describe a widget being created.
-    - Current: `Créer le widget`
-    - Source: `aria-label: Creating your widget`
-    - Suggest: `Création de votre widget`
-    - The developer comment says this labels the placeholder of a widget that is being made ('Creating your widget'). It isn't a command.
-- `ip-protection-browser-rules-section` — `browser/browser/ipProtection.ftl` — 'Your website rules' became "the rules of your website" when it means the user's rules for websites.
-    - Current: `Les règles de votre site web`
-    - Source: `description: Set rules for how VPN works across { -brand-short-name }. Your website rules always apply first. label: Browser rules`
-    - Suggest: `Vos règles pour les sites web`
-    - These are the per-site VPN rules the user set, as opposed to browser rules. The user doesn't own a website.
-- `ip-protection-auto-on-promo-success` — `browser/browser/ipProtection.ftl` — The past participle is feminine, but it refers to the setting (« paramètre », masculine).
-    - Current: `Enregistrée.`
-    - Source: `heading: Saved. VPN will turn on whenever you start { -brand-short-name } message: Change this anytime in settings.`
-    - Suggest: `Enregistré.`
-    - It refers to the setting just saved (see « Utiliser ce paramètre »), so it should be masculine.
-- `custom-widgets-notification-failed` — `browser/browser/customWidgets.ftl` — « Ouvrez des widgets personnalisés » means opening some widgets, when it should mean opening the Custom Widgets sidebar.
-    - Current: `Ouvrez des widgets personnalisés`
-    - Source: `body: Open custom widgets to see what happened. title: Your widget couldn’t be created`
-    - Suggest: `Ouvrez Widgets personnalisés`
-    - en-US refers to the Custom Widgets feature or panel. The indefinite « des » turns that into 'some custom widgets'.
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — The example in quotes mixes an imperative (« Suivez ») with an infinitive (« Afficher »).
-    - Current: `Suivez mes lectures, en commençant par Dracula. Afficher`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - Suggest: `Suivez mes lectures, en commençant par Dracula. Affichez`
-    - Both sentences of the example prompt are imperatives in en-US, so they should use the same verb form.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -103,11 +34,9 @@ _Nothing withdrawn._
 
 _Nothing to re-read._
 
-### 🗑 Retired — the string no longer exists upstream (1)
+### 🗑 Retired — the string no longer exists upstream (0)
 
-- `felt-error-warning-download-attempt-failed-contact-admin` — `browser/browser/enterprise/felt.ftl` — `felt-error-warning-download-attempt-failed-contact-admin` uses a straight apostrophe
-    - Current: `La dernière mise à jour n'a pas pu être téléchargée. Si le problème persiste, contactez votre administrateur pour obtenir de l’aide.`
-    - The tree uses ’ 6082 times against 17 straight.
+_Nothing retired._
 
 ---
 
@@ -115,8 +44,8 @@ _Nothing to re-read._
 
 | Check | Result |
 |---|---|
-| Files | 374 |
-| Strings | 19,197 |
+| Files | 375 |
+| Strings | 19,220 |
 | Missing strings | 1 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -160,10 +89,10 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 1384, `straight-double` 31, `curly-double` 4, `curly-single` 1 | **guillemet** |
-| apostrophe | `typographic` 6098, `straight` 16 | **typographic** |
+| apostrophe | `typographic` 6101, `straight` 16 | **typographic** |
 | ellipsis | `char` 463 | **char** |
 | dash | `em` 52, `en` 9 | **em** |
-| nbsp | `total` 5135, `before-punctuation` 2065, `space-before-punctuation` 1 | _mixed_ |
+| nbsp | `total` 5140, `before-punctuation` 2068, `space-before-punctuation` 1 | _mixed_ |
 | register | `formal` 3143 | **formal** |
 
 ---
@@ -176,7 +105,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `firefox/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Accesskey strings (IDs such as `…-link-3.accesskey`, `markup-context-menu-paste-inner-html` accesskey attributes) hold only the single shortcut character. Do not raise findings about the wording of the associated label on an accesskey string, and do not propose a "fix" that repeats the existing key. If the label's wording is wrong, report it on the label string itself. On an accesskey string, only report a problem with the key character itself. Examples: the accesskey "M" for main-context-menu-bookmark-link-3 was flagged for the label's "this page" wording; the accesskeys "i" and "e" for markup-context-menu-paste-inner-html / paste-outer-html and "C" for text-action-copy-clean-link-to-highlight-2 were flagged for label wording, and each suggestion was identical to the original.
+- Access-key-only strings (IDs ending in an accesskey entry whose value is a single letter, e.g. main-context-menu-bookmark-link-3 = “M”) do not contain the label text. Do not raise findings about the wording of the associated label on these strings, and never propose a ‘fix’ that leaves the access key unchanged. Examples: markup-context-menu-paste-inner-html (“i”), markup-context-menu-paste-outer-html (“e”), text-action-copy-clean-link-to-highlight-2 (“C”). Each was flagged for label wording (e.g. “this page”), and the suggested fix was the same letter as before.
     _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
 
     - `main-context-menu-bookmark-link-3` — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
@@ -186,7 +115,7 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (105)
+## 3. Open findings (102)
 
 > **Reads as a deliberate edit (1).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -201,8 +130,8 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 51 |
-| 3 | Degraded language (grammar, spelling, terminology) | 50 |
+| 2 | Wrong content (says something other than the English) | 50 |
+| 3 | Degraded language (grammar, spelling, terminology) | 48 |
 | 4 | Cosmetic (typography, spacing) | 4 |
 
 ### A. Functional, markup, variables & plurals
@@ -305,11 +234,6 @@ _Also listed under their own category below._
     - Source: `Now watching { $site }. You’ll get a notification like this one when there’s a match.`
     - Suggest: `Surveillance de { $site } en cours.`
     - The source states that monitoring has begun, but the infinitive reads as a label or an instruction.
-- `smartwindow-tasks-notification-snooze` — `browser/browser/aiWindow.ftl` — "Snooze" is rendered as "Répétition" (repetition), which is a noun and has the wrong meaning for a button that postpones a notification.
-    - Current: `Répétition`
-    - Source: `Snooze`
-    - Suggest: `Reporter`
-    - Snooze means postponing the notification, not repeating it.
 - `contextual-manager-passwords-delete-all-confirm-button` — `browser/browser/contextual-manager.ftl` — The singular variant says “Tout supprimer” (Delete all), but the source says just “Delete” when there is one password.
     - Current: `[one] Tout supprimer`
     - Source: `{$total ->} [1] Delete [other] Delete all`
@@ -613,11 +537,6 @@ _Also listed under their own category below._
     - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
     - Suggest: `Suivez mes lectures, en commençant par Dracula. Affichez`
     - Both sentences of the example prompt are imperatives in en-US, so they should use the same verb form.
-- `ip-protection-auto-on-promo-success` — `browser/browser/ipProtection.ftl` — The past participle is feminine, but it refers to the setting (« paramètre », masculine).
-    - Current: `Enregistrée.`
-    - Source: `heading: Saved. VPN will turn on whenever you start { -brand-short-name } message: Change this anytime in settings.`
-    - Suggest: `Enregistré.`
-    - It refers to the setting just saved (see « Utiliser ce paramètre »), so it should be masculine.
 - `onboarding-animations-play-button` — `browser/browser/newtab/onboarding.ftl` — The indefinite article "des" means "play some animations" instead of playing the page's animations.
     - Current: `Lire des animations`
     - Source: `label: Play animations`
@@ -686,11 +605,6 @@ _Also listed under their own category below._
     - Source: `aria-label: Move “{ $name }” to sidebar label: Move to sidebar`
     - Suggest: `Déplacer vers la barre latérale`
     - The group heading (widget-studio-group-sidebar) and the AI controls description use « barre latérale », which is the established Firefox fr term for sidebar. Using « panneau latéral » gives the same destination two names in one surface.
-- `menu-edit-find-next` — `browser/browser/menubar.ftl` — “Find Next” is rendered with “prochain” instead of the expected “suivant” for the next item in a sequence.
-    - Current: `Rechercher le prochain`
-    - Source: `label: Find Next`
-    - Suggest: `Rechercher le suivant`
-    - In French, “prochain” refers mainly to time, while “suivant” is the word for the next match in a sequence. “Suivant” also pairs with the next label, “Rechercher le précédent”.
 - `toolbox-onboarding-page-accept-button` — `devtools/client/toolbox.ftl` — The button label uses an imperative instead of the infinitive Firefox fr uses for buttons.
     - Current: `Acceptez le risque et ouvrez les outils de développement`
     - Source: `Accept the risk and open Developer Tools`
@@ -727,7 +641,7 @@ _Also listed under their own category below._
 - `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — `smartwindow-tasks-form-pages` uses a straight apostrophe
     - Current: `{$maxPages ->} [one] Ajoutez jusqu'à { $maxPages } page. [other] Ajoutez jusqu’à { $maxPages } pages.`
     - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
-    - The tree uses ’ 6098 times against 16 straight.
+    - The tree uses ’ 6101 times against 16 straight.
 - `smartwindow-tasks-form-pages` — `browser/browser/aiWindow.ftl` — The [one] variant uses a straight apostrophe instead of the typographic one.
     - Current: `jusqu'à`
     - Source: `description: {$maxPages ->} [one] Add up to { $maxPages } page. [other] Add up to { $maxPages } pages. label: Pages to watch placeholder: https://www.example.com`
@@ -735,7 +649,7 @@ _Also listed under their own category below._
     - This locale uses ’ as its apostrophe, and the [other] variant already does.
 - `felt-error-warning-download-attempt-failed-contact-admin` — `toolkit/toolkit/enterprise/felt.ftl` — `felt-error-warning-download-attempt-failed-contact-admin` uses a straight apostrophe
     - Current: `La dernière mise à jour n'a pas pu être téléchargée. Si le problème persiste, contactez votre administrateur pour obtenir de l’aide.`
-    - The tree uses ’ 6098 times against 16 straight.
+    - The tree uses ’ 6101 times against 16 straight.
 - `profile-selection-list-item` — `toolkit/toolkit/global/profileSelection.ftl` — The tooltip uses a plain hyphen where the source has an em dash, against the locale's em-dash convention.
     - Current: `» - Chemin`
     - Source: `tooltiptext: Profile: ‘{ $name }’ — Path: ‘{ $path }’`
@@ -758,7 +672,7 @@ _Also listed under their own category below._
 
 _One line each in `locales/fr/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (16)
+### Closed by the fixer (19)
 
 - `GTK2Conflict2` — `dom/chrome/dom/dom.properties` — auto-suggest (2026-11-09, string 8360ea4e): unreliable finding: The quotes delimit code-like attribute values (key="%S"), where straight quotes are plausible and guillemets would be odd.
 - `WinConflict2` — `dom/chrome/dom/dom.properties` — auto-suggest (2026-11-09, string b70cb64b): unreliable finding: The quotes delimit code-like attribute values (key="%S"), where straight quotes are plausible and guillemets would be odd.
@@ -768,13 +682,16 @@ _One line each in `locales/fr/dismissed.txt`. Delete the line and the finding re
 - `fonts-default-serif` — `browser/browser/preferences/fonts.ftl` — auto-suggest (2026-11-09, string bc03c67e): unreliable finding: « Serif » is correct as is; the finding gives no evidence which spelling should prevail.
 - `fonts-sans-serif` — `browser/browser/preferences/fonts.ftl` — auto-suggest (2026-11-09, string c8d1069a): unreliable finding: Both « sérif » and « serif » are accepted French spellings; without seeing the sibling lines it cannot be determined which side is the outlier to align.
 - `fonts-serif` — `browser/browser/preferences/fonts.ftl` — auto-suggest (2026-11-09, string 0ebde28e): unreliable finding: Both « Sérif » and « Serif » are accepted French spellings; which form the file should settle on cannot be confirmed from here.
+- `ip-protection-auto-on-promo-success` — `browser/browser/ipProtection.ftl` — auto-suggest (2026-12-22, string 4283f075): unreliable finding: The implied noun being saved is not visible; it could be a feminine noun such as « préférence », so the feminine agreement cannot be confirmed as wrong.
 - `memory-tree-map-display-type` — `devtools/client/memory.ftl` — auto-suggest (2026-12-14, string eff790c8): unreliable finding: For a tree-map display option, "Regrouper les éléments selon les grandes catégories" is a reasonable free rendering of the source. Changing it would be a matter of style.
+- `menu-edit-find-next` — `browser/browser/menubar.ftl` — auto-suggest (2026-12-22, string 8fcd26f5): unreliable finding: « Rechercher le prochain » is understandable French, so switching to « suivant » is a style choice, and the matching label it should pair with can't be checked here.
 - `pdfjs-open-attachments-inline` — `toolkit/toolkit/about/aboutSupport.ftl` — auto-suggest (2026-11-30, string eda54f4f): unreliable finding: This shared toolkit string is also used by Thunderbird, where attachments open from messages, so "dans les messages" may be intentional.
 - `policy-OverridePostUpdatePage` — `browser/browser/policies/policies-descriptions.ftl` — auto-suggest (2026-11-09, string f756ccb7): unreliable finding: « Nouveautés » is the usual French name for the post-update page; it is unclear the policy text must match the link label.
 - `refresh-unused-profile-infobar-message` — `browser/browser/newtab/asrouter.ftl` — auto-suggest (2026-11-09, string a0163a27): unreliable finding: « coup de jeune » already conveys the fresh/like-new idea; the rest is acceptable marketing adaptation.
 - `serviceworker-worker-status-running` — `devtools/client/application.ftl` — auto-suggest (2026-11-09, string 5bffb1ab): unreliable finding: « En cours d’exécution » is the correct rendering of Running; any alignment should be done on the other file's terse « Exécution », not here.
 - `site-rules-status-heading` — `browser/browser/ipProtection.ftl` — auto-suggest (2026-11-09, string ebbcc306): unreliable finding: « Règle personnalisée » is a plausible, idiomatic heading for a user-set rule; the change is stylistic.
 - `smartwindow-onboarding-title` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-11-30, string f3ae3237): unreliable finding: The locale treats the Smart Window brand as plural (“Les { -smart-window-brand-name }” in the onboarding description), so “les” plausibly refers to it; the rest is stylistic.
+- `smartwindow-tasks-notification-snooze` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-22, string 209f65a7): unreliable finding: « Répéter/Répétition » is the usual French label for a snooze function on alarms, so the current wording is plausibly acceptable.
 - `tls-key-logging-notice-nav` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-09, string 730bf67e): unreliable finding: « pourrait accéder à » conveys essentially the same possibility as « may see »; the change is stylistic.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/fr/dismissed.txt` brings the finding back now._

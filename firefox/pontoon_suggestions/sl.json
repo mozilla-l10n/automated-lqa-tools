@@ -1575,8 +1575,8 @@
    "source": "{ $rate }×",
    "original": "{ $rate }x",
    "text": "{ $rate }×",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "pontoon_pk": 12613388,
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/animation-inspector.ftl/?string=345969",
@@ -1585,7 +1585,9 @@
     "id": 33736,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1641,8 +1643,8 @@
    "text": "S",
    "full_original": ".accesskey = S\n.label = Skoči na mesto ustvarjeno",
    "full_text": ".accesskey = S\n.label = Skoči na ustvarjeno mesto",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "pontoon_pk": 12613389,
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/debugger.ftl/?string=346006",
@@ -1651,7 +1653,9 @@
     "id": 33737,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1677,9 +1681,9 @@
    "text": "S",
    "full_original": ".accesskey = S\n.label = Skoči na mesto izvirno",
    "full_text": ".accesskey = S\n.label = Skoči na izvirno mesto",
-   "status": "pending",
-   "status_date": "2026-12-14",
-   "comment": "",
+   "status": "approved",
+   "status_date": "2026-12-27",
+   "comment": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Res je, po vsem videzu tipkarska napaka.</p>",
    "pontoon_pk": 12613390,
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/debugger.ftl/?string=346007",
    "reviewer_note": "In \"mesto izvirno\" the adjective comes after the noun, which sounds unnatural in a UI label. The suggestion reorders it to \"izvirno mesto\".",
@@ -1687,7 +1691,9 @@
     "id": 33738,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1713,8 +1719,8 @@
    "text": "Sprememba atributa",
    "full_original": ".label = Spremeni atribut",
    "full_text": ".label = Sprememba atributa",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "pontoon_pk": 12613392,
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/inspector.ftl/?string=346414",
@@ -1723,7 +1729,9 @@
     "id": 33739,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -1749,8 +1757,8 @@
    "text": "Sprememba poddrevesa",
    "full_original": ".label = Spremeni poddrevo",
    "full_text": ".label = Sprememba poddrevesa",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "pontoon_pk": 12613391,
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/client/inspector.ftl/?string=346413",
@@ -1759,7 +1767,9 @@
     "id": 33740,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -2239,8 +2249,8 @@
    "source": "highlight",
    "original": "označi",
    "text": "poudarek",
-   "status": "pending",
-   "status_date": "2026-12-14",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "pontoon_pk": 12613408,
    "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/accessible.ftl/?string=346087",
@@ -2249,7 +2259,9 @@
     "id": 33747,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-14",
@@ -2371,8 +2383,8 @@
    "source": "The connection to { $hostAndPort } was interrupted while the page was loading.",
    "original": "Povezava s stranjo { $hostAndPort } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.",
    "text": "Povezava s stranjo { $hostAndPort } je bila med nalaganjem strani prekinjena.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The translation said the connection was unexpectedly destroyed and added a sentence about partial data transfer; the source only says the connection was interrupted while the page was loading. The text after the host is replaced accordingly.",
    "pontoon_pk": 12698632,
@@ -2380,7 +2392,10 @@
     "id": 33883,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/browser/aboutNetError.ftl/?string=347251",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2437,16 +2452,19 @@
    "source": "Select speakers",
    "original": "Izberite zvočnike",
    "text": "Izberi zvočnike",
-   "status": "pending",
-   "status_date": "2026-12-22",
-   "comment": "",
+   "status": "approved",
+   "status_date": "2026-12-27",
+   "comment": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Dober ulov.</p>",
    "reviewer_note": "The other permission names in this list use the informal imperative (\"Uporabi kamero\", \"Deli zaslon\"), so \"Izberite\" is changed to \"Izberi\".",
    "pontoon_pk": 12698633,
    "posted_comment": {
     "id": 33884,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/browser/browser/sitePermissions.ftl/?string=347517",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2503,8 +2521,8 @@
    "source": "Interactive elements must be focusable.",
    "original": "Interaktivni elementi morajo biti osredotočeni.",
    "text": "Interaktivni elementi morajo omogočati fokus.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"osredotočeni\" means \"focused\", whereas the source requires elements to be able to receive focus; changed to \"omogočati fokus\".",
    "pontoon_pk": 12698770,
@@ -2512,7 +2530,10 @@
     "id": 33995,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/shared/highlighters.ftl/?string=347865",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-22",
@@ -2536,8 +2557,8 @@
    "source": "Clickable elements must be focusable and should have interactive semantics.",
    "original": "Elementi, na katere je mogoče klikniti, morajo biti osredotočeni in bi morali meti interaktivno semantiko.",
    "text": "Elementi, na katere je mogoče klikniti, morajo biti osredotočeni in bi morali imeti interaktivno semantiko.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "rejected",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Typo: \"meti\" corrected to \"imeti\".",
    "pontoon_pk": 12698771,
@@ -2545,7 +2566,10 @@
     "id": 33996,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/devtools/shared/highlighters.ftl/?string=347867",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-22",
@@ -2569,8 +2593,8 @@
    "source": "Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).",
    "original": "Content-Security-Policy: Upoštevanje { $hostname } kot ime gostitelja, ne kot ključna beseda. Če želite ključno besedo, uporabite '{ $keyword }' (ovito v enojne narekovaje).",
    "text": "Content-Security-Policy: Upoštevanje { $hostname } kot imena gostitelja, ne kot ključne besede. Če želite ključno besedo, uporabite '{ $keyword }' (ovito v enojne narekovaje).",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "After the verbal noun \"Upoštevanje\", the \"kot\" phrases should be in the genitive. Changed to \"kot imena gostitelja, ne kot ključne besede\".",
    "pontoon_pk": 12698644,
@@ -2578,7 +2602,10 @@
     "id": 33891,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/csp.ftl/?string=347933",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2602,8 +2629,8 @@
    "source": "Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.",
    "original": "Content-Security-Policy: ‘{ $directive }‘ prezrt, ker ne vsebuje parametrov.",
    "text": "Content-Security-Policy: ‘{ $directive }’ prezrt, ker ne vsebuje parametrov.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The closing quote after the directive was an opening mark (‘). Replaced it with the closing mark (’), as in the source.",
    "pontoon_pk": 12698643,
@@ -2611,7 +2638,10 @@
     "id": 33890,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/csp.ftl/?string=347917",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2701,8 +2731,8 @@
    "source": "Use of drawWindow method from CanvasRenderingContext2D is deprecated. Use tabs.captureTab extensions API instead { $url }",
    "original": "Uporaba metode drawWindow iz CanvasRenderingContext2D je zastarela. Namesto nje extensions API tabs.captureTab { $url }",
    "text": "Uporaba metode drawWindow iz CanvasRenderingContext2D je zastarela. Namesto nje uporabite extensions API tabs.captureTab { $url }",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The second sentence had no verb. Added \"uporabite\" (use) so it reads as the instruction in the source.",
    "pontoon_pk": 12698654,
@@ -2710,7 +2740,10 @@
     "id": 33900,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/deprecations.ftl/?string=347541",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2734,8 +2767,8 @@
    "source": "The ‘locale’ option for IDBObjectStore.createIndex() is deprecated.",
    "original": "Možnost ‘locale‘ za IDBObjectStore.createIndex() je zastarela.",
    "text": "Možnost ‘locale’ za IDBObjectStore.createIndex() je zastarela.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The closing quote after \"locale\" was an opening mark (‘). Replaced it with the closing mark (’), as in the source.",
    "pontoon_pk": 12698658,
@@ -2743,7 +2776,10 @@
     "id": 33904,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/deprecations.ftl/?string=347591",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2767,8 +2803,8 @@
    "source": "initMouseEvent() is deprecated. Use the MouseEvent() constructor instead.",
    "original": "initMouseEvent() je zastarel. Uporabite kontruktor MouseEvent().",
    "text": "initMouseEvent() je zastarel. Uporabite konstruktor MouseEvent().",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Typo: \"kontruktor\" corrected to \"konstruktor\".",
    "pontoon_pk": 12698656,
@@ -2776,7 +2812,10 @@
     "id": 33902,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/deprecations.ftl/?string=347586",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2800,8 +2839,8 @@
    "source": "initNSMouseEvent() is deprecated. Use the MouseEvent() constructor instead.",
    "original": "initNSMouseEvent() je zastarel. Uporabite kontruktor MouseEvent().",
    "text": "initNSMouseEvent() je zastarel. Uporabite konstruktor MouseEvent().",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Typo: \"kontruktor\" corrected to \"konstruktor\".",
    "pontoon_pk": 12698657,
@@ -2809,7 +2848,10 @@
     "id": 33903,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/deprecations.ftl/?string=347587",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2833,16 +2875,19 @@
    "source": "navigator.mozGetUserMedia has been replaced by navigator.mediaDevices.getUserMedia",
    "original": "navigator.mozGetUserMedia je zamenjal navigator.mediaDevices.getUserMedia",
    "text": "navigator.mozGetUserMedia je bil zamenjan z navigator.mediaDevices.getUserMedia",
-   "status": "pending",
-   "status_date": "2026-12-22",
-   "comment": "",
+   "status": "rejected",
+   "status_date": "2026-12-27",
+   "comment": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Trpnik ni zaželen, sem odpravil dvoumje na drugačen način.</p>",
    "reviewer_note": "The active sentence reads as if mozGetUserMedia replaced mediaDevices.getUserMedia, which is the wrong way round. The edit makes it passive (\"je bil zamenjan z\") so the direction is clear.",
    "pontoon_pk": 12698655,
    "posted_comment": {
     "id": 33901,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/deprecations.ftl/?string=347575",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-22",
@@ -2899,8 +2944,8 @@
    "source": "Request for fullscreen was denied because requesting element is not in the currently focused tab.",
    "original": "Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni v trenutno osredotočenem se zavihku.",
    "text": "Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni v trenutno osredotočenem zavihku.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "Removed a stray reflexive \"se\" after \"osredotočenem\".",
    "pontoon_pk": 12698663,
@@ -2908,7 +2953,10 @@
     "id": 33908,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/dom.ftl/?string=347609",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -2932,8 +2980,8 @@
    "source": "Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.",
    "original": "Zahteva za celoten zaslon je bila zavrnjena, ker Element.mozRequestFullScreen() ni bil klican znotraj uporabnikovega kratkotrajnega upravljavca dogodkov.",
    "text": "Zahteva za celoten zaslon je bila zavrnjena, ker Element.requestFullscreen() ni bil klican znotraj uporabnikovega kratkotrajnega upravljavca dogodkov.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The translation names the obsolete Element.mozRequestFullScreen() but the source refers to Element.requestFullscreen(), which must stay as-is.",
    "pontoon_pk": 12698661,
@@ -2941,7 +2989,10 @@
     "id": 33906,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/dom.ftl/?string=347601",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -3031,8 +3082,8 @@
    "source": "An unsupported character encoding was declared for the HTML document using a meta tag. The declaration was ignored.",
    "original": "Kodiranje znakov dokumenta HTML, definirano s pomočjo oznake meta, ni podprto.",
    "text": "Kodiranje znakov dokumenta HTML, definirano s pomočjo oznake meta, ni podprto. Najava je prezrta.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The sentence \"The declaration was ignored.\" was missing. Added it with the wording the sibling protocol-level string uses.",
    "pontoon_pk": 12698669,
@@ -3040,7 +3091,10 @@
     "id": 33912,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/htmlparser.ftl/?string=347644",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -3064,16 +3118,19 @@
    "source": "A meta tag was used to declare the character encoding as x-user-defined. This was interpreted as a windows-1252 declaration instead for compatibility with intentionally mis-encoded legacy fonts. This site should migrate to Unicode.",
    "original": "V oznaki meta je bilo najavljeno kodiranje znakov x-user-defined. Najava je bila obravnavana kot windows-1252 zaradi združljivosti z napačno kodiranimi mednarodnimi starejšimi pisavami. Na strani priporočamo uporabo Unicode.",
    "text": "V oznaki meta je bilo najavljeno kodiranje znakov x-user-defined. Najava je bila obravnavana kot windows-1252 zaradi združljivosti z namerno napačno kodiranimi starejšimi pisavami. Na strani priporočamo uporabo Unicode.",
-   "status": "pending",
-   "status_date": "2026-12-22",
-   "comment": "",
+   "status": "approved",
+   "status_date": "2026-12-27",
+   "comment": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Človeška napaka, odlično, da se takšne stvari odkrijejo.</p>",
    "reviewer_note": "\"intentionally mis-encoded\" had been translated as \"international\" (mednarodnimi). Replaced it with \"namerno napačno kodiranimi\".",
    "pontoon_pk": 12698670,
    "posted_comment": {
     "id": 33913,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/htmlparser.ftl/?string=347647",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -3229,8 +3286,8 @@
    "source": "Misplaced non-space characters inside a table.",
    "original": "Ne-presledki na napačnem mestu znotraj table.",
    "text": "Ne-presledki na napačnem mestu znotraj tabele.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"table\" is the genitive of \"tabla\" (board). I changed it to \"tabele\", the genitive of \"tabela\", which this file uses elsewhere.",
    "pontoon_pk": 12698677,
@@ -3238,7 +3295,10 @@
     "id": 33923,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/htmlparser.ftl/?string=347759",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -3262,8 +3322,8 @@
    "source": "Start tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.",
    "original": "Začetna oznaka preden doctypeom. Pričakovan “<!DOCTYPE html>”.",
    "text": "Začetna oznaka pred doctypeom. Pričakovan “<!DOCTYPE html>”.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "\"preden\" is a conjunction that introduces a clause. A noun in the instrumental case needs the preposition \"pred\", so I replaced it.",
    "pontoon_pk": 12698676,
@@ -3271,7 +3331,10 @@
     "id": 33920,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/htmlparser.ftl/?string=347737",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -3295,8 +3358,8 @@
    "source": "Expected attribute name or namespace but found ‘{ $snippet }’.",
    "original": "Pričakovano ime atributa, vendar najden '{ $snippet }'.",
    "text": "Pričakovano ime atributa ali imenski prostor, vendar najden '{ $snippet }'.",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "The translation left out \"or namespace\". I added \"ali imenski prostor\".",
    "pontoon_pk": 12698691,
@@ -3304,7 +3367,10 @@
     "id": 33932,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/dom/dom/layout.ftl/?string=348192",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -3493,8 +3559,8 @@
    "source": "Deleting a profile will remove the profile from the list of available profiles and cannot be undone.\nYou may also choose to delete the profile data files, including your settings, certificates and other user-related data. This option will delete the folder “{ $path }” and cannot be undone.\nWould you like to delete the profile data files?",
    "original": "Brisanje profila bo odstranilo profil iz seznama vseh profilov in ga ni mogoče razveljaviti.\nIzbrišete lahko tudi podatkovne datoteke profila, ki vključujejo vaše nastavitve, digitalna potrdila in druge uporabniške podatke. Ta izbira bo izbrisala mapo \"{ $path }\" in je ni mogoče razveljaviti.\nAli želite izbrisati podatkovne datoteke profila?",
    "text": "Brisanje profila bo odstranilo profil s seznama vseh profilov in ga ni mogoče razveljaviti.\nIzbrišete lahko tudi podatkovne datoteke profila, ki vključujejo vaše nastavitve, digitalna potrdila in druge uporabniške podatke. Ta izbira bo izbrisala mapo \"{ $path }\" in je ni mogoče razveljaviti.\nAli želite izbrisati podatkovne datoteke profila?",
-   "status": "pending",
-   "status_date": "2026-12-22",
+   "status": "approved",
+   "status_date": "2026-12-27",
    "comment": "",
    "reviewer_note": "In standard Slovenian \"seznam\" takes na/s, so removing something from a list is \"s seznama\", not \"iz seznama\".",
    "pontoon_pk": 12698705,
@@ -3502,7 +3568,10 @@
     "id": 33943,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/toolkit/toolkit/global/profileSelection.ftl/?string=348128",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-22",
@@ -3526,16 +3595,19 @@
    "source": "This document cannot be displayed while offline. To go online, uncheck Work Offline from the File menu.",
    "original": "Tega dokumenta ni mogoče prikazati, ko ste brez povezave",
    "text": "Tega dokumenta ni mogoče prikazati, ko ste brez povezave. Za vzpostavitev povezave v meniju Datoteka počistite možnost Delo brez povezave.",
-   "status": "pending",
-   "status_date": "2026-12-22",
-   "comment": "",
+   "status": "rejected",
+   "status_date": "2026-12-27",
+   "comment": "vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Niz browser/browser/menubar.ftl • menu-file-go-offline je preveden kot \"Nepovezan način\".</p>",
    "reviewer_note": "The translation dropped the instruction on how to go back online; added the sentence about unchecking Work Offline in the File menu.",
    "pontoon_pk": 12698773,
    "posted_comment": {
     "id": 33998,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-22"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sl/firefox/toolkit/toolkit/neterror/netError.ftl/?string=347212",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-22",

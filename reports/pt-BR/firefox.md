@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `2c40629392b6` |
-| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `dcdacdad551d` |
-| **Previous run** | 2026-12-21 @ `5a97c93e7c1b` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/firefox-l10n` @ `118010a06852` |
+| **en-US reference** | `https://github.com/mozilla-l10n/firefox-l10n-source` @ `4997043ee311` |
+| **Previous run** | 2026-12-22 @ `2c40629392b6` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 66 of 18,940 |
+| **Strings reviewed this run** | 133 of 19,055 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,31 +18,95 @@ Also for pt-BR: [Firefox for Android](android.md) · [Firefox iOS](firefox_ios.m
 
 ## Changes in this run
 
-### 🆕 New findings (4)
+### 🆕 New findings (3)
 
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
-    - Current: `Descreva o que ele deve fazer e mostrar, por exemplo "Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas".`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - The locale's quote convention is `curly-double` (842 occurrences).
-- `mathml-incorrect-child-count` — `dom/dom/layout.ftl` — "tag" is given masculine agreement ("do tag") but in pt-BR it is feminine.
-    - Current: `filhos do tag`
-    - Source: `Invalid markup: Incorrect number of children for <{ $tagName }/> tag.`
-    - Suggest: `filhos da tag`
-    - In Brazilian Portuguese, a markup "tag" is normally feminine ("a tag HTML"), so the contraction should be "da", not "do".
-- `widget-composer-example-books` — `browser/browser/customWidgets.ftl` — The book title "Pride and Prejudice" is misspelled as "Orgulho e Preconceiro".
-    - Current: `Orgulho e Preconceiro`
-    - Source: `label: A book reading log prompt: Make a book reading log that starts with Pride and Prejudice at page 120 of 432 and The Hobbit finished with 5 stars. I can add, edit and remove books, update my page and rate finished…`
-    - Suggest: `Orgulho e Preconceito`
-    - The Portuguese word is "Preconceito", and the published Brazilian title of the novel is "Orgulho e Preconceito".
+- `about-processes-column-cpu-total-tab2` — `toolkit/toolkit/about/aboutProcesses.ftl` — "Share" (a portion of CPU usage) is translated as "compartilhamento" (the act of sharing) instead of a word meaning portion.
+    - Current: `mostram um compartilhamento estimado`
+    - Source: `(value): CPU title: % of total CPU capacity across all cores. Tabs that run together show an estimated share.`
+    - Suggest: `mostram uma parcela estimada`
+    - In the en-US, "an estimated share" means an estimated portion of the total CPU capacity given to each tab. "Compartilhamento" means sharing, so the tooltip makes no sense; "parcela" carries the intended meaning.
+- `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — The group heading label starts with a lowercase letter.
+    - Current: `widgets personalizados`
+    - Source: `description: Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets. label: Custom widgets`
+    - Suggest: `Widgets personalizados`
+    - This is a heading label. Every other rendering of “Custom widgets” in this surface is capitalized as “Widgets personalizados”.
+- `mr2022-onboarding-get-started-primary-subtitle` — `browser/browser/newtab/onboarding.ftl` — The first sentence uses plural "vocês", but the next sentence uses singular "você", so the form of address is inconsistent.
+    - Current: `com base em vocês`
+    - Source: `Our latest version is built around you, making it easier than ever to zip around the web. It’s packed with features we think you’ll adore.`
+    - Suggest: `com base em você`
+    - "Built around you" speaks to a single user, and the next sentence uses "você vai adorar". The plural "vocês" clashes with that and with the locale's informal singular "você".
+
+### ✅ Fixed since the last run (21)
+
+- `restart-required-single-instance-question` — `browser/browser/aboutRestartRequired.ftl` — English word "profiles" left untranslated where the locale uses "perfis".
+    - Current: `Não uso vários profiles ou instâncias.`
+    - Source: `I don’t use multiple profiles or instances. Why is this happening?`
+    - Suggest: `Não uso vários perfis ou instâncias.`
+    - en-US "profiles" is rendered "perfis" in the neighboring strings (restart-required-multiple-instances-question/answer); leaving "profiles" is inconsistent English.
+- `smartwindow-tasks-panel-create-at-limit` — `browser/browser/aiWindow.ftl` — "Pause" is rendered as "Interrompa" (stop), inconsistent with "pausada" used for the same action elsewhere in the feature.
+    - Current: `Interrompa ou exclua uma`
+    - Source: `(value): Create Task title: You’ve reached the limit of active tasks. Pause or delete one to add another.`
+    - Suggest: `Pause ou exclua uma`
+    - The comment states paused tasks don't count toward the limit; the rest of the feature uses "pausar/pausada" and "Retomar", so "Interrompa" misleads users about which action frees a slot.
 - `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — The example prompt is quoted with straight double quotes instead of the locale's curly quotes.
     - Current: `"Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas"`
     - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
     - Suggest: `“Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas”`
     - The pt-BR convention is curly double quotes, and the en-US source also uses curly quotes.
-
-### ✅ Fixed since the last run (0)
-
-_Nothing was fixed._
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
+    - Current: `Descreva o que ele deve fazer e mostrar, por exemplo "Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas".`
+    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
+    - The locale's quote convention is `curly-double` (842 occurrences).
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — customkeys-conflict-unusable-title, -body — chave (= key/password) for a keyboard key → tecla (customkeys-conflict-confirm-body is correct)
+    - Current: `chave`
+    - Source: `Key cannot be used`
+    - Suggest: `tecla`
+- `windows-10-eos-sync-callout-privacy-screen-1-title` — `browser/browser/newtab/asrouter.ftl` — bloqueia mineração de criptomoedas → bloqueia mineradores de criptomoedas (cryptominers are agents; preferences.ftl uses "mineradores de criptomoedas")
+    - Current: `bloqueia mineração de criptomoedas`
+    - Source: `{ -brand-product-name } blocks cryptominers, social media trackers, and fingerprinters.`
+    - Suggest: `bloqueia mineradores de criptomoedas`
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Sincronizar com dispositivos móveis” but the string it names, `sync-to-mobile-button-label`, reads “Sincronização com dispositivos móveis”
+    - Current: `Capture o código QR para instalar o { -brand-product-name } para dispositivos móveis. Após instalar, selecione “Sincronizar com dispositivos móveis” para acessar suas senhas, favoritos e muito mais em qualquer lugar.`
+    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
+    - Suggest: `Sincronização com dispositivos móveis`
+    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `mr2022-onboarding-get-started-primary-subtitle` — `browser/browser/newtab/onboarding.ftl` — refers to "versão": Está repleto → Está repleta
+    - Current: `Está repleto`
+    - Source: `Our latest version is built around you, making it easier than ever to zip around the web. It’s packed with features we think you’ll adore.`
+    - Suggest: `Está repleta`
+- `security-view-identity-verifier` — `browser/browser/pageInfo.ftl` — "Verified by": Homologado por: (security-view-identity-verifier.value, pageInfo.ftl) vs Verificado por: (identity-verifier-label, browser.ftl)
+    - Current: `Homologado por:`
+    - Source: `value: Verified by:`
+- `preferences-ai-controls-block-confirmation-description` — `browser/browser/preferences/preferences.ftl` — melhorias → aprimoramentos de inteligência artificial (as in the rest of the section)
+    - Current: `melhorias`
+    - Source: `You won’t see new or current AI enhancements in { -brand-short-name }, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.`
+    - Suggest: `aprimoramentos de inteligência artificial`
+- `about-logins-list-item-breach-icon` — `browser/browser/aboutLogins.ftl` — "Site vazado" (about-logins-list-item-breach-icon.title) reads as though the site leaked → Site com vazamento de dados (matching about-logins-list-section-breach)
+    - Source: `title: Breached website`
+    - Suggest: `Site com vazamento de dados`
+- `identity-etsi` — `browser/browser/browser.ftl` — Regulamento (EU) 2024/1183 → Regulamento (UE) 2024/1183 (União Europeia)
+    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
+- `urlbar-placeholder-search-mode-other-bookmarks` — `browser/browser/browser.ftl` — "search terms": urlbar-placeholder-search-mode-other-bookmarks (.placeholder) uses busca, its four siblings use pesquisa
+    - Source: `aria-label: Search bookmarks placeholder: Enter search terms`
+    - Suggest: `.placeholder`
+- `genai-chatbot-summarize-footer-generic-subtitle` — `browser/browser/genai.ftl` — "sidebar": genai-chatbot-summarize-footer-generic-subtitle uses barra lateral; every other string uses painel lateral
+    - Source: `Add an AI chatbot to the { -brand-short-name } sidebar to quickly summarize pages.`
+    - Suggest: `barra lateral`
+- `july-jam-body` — `browser/browser/newtab/asrouter.ftl` — july-jam-body (asrouter.ftl) and mr2022-onboarding-get-started-primary-subtitle (onboarding.ftl) address the user as vocês (plural) while the rest of the tree uses singular você
+    - Source: `Every month, { -brand-short-name } blocks an average of 3,000+ trackers per user, giving you safe, speedy access to the good internet.`
+- `mr2022-onboarding-get-started-primary-subtitle` — `browser/browser/newtab/onboarding.ftl` — july-jam-body (asrouter.ftl) and mr2022-onboarding-get-started-primary-subtitle (onboarding.ftl) address the user as vocês (plural) while the rest of the tree uses singular você
+    - Source: `Our latest version is built around you, making it easier than ever to zip around the web. It’s packed with features we think you’ll adore.`
+- `sync-to-mobile-button-label` — `browser/browser/newtab/onboarding.ftl` — sync-to-mobile-button-label vs desktop-to-mobile-subtitle — the subtitle tells the user to select "Sincronizar com dispositivos móveis" but the button reads "Sincronização com dispositivos móveis"
+    - Source: `Sync to mobile`
+- `browser-languages-error` — `browser/browser/preferences/languages.ftl` — browser-languages-error and browser-language-install-error (.message) — à Internet capitalized; the rest of the tree uses lowercase internet
+    - Source: `{ -brand-short-name } can’t update your languages right now. Check that you are connected to the internet or try again.`
+- `applications-use-os-default` — `browser/browser/preferences/preferences.ftl` — applications-use-os-default (.label, all three PLATFORM variants) — aplicação appears only here; the whole scope uses aplicativo. Same pt-PT term in safeb-blocked-harmful-page-error-desc-override/-no-override and policy-AppAutoUpdate/policy-RequestedLocales
+    - Source: `label: {$sel_1 ->} [macos] Use macOS default application [windows] Use Windows default application [other] Use system default application`
+    - Suggest: `.label`
+- `browser-language-install-error` — `browser/browser/preferences/preferences.ftl` — browser-languages-error and browser-language-install-error (.message) — à Internet capitalized; the rest of the tree uses lowercase internet
+    - Source: `message: { -brand-short-name } can’t update your languages right now. Check that you are connected to the internet or try again.`
+- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — search-suggestions-cant-show, search-suggestions-cant-show-2 (.message) — barra de endereço (singular); ~20 other strings use barra de endereços
+    - Source: `message: Search suggestions will not be shown in location bar results because you have configured { -brand-short-name } to never remember history.`
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -62,9 +126,9 @@ _Nothing retired._
 
 | Check | Result |
 |---|---|
-| Files | 366 |
-| Strings | 18,940 |
-| Missing strings | 92 |
+| Files | 367 |
+| Strings | 19,055 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -73,30 +137,15 @@ _Nothing retired._
 | Variable & placeholder mismatches | 0 |
 | Term parameter mismatches | 0 |
 | Plural variants (dead or missing forms) | 6 |
-| Text quoting a UI label that no longer matches | 4 |
+| Text quoting a UI label that no longer matches | 3 |
 | Source-language spellings left unchanged | 0 |
 | Access keys not in their label | 6 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 4 |
+| Typography deviations from this locale's own norm | 3 |
 
 ### Completeness
 
-**92 strings** are not translated yet, concentrated in:
-
-- `browser/browser/newtab/newtab.ftl` — 24
-- `toolkit/toolkit/about/aboutNetworking.ftl` — 18
-- `browser/browser/preferences/preferences.ftl` — 11
-- `browser/browser/sidebar.ftl` — 5
-- `devtools/client/toolbox.ftl` — 4
-- `browser/browser/aiFeatures.ftl` — 4
-- `browser/browser/policies/policies-descriptions.ftl` — 4
-- `dom/dom/layout.ftl` — 3
-- `browser/browser/aiWindow.ftl` — 3
-- `dom/chrome/dom/dom.properties` — 2
-- `toolkit/toolkit/firefoxlabs/features.ftl` — 2
-- `browser/browser/ipProtection.ftl` — 2
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -104,12 +153,12 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 842, `curly-single` 176, `straight-double` 31 | **curly-double** |
-| apostrophe | `typographic` 193, `straight` 116 | _mixed_ |
+| quotes | `curly-double` 848, `curly-single` 177, `straight-double` 30 | **curly-double** |
+| apostrophe | `typographic` 194, `straight` 116 | _mixed_ |
 | ellipsis | `char` 454 | **char** |
 | dash | `em` 59, `en` 1 | **em** |
 | nbsp | `total` 10, `narrow` 10, `before-punctuation` 5, `space-before-punctuation` 6 | _mixed_ |
-| register | `informal` 1700 | **informal** |
+| register | `informal` 1713 | **informal** |
 
 ---
 
@@ -119,15 +168,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (542)
+## 3. Open findings (464)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 11 |
 | 2 | Wrong content (says something other than the English) | 208 |
-| 3 | Degraded language (grammar, spelling, terminology) | 304 |
-| 4 | Cosmetic (typography, spacing) | 19 |
+| 3 | Degraded language (grammar, spelling, terminology) | 227 |
+| 4 | Cosmetic (typography, spacing) | 18 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -433,7 +482,7 @@ _Nothing reported._
     - Current: `Dê uma pausa para revisar e aceitar.`
     - Source: `<strong>Update</strong> We’ve introduced a { -brand-short-name } <a data-l10n-name="terms-of-use-link">Terms of Use</a> and updated our <a data-l10n-name="privacy-notice-link">Privacy Notice</a>. Please take a moment to…`
     - Suggest: `Reserve um momento para revisar e aceitar.`
-- _…and 145 more; see `state/` for the full list._
+- _…and 146 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -677,145 +726,6 @@ _Nothing reported._
 
 ### D. Terminology, register & consistency
 
-- `about-logins-list-item-breach-icon` — `browser/browser/aboutLogins.ftl` — "Site vazado" (about-logins-list-item-breach-icon.title) reads as though the site leaked → Site com vazamento de dados (matching about-logins-list-section-breach)
-    - Source: `title: Breached website`
-    - Suggest: `Site com vazamento de dados`
-- `about-logins-list-section-breach` — `browser/browser/aboutLogins.ftl` — "Site vazado" (about-logins-list-item-breach-icon.title) reads as though the site leaked → Site com vazamento de dados (matching about-logins-list-section-breach)
-    - Source: `Breached websites`
-    - Suggest: `Site com vazamento de dados`
-- `login-item-timeline-action-created` — `browser/browser/aboutLogins.ftl` — the three timeline labels are parallel participles (Atualizada, Usada) except this one: Criação → Criada
-    - Current: `Criação`
-    - Source: `Created`
-    - Suggest: `Criada`
-- `about-private-browsing-search-placeholder` — `browser/browser/aboutPrivateBrowsing.ftl` — "Search the web": Pesquisar na web vs Pesquisar na internet — adjacent strings about-private-browsing-search-placeholder/-search-btn.title and newtab-search-box-input/newtab-search-box-text
-    - Current: `Pesquisar na web`
-    - Source: `Search the web`
-    - Suggest: `Pesquisar na internet`
-- `restart-required-single-instance-question` — `browser/browser/aboutRestartRequired.ftl` — English word "profiles" left untranslated where the locale uses "perfis".
-    - Current: `Não uso vários profiles ou instâncias.`
-    - Source: `I don’t use multiple profiles or instances. Why is this happening?`
-    - Suggest: `Não uso vários perfis ou instâncias.`
-    - en-US "profiles" is rendered "perfis" in the neighboring strings (restart-required-multiple-instances-question/answer); leaving "profiles" is inconsistent English.
-- `crashed-request-auto-submit-title` — `browser/browser/aboutTabCrashed.ftl` — "Report"/"Relatar": crashed-request-auto-submit-title uses Informar; the rest of aboutTabCrashed.ftl uses Relatar
-    - Source: `Report background tabs`
-    - Suggest: `Informar`
-- `addon-install-domain-blocked-by-policy` — `browser/browser/addonNotifications.ftl` — "software": xpinstall-prompt, xpinstall-disabled-locked, xpinstall-disabled, xpinstall-disabled-by-policy, addon-domain-blocked-by-policy, addon-install-domain-blocked-by-policy render it as um programa / software / programas
-    - Source: `Your organization prevented this site from asking you to install software on your computer.`
-- `xpinstall-disabled` — `browser/browser/addonNotifications.ftl` — "software": xpinstall-prompt, xpinstall-disabled-locked, xpinstall-disabled, xpinstall-disabled-by-policy, addon-domain-blocked-by-policy, addon-install-domain-blocked-by-policy render it as um programa / software / programas
-    - Source: `Software installation is currently disabled. Click Enable and try again.`
-- `xpinstall-disabled-by-policy` — `browser/browser/addonNotifications.ftl` — "software": xpinstall-prompt, xpinstall-disabled-locked, xpinstall-disabled, xpinstall-disabled-by-policy, addon-domain-blocked-by-policy, addon-install-domain-blocked-by-policy render it as um programa / software / programas
-    - Source: `Software installation has been disabled by your organization.`
-- `xpinstall-prompt` — `browser/browser/addonNotifications.ftl` — "software": xpinstall-prompt, xpinstall-disabled-locked, xpinstall-disabled, xpinstall-disabled-by-policy, addon-domain-blocked-by-policy, addon-install-domain-blocked-by-policy render it as um programa / software / programas
-    - Source: `{ -brand-short-name } prevented this site from asking you to install software on your computer.`
-- `aiwindow-feedback-include-page-content` — `browser/browser/aiWindow.ftl` — "chat": aiwindow-feedback-include-page-content leaves chat in English; the file uses conversa
-    - Source: `Share the pages referenced in this chat`
-    - Suggest: `chat`
-- `smartwindow-tasks-panel-create-at-limit` — `browser/browser/aiWindow.ftl` — "Pause" is rendered as "Interrompa" (stop), inconsistent with "pausada" used for the same action elsewhere in the feature.
-    - Current: `Interrompa ou exclua uma`
-    - Source: `(value): Create Task title: You’ve reached the limit of active tasks. Pause or delete one to add another.`
-    - Suggest: `Pause ou exclua uma`
-    - The comment states paused tasks don't count toward the limit; the rest of the feature uses "pausar/pausada" and "Retomar", so "Interrompa" misleads users about which action frees a slot.
-- `profiler-button-dropmarker` — `browser/browser/appmenu.ftl` — profiler-button-dropmarker (.label, .tooltiptext) — painel do profiler → painel do Analisador (as in profiler-popup-button-)
-    - Current: `painel do profiler`
-    - Source: `label: Open the profiler panel tooltiptext: Open the profiler panel`
-    - Suggest: `painel do Analisador`
-- `settings-data-backup-toggle-on2` — `browser/browser/backupSettings.ftl` — "backup": backup on the toggles (settings-data-backup-toggle-on2) vs cópia de segurança in the modals (turn-on-scheduled-backups-header, -confirm-button, -encryption-label, enable-backup-encryption-header) and windows-10-eos-global-infobar-primary-button
-    - Current: `backup`
-    - Source: `label: Turn on backup`
-- `identity-etsi` — `browser/browser/browser.ftl` — Regulamento (EU) 2024/1183 → Regulamento (UE) 2024/1183 (União Europeia)
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-- `urlbar-placeholder-search-mode-other-bookmarks` — `browser/browser/browser.ftl` — "search terms": urlbar-placeholder-search-mode-other-bookmarks (.placeholder) uses busca, its four siblings use pesquisa
-    - Source: `aria-label: Search bookmarks placeholder: Enter search terms`
-    - Suggest: `.placeholder`
-- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — customkeys-conflict-unusable-title, -body — chave (= key/password) for a keyboard key → tecla (customkeys-conflict-confirm-body is correct)
-    - Current: `chave`
-    - Source: `Key cannot be used`
-    - Suggest: `tecla`
-- `customkeys-dev-profiler-capture` — `browser/browser/customkeys.ftl` — um profile de desempenho → um perfil de desempenho; customkeys-dev-debugger — Debugger de JavaScript → Depurador de JavaScript
-    - Current: `um profile de desempenho`
-    - Source: `Capture a Performance Profile`
-    - Suggest: `um perfil de desempenho`
-- `bookmark-overlay-keyword-2` — `browser/browser/editBookmarkOverlay.ftl` — bookmark-overlay-keyword-2 (.value) — the field is labelled Atalho while its own caption calls it "palavra-chave" → Palavra-chave
-    - Current: `Atalho`
-    - Source: `accesskey: K value: Keyword`
-- `sidebar-customization-callout-1-subtitle` — `browser/browser/featureCallout.ftl` — "AI chatbot": robô de conversa (genai-onboarding-description, sidebar-customization-callout-1-subtitle) vs chatbot de inteligência artificial everywhere else — including the next sentence of genai-onboarding-description itself
-    - Current: `robô de conversa`
-    - Source: `The { -brand-product-name } sidebar gives you quick access to your browsing history, tabs from other devices, and an AI chatbot — all without leaving your main view.`
-- `firefoxview-syncedtabs-adddevice-primarybutton` — `browser/browser/firefoxView.ftl` — para celular → para dispositivos móveis (as in the two sibling promos)
-    - Current: `para celular`
-    - Source: `Try { -brand-product-name } for mobile`
-    - Suggest: `para dispositivos móveis`
-- `genai-chatbot-summarize-footer-generic-subtitle` — `browser/browser/genai.ftl` — "sidebar": genai-chatbot-summarize-footer-generic-subtitle uses barra lateral; every other string uses painel lateral
-    - Source: `Add an AI chatbot to the { -brand-short-name } sidebar to quickly summarize pages.`
-    - Suggest: `barra lateral`
-- `genai-input-ask-provider` — `browser/browser/genai.ftl` — "Ask { $provider }": Consultar (genai-menu-ask-provider, genai-input-ask-provider, genai-shortcut-button) vs Perguntar ao (genai-menu-ask-provider-2)
-    - Current: `Consultar`
-    - Source: `placeholder: Ask { $provider }…`
-- `genai-shortcut-button` — `browser/browser/genai.ftl` — "Ask { $provider }": Consultar (genai-menu-ask-provider, genai-input-ask-provider, genai-shortcut-button) vs Perguntar ao (genai-menu-ask-provider-2)
-    - Current: `Consultar`
-    - Source: `aria-label: Ask { $provider }`
-- `july-jam-body` — `browser/browser/newtab/asrouter.ftl` — july-jam-body (asrouter.ftl) and mr2022-onboarding-get-started-primary-subtitle (onboarding.ftl) address the user as vocês (plural) while the rest of the tree uses singular você
-    - Source: `Every month, { -brand-short-name } blocks an average of 3,000+ trackers per user, giving you safe, speedy access to the good internet.`
-- `windows-10-eos-sync-callout-privacy-screen-1-title` — `browser/browser/newtab/asrouter.ftl` — bloqueia mineração de criptomoedas → bloqueia mineradores de criptomoedas (cryptominers are agents; preferences.ftl uses "mineradores de criptomoedas")
-    - Current: `bloqueia mineração de criptomoedas`
-    - Source: `{ -brand-product-name } blocks cryptominers, social media trackers, and fingerprinters.`
-    - Suggest: `bloqueia mineradores de criptomoedas`
-- `newtab-search-box-input` — `browser/browser/newtab/newtab.ftl` — "Search the web": Pesquisar na web vs Pesquisar na internet — adjacent strings about-private-browsing-search-placeholder/-search-btn.title and newtab-search-box-input/newtab-search-box-text
-    - Current: `Pesquisar na web`
-    - Source: `aria-label: Search the web placeholder: Search the web`
-    - Suggest: `Pesquisar na internet`
-- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — `desktop-to-mobile-subtitle` quotes “Sincronizar com dispositivos móveis” but the string it names, `sync-to-mobile-button-label`, reads “Sincronização com dispositivos móveis”
-    - Current: `Capture o código QR para instalar o { -brand-product-name } para dispositivos móveis. Após instalar, selecione “Sincronizar com dispositivos móveis” para acessar suas senhas, favoritos e muito mais em qualquer lugar.`
-    - Source: `Scan the QR code to download { -brand-product-name } for mobile. Once installed, select “Sync to mobile” to access your passwords, bookmarks, and more on the go.`
-    - Suggest: `Sincronização com dispositivos móveis`
-    - In the source this string quotes “Sync to mobile”, which is exactly the value of `sync-to-mobile-button-label` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `mr2022-onboarding-get-started-primary-subtitle` — `browser/browser/newtab/onboarding.ftl` — july-jam-body (asrouter.ftl) and mr2022-onboarding-get-started-primary-subtitle (onboarding.ftl) address the user as vocês (plural) while the rest of the tree uses singular você
-    - Source: `Our latest version is built around you, making it easier than ever to zip around the web. It’s packed with features we think you’ll adore.`
-- `onboarding-live-language-skip-button-label` — `browser/browser/newtab/onboarding.ftl` — Ignorar → Pular (used by the three other "Skip" strings)
-    - Current: `Ignorar`
-    - Source: `Skip`
-    - Suggest: `Pular`
-- `onboarding-refresh-gratitude-subtitle` — `browser/browser/newtab/onboarding.ftl` — o único principal navegador → o único grande navegador (as in welcome-back-spotlight-subtitle)
-    - Current: `o único principal navegador`
-    - Source: `Thank you for using { -brand-short-name }, the only major browser backed by a non-profit. With your support, we’re working to make the internet safer and more accessible for everyone.`
-    - Suggest: `o único grande navegador`
-- `sync-to-mobile-button-label` — `browser/browser/newtab/onboarding.ftl` — sync-to-mobile-button-label vs desktop-to-mobile-subtitle — the subtitle tells the user to select "Sincronizar com dispositivos móveis" but the button reads "Sincronização com dispositivos móveis"
-    - Source: `Sync to mobile`
-- `security-view-identity-verifier` — `browser/browser/pageInfo.ftl` — "Verified by": Homologado por: (security-view-identity-verifier.value, pageInfo.ftl) vs Verificado por: (identity-verifier-label, browser.ftl)
-    - Current: `Homologado por:`
-    - Source: `value: Verified by:`
-- `places-sortby-name` — `browser/browser/places.ftl` — "Sort by name": Ordenar pelo nome (places-sortby-name) vs Ordenar por nome (places-view-sortby-name)
-    - Current: `Ordenar pelo nome`
-    - Source: `accesskey: r label: Sort By Name`
-- `appearance-browser-icon-unlocked` — `browser/browser/preferences/browserIcon.ftl` — appearance-browser-icon-unlocked (.message) — "bonus icons" is ícones de bônus here but ícones extras de raposas in appearance-browser-icon-requirement
-    - Source: `message: You unlocked all of the bonus icons!`
-    - Suggest: `.message`
-- `containers-dialog` — `browser/browser/preferences/containers.ftl` — containers-dialog (.buttonlabelaccept) — "Done" is Concluído here and Pronto in containers-panel-create-button
-    - Source: `buttonaccesskeyaccept: D buttonlabelaccept: Done`
-    - Suggest: `.buttonlabelaccept`
-- `autofill-address-prefecture` — `browser/browser/preferences/formAutofill.ftl` — Província collides with autofill-address-province → Prefeitura for the Japanese prefecture field
-    - Source: `Prefecture`
-    - Suggest: `Prefeitura`
-- `browser-languages-error` — `browser/browser/preferences/languages.ftl` — browser-languages-error and browser-language-install-error (.message) — à Internet capitalized; the rest of the tree uses lowercase internet
-    - Source: `{ -brand-short-name } can’t update your languages right now. Check that you are connected to the internet or try again.`
-- `languages-customize-select-language` — `browser/browser/preferences/languages.ftl` — languages-customize-select-language (.placeholder) — um idioma a adicionar vs um idioma para adicionar in browser-languages-select-language
-    - Source: `placeholder: Select a language to add…`
-    - Suggest: `.placeholder`
-- `permissions-disable-etp` — `browser/browser/preferences/permissions.ftl` — certmgr-add-exception (Adicionar exceção…) vs permissions-disable-etp (Adicionar exceção)
-    - Source: `accesskey: E label: Add Exception`
-    - Suggest: `Adicionar exceção…`
-- `applications-use-os-default` — `browser/browser/preferences/preferences.ftl` — applications-use-os-default (.label, all three PLATFORM variants) — aplicação appears only here; the whole scope uses aplicativo. Same pt-PT term in safeb-blocked-harmful-page-error-desc-override/-no-override and policy-AppAutoUpdate/policy-RequestedLocales
-    - Source: `label: {$sel_1 ->} [macos] Use macOS default application [windows] Use Windows default application [other] Use system default application`
-    - Suggest: `.label`
-- `browser-language-install-error` — `browser/browser/preferences/preferences.ftl` — browser-languages-error and browser-language-install-error (.message) — à Internet capitalized; the rest of the tree uses lowercase internet
-    - Source: `message: { -brand-short-name } can’t update your languages right now. Check that you are connected to the internet or try again.`
-- `forms-primary-pw-fips-title` — `browser/browser/preferences/preferences.ftl` — forms-primary-pw-fips-title (O FIPS exige) vs pp-change2empty-in-fips-mode (O modo FIPS exige)
-    - Source: `You are currently in FIPS mode. FIPS requires a non-empty Primary Password.`
-    - Suggest: `O FIPS exige`
-- `preferences-ai-controls-block-confirmation-description` — `browser/browser/preferences/preferences.ftl` — melhorias → aprimoramentos de inteligência artificial (as in the rest of the section)
-    - Current: `melhorias`
-    - Source: `You won’t see new or current AI enhancements in { -brand-short-name }, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.`
-    - Suggest: `aprimoramentos de inteligência artificial`
 - `preferences-etp-level-warning-message` — `browser/browser/preferences/preferences.ftl` — `preferences-etp-level-warning-message` quotes “Corrigir problemas em sites” but the string it names, `trustpanel-fix-site-issue-button`, reads “Corrigir problema do site”
     - Current: `heading: Atenção! Alguns sites podem não funcionar como esperado. message: Alguns sites incorporam rastreadores em seus recursos ou conteúdo. Quando o { -brand-short-name } os bloqueia, um site pode não funcionar corret…`
     - Source: `heading: Heads up! Some sites may not work as expected. message: Some sites build trackers into their features or content. When { -brand-short-name } blocks them, the site looks broken. Try using “Fix site issue” or tur…`
@@ -831,30 +741,14 @@ _Nothing reported._
     - Source: `description: Invite someone to choose the browser that puts privacy first. label: Share { -brand-product-name }`
     - Suggest: `label: Compartilhar o { -brand-product-name }`
     - The identical en-US label "Share { -brand-product-name }" with the same developer comment is translated "Compartilhar o { -brand-product-name }" in appmenu.ftl and menubar.ftl; using a different verb in preferences makes the same feature inconsistently named across surfaces.
-- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — search-suggestions-cant-show, search-suggestions-cant-show-2 (.message) — barra de endereço (singular); ~20 other strings use barra de endereços
-    - Source: `message: Search suggestions will not be shown in location bar results because you have configured { -brand-short-name } to never remember history.`
-- `settings-translations-subpage-download-progress` — `browser/browser/preferences/preferences.ftl` — Transferência em andamento… → Download em andamento… (the file uses "Download"/"Baixar" throughout)
-    - Current: `Transferência em andamento…`
-    - Source: `Download in progress…`
-    - Suggest: `Download em andamento…`
 - `edit-profile-page-avatar-header-2` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
     - Source: `label: Avatar`
-- `folder-avatar-tooltip` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
-    - Source: `tooltiptext: Apply folder avatar`
-- `palette-avatar-tooltip` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
-    - Source: `tooltiptext: Apply palette avatar`
-- `picture-avatar` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
-    - Source: `Picture`
 - `picture-avatar-tooltip` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
     - Source: `tooltiptext: Apply picture avatar`
 - `sparkle-single-avatar` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
     - Source: `Sparkle`
-- `sparkle-single-avatar-tooltip` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
-    - Source: `tooltiptext: Apply sparkle avatar`
 - `video-game-controller-avatar` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
     - Source: `Video game controller`
-- `video-game-controller-avatar-tooltip` — `browser/browser/profiles.ftl` — profiles.ftl avatar labels — edit-profile-page-avatar-header-2 uses Símbolo where the file uses avatar; sparkle-single-avatar-tooltip says brilho while sparkle-single-avatar says Faísca; video-game-controller-avatar-tooltip says controle de videogame while video-game-controller-avatar says Controlador de videogame; picture-avatar-tooltip says de imagem while picture-avatar says Foto; folder-avata…
-    - Source: `tooltiptext: Apply video game controller avatar`
 - `report-broken-site-panel-send-more-info-button` — `browser/browser/reportBrokenSite.ftl` — Envie mais informações → Enviar mais informações (all other buttons in the file use the infinitive)
     - Current: `Envie mais informações`
     - Source: `label: Send more info`
@@ -862,31 +756,122 @@ _Nothing reported._
 - `reset-search-settings-message` — `browser/browser/search.ftl` — removed-search-engine-message/-message2 (vá em configurações) vs reset-search-settings-message (vá nas configurações)
     - Source: `Due to a technical issue, your default search engine has been changed back to { $newEngine }. To change the default search engine, go to settings.`
     - Suggest: `-message2`
-- _…and 56 more; see `state/` for the full list._
+- `sidebar-show-on-the-right` — `browser/browser/sidebar.ftl` — Painel no lado direito vs Mover o painel para a esquerda; en-US is a matched pair
+    - Current: `Painel no lado direito`
+    - Source: `label: Move sidebar to the right`
+    - Suggest: `Mover o painel para a esquerda`
+- `tab-context-reverse-split-view` — `browser/browser/tabbrowser.ftl` — "Reverse Tabs": Inverter abas (tab-context-reverse-split-view) vs Reverter abas (split-view-menuitem-reverse-tabs) — see §C, Inverter is correct
+    - Current: `Inverter abas`
+    - Source: `accesskey: r label: Reverse Tabs`
+- `unified-extensions-mb-blocklist-warning-single2` — `browser/browser/unifiedExtensions.ftl` — unified-extensions-mb-blocklist-warning-single2, -multiple2, -multiple (.message) — habilitar → ativar (as in the -single sibling and everywhere else)
+    - Current: `habilitar`
+    - Source: `heading: { $extensionName } disabled message: This extension is restricted and has been disabled. You can enable it in settings, but this may be risky.`
+    - Suggest: `ativar`
+- `protocolhandler-add-handler-message` — `browser/browser/webProtocolHandler.ftl` — The message says "aplicação", but its own button says "aplicativo" for the same word.
+    - Current: `como uma aplicação para links`
+    - Source: `Add “{ $host }” as an application for { $protocol } links?`
+    - Suggest: `como um aplicativo para links`
+    - The same en-US word "application" appears in the same dialog. The button uses "aplicativo", the usual pt-BR term.
+- `window-lock-private-description-windows` — `browser/browser/windowLock.ftl` — "Private pages" is rendered "páginas privadas" here, while the macOS version and the rest of the window-lock surface use "privativas".
+    - Current: `as páginas privadas`
+    - Source: `{ -brand-short-name } hides your private pages when your computer locks.`
+    - Suggest: `as páginas privativas`
+    - Firefox in pt-BR uses "privativa" for private browsing (janelas privativas). The sibling macOS string has "páginas privativas", so this one is inconsistent.
+- `about-debugging-message-warning-icon` — `devtools/client/aboutdebugging.ftl` — "Warning": Ícone de alerta (about-debugging-message-warning-icon.alt) vs aviso everywhere else (about-debugging-message-details-label-warning, icon-warning, accessibility-warning)
+    - Current: `Ícone de alerta`
+    - Source: `alt: Warning icon`
+- `session-history-target-unsupported` — `devtools/client/application.ftl` — "target": O target (session-history-target-unsupported) vs alvo (options-tool-not-supported-label, compatibility-target-browsers-header, aboutdebugging)
+    - Current: `O target`
+    - Source: `Target does not support showing session history diagrams`
+- `noDomMutationBreakpoints.notice` — `devtools/client/debugger.properties` — `noDomMutationBreakpoints.notice` quotes “Interromper em…” but the string it names, `watchpoints.submenu`, reads “Interromper ao…”
+    - Current: `Clique com o botão direito em um elemento no Inspetor e selecione “Interromper em…” para adicionar um breakpoint`
+    - Source: `Right click an element in the Inspector and select “Break on…” to add a breakpoint`
+    - Suggest: `Interromper ao…`
+    - In the source this string quotes “Break on…”, which is exactly the value of `watchpoints.submenu` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `perftools-presets-debug-description` — `devtools/client/perftools.ftl` — "Preset": Configuração prévia (perftools-presets-debug-description) vs Ajuste prévio (the other 8 perftools-presets--description)
+    - Current: `Configuração prévia`
+    - Source: `Preset for debugging in { -brand-shorter-name }. High overhead, do not use for performance work but use for focusing on understanding browser behavior.`
+- `storage-tree-labels-session-storage` — `devtools/client/storage.ftl` — "Session storage": Armazenagem de sessão (storage-tree-labels-session-storage) vs Armazenamento everywhere else in the file
+    - Current: `Armazenagem de sessão`
+    - Source: `Session Storage`
+- `css-compatibility-deprecated-experimental-message` — `devtools/client/tooltips.ftl` — "W3C standards": padrões W3C (css-compatibility-deprecated-experimental-message) vs normas W3C (the four sibling css-compatibility- strings)
+    - Current: `padrões W3C`
+    - Source: `<strong>{ $property }</strong> was an experimental property that is now deprecated by W3C standards. It is not supported in the following browsers:`
+- `webconsole-commands-start-tracing-to-debugger-sidebar` — `devtools/shared/webconsole-commands.ftl` — "Debugger" left in English while the same surface translates it as "depurador".
+    - Current: `painel lateral do debugger`
+    - Source: `Started tracing to Debugger Sidebar`
+    - Suggest: `painel lateral do depurador`
+    - The locale renders the Debugger tool as "depurador" (e.g. webconsole-evaluation-notification-no-original-variable-mapping: "no depurador", "painel de escopos do depurador"); leaving "debugger" here is inconsistent.
+- `MalformedIntegrityHash` — `dom/chrome/security/security.properties` — The keyword "integrity" was translated even though the developer comment says not to.
+    - Current: `no atributo de integridade`
+    - Source: `The script element has a malformed hash in its integrity attribute: “%1$S”. The correct format is “<hash algorithm>-<hash value>”.`
+    - Suggest: `no atributo integrity`
+    - The localization note says: Do not translate "script" or "integrity". It refers to the HTML attribute name.
+- `delete-user-cert-impact` — `security/manager/security/certificates/certManager.ftl` — delete-user-cert-impact (certManager.ftl) — missing object pronoun: não poderá mais usar para se identificar → não poderá mais usá-lo para se identificar
+    - Current: `não poderá mais usar para se identificar`
+    - Source: `If you delete one of your own certificates, you can no longer use it to identify yourself.`
+    - Suggest: `não poderá mais usá-lo para se identificar`
+- `details-notification-hard-blocked-other` — `toolkit/toolkit/about/aboutAddons.ftl` — details-notification-hard-blocked-other, details-notification-soft-blocked-other-disabled2, -other-enabled2, -other-disabled, -other-enabled — the -other variants exist because the add-on is not an extension (en-US "This add-on"), but they all say Esta extensão
+    - Source: `message: This add-on is blocked for violating Mozilla’s policies and has been disabled.`
+- `details-notification-soft-blocked-other-disabled2` — `toolkit/toolkit/about/aboutAddons.ftl` — details-notification-hard-blocked-other, details-notification-soft-blocked-other-disabled2, -other-enabled2, -other-disabled, -other-enabled — the -other variants exist because the add-on is not an extension (en-US "This add-on"), but they all say Esta extensão
+    - Source: `message: This add-on is restricted and has been disabled. You can enable it, but this may be risky.`
+- `mlmodel-link-preview` — `toolkit/toolkit/about/aboutAddons.ftl` — "uses this": usa isso (mlmodel-about-inference, mlmodel-link-preview, mlmodel-formfill-engine) vs usa isto (mlmodel-pdfjs, mlmodel-smart-tab-)
+    - Current: `usa isso`
+    - Source: `{ -brand-short-name } uses this to generate key points when you preview links`
+- `active-cache-name` — `toolkit/toolkit/about/aboutServiceWorkers.ftl` — "cache" gender: active-cache-name, waiting-cache-name (aboutServiceWorkers.ftl) treat it as feminine (da cache ativa); aboutSupport.ftl treats it as masculine throughout
+    - Source: `<strong>Active Cache Name:</strong> { $name }`
+- `waiting-cache-name` — `toolkit/toolkit/about/aboutServiceWorkers.ftl` — "cache" gender: active-cache-name, waiting-cache-name (aboutServiceWorkers.ftl) treat it as feminine (da cache ativa); aboutSupport.ftl treats it as masculine throughout
+    - Source: `<strong>Waiting Cache Name:</strong> { $name }`
+- `off-main-thread-paint-enabled` — `toolkit/toolkit/about/aboutSupport.ftl` — "Off Main Thread": fora do processo principal (off-main-thread-paint-enabled) vs fora do thread principal (off-main-thread-paint-worker-count) — it is a thread
+    - Current: `fora do processo principal`
+    - Source: `Off Main Thread Painting Enabled`
+- `about-webrtc-frames` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "frames": about-webrtc-frames keeps frame/frames; the file uses Quadros elsewhere
+    - Source: `{$frames ->} [one] { $frames } frame [other] { $frames } frames`
+- `about-webrtc-rtp-stats-heading` — `toolkit/toolkit/about/aboutWebrtc.ftl` — Estatística RTP (singular) vs Estatísticas ICE/Estatísticas da sessão
+    - Current: `Estatística RTP`
+    - Source: `RTP Stats`
+    - Suggest: `Estatísticas ICE`
+- `about-webrtc-sdp-set-timestamp` — `toolkit/toolkit/about/aboutWebrtc.ftl` — "Timestamp": about-webrtc-sdp-set-timestamp leaves it in English; the siblings use estampa de tempo
+    - Source: `Timestamp { $timestamp } (+ { $relative-timestamp } ms)`
+    - Suggest: `estampa de tempo`
+- `download-ui-confirm-leave-private-browsing-windows-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — "Tem certeza que" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que
+    - Source: `{$downloadsCount ->} [1] If you close all Private Browsing windows now, 1 download will be canceled. Are you sure you want to leave Private Browsing? [other] If you close all Private Browsing windows now, { $downloadsCo…`
+    - Suggest: `Tem certeza de que`
+- `download-ui-confirm-quit-cancel-downloads` — `toolkit/toolkit/downloads/downloadUI.ftl` — "Tem certeza que" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que
+    - Source: `{$downloadsCount ->} [1] If you exit now, 1 download will be canceled. Are you sure you want to exit? [other] If you exit now, { $downloadsCount } downloads will be canceled. Are you sure you want to exit?`
+    - Suggest: `Tem certeza de que`
+- `download-ui-file-executable-security-warning` — `toolkit/toolkit/downloads/downloadUI.ftl` — "Tem certeza que" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que
+    - Source: `“{ $executable }” is an executable file. Executable files may contain viruses or other malicious code that could harm your computer. Use caution when opening this file. Are you sure you want to launch “{ $executable }”?`
+    - Suggest: `Tem certeza de que`
+- `form-post-secure-to-insecure-warning-message` — `toolkit/toolkit/global/htmlForm.ftl` — "Tem certeza que" (queísmo) in form-post-secure-to-insecure-warning-message, formPostSecureToInsecureWarning.message, download-ui-confirm-quit-cancel-downloads, -cancel-downloads-mac, download-ui-confirm-leave-private-browsing-windows-cancel-downloads, download-ui-file-executable-security-warning → Tem certeza de que
+    - Source: `The information you have entered on this page will be sent over an insecure connection and could be read by a third party.  Are you sure you want to send this information?`
+    - Suggest: `Tem certeza de que`
+- `theme-picker-pine` — `toolkit/toolkit/global/theme-picker.ftl` — theme-picker-pine (.label) Pinho vs theme-picker-pine-aria-label Pinheiro — the dev comment says pine trees
+    - Source: `label: Pine`
+    - Suggest: `.label`
+- `pdfjs-document-properties-page-size-name-legal` — `toolkit/toolkit/pdfviewer/viewer.ftl` — "Legal" paper size: Jurídico (pdfjs-document-properties-page-size-name-legal) vs Legal (printui-paper-legal)
+    - Current: `Jurídico`
+    - Source: `Legal`
 
 ### E. Typography, punctuation & spacing
 
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — `widget-composer-tip-describe` uses straight double quotes
-    - Current: `Descreva o que ele deve fazer e mostrar, por exemplo "Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas".`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - The locale's quote convention is `curly-double` (842 occurrences).
-- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — The example prompt is quoted with straight double quotes instead of the locale's curly quotes.
-    - Current: `"Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas"`
-    - Source: `Describe what it should do and show, like “Track my reading, starting with Dracula. Show page progress and ratings.”`
-    - Suggest: `“Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas”`
-    - The pt-BR convention is curly double quotes, and the en-US source also uses curly quotes.
+- `preferences-ai-controls-custom-widgets-group` — `browser/browser/aiFeatures.ftl` — The group heading label starts with a lowercase letter.
+    - Current: `widgets personalizados`
+    - Source: `description: Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets. label: Custom widgets`
+    - Suggest: `Widgets personalizados`
+    - This is a heading label. Every other rendering of “Custom widgets” in this surface is capitalized as “Widgets personalizados”.
 - `webrtc-indicator-menuitem-sharing-browser-with` — `browser/browser/webrtcIndicator.ftl` — `webrtc-indicator-menuitem-sharing-browser-with` uses straight double quotes
     - Current: `Compartilhando uma aba com "{ $streamTitle }"`
     - Source: `label: Sharing a Tab with “{ $streamTitle }”`
-    - The locale's quote convention is `curly-double` (842 occurrences).
+    - The locale's quote convention is `curly-double` (848 occurrences).
 - `IneligibleResource` — `dom/chrome/security/security.properties` — `IneligibleResource` uses straight double quotes
     - Current: `"%1$S" não é elegível para verificações de integridade, pois não é ativado por CORS nem é same-origin.`
     - Source: `“%1$S” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.`
-    - The locale's quote convention is `curly-double` (842 occurrences).
+    - The locale's quote convention is `curly-double` (848 occurrences).
 - `UnsupportedHashAlg` — `dom/chrome/security/security.properties` — `UnsupportedHashAlg` uses straight double quotes
     - Current: `Algoritmo hash não suportado no atributo 'integrity': "%1$S"`
     - Source: `Unsupported hash algorithm in the integrity attribute: “%1$S”`
-    - The locale's quote convention is `curly-double` (842 occurrences).
+    - The locale's quote convention is `curly-double` (848 occurrences).
 - `csp-report-only-trusted-types-policy-violation` — `dom/dom/csp.ftl` — There is a double space between "Trusted Types" and "porque" in the displayed text.
     - Current: `Trusted Types  porque`
     - Source: `Content-Security-Policy: (Report-Only policy) The page’s settings would block creating a Trusted Types policy because it violates the following directive: “{ $directive }“`
@@ -934,29 +919,66 @@ _Nothing reported._
 
 ## 4. Appendix
 
-### Dismissed by hand (6)
+### Dismissed by hand (13)
 
 - `about-logins-import-report-added2` — `browser/browser/aboutLogins.ftl` — pontoon-rejected (2026-12-02): rejected in Pontoon without comment; likely reason (inferred): The lowercase looks deliberate: the finding says all three -2 variants use it, and the text follows the number like a continuation ("5 novas senhas adicionadas"), so the reviewer probably considered the original acceptable.
+- `customkeys-dev-profiler-capture` — `browser/browser/customkeys.ftl` — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+- `login-item-timeline-action-created` — `browser/browser/aboutLogins.ftl` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
 - `newtab-menu-dismiss` — `browser/browser/newtab/newtab.ftl` — newtab.ftl widget terms — "Dismiss": Dispensar (newtab-menu-dismiss) vs Descartar (4 other strings); "Unfollow": Parar de seguir (newtab-section-unfollow-button) vs Deixar de seguir (3 others); "feed": canal de notícias / canal de informações / feed; "break": Intervalo vs pausa in the timer strings; "teams": equipes (newtab-sports-widget-follow-teams-title) vs times everywhere else
 - `newtab-section-unfollow-button` — `browser/browser/newtab/newtab.ftl` — newtab.ftl widget terms — "Dismiss": Dispensar (newtab-menu-dismiss) vs Descartar (4 other strings); "Unfollow": Parar de seguir (newtab-section-unfollow-button) vs Deixar de seguir (3 others); "feed": canal de notícias / canal de informações / feed; "break": Intervalo vs pausa in the timer strings; "teams": equipes (newtab-sports-widget-follow-teams-title) vs times everywhere else
 - `newtab-sports-widget-follow-teams-title` — `browser/browser/newtab/newtab.ftl` — newtab.ftl widget terms — "Dismiss": Dispensar (newtab-menu-dismiss) vs Descartar (4 other strings); "Unfollow": Parar de seguir (newtab-section-unfollow-button) vs Deixar de seguir (3 others); "feed": canal de notícias / canal de informações / feed; "break": Intervalo vs pausa in the timer strings; "teams": equipes (newtab-sports-widget-follow-teams-title) vs times everywhere else
+- `onboarding-live-language-skip-button-label` — `browser/browser/newtab/onboarding.ftl` — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+- `onboarding-refresh-gratitude-subtitle` — `browser/browser/newtab/onboarding.ftl` — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+- `profiler-button-dropmarker` — `browser/browser/appmenu.ftl` — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+- `settings-translations-subpage-download-progress` — `browser/browser/preferences/preferences.ftl` — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
+- `sidebar-customization-callout-1-subtitle` — `browser/browser/featureCallout.ftl` — pontoon-rejected (2026-12-27): rejected in Pontoon without comment; reason unclear
 - `urlbar-dismissal-acknowledgment-weather` — `browser/browser/browser.ftl` — urlbar-dismissal-acknowledgment-weather, urlbar-trending-dismissal-acknowledgment, urlbar-result-dismissal-acknowledgment-market, urlbar-result-dismissal-acknowledgment-all — browser.ftl — postposed plural subject: Não irá mais aparecer sugestões → Não irão mais aparecer sugestões; Não aparecerá mais pesquisas populares → Não aparecerão
 - `urlbar-result-dismissal-acknowledgment-market` — `browser/browser/browser.ftl` — urlbar-dismissal-acknowledgment-weather, urlbar-trending-dismissal-acknowledgment, urlbar-result-dismissal-acknowledgment-market, urlbar-result-dismissal-acknowledgment-all — browser.ftl — postposed plural subject: Não irá mais aparecer sugestões → Não irão mais aparecer sugestões; Não aparecerá mais pesquisas populares → Não aparecerão
 
 _One line each in `locales/pt-BR/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (10)
+### Closed by the fixer (63)
 
+- `SEC_ERROR_INVALID_POLICY_MAPPING` — `security/manager/chrome/pipnss/nsserrors.properties` — auto-suggest (2026-12-23, string a19e4f77): unreliable finding: This finding is about the CSP policy/directive clash, but this is a certificate error string, and the suggested 'CSPRO' doesn't apply here.
+- `SEC_ERROR_POLICY_VALIDATION_FAILED` — `security/manager/chrome/pipnss/nsserrors.properties` — auto-suggest (2026-12-23, string 8a682856): unreliable finding: This finding is about the CSP policy/directive clash, but this is a certificate validation string, and the suggested 'CSPRO' doesn't apply here.
+- `about-logging-delete-profile-confirm-title` — `toolkit/toolkit/about/aboutLogging.ftl` — auto-suggest (2026-12-23, string b774c0a3): unreliable finding: "perfil" is a plausible translation for a performance profile and the claimed contrasting usage cannot be confirmed from what is shown.
+- `about-logging-view-uploaded-profile` — `toolkit/toolkit/about/aboutLogging.ftl` — auto-suggest (2026-12-23, string 70dfa3c7): unreliable finding: "perfil" is a valid Portuguese rendering of profile and the claimed in-file usage of an English "profile" cannot be verified; leaving English in a label is not clearly better.
+- `about-logins-list-section-breach` — `browser/browser/aboutLogins.ftl` — auto-suggest (2026-12-23, string 4d9ffa9e): This string already uses "Sites com vazamento de dados", the wording the finding proposes as the reference.
+- `about-private-browsing-search-placeholder` — `browser/browser/aboutPrivateBrowsing.ftl` — auto-suggest (2026-12-23, string 9787f00b): unreliable finding: "Pesquisar na web" is a correct, common rendering; choosing web vs internet is stylistic.
 - `about-telemetry-current-data-sidebar` — `toolkit/toolkit/about/aboutTelemetry.ftl` — auto-suggest (2026-11-30, string aa010387): The en-US source "current data" is lowercase as well.
+- `add-module-failure` — `security/manager/security/certificates/deviceManager.ftl` — auto-suggest (2026-12-23, string 4fb3f410): unreliable finding: Leaving out the article before 'módulo' is acceptable for a short error message and matches the source, so adding it would only be a style choice.
+- `addon-detail-homepage-label` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string d73e14e1): unreliable finding: "Página web" is a plausible rendering of "Homepage"; aligning with "Site" elsewhere is a consistency preference, not a confirmed error.
+- `addon-detail-rating-label` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string 3ad17e9f): unreliable finding: The finding lists strings without stating an inconsistency; "Classificação" for Rating is a standard, correct term.
+- `addon-detail-reviews-link` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string e86c2793): unreliable finding: The finding names no specific defect; "avaliação/avaliações" correctly translates review(s).
+- `addon-install-domain-blocked-by-policy` — `browser/browser/addonNotifications.ftl` — auto-suggest (2026-12-23, string 7d4b7f80): unreliable finding: No target term is proposed; "um programa" is a correct rendering of "software" here.
+- `aiwindow-feedback-include-page-content` — `browser/browser/aiWindow.ftl` — auto-suggest (2026-12-23, string b82d3e8d): unreliable finding: "chat" is a common, accepted loanword in Brazilian Portuguese, and the finding names no specific strings in the file that use "conversa" for it.
+- `appearance-browser-icon-unlocked` — `browser/browser/preferences/browserIcon.ftl` — auto-suggest (2026-12-23, string 47d3fc2b): unreliable finding: "ícones de bônus" is a correct rendering of "bonus icons"; aligning with a differently worded string is stylistic.
+- `autofill-address-prefecture` — `browser/browser/preferences/formAutofill.ftl` — auto-suggest (2026-12-23, string daaac3d9): unreliable finding: "Província" is a common Portuguese rendering of Japanese prefectures, and the two fields are not shown together, so the collision is not clearly a defect.
 - `autofill-category-organization` — `toolkit/toolkit/formautofill/formAutofill.ftl` — auto-suggest (2026-11-30, string ca2acf21): The en-US source "organization" is lowercase as well.
+- `bookmark-overlay-keyword-2` — `browser/browser/editBookmarkOverlay.ftl` — auto-suggest (2026-12-23, string 7536eb98): unreliable finding: "Atalho" may be a deliberate term for bookmark keywords, and its access key "A" was chosen to match it, so the change is a terminology choice, not a confirmed error.
+- `cert-error-trust-self-signed` — `toolkit/toolkit/neterror/certError.ftl` — auto-suggest (2026-12-23, string 7a1ce32c): unreliable finding: "não é confiável" correctly renders "is not trusted"; adding "considerado" is a stylistic preference.
+- `certmgr-add-exception` — `security/manager/security/certificates/certManager.ftl` — auto-suggest (2026-12-23, string 71e533fc): The en-US source 'Add Exception…' ends with an ellipsis, so the translation is correct to keep it.
+- `containers-dialog` — `browser/browser/preferences/containers.ftl` — auto-suggest (2026-12-23, string c66937b3): unreliable finding: "Concluído" is a standard and correct rendering of a dialog "Done" button; the other string is a different context.
+- `crashed-request-auto-submit-title` — `browser/browser/aboutTabCrashed.ftl` — auto-suggest (2026-12-23, string 047a69d9): unreliable finding: "Informar" is a correct rendering of "Report" and the finding's own suggestion matches the current text, so the claimed inconsistency cannot be confirmed.
 - `crashreporter-error-no-home-dir` — `toolkit/crashreporter/crashreporter.ftl` — auto-suggest (2026-11-30, string 1c1c4f60): unreliable finding: The finding's text is a truncated list of unrelated string IDs and names no identifiable defect in this translation.
+- `del-module-error` — `security/manager/security/certificates/deviceManager.ftl` — auto-suggest (2026-12-23, string 4515c22a): unreliable finding: Leaving out the article before 'módulo' is acceptable for a short error message and matches the source, so adding it would only be a style choice.
+- `detail-rating` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string e3211bd7): unreliable finding: The finding names no specific defect; "Classificação" is a correct translation of Rating.
+- `download-cert-message-desc` — `security/manager/security/pippki/pippki.ftl` — auto-suggest (2026-12-23, string 6ef509be): unreliable finding: This finding is about the CSP policy/directive clash, but this string is about a CA policy, and the suggested 'CSPRO' doesn't apply here.
+- `firefoxview-syncedtabs-adddevice-primarybutton` — `browser/browser/firefoxView.ftl` — auto-suggest (2026-12-23, string 7409ad7e): unreliable finding: "para celular" is a natural, correct pt-BR rendering of "for mobile"; aligning with sibling promos is a stylistic preference.
+- `folder-avatar-tooltip` — `browser/browser/profiles.ftl` — auto-suggest (2026-12-23, string 87a4e8e7): unreliable finding: "Usar avatar da pasta" is consistent with the other tooltips; no specific defect is shown for this string.
+- `forms-primary-pw-fips-title` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-12-23, string 15a9095a): The en-US source says "FIPS requires", which "O FIPS exige" renders faithfully.
+- `genai-input-ask-provider` — `browser/browser/genai.ftl` — auto-suggest (2026-12-23, string 6d78a5d4): "Consultar" is the majority rendering (used in three strings); the outlier is genai-menu-ask-provider-2, not this string.
+- `genai-shortcut-button` — `browser/browser/genai.ftl` — auto-suggest (2026-12-23, string 8e01dd00): "Consultar" is the majority rendering (used in three strings); the outlier is genai-menu-ask-provider-2, not this string.
 - `inactive-css-resize` — `devtools/client/tooltips.ftl` — auto-suggest (2026-11-30, string 6ce6a9cd): unreliable finding: The finding quotes nothing and gives no rationale; its summary lists unrelated strings, so no defect can be confirmed.
+- `languages-customize-select-language` — `browser/browser/preferences/languages.ftl` — auto-suggest (2026-12-23, string d19655ad): unreliable finding: "um idioma a adicionar" is grammatical pt-BR; preferring "para adicionar" is stylistic.
 - `migration-list-payment-methods-label` — `browser/browser/migrationWizard.ftl` — auto-suggest (2026-11-30, string f9e67926): The en-US source 'payment methods' is lowercase too, so the lowercase translation matches it.
+- `mlmodel-about-inference` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string 4152eaf1): unreliable finding: "usa isso" and "usa isto" are both acceptable in pt-BR; choosing one is stylistic.
+- `mlmodel-formfill-engine` — `toolkit/toolkit/about/aboutAddons.ftl` — auto-suggest (2026-12-23, string b396c819): unreliable finding: "usa isso" and "usa isto" are both acceptable in pt-BR; choosing one is stylistic.
+- `newtab-search-box-input` — `browser/browser/newtab/newtab.ftl` — auto-suggest (2026-12-23, string 934fb01b): unreliable finding: "Pesquisar na web" faithfully renders "Search the web"; choosing "internet" instead is a stylistic preference.
+- `palette-avatar-tooltip` — `browser/browser/profiles.ftl` — auto-suggest (2026-12-23, string b1aba0af): unreliable finding: "Usar avatar da paleta" is consistent with the other tooltips; no specific defect is shown for this string.
 - `pdfjs-editor-alt-text-mark-decorative-description` — `toolkit/toolkit/pdfviewer/viewer.ftl` — auto-suggest (2026-11-30, string c90c1151): unreliable finding: Apostrophe usage in pt-BR is split (138 typographic vs 106 straight), so the straight apostrophe is not a confirmed defect.
-- `quickactions-cmd-private` — `browser/browser/browser.ftl` — auto-suggest (2026-11-30, string 8d20ae1e): en-US "private browsing" is lowercase too; quick-action commands are intentionally lowercase.
-- `tabbrowser-tab-label-tab-split-view-right` — `browser/browser/tabbrowser.ftl` — auto-suggest (2026-11-30, string 97711b6d): unreliable finding: The source capitalizes 'Split view right' and the sibling string can't be checked, so the claimed inconsistency can't be confirmed.
-- `toolbox-always-on-top-enabled2` — `devtools/client/toolbox.ftl` — auto-suggest (2026-11-30, string c9a09c81): unreliable finding: The finding quotes nothing and gives no rationale; its summary lists unrelated strings, so no defect can be confirmed.
-- `update-setting-write-failure-message2` — `browser/browser/preferences/preferences.ftl` — auto-suggest (2026-11-30, string 2d6f8553): unreliable finding: The finding gives no defect description, and the quoting of 'Users' cannot be confirmed as wrong because the locale's apostrophe usage is mixed.
+- `pdfjs-free-text2` — `toolkit/toolkit/pdfviewer/viewer.ftl` — auto-suggest (2026-12-23, string f8630a7e): unreliable finding: Default editor content and a dialog placeholder are different contexts, and both the imperative and the infinitive are natural here.
+- `pdfjs-scroll-page-button` — `toolkit/toolkit/pdfviewer/viewer.ftl` — auto-suggest (2026-12-23, string 9f531c91): unreliable finding: "Rolagem" is the standard pt-BR term and the suggestion matches the current text; any inconsistency is in the other strings.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pt-BR/dismissed.txt` brings the finding back now._
 
@@ -973,8 +995,29 @@ _No suppression rules have matched._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (218)
+### Fixed to date (239)
 
+- `about-logins-list-item-breach-icon` — `browser/browser/aboutLogins.ftl` — fixed 2026-12-28
+- `restart-required-single-instance-question` — `browser/browser/aboutRestartRequired.ftl` — fixed 2026-12-28
+- `smartwindow-tasks-panel-create-at-limit` — `browser/browser/aiWindow.ftl` — fixed 2026-12-28
+- `identity-etsi` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `urlbar-placeholder-search-mode-other-bookmarks` — `browser/browser/browser.ftl` — fixed 2026-12-28
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `widget-composer-tip-describe` — `browser/browser/customWidgets.ftl` — fixed 2026-12-28
+- `customkeys-conflict-unusable-title` — `browser/browser/customkeys.ftl` — fixed 2026-12-28
+- `genai-chatbot-summarize-footer-generic-subtitle` — `browser/browser/genai.ftl` — fixed 2026-12-28
+- `july-jam-body` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `windows-10-eos-sync-callout-privacy-screen-1-title` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-28
+- `desktop-to-mobile-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `mr2022-onboarding-get-started-primary-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `mr2022-onboarding-get-started-primary-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `sync-to-mobile-button-label` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-28
+- `security-view-identity-verifier` — `browser/browser/pageInfo.ftl` — fixed 2026-12-28
+- `browser-languages-error` — `browser/browser/preferences/languages.ftl` — fixed 2026-12-28
+- `applications-use-os-default` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `browser-language-install-error` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `preferences-ai-controls-block-confirmation-description` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
+- `search-suggestions-cant-show-2` — `browser/browser/preferences/preferences.ftl` — fixed 2026-12-28
 - `appmenu-tab-hide-controlled` — `browser/browser/appMenuNotifications.ftl` — fixed 2026-12-21
 - `restore-page-problem-desc` — `browser/browser/aboutSessionRestore.ftl` — fixed 2026-12-07
 - `crashed-multiple-offer-help-message` — `browser/browser/aboutTabCrashed.ftl` — fixed 2026-12-07
@@ -994,24 +1037,3 @@ _A finding is withdrawn when a check stops raising it while the string itself ne
 - `ipprotection-connection-status-blocked-error-title-1` — `browser/browser/ipProtection.ftl` — fixed 2026-12-07
 - `ipprotection-feature-introduction-link-text-captive-portal-1` — `browser/browser/ipProtection.ftl` — fixed 2026-12-07
 - `ipprotection-site-settings-callout-subtitle` — `browser/browser/ipProtection.ftl` — fixed 2026-12-07
-- `menu-application-hide-other` — `browser/browser/menubar.ftl` — fixed 2026-12-07
-- `windows-10-eos-callout-addons-title` — `browser/browser/newtab/asrouter.ftl` — fixed 2026-12-07
-- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
-- `newtab-discovery-empty-section-topstories-loading` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
-- `newtab-report-ads-reason-seen-it-too-many-times` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
-- `newtab-shortcuts-highlight-title` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
-- `newtab-wallpaper-sky-with-pink-clouds` — `browser/browser/newtab/newtab.ftl` — fixed 2026-12-07
-- `smartwindow-sidebar-auto-open-callout-accepted-subtitle` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-07
-- `tab-groups-onboarding-feature-callout-title` — `browser/browser/newtab/onboarding.ftl` — fixed 2026-12-07
-- `page-info-frame` — `browser/browser/pageInfo.ftl` — fixed 2026-12-07
-- `page-info-page` — `browser/browser/pageInfo.ftl` — fixed 2026-12-07
-- `policy-DisableForgetButton` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-DisableProfileRefresh` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-DisableProfileRefresh2` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-Extensions` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-GenerativeAI` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-HardwareAcceleration` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `policy-OfferToSaveLogins` — `browser/browser/policies/policies-descriptions.ftl` — fixed 2026-12-07
-- `connection-proxy-noproxy-localhost-desc-2` — `browser/browser/preferences/connection.ftl` — fixed 2026-12-07
