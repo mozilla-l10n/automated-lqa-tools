@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
-| **Previous run** | 2026-12-21 @ `27d4dfb55b9f` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5623319ed391` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5623319ed391` |
+| **Previous run** | 2026-12-22 @ `5fec1622fdf1` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 4 of 2,351 |
+| **Strings reviewed this run** | 0 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,28 +22,9 @@ Also for sl: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 _No new findings._
 
-### ✅ Fixed since the last run (4)
+### ✅ Fixed since the last run (0)
 
-- `fraudulentAccountDeletion-content-part2-v2` — `auth.ftl` — 'nakazali' (transferred money) is the wrong verb for 'authorized'.
-    - Current: `ali ste to naročnino resnično nakazali vi`
-    - Source: `At present, we see that the account was never confirmed. Since this step was not completed, we are not sure if this was an authorized subscription. As a result, the { -product-mozilla-account } registered to this email…`
-    - Suggest: `ali ste to naročnino resnično odobrili vi`
-    - The source says Mozilla is unsure whether the subscription was authorized. 'nakazati' means to make a money transfer, which does not express authorization.
-- `next-plan-details-list-price` — `payments-next.ftl` — "List Price" is translated as "Cenik", which means "price list", not the regular price of the plan.
-    - Current: `Cenik`
-    - Source: `List Price`
-    - Suggest: `Redna cena`
-    - The en-US label means the standard (non-discounted) price of the plan. "Cenik" in Slovenian means a price list or tariff document, so the label names the wrong thing.
-- `inline-totp-setup-enable-two-step-authentication-default-header-2` — `settings.ftl` — Wrong preposition: 'nadaljevanje na nastavitve' should be 'nadaljevanje v nastavitve'.
-    - Current: `za nadaljevanje na nastavitve računa`
-    - Source: `Enable two-step authentication <span>to continue to account settings</span>`
-    - Suggest: `za nadaljevanje v nastavitve računa`
-    - Going into account settings takes 'v' in Slovenian. The matching headers in this batch (no-qr-default, show-qr-default) correctly use 'v nastavitve računa'.
-- `inline-totp-setup-ready-button` — `settings.ftl` — Button label 'Ready' is translated as 'in standby state' instead of a confirmation that the user is ready.
-    - Current: `V stanju pripravljenosti.`
-    - Source: `Ready`
-    - Suggest: `Pripravljen`
-    - The en-US 'Ready' is a button the user clicks once they are ready to proceed. 'V stanju pripravljenosti' means 'in standby mode', which describes a device state.
+_Nothing was fixed._
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -100,37 +81,27 @@ Counted over the whole tree. Checks flag deviations from the locale's **own** ma
 
 _Nothing reported._
 
-### Proposed conventions — not applied (2)
+### Proposed conventions — not applied (1)
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `mozilla_accounts/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Lowercase list items: In bulleted or enumerated lists, do not flag an item because it starts with a lowercase letter. Slovenian orthography handles list items differently from English: either every item starts lowercase, or every item ends with final punctuation. If sibling items in the same list are lowercase, do not suggest capitalizing just one of them. These are still defects: a list that mixes the two styles, such as some items capitalized and others not, and a list whose items are capitalized while others have no final punctuation. Examples: the DoH protection info items (preference_doh_increased_protection_info_2) start lowercase, which is correct. In the recovery-key storage ideas, "zaupanja vredna shramba v oblaku" and "upravitelj gesel" are both lowercase, so capitalizing only one would break consistency.
+- Do not flag a lowercase first letter in list items (bullets, or enumerated items split across separate strings) just because the English items are capitalised. Slovenian list rules differ from English: items may start lowercase, or each item ends with closing punctuation. Example: "upravitelj gesel" and "zaupanja vredna shramba v oblaku" as sibling items, both lowercase, are correct. Still flag inconsistency within one list: some items capitalised and others not, or a capitalised item without closing punctuation next to lowercase ones.
     _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
 
     - `preference_doh_increased_protection_info_2` (android) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>
     - `flow-recovery-key-download-storage-ideas-cloud` — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("upravitelj gesel") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
     - `flow-recovery-key-download-storage-ideas-pwd-manager` — _rejected, reason inferred_: The finding was likely wrong: the sibling item visible here ("zaupanja vredna shramba v oblaku") is also lowercase, so the list was already consistent and capitalizing only this item would break that.
 
-- Singular imperative on command labels: Do not report the 2nd-person singular imperative on short command labels (buttons, links, toggles, menu commands) as a breach of the formal register. Examples: "Obnovi podatke", "Shrani", "Prekliči", "Posodobi", "Deli". The formal register still applies to running text and instructions addressed to the user, such as "Prepričajte se …". When a sentence quotes a button, the quoted text must match the button's actual label. Do not change it into the formal form used in a heading. For example, the restore button is "Obnovi podatke", not the heading "Obnovite podatke". Do not flag a formal imperative on a button either.
-    _Behind it: 6 dismissals, 2 of them rejected in Pontoon._
-
-    - `backup-file-moz-browser-restore-step-2-1` (firefox) — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Sprememba na narobe. Citirani niz (backup-folder-name) je "Obnovi podatke". https://pontoon.mozilla.org/sl/firefox/browser/browser/backupSettings.ftl/?string=324818</p>
-    - `backup-file-other-browser-restore-step-3-1` (firefox) — _rejected, reason inferred_: The quoted text is probably a button label, and this locale's convention is that short button labels use the informal singular imperative, so "Obnovi podatke" likely matches the actual button rather than the "Obnovite podatke" header the finding compared it to.
-    - `link_sharing_toggle_title` (android) — _model_: Slovenian UI labels and toggles conventionally use the 2nd-person singular imperative (e.g. "Shrani", "Prikaži"), which is not a register violation.
-    - `onboarding_term_of_service_line_three_link_text` (android) — _model_: Slovenian UI command labels (buttons/links) normally use the singular imperative (e.g. 'Shrani', 'Prekliči'), independent of the formal register used in prose.
-    - `preference_enhanced_tracking_protection_custom_global_privacy_control` (android) — _model_: Setting labels in sl use this imperative form (cf. "Omogoči"), and the suggested "sporoči" is the same 2nd-person singular, so there is no register mismatch.
-    - `Onboarding.Modern.BrandRefresh.TermsOfUse.AgreementButtonTitle.v148` (firefox_ios) — _model_: Singular imperative is the standard Slovenian button form (cf. "Posodobi", "Dovoli"); the reviewer's own suggestion keeps "nadaljuj".
-
 ---
 
-## 3. Open findings (61)
+## 3. Open findings (59)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 1 |
 | 2 | Wrong content (says something other than the English) | 32 |
-| 3 | Degraded language (grammar, spelling, terminology) | 27 |
+| 3 | Degraded language (grammar, spelling, terminology) | 25 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -355,11 +326,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `You will save { $discountPercent }% on your next charge of { $nextInvoiceTotal } + { $taxDue } tax to your { $paymentMethod } payment method on { $currentPeriodEnd }.`
     - Suggest: `dne { $currentPeriodEnd }`
     - The source says "on { $currentPeriodEnd }". In Slovenian, "on <date>" is written "dne <date>", as the sibling strings in this batch do. "dan" followed by the date doesn't work in the sentence.
-- `purchase-details-total-due-label` — `payments-next.ftl` — "Skupaj zapadli" uses a masculine plural adjective with no noun, which doesn't work as a label for the amount owed.
-    - Current: `Skupaj zapadli`
-    - Source: `Total due`
-    - Suggest: `Skupaj za plačilo`
-    - "Total due" is the amount the customer owes. The masculine plural "zapadli" doesn't agree with anything in the label. "Skupaj za plačilo" or "Skupaj zapadlo" would be grammatical.
 - `subscription-management-explore-vpn-description` — `payments-next.ftl` — A stray reflexive "se" makes "in se delajte" ungrammatical.
     - Current: `in se delajte`
     - Source: `Surf, stream and get work done on servers in over 30 countries for a secure internet connection with a new perspective.`
@@ -390,11 +356,6 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
     - Source: `{$count ->} [one] { $count } code remaining [other] { $count } codes remaining`
     - Suggest: `[two] Ostajata še { $count } kodi [few] Ostajajo še { $count } kode`
     - Slovenian uses the dual for 2 ("ostajata … kodi") and the nominative plural for 3–4 ("ostajajo … kode"). "Ostaja še 2 kod" is ungrammatical.
-- `page-2fa-change-qr-instruction` — `settings.ftl` — Universal quantifier with negation ("vse ... ne bodo") reads as 'not all old connections will work' instead of 'no old connection will work'.
-    - Current: `vse stare povezave ne bodo več delovale`
-    - Source: `<strong>Step 1:</strong> Scan this QR code using any authenticator app, like Duo or Google Authenticator. This creates a new connection, any old connections won’t work anymore.`
-    - Suggest: `nobena stara povezava ne bo več delovala`
-    - en-US says any old connections won't work anymore (none work). In Slovenian, 'vse ... ne' strictly means 'not all', leaving room to believe some old connections still work, which matters for a security instruction.
 - `pair2-authority-sync-success-description-v2` — `settings.ftl` — The sentence puts "lahko" with an imperative verb, which is ungrammatical in Slovenian.
     - Current: `Lahko nadaljujte z brskanjem.`
     - Source: `Syncing is underway. It may take a while for your synced data to appear. Feel free to keep browsing.`
@@ -468,11 +429,13 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 _One line each in `locales/sl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (3)
+### Closed by the fixer (5)
 
 - `delete-sync-data-delete-and-sign-out` — `settings.ftl` — auto-suggest (2026-12-08, string 5dfd46fc): unreliable finding: The sl tree is uniformly formal (310 formal, 0 informal), so the polite imperative matches locale convention.
 - `flow-recovery-key-hint-message-v3` — `settings.ftl` — auto-suggest (2026-12-08, string 9fc8edb8): unreliable finding: Slovenian lets the infinitive's reflexive clitic "si" climb into the main-clause clitic cluster ("si vam bo pomagal zapomniti"), so the current word order is plausibly acceptable and the suggested rewording is a style choice.
 - `inline-passwordless-sync-setup-success-banner-v2` — `settings.ftl` — auto-suggest (2026-12-08, string 40062afa): unreliable finding: In Slovenian a clitic after the conjunction "in" is grammatical (e.g. "Vstal je in je odšel"), so the word order is acceptable.
+- `page-2fa-change-qr-instruction` — `settings.ftl` — auto-suggest (2026-12-22, string d52ee045): unreliable finding: In natural Slovenian "vse stare povezave ne bodo več delovale" is commonly read as all old connections ceasing to work, so the claimed ambiguity is doubtful.
+- `purchase-details-total-due-label` — `payments-next.ftl` — auto-suggest (2026-12-22, string 7fa4499a): unreliable finding: "zapadli" can be read as the masculine singular form used when the adjective is definite, referring to an implied "znesek", so the label is plausibly grammatical.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/sl/dismissed.txt` brings the finding back now._
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
-| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5fec1622fdf1` |
-| **Previous run** | 2026-12-21 @ `27d4dfb55b9f` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5623319ed391` |
+| **en-US reference** | `https://github.com/mozilla/fxa-content-server-l10n` @ `5623319ed391` |
+| **Previous run** | 2026-12-22 @ `5fec1622fdf1` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,351 |
+| **Strings reviewed this run** | 1 of 2,351 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for fr: [Firefox for Android](android.md) · [Firefox](firefox.md) · [Fire
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `subscription-management-explore-relay-description` — `payments-next.ftl` — The verb after "pour" should be the infinitive "garder", not "garde".
+    - Current: `pour garde le contrôle`
+    - Source: `Protect your real email address to help control your inbox.`
+    - Suggest: `pour garder le contrôle`
+    - After the preposition "pour" French requires an infinitive; "garde" is a misspelling of "garder".
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -86,7 +90,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `mozilla_accounts/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Access-key strings (IDs whose value is a single letter, e.g. ending in `.accesskey`) hold only the key character, not the label text. Do not raise findings on them about the label's wording (for example "this page" or "HTML"). Raise those findings on the label string instead. Never suggest a "fix" that is the same as the current access key. Examples: main-context-menu-bookmark-link-3 (« M »), markup-context-menu-paste-inner-html (« i »), text-action-copy-clean-link-to-highlight-2 (« C »).
+- Accesskey strings (IDs or attributes holding only the access-key letter, e.g. main-context-menu-bookmark-link-3 = "M", markup-context-menu-paste-inner-html = "i", text-action-copy-clean-link-to-highlight-2 = "C") contain no label text. Do not raise findings about the wording of the related label (e.g. "this page", "inner HTML") on such a string. A suggestion that only repeats the same letter fixes nothing. Raise wording issues on the label string itself. On the accesskey string, flag only a problem with the letter itself.
     _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
 
     - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
@@ -96,14 +100,14 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (4)
+## 3. Open findings (3)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 1 |
-| 3 | Degraded language (grammar, spelling, terminology) | 3 |
+| 3 | Degraded language (grammar, spelling, terminology) | 2 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -120,11 +124,6 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-- `subscription-management-explore-relay-description` — `payments-next.ftl` — The verb after "pour" should be the infinitive "garder", not "garde".
-    - Current: `pour garde le contrôle`
-    - Source: `Protect your real email address to help control your inbox.`
-    - Suggest: `pour garder le contrôle`
-    - After the preposition "pour" French requires an infinitive; "garde" is a misspelling of "garder".
 - `auth-error-226-2` — `settings.ftl` — The pronouns "un" and "un autre" should be feminine to agree with "clé d'accès".
     - Current: `Supprimez-en un pour en créer un autre`
     - Source: `Passkey limit reached. Delete one to create another.`
@@ -170,8 +169,9 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (24)
+### Fixed to date (25)
 
+- `subscription-management-explore-relay-description` — `payments-next.ftl` — fixed 2026-12-28
 - `subscriptionReactivation-content` — `auth.ftl` — fixed 2026-12-14
 - `subscriptionUpgrade-title` — `auth.ftl` — fixed 2026-12-14
 - `-brand-link` — `branding.ftl` — fixed 2026-12-14
