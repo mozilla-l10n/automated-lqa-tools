@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 251 |
+| **Strings reviewed this run** | 2 of 253 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -45,8 +45,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 1 |
-| Strings | 251 |
-| Missing strings | 1 |
+| Strings | 253 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -61,11 +61,7 @@ _Nothing retired._
 
 ### Completeness
 
-**1 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/focus-android/app/src/main/res/values-ko/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -75,7 +71,7 @@ The count includes Firefox for Android's strings for this locale, which the same
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 20, `straight-double` 2, `curly-single` 1 | **curly-double** |
+| quotes | `curly-double` 21, `curly-single` 1, `straight-double` 1 | **curly-double** |
 | apostrophe | `typographic` 1, `straight` 1 | _mixed_ |
 | ellipsis | `char` 21 | **char** |
 

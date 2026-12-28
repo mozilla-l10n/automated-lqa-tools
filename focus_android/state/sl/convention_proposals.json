@@ -1,9 +1,9 @@
 {
- "input": "3ac05c6f75ad6008d9f03bda9ea2f2327a128d69833e35a56b5499c705d0a33f",
- "date": "2026-12-21",
+ "input": "b62aa6caff16e74468f3cbe3087b6b316d2344c874c130109464018f0532d318",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "Items in a bulleted list may start with a lowercase letter. Slovenian spelling rules for lists differ from English: each item either starts with a lowercase letter or ends with a full stop or other closing punctuation. Never flag a lowercase start on a list item, and never ask to capitalise one item of a list whose sibling items are lowercase (e.g. \"zaupanja vredna shramba v oblaku\" next to \"upravitelj gesel\"). It is still a defect when items in the same list are inconsistent, for example one capitalised and the others not, or when an item starts with a capital letter but has no closing punctuation and its siblings start lowercase.",
+   "rule": "Bulleted/list items may start with a lowercase letter. Slovenian spelling rules for lists differ from English: items either start lowercase, or each item ends with final punctuation. Do not flag lowercase list items or ask for them to be capitalised (e.g. \"upravitelj gesel\", \"zaupanja vredna shramba v oblaku\"). A list remains defective if it mixes the two styles (one capitalised item among lowercase siblings), or if items are capitalised without closing punctuation.",
    "support": [
     {
      "project": "android",

@@ -1,9 +1,9 @@
 {
- "input": "d70b59fe4260a1b8345d9fa7746172205d471756ac6fa1aeb28aacec07a1eab4",
- "date": "2026-12-22",
+ "input": "36192bcffadb03916c04802977335329ea6e030cb20934dc76391ff982bbf594",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "Some strings hold only an access key: a single letter like \"M\", \"i\", \"e\" or \"C\" for a menu label that sits in another string. Do not raise findings about the label's wording on these strings, and do not suggest the same letter that is already there as a fix. If the wording is wrong, raise it on the string that holds the label. Examples: main-context-menu-bookmark-link-3 (access key \"M\"; the finding was about \"this page\" in the label), markup-context-menu-paste-inner-html (\"i\"), text-action-copy-clean-link-to-highlight-2 (\"C\"). This rule only covers wording findings raised on the wrong string; it does not say that every access key value is correct.",
+   "rule": "Strings that hold only an access key (a single letter, e.g. the accesskey attribute of a menu or context-menu item) contain none of the label's wording. Do not raise findings about the label's wording on these strings, and do not suggest a fix that just repeats the current access key. Wording problems belong on the label string itself. Examples: main-context-menu-bookmark-link-3 (access key \"M\", finding was about \"this page\" in the label), markup-context-menu-paste-inner-html (\"i\"), markup-context-menu-paste-outer-html (\"e\"), text-action-copy-clean-link-to-highlight-2 (\"C\").",
    "support": [
     {
      "project": "firefox",

@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 252 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 1 |
 | Strings | 252 |
-| Missing strings | 0 |
+| Missing strings | 1 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -61,7 +61,11 @@ _Nothing retired._
 
 ### Completeness
 
-The locale is complete against the en-US source.
+**1 strings** are not translated yet, concentrated in:
+
+- `mozilla-mobile/focus-android/app/src/main/res/values-fy-rNL/strings.xml` — 1
+
+_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
 
 ### Conventions detected in this locale
 
@@ -81,6 +85,18 @@ The count includes Firefox for Android's strings for this locale, which the same
 ## 2. Systemic items (decisions, not line items)
 
 _Nothing reported._
+
+### Proposed conventions — not applied (1)
+
+Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `focus_android/locales/fy-NL/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
+
+- In developer-tools strings, English DOM/debugger technical terms such as 'node' and 'breakpoint' may deliberately be left untranslated. Do not flag them as untranslated or suggest a Frisian rendering (e.g. do not change 'Node' or 'breakpoint' to a Frisian word like 'Brekpunt'). Examples: 'Node' in markup-context-menu-break-on-node-removal; 'breakpoint' in debugger-editor-disable/enable/remove-breakpoints-on-line. Real errors in the rest of the string (grammar, spelling of the Frisian words) are still defects.
+    _Behind it: 4 dismissals, 1 of them rejected in Pontoon._
+
+    - `markup-context-menu-break-on-node-removal` (firefox) — _rejected, reviewer's comment_: FuCRYUMI0a4YWn6RR8XbLCpsI2M: <p>‘Node’ should not be translated being an English term.</p>
+    - `debugger-editor-disable-breakpoints-on-line` (firefox) — _model_: unreliable finding: The sibling strings that supposedly use 'Brekpunt' can't be checked, and keeping the English 'breakpoint' is a plausible deliberate choice in the debugger.
+    - `debugger-editor-enable-breakpoints-on-line` (firefox) — _model_: unreliable finding: The sibling strings that supposedly use 'Brekpunt' can't be checked, and keeping the English 'breakpoint' is a plausible deliberate choice in the debugger.
+    - `debugger-editor-remove-breakpoints-on-line` (firefox) — _model_: unreliable finding: The sibling strings that supposedly use 'Brekpunt' can't be checked, and keeping the English 'breakpoint' is a plausible deliberate choice in the debugger.
 
 ---
 
