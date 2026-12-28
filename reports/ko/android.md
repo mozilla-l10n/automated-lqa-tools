@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 20 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,37 @@ Also for ko: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (6)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — 'device' was rendered as '컴퓨터' (computer) on a mobile error page.
+    - Current: `네트워크에 컴퓨터가 연결되어`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `네트워크에 기기가 연결되어`
+    - The source says 'device', and other strings on these pages use '기기'. '컴퓨터' looks left over from desktop Firefox.
+- `mozac_browser_errorpages_redirect_loop_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — 'your device' was rendered as '컴퓨터' (computer).
+    - Current: `컴퓨터의 문제가 아니라`
+    - Source: `{ <p> }The browser has stopped trying to retrieve the requested item. The site is redirecting the request in a way that will never complete.{ </p> } { <ul> } { <li> }Have you disabled or blocked cookies required by this…`
+    - Suggest: `기기의 문제가 아니라`
+    - The source says 'not your device', and '기기' is used elsewhere on these pages.
+- `mozac_browser_errorpages_unknown_proxy_host_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — 'device' was rendered as '컴퓨터' (computer).
+    - Current: `컴퓨터가 활성화된 네트워크에`
+    - Source: `{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> } { <ul> } { <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> } { <li> }Is the…`
+    - Suggest: `기기가 활성화된 네트워크에`
+    - The source asks whether the device is connected. '기기' is the term used elsewhere on these pages.
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
+    - Current: `확장 기능을 "더보기"로 이동할 수 없음`
+    - Source: `Extensions can’t be moved into “More”`
+    - The locale's quote convention is `curly-double` (20 occurrences).
+- `homepage_shortcuts_show_all_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — 'Shortcuts' is rendered as 단축키 (keyboard shortcut) instead of 바로 가기, the term used on the rest of this section.
+    - Current: `모든 단축키 보기`
+    - Source: `Show all shortcuts`
+    - Suggest: `모든 바로 가기 보기`
+    - The homepage shortcut tiles are called 바로 가기 in homepage_shortcuts_title and homepage_shortcuts_add_shortcut. 단축키 means a keyboard shortcut, which is the wrong concept for these tiles.
+- `preferences_inactive_tabs_title` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "inactive" is rendered as "비활동" here but as "비활성" in the toggle title on the same screen.
+    - Current: `비활동 섹션`
+    - Source: `Tabs you haven’t viewed for two weeks get moved to the inactive section.`
+    - Suggest: `비활성 섹션`
+    - The feature is labeled "비활성 탭" (preferences_inactive_tabs_toggle_title). The summary should use the same term so the section name matches what the user sees.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +73,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -58,7 +86,7 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 2 |
+| Typography deviations from this locale's own norm | 1 |
 
 ### Completeness
 
@@ -72,7 +100,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 20, `straight-double` 2, `curly-single` 1 | **curly-double** |
+| quotes | `curly-double` 21, `curly-single` 1, `straight-double` 1 | **curly-double** |
 | apostrophe | `typographic` 1, `straight` 1 | _mixed_ |
 | ellipsis | `char` 21 | **char** |
 
@@ -84,7 +112,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (77)
+## 3. Open findings (71)
 
 > **Reads as a deliberate edit (6).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -125,8 +153,8 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 38 |
-| 3 | Degraded language (grammar, spelling, terminology) | 33 |
-| 4 | Cosmetic (typography, spacing) | 6 |
+| 3 | Degraded language (grammar, spelling, terminology) | 28 |
+| 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -490,42 +518,14 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — 'device' was rendered as '컴퓨터' (computer) on a mobile error page.
-    - Current: `네트워크에 컴퓨터가 연결되어`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `네트워크에 기기가 연결되어`
-    - The source says 'device', and other strings on these pages use '기기'. '컴퓨터' looks left over from desktop Firefox.
-- `mozac_browser_errorpages_redirect_loop_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — 'your device' was rendered as '컴퓨터' (computer).
-    - Current: `컴퓨터의 문제가 아니라`
-    - Source: `{ <p> }The browser has stopped trying to retrieve the requested item. The site is redirecting the request in a way that will never complete.{ </p> } { <ul> } { <li> }Have you disabled or blocked cookies required by this…`
-    - Suggest: `기기의 문제가 아니라`
-    - The source says 'not your device', and '기기' is used elsewhere on these pages.
-- `mozac_browser_errorpages_unknown_proxy_host_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — 'device' was rendered as '컴퓨터' (computer).
-    - Current: `컴퓨터가 활성화된 네트워크에`
-    - Source: `{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> } { <ul> } { <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> } { <li> }Is the…`
-    - Suggest: `기기가 활성화된 네트워크에`
-    - The source asks whether the device is connected. '기기' is the term used elsewhere on these pages.
-- `homepage_shortcuts_show_all_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — 'Shortcuts' is rendered as 단축키 (keyboard shortcut) instead of 바로 가기, the term used on the rest of this section.
-    - Current: `모든 단축키 보기`
-    - Source: `Show all shortcuts`
-    - Suggest: `모든 바로 가기 보기`
-    - The homepage shortcut tiles are called 바로 가기 in homepage_shortcuts_title and homepage_shortcuts_add_shortcut. 단축키 means a keyboard shortcut, which is the wrong concept for these tiles.
-- `preferences_inactive_tabs_title` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — "inactive" is rendered as "비활동" here but as "비활성" in the toggle title on the same screen.
-    - Current: `비활동 섹션`
-    - Source: `Tabs you haven’t viewed for two weeks get moved to the inactive section.`
-    - Suggest: `비활성 섹션`
-    - The feature is labeled "비활성 탭" (preferences_inactive_tabs_toggle_title). The summary should use the same term so the section name matches what the user sees.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
 - `download_rename_error_exists_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `download_rename_error_exists_error` uses straight double quotes
     - Current: `"%s" 파일이 이미 이 위치에 존재합니다`
     - Source: `A file named “%s” already exists in this location`
-    - The locale's quote convention is `curly-double` (20 occurrences).
-- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
-    - Current: `확장 기능을 "더보기"로 이동할 수 없음`
-    - Source: `Extensions can’t be moved into “More”`
-    - The locale's quote convention is `curly-double` (20 occurrences).
+    - The locale's quote convention is `curly-double` (21 occurrences).
 
 ---
 
@@ -553,8 +553,14 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (7)
+### Fixed to date (13)
 
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — fixed 2026-12-28
+- `mozac_browser_errorpages_redirect_loop_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — fixed 2026-12-28
+- `mozac_browser_errorpages_unknown_proxy_host_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ko/strings.xml` — fixed 2026-12-28
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-28
+- `homepage_shortcuts_show_all_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-28
+- `preferences_inactive_tabs_title` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-28
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
 - `download_rename_error_invalid_name_error` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02
 - `etp_known_fingerprinters_description` — `mozilla-mobile/fenix/app/src/main/res/values-ko/strings.xml` — fixed 2026-12-02

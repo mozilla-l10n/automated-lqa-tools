@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,664 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,664 |
-| Missing strings | 53 |
+| Missing strings | 67 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,11 +62,12 @@ _Nothing retired._
 
 ### Completeness
 
-**53 strings** are not translated yet, concentrated in:
+**67 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — 42
+- `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — 53
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pl/strings.xml` — 3
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-pl/strings.xml` — 3
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-pl/strings.xml` — 1
 
 **Files absent from the locale:**
@@ -97,14 +98,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (66)
+## 3. Open findings (63)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 50 |
-| 3 | Degraded language (grammar, spelling, terminology) | 16 |
+| 3 | Degraded language (grammar, spelling, terminology) | 13 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -434,21 +435,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `ai_controls_block_ai_title` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — AI is rendered inconsistently as "SI" here but as "sztuczna inteligencja" in neighbouring strings on the same screen.
-    - Current: `Blokuj ulepszenia SI`
-    - Source: `Block AI enhancements`
-    - Suggest: `Blokuj ulepszenia sztucznej inteligencji`
-    - ai_controls_ai_powered_features and ai_controls_block_dialog_body use "sztuczna inteligencja" while these toggles use the abbreviation "SI", creating inconsistent terminology on the same settings surface.
-- `review_prompt_rate_header` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Literal, unidiomatic rendering of "Thanks for loving Firefox... spread the love".
-    - Current: `Dziękujemy za pokochanie przeglądarki %1$s. Masz sekundę, aby podzielić się miłością, wystawiając ocenę?`
-    - Source: `Thanks for loving %1$s. Got a second to spread the love with a rating?`
-    - Suggest: `Cieszymy się, że lubisz przeglądarkę %1$s. Masz chwilę, aby wystawić ocenę i podzielić się swoją opinią?`
-    - "Dziękujemy za pokochanie" is not grammatical/idiomatic Polish; the source is a friendly thank-you for liking the app, not a thank-you for an act of "loving".
-- `setup_checklist_subtitle_6_steps_fifth_step` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — Informal register uses capitalized "Cię" inconsistently with other strings addressing the user.
-    - Current: `Od mety dzieli Cię tylko jeden krok.`
-    - Source: `Almost there! You’re just 1 step away from the finish line.`
-    - Suggest: `Od mety dzieli cię tylko jeden krok.`
-    - The locale uses the informal register; capitalized honorific "Cię" belongs to the formal/polite style used elsewhere in Mozilla pl.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -464,9 +451,11 @@ _Nothing in this category._
 
 _One line each in `locales/pl/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (3)
 
-_Nothing closed by the fixer._
+- `ai_controls_block_ai_title` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — auto-suggest (2026-12-23, string 747b4f01): unreliable finding: "SI" is a standard Polish abbreviation for AI suited to a short toggle title, and the claimed inconsistency with neighbouring strings cannot be verified from what is shown.
+- `review_prompt_rate_header` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — auto-suggest (2026-12-23, string 83e73aef): unreliable finding: The current wording is grammatical and mirrors the playful source; the proposed rewrite is a stylistic preference rather than a demonstrable error.
+- `setup_checklist_subtitle_6_steps_fifth_step` — `mozilla-mobile/fenix/app/src/main/res/values-pl/strings.xml` — auto-suggest (2026-12-23, string 9e894984): unreliable finding: Capitalising "Cię" is a Polish courtesy convention compatible with informal address, not a formal-register marker, and no measured rule shows the locale forbids it.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pl/dismissed.txt` brings the finding back now._
 

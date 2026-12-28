@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 9 of 2,597 |
+| **Strings reviewed this run** | 0 of 2,597 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,597 |
-| Missing strings | 120 |
+| Missing strings | 134 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,13 +62,14 @@ _Nothing retired._
 
 ### Completeness
 
-**120 strings** are not translated yet, concentrated in:
+**134 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 92
+- `mozilla-mobile/fenix/app/src/main/res/values-sl/strings.xml` — 103
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-sl/strings.xml` — 10
 - `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-sl/strings.xml` — 5
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-sl/strings.xml` — 5
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sl/strings.xml` — 4
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-sl/strings.xml` — 3
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sl/strings.xml` — 3
 - `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-sl/strings.xml` — 1
 
@@ -97,7 +98,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/sl/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- In bulleted/enumerated list items, a lowercase initial letter is correct Slovenian orthography (Slovenian list rules differ from English: items either start lowercase or each item ends with terminal punctuation). Do not ask to capitalize the first letter of a list item to match English, e.g. "upravitelj gesel", "zaupanja vredna shramba v oblaku". Still flag a list whose items mix patterns (some capitalized, some not), or capitalized items that lack end punctuation on each item.
+- Slovenian list punctuation differs from English: in bulleted lists, either every item starts lowercase or every item ends with a closing punctuation mark. Do not flag a lowercase start on a list item, and do not ask to capitalise one item when the other items in the same list are also lowercase (e.g. `upravitelj gesel`, `zaupanja vredna shramba v oblaku`). Still flag a list that mixes the styles, such as one capitalised item among lowercase ones, or a lowercase start in a list that has neither consistent lowercase starts nor closing punctuation.
     _Behind it: 3 dismissals, 3 of them rejected in Pontoon._
 
     - `preference_doh_increased_protection_info_2` — _rejected, reviewer's comment_: vX1Hk3se1FZ1WU5PoOJOALMcZjw: <p>Glede na kontekst je v redu, da je mala začetnica. Slovenski pravopis ima malo drugačna pravila za alinejno naštevanje kot angleški. Bodisi morajo biti male začetnice, bodisi mora biti na koncu vsake alineje končno ločilo.</p>

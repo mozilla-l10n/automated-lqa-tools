@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,674 |
+| **Strings reviewed this run** | 1 of 2,674 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,13 @@ Also for en-CA: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (1)
 
-_Nothing was fixed._
+- `wrex_widget_remove_widget` — `mozilla-mobile/fenix/app/src/main/res/values-en-rCA/strings.xml` — The menu item uses title case ("Remove Widget") where the en-US source and Android menu style use sentence case.
+    - Current: `Remove Widget`
+    - Source: `Remove widget`
+    - Suggest: `Remove widget`
+    - en-CA follows en-US capitalization, and no en-CA convention calls for title case. Other menu items in this batch, such as "Move up" and "Move down", use sentence case, so this one is inconsistent.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -46,7 +50,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,674 |
-| Missing strings | 43 |
+| Missing strings | 57 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,10 +66,11 @@ _Nothing retired._
 
 ### Completeness
 
-**43 strings** are not translated yet, concentrated in:
+**57 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-en-rCA/strings.xml` — 34
+- `mozilla-mobile/fenix/app/src/main/res/values-en-rCA/strings.xml` — 45
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-en-rCA/strings.xml` — 3
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-en-rCA/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-en-rCA/strings.xml` — 1
 
@@ -96,7 +101,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (0)
 
 
 | Impact | Meaning | Count |
@@ -104,7 +109,7 @@ _Nothing reported._
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -124,11 +129,7 @@ _Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `wrex_widget_remove_widget` — `mozilla-mobile/fenix/app/src/main/res/values-en-rCA/strings.xml` — The menu item uses title case ("Remove Widget") where the en-US source and Android menu style use sentence case.
-    - Current: `Remove Widget`
-    - Source: `Remove widget`
-    - Suggest: `Remove widget`
-    - en-CA follows en-US capitalization, and no en-CA convention calls for title case. Other menu items in this batch, such as "Move up" and "Move down", use sentence case, so this one is inconsistent.
+_Nothing in this category._
 
 ---
 
@@ -156,6 +157,6 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (0)
+### Fixed to date (1)
 
-_Nothing fixed yet._
+- `wrex_widget_remove_widget` — `mozilla-mobile/fenix/app/src/main/res/values-en-rCA/strings.xml` — fixed 2026-12-28

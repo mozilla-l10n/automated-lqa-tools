@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,468 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,468 |
-| Missing strings | 249 |
+| Missing strings | 263 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,14 +62,15 @@ _Nothing retired._
 
 ### Completeness
 
-**249 strings** are not translated yet, concentrated in:
+**263 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — 162
+- `mozilla-mobile/fenix/app/src/main/res/values-uk/strings.xml` — 173
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-uk/strings.xml` — 39
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-uk/strings.xml` — 21
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-uk/strings.xml` — 10
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-uk/strings.xml` — 7
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-uk/strings.xml` — 3
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-uk/strings.xml` — 2
 - `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-uk/strings.xml` — 1
 

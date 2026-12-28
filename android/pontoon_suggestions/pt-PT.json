@@ -154,7 +154,7 @@
    "source": "Update before March 14",
    "original": "Atualiza antes de 14 de março",
    "text": "Atualize antes de 14 de março",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Atualiza\" uses the informal tu form; changed to the formal \"Atualize\" used elsewhere in the locale.",
@@ -163,7 +163,10 @@
     "id": 34185,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=313826",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -187,7 +190,7 @@
    "source": "However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.",
    "original": "Contudo, também é possível que um invasor esteja envolvido. Se continuar e entrar no site, não deverá inserir nenhuma informação sensível. Se continuar, o modo Somente HTTPS será desativado temporariamente para o site.",
    "text": "Contudo, também é possível que um invasor esteja envolvido. Se continuar e entrar no site, não deverá inserir nenhuma informação sensível. Se continuar, o modo Apenas HTTPS será desativado temporariamente para o site.",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Somente HTTPS\" is the Brazilian form; the pt-PT name of the mode is \"Apenas HTTPS\".",
@@ -196,7 +199,10 @@
     "id": 34178,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=243489",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -220,7 +226,7 @@
    "source": "Get Mozilla VPN",
    "original": "Obtenha a VPN da Mozilla",
    "text": "Obtenha a Mozilla VPN",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Mozilla VPN is a product name and should not be translated; the headline on the same card uses \"a Mozilla VPN\".",
@@ -229,7 +235,10 @@
     "id": 34183,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=337095",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -253,7 +262,7 @@
    "source": "VPN off",
    "original": "VPN desligada",
    "text": "VPN desativada",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The on-state pill says \"ativada\" and the accessibility text says \"desativada\"; changed \"desligada\" to \"desativada\" to match.",
@@ -262,7 +271,11 @@
     "id": 34182,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "ip_protection_toolbar_pill_label_off @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=339263",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -286,7 +299,7 @@
    "source": "Close survey",
    "original": "Fechar inquérito",
    "text": "Fechar questionário",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The other microsurvey strings translate \"survey\" as \"questionário\"; aligned this label.",
@@ -295,7 +308,10 @@
     "id": 34184,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=306267",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -319,7 +335,7 @@
    "source": "Open on homepage",
    "original": "Abrir na página principal",
    "text": "Abrir na página inicial",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The related opening-screen settings translate Homepage as \"página inicial\"; aligned this summary.",
@@ -328,7 +344,10 @@
     "id": 34180,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=267987",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -352,7 +371,7 @@
    "source": "Set by Battery Saver",
    "original": "Definido pela gestão da bateria",
    "text": "Definido pela poupança de bateria",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Battery Saver\" is the Android feature called \"Poupança de bateria\" in pt-PT; \"gestão da bateria\" means battery management.",
@@ -361,7 +380,10 @@
     "id": 34179,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=197559",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -385,7 +407,7 @@
    "source": "Use the provider you select",
    "original": "Utiliza o fornecedor que você selecionar",
    "text": "Utiliza o fornecedor que selecionar",
-   "status": "pending",
+   "status": "rejected",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The pronoun \"você\" doesn't fit pt-PT UI register, which uses the third person and leaves the pronoun out. This edit removes it, so the text reads \"que selecionar\".",
@@ -394,7 +416,10 @@
     "id": 34181,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-PT/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=315812",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   }
  ]
 }

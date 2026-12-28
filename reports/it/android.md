@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 14 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,13 @@ Also for it: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `protections_dashboard_blocked_tracking_content` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — The singular variant combines the plural noun phrase "contenuti traccianti" with the singular participle "bloccato", so the number doesn't agree.
+    - Current: `%1$d contenuti traccianti bloccato`
+    - Source: `{$quantity ->} [one] Blocked %1$d tracking content [other] Blocked %1$d tracking content`
+    - Suggest: `%1$d contenuto tracciante bloccato`
+    - The [one] variant counts a single tracking content item, so the noun, adjective and participle all need to be singular masculine: "contenuto tracciante bloccato".
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +49,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -86,14 +90,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (0)
+## 3. Open findings (1)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 0 |
-| 3 | Degraded language (grammar, spelling, terminology) | 0 |
+| 3 | Degraded language (grammar, spelling, terminology) | 1 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -106,7 +110,11 @@ _Nothing in this category._
 
 ### C. Grammar, agreement & spelling
 
-_Nothing in this category._
+- `protections_dashboard_blocked_tracking_content` — `mozilla-mobile/fenix/app/src/main/res/values-it/strings.xml` — The singular variant combines the plural noun phrase "contenuti traccianti" with the singular participle "bloccato", so the number doesn't agree.
+    - Current: `%1$d contenuti traccianti bloccato`
+    - Source: `{$quantity ->} [one] Blocked %1$d tracking content [other] Blocked %1$d tracking content`
+    - Suggest: `%1$d contenuto tracciante bloccato`
+    - The [one] variant counts a single tracking content item, so the noun, adjective and participle all need to be singular masculine: "contenuto tracciante bloccato".
 
 ### D. Terminology, register & consistency
 

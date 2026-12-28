@@ -236,8 +236,8 @@
    "source": "{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> }\n{ <ul> }\n{ <li> }Is the device connected to an active network?{ </li> }\n{ <li> }Press “Try Again” to switch to online mode and reload the page.{ </li> }\n{ </ul> }",
    "original": "<p>El navegador está funcionando en el modo sin conexión y no puede conectarse al ítem solicitado.</p><ul><li>¿El dispositivo está conectado a una red activa?</li><li>Presioná “Intentar de nuevo” para volver al modo con conexión y recargar la página.</li></ul>",
    "text": "<p>El navegador está funcionando en el modo sin conexión y no puede conectarse al ítem solicitado.</p><ul><li>¿El dispositivo está conectado a una red activa?</li><li>Presioná “Probar de nuevo” para volver al modo con conexión y recargar la página.</li></ul>",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The message quotes the button as “Intentar de nuevo”, but the button itself (mozac_browser_errorpages_page_refresh) reads “Probar de nuevo”; the quoted label now matches.",
    "pontoon_pk": 12705293,
@@ -245,7 +245,10 @@
     "id": 34039,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml/?string=196910",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -269,8 +272,8 @@
    "source": "Download and run AI models on your device",
    "original": "Descargá y ejecutá modelos de IA en tu dispositivo",
    "text": "Descargar y ejecutar modelos de IA en tu dispositivo",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Permission descriptions describe what the extension can do and use infinitives (like the _for_update variant, “Descargar y ejecutar…”); the voseo imperative read as an instruction to the user.",
    "pontoon_pk": 12705294,
@@ -278,7 +281,10 @@
     "id": 34040,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml/?string=313522",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -302,8 +308,8 @@
    "source": "%1$s could not verify the authenticity of the application. Do you want to proceed with autofilling the selected credentials?",
    "original": "%1$s no pudo verificar la autenticidad de la aplicación. ¿Desea continuar autocompletando las credenciales seleccionadas?",
    "text": "%1$s no pudo verificar la autenticidad de la aplicación. ¿Querés continuar autocompletando las credenciales seleccionadas?",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "“Desea” is the formal usted form; changed to voseo “Querés” to match the locale's form of address.",
    "pontoon_pk": 12705295,
@@ -311,7 +317,10 @@
     "id": 34041,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/android-components/components/feature/autofill/src/main/res/values/strings.xml/?string=220957",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -335,8 +344,8 @@
    "source": "Choose a color",
    "original": "Elija un color",
    "text": "Elegí un color",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "“Elija” is the usted imperative; changed to the voseo form “Elegí” used throughout es-AR.",
    "pontoon_pk": 12705296,
@@ -344,7 +353,10 @@
     "id": 34042,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml/?string=196877",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -368,8 +380,8 @@
    "source": "Jan",
    "original": "En",
    "text": "Ene",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The standard three-letter abbreviation for “enero” is “Ene”, consistent with the other month abbreviations.",
    "pontoon_pk": 12705297,
@@ -377,7 +389,10 @@
     "id": 34043,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml/?string=201640",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -401,8 +416,8 @@
    "source": "Gathering crash data",
    "original": "Recopilando datos de la colgada",
    "text": "Recopilando datos del fallo",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "Other crash strings in this file translate “crash” as “fallo”; “colgada” is inconsistent and colloquial.",
    "pontoon_pk": 12705298,
@@ -410,7 +425,10 @@
     "id": 34044,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml/?string=246930",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -434,8 +452,8 @@
    "source": "This extension doesn’t require any permissions.",
    "original": "Este complemento no requiere ningún permiso.",
    "text": "Esta extensión no requiere ningún permiso.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The source says “extension”, which is translated as “extensión” elsewhere; “complemento” corresponds to “add-on”.",
    "pontoon_pk": 12705305,
@@ -443,7 +461,10 @@
     "id": 34050,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=306551",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -467,8 +488,8 @@
    "source": "If you trust this extension, you can give it permission on every website.",
    "original": "Si confías en esta extensión, puedes darle permisos en todos los sitios web.",
    "text": "Si confiás en esta extensión, podés darle permisos en todos los sitios web.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "“confías” and “puedes” are tuteo forms; changed to the voseo “confiás” and “podés” used in es-AR.",
    "pontoon_pk": 12705304,
@@ -476,7 +497,10 @@
     "id": 34049,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=303130",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -500,8 +524,8 @@
    "source": "You won’t see new or current AI enhancements in %1$s, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.\n\nBlocking also affects extensions that use AI provided by %1$s.",
    "original": "No se verán mejoras de IA nuevas o actuales en %1$s, ni ventanas emergentes sobre ellas. Después, se podrá desbloquear todo lo que quieras seguir usando.\n\nEl bloqueo también afecta a las extensiones que usan IA provista por %1$s.",
    "text": "No se verán mejoras de IA nuevas o actuales en %1$s, ni ventanas emergentes sobre ellas. Después, vas a poder desbloquear todo lo que quieras seguir usando.\n\nEl bloqueo también afecta a las extensiones que usan IA provista por %1$s.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The sentence mixed impersonal “se podrá” with the voseo “quieras”; it now addresses the user directly with “vas a poder”.",
    "pontoon_pk": 12705300,
@@ -509,7 +533,10 @@
     "id": 34045,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=332717",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -533,8 +560,8 @@
    "source": "Qualified as specified in Regulation (EU) 2024/1183.",
    "original": "Calificado según lo especificado en la Regulación (EU) 2024/1183.",
    "text": "Calificado según lo especificado en el Reglamento (UE) 2024/1183.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The official Spanish name for an EU Regulation is “Reglamento (UE)”; “Regulación (EU)” is a calque with the English abbreviation.",
    "pontoon_pk": 12705320,
@@ -542,7 +569,10 @@
     "id": 34065,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=330968",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -566,8 +596,8 @@
    "source": "However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.",
    "original": "Sin embargo, también es posible que un atacante esté involucrado. Si continúa al sitio web, no debe ingresar ninguna información sensible. Si continúa, el modo solo HTTPS se desactivará temporalmente para el sitio.",
    "text": "Sin embargo, también es posible que un atacante esté involucrado. Si continuás al sitio web, no debés ingresar ninguna información sensible. Si continuás, el modo solo HTTPS se desactivará temporalmente para el sitio.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The verbs used the formal usted form. I changed them to voseo (continuás, debés) to match how es-AR addresses the user.",
    "pontoon_pk": 12705302,
@@ -575,7 +605,10 @@
     "id": 34047,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=243489",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -599,8 +632,8 @@
    "source": "Enable telemetry to send data.",
    "original": "Habilitar telemetry para enviar datos.",
    "text": "Habilitar la telemetría para enviar datos.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"telemetry\" was left in English. It is now translated as \"la telemetría\".",
    "pontoon_pk": 12705318,
@@ -608,7 +641,10 @@
     "id": 34063,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=243491",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -632,8 +668,8 @@
    "source": "You’ve used all %1$d GB of your VPN data. Access resets next month.",
    "original": "Se usaron los %1$d GB de datos de su VPN. El acceso se restablecerá el próximo mes.",
    "text": "Usaste los %1$d GB de datos de tu VPN. El acceso se restablecerá el próximo mes.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The string used an impersonal construction with the formal \"su\". I changed it to the informal second person (Usaste, tu), as used elsewhere in es-AR.",
    "pontoon_pk": 12705314,
@@ -641,7 +677,10 @@
     "id": 34059,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=333155",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -665,8 +704,8 @@
    "source": "Turn on VPN for an extra privacy boost, free every month.",
    "original": "Active la VPN para mejorar la privacidad, gratis todos los meses.",
    "text": "Activá la VPN para mejorar la privacidad, gratis todos los meses.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Active\" is the formal usted imperative. I changed it to the voseo form \"Activá\".",
    "pontoon_pk": 12705312,
@@ -674,7 +713,10 @@
     "id": 34057,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=345748",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -698,8 +740,8 @@
    "source": "Boost your VPN data limit to %1$s GB",
    "original": "Aumente el límite de datos de la VPN a %1$s GB",
    "text": "Aumentá el límite de datos de la VPN a %1$s GB",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Aumente\" is the formal usted imperative. I changed it to the voseo form \"Aumentá\".",
    "pontoon_pk": 12705313,
@@ -707,7 +749,10 @@
     "id": 34058,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=345749",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -731,8 +776,8 @@
    "source": "No QR code? Go to { <b> }firefox.com/pair{ </b> } on your computer.",
    "original": "¿Sin código QR? Vaya a <b>firefox.com/pair</b> en su computadora.",
    "text": "¿Sin código QR? Andá a <b>firefox.com/pair</b> en tu computadora.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The string used the formal usted form (Vaya, su). I changed it to voseo (Andá, tu).",
    "pontoon_pk": 12705301,
@@ -740,7 +785,10 @@
     "id": 34046,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=344401",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -764,8 +812,8 @@
    "source": "1. Go to Android Settings",
    "original": "1. Vaya a los ajustes de Android",
    "text": "1. Andá a los ajustes de Android",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Vaya\" is the formal usted imperative. I changed it to \"Andá\" so it matches the voseo in the other steps (Tocá, Cambiá).",
    "pontoon_pk": 12705315,
@@ -773,7 +821,10 @@
     "id": 34060,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=207702",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -797,8 +848,8 @@
    "source": "Font size will match your Android settings. Disable to manage font size here.",
    "original": "El tamaño de fuente va a coincidir con la configuración de Android. Desactivá aquí para administrar el tamaño de la fuente.",
    "text": "El tamaño de fuente va a coincidir con la configuración de Android. Desactivá acá para administrar el tamaño de la fuente.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"aquí\" sits oddly next to the voseo \"Desactivá\". I changed it to \"acá\", which is the usual Argentine form.",
    "pontoon_pk": 12705307,
@@ -806,7 +857,10 @@
     "id": 34052,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=199624",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -830,8 +884,8 @@
    "source": "Use your default DNS resolver if there is a problem with the secure DNS provider",
    "original": "Usá la resolución de DNS predeterminada si hay un problema con el proveedor de DNS seguro",
    "text": "Usar la resolución de DNS predeterminada si hay un problema con el proveedor de DNS seguro",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "The other bullets in this list use the infinitive (\"Usar\", \"Desactivar\"). I changed \"Usá\" to \"Usar\" so this item matches them.",
    "pontoon_pk": 12705309,
@@ -839,7 +893,10 @@
     "id": 34054,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=315813",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -863,8 +920,8 @@
    "source": "%1$s decides when to use secure DNS to protect your privacy.",
    "original": "%1$s decide cuándo usar DNS seguro para proteger su privacidad.",
    "text": "%1$s decide cuándo usar DNS seguro para proteger tu privacidad.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"su privacidad\" is the formal usted form; es-AR addresses the user informally, so it is changed to \"tu privacidad\".",
    "pontoon_pk": 12705308,
@@ -872,7 +929,10 @@
     "id": 34053,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=315811",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -896,8 +956,8 @@
    "source": "You don’t have permission to use this folder. Try choosing a different one.",
    "original": "No tiene permiso para usar esta carpeta. Pruebe elegir una diferente.",
    "text": "No tenés permiso para usar esta carpeta. Probá elegir una diferente.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The string uses formal usted forms; changed to voseo (\"tenés\", \"Probá\") to match the rest of es-AR.",
    "pontoon_pk": 12705303,
@@ -905,7 +965,10 @@
     "id": 34048,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=328421",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -929,8 +992,8 @@
    "source": "Hide your real email to protect your inbox from spam. Some sites don’t support email masks.",
    "original": "Oculte su correo electrónico real para proteger la bandeja de entrada del spam. Algunos sitios no soportan máscaras de correo electrónico.",
    "text": "Ocultá tu correo electrónico real para proteger la bandeja de entrada del spam. Algunos sitios no soportan máscaras de correo electrónico.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Oculte su\" is the formal usted form; changed to the voseo \"Ocultá tu\" used throughout es-AR.",
    "pontoon_pk": 12705311,
@@ -938,7 +1001,10 @@
     "id": 34056,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=328732",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -995,8 +1061,8 @@
    "source": "Change icon",
    "original": "Cambiar icono",
    "text": "Cambiar ícono",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The related icon-change strings (restart_warning_dialog_title, restart_and_shortcuts_removal_warning_dialog_body) spell it \"ícono\".",
    "pontoon_pk": 12705306,
@@ -1004,7 +1070,10 @@
     "id": 34051,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=323044",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -1094,8 +1163,8 @@
    "source": "Collapse group of synced tabs",
    "original": "Ocultar grupo de pestañas sincronizadas",
    "text": "Contraer grupo de pestañas sincronizadas",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-26",
    "comment": "",
    "reviewer_note": "\"Ocultar\" means hide; the counterpart string uses \"Expandir\", so \"Collapse\" is rendered as \"Contraer\".",
    "pontoon_pk": 12705316,
@@ -1103,7 +1172,10 @@
     "id": 34061,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/es-AR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=242779",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

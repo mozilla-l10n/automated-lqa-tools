@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,555 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,555 |
-| Missing strings | 162 |
+| Missing strings | 176 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,12 +62,13 @@ _Nothing retired._
 
 ### Completeness
 
-**162 strings** are not translated yet, concentrated in:
+**176 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 108
+- `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — 119
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-in/strings.xml` — 22
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-in/strings.xml` — 21
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-in/strings.xml` — 3
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-in/strings.xml` — 2
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values-in/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/importer/src/main/res/values-in/strings.xml` — 1
@@ -98,14 +99,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (146)
+## 3. Open findings (129)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 84 |
-| 3 | Degraded language (grammar, spelling, terminology) | 60 |
+| 3 | Degraded language (grammar, spelling, terminology) | 43 |
 | 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
@@ -566,46 +567,11 @@ _Nothing in this category._
     - Source: `Reader view`
     - Suggest: `Tampilan pembaca`
     - browser_menu_customize_reader_view_2 and browser_menu_read_close translate "Reader view" as "Tampilan Pembaca"/"tampilan pembaca"; the same term on the same menu surface should be consistent.
-- `credit_cards_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Navigate back" is rendered as "Navigasi balik" here but "Navigasi mundur" in the equivalent debug drawer string, and "balik" is colloquial.
-    - Current: `Navigasi balik`
-    - Source: `Navigate back`
-    - Suggest: `Navigasi mundur`
-    - Same source string "Navigate back" for the same kind of back button; debug_drawer_back_button_content_description uses "Navigasi mundur". "balik" is informal/ambiguous (also means "flip").
-- `delete_history_prompt_body_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "devices" is rendered as "perangkat" while the batch elsewhere uses "peranti".
-    - Current: `riwayat yang disinkronkan dari perangkat lain`
-    - Source: `Removes history (including history synced from other devices)`
-    - Suggest: `riwayat yang disinkronkan dari peranti lain`
-    - default_locale_text translates "device" as "peranti"; the same term should be consistent on the same surface.
-- `edit_login_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Navigate back" rendered as "Navigasi balik", inconsistent with "Arahkan kembali" used for the same source string elsewhere.
-    - Current: `Navigasi balik`
-    - Source: `Navigate back`
-    - Suggest: `Arahkan kembali`
-    - Same source string "Navigate back" is translated "Arahkan kembali" in etp_back_button_content_description; "Navigasi balik" is also unnatural Indonesian.
 - `ip_protection_get_started` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — Button label "Get started" translated as the gerund/progressive "Memulai" instead of an imperative button label.
     - Current: `Memulai`
     - Source: `Get started`
     - Suggest: `Mulai`
     - The developer comment says this is a button label that starts a flow; Indonesian button labels use the imperative "Mulai", as with other imperative labels in this batch (Buka, Unduh, Cetak).
-- `ip_protection_locations_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Navigate back" rendered as the noun phrase "Navigasi balik" instead of the standard imperative "Navigasi kembali".
-    - Current: `Navigasi balik`
-    - Source: `Navigate back`
-    - Suggest: `Navigasi kembali`
-    - The source is an action content description for a back button; "balik" is colloquial/means "flip" and Mozilla id uses "kembali" for "back" throughout.
-- `ip_protection_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Navigate back" rendered as "Navigasi balik", which is not the standard Indonesian wording for a back navigation control.
-    - Current: `Navigasi balik`
-    - Source: `Navigate back`
-    - Suggest: `Navigasi kembali`
-    - "balik" means flip/turn over in this register; the established term for going back is "kembali". Screen readers will announce an odd phrase.
-- `ip_protection_toolbar_pill_label` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "VPN on" rendered with "hidup" while the parallel badge strings use "Nyala"/"Mati", creating inconsistent terminology on the same surface.
-    - Current: `VPN hidup`
-    - Source: `VPN on`
-    - Suggest: `VPN nyala`
-    - preferences_ip_protection_on translates "On" as "Nyala" and the paired label ip_protection_toolbar_pill_label_off uses "mati"; "hidup" is inconsistent for the same on/off state term.
-- `login_details_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Navigate back" rendered as "Navigasi balik", an unidiomatic term inconsistent with "Kembali" used elsewhere.
-    - Current: `Navigasi balik`
-    - Source: `Navigate back`
-    - Suggest: `Navigasi kembali`
-    - The standard Indonesian rendering of "back" navigation is "kembali"; "balik" is colloquial and inconsistent with logins_navigate_back_button_content_description.
 - `never_translate_site_header_preference` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — `never_translate_site_header_preference` quotes “Jangan terjemahkan situs ini” but the string it names, `translation_option_bottom_sheet_never_translate_site`, reads “Jangan pernah terjemahkan situs ini”
     - Current: `Untuk menambahkan situs baru: Kunjungi dan pilih “Jangan terjemahkan situs ini” dari menu terjemahan.`
     - Source: `To add a new site: Visit it and select “Never translate this site” from the translation menu.`
@@ -626,21 +592,6 @@ _Nothing in this category._
     - Source: `Bottom`
     - Suggest: `Bawah`
     - The preference sets the tab bar to the bottom of the screen; Indonesian uses "Bawah" for screen position, while "Dasar" means base/foundation or "basic".
-- `preference_doh_default_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "default" is rendered "bawaan" here while the parallel string preference_doh_off_summary uses "baku" for the same phrase.
-    - Current: `Gunakan resolver DNS bawaan Anda jika ada masalah dengan penyedia DNS aman`
-    - Source: `Use your default DNS resolver if there is a problem with the secure DNS provider`
-    - Suggest: `Gunakan resolver DNS baku Anda jika ada masalah dengan penyedia DNS aman`
-    - Same source term "your default DNS resolver" is translated inconsistently on the same DNS-over-HTTPS settings surface ("baku" in preference_doh_off_summary, "Perlindungan Baku" in preference_doh_default_protection).
-- `preference_doh_increased_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "default DNS resolver" uses "bawaan" whereas the same phrase elsewhere in the DoH settings uses "baku".
-    - Current: `Hanya gunakan resolver DNS bawaan Anda jika ada masalah dengan DNS aman`
-    - Source: `Only use your default DNS resolver if there is a problem with secure DNS`
-    - Suggest: `Hanya gunakan resolver DNS baku Anda jika ada masalah dengan DNS aman`
-    - Inconsistent rendering of "default" on the same surface; preference_doh_off_summary uses "baku".
-- `preference_enhanced_tracking_protection_custom` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Custom" is rendered "Ubahsuai" here but "ubahan" in preference_doh_provider_custom_dialog_title on the same settings surface.
-    - Current: `Ubahsuai`
-    - Source: `Custom`
-    - Suggest: `Ubahan`
-    - The same source term "Custom" is inconsistently translated across adjacent settings strings.
 - `preference_top_tab_strip` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Top" as a position option is rendered "Puncak" (summit/peak) instead of "Atas".
     - Current: `Puncak`
     - Source: `Top`
@@ -651,61 +602,26 @@ _Nothing in this category._
     - Source: `Engines visible on the search menu`
     - Suggest: `Mesin pencari yang terlihat di menu pencarian`
     - The preference category concerns search engines shown in the search menu; elsewhere in the same file "search engine" is translated "mesin pencari" (see preferences_category_select_private_search_engine). "Mesin peramban" means browser engine.
-- `preferences_category_sync_controls` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — Category header "Sync" rendered as the imperative verb "Sinkronkan" instead of a noun.
-    - Current: `Sinkronkan`
-    - Source: `Sync`
-    - Suggest: `Sinkronisasi`
-    - The comment says Sync is short for "Synchronization", i.e. a noun heading a preference category, not a command to synchronize.
-- `preferences_enable_sync_title` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "device" is rendered as "peranti" here but as "perangkat" in the summaries on the same Sync preference.
-    - Current: `Sinkronkan peranti ini`
-    - Source: `Sync this device`
-    - Suggest: `Sinkronkan perangkat ini`
-    - The summaries shown under this toggle (preferences_enable_sync_summary_sync_enabled) use "perangkat" for device, so the same term varies on the same preference.
 - `preferences_passwords_exceptions` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Exceptions" is rendered "Kekecualian" here but "pengecualian" in the related remove-all string on the same screen.
     - Current: `Kekecualian`
     - Source: `Exceptions`
     - Suggest: `Pengecualian`
     - Terminology inconsistency on the same surface: preferences_passwords_exceptions_remove_all uses "pengecualian", the standard form.
-- `preferences_passwords_save_logins_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Passwords" rendered "kata sandi" while the adjacent strings use "sandi".
-    - Current: `Simpan kata sandi`
-    - Source: `Save passwords`
-    - Suggest: `Simpan sandi`
-    - preferences_passwords_logins_and_passwords_2, preferences_logins_add_login_2 and the exceptions descriptions all use "sandi" for password; this string is inconsistent on the same settings surface.
 - `saved_logins_add_new_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "login" rendered as "log masuk", inconsistent with "info masuk" used elsewhere for the same term.
     - Current: `Tambahkan log masuk baru`
     - Source: `Add new login`
     - Suggest: `Tambahkan info masuk baru`
     - saved_login_duplicate translates "login" as "info masuk"; the same noun on the same surface should be consistent.
-- `saved_logins_menu_dropdown_chevron_icon_content_description_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "passwords" rendered as "kata sandi" while neighbouring strings use "sandi".
-    - Current: `Menu urutkan kata sandi`
-    - Source: `Sort passwords menu`
-    - Suggest: `Menu urutkan sandi`
-    - saved_login_hide_password, saved_logins_copy_password etc. use "sandi" for "password"; the same term should be consistent on the logins surface.
 - `settings_search_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Settings" is rendered "pengaturan" here while the rest of the batch consistently uses "Setelan".
     - Current: `Tombol pencarian pengaturan`
     - Source: `Settings search button`
     - Suggest: `Tombol pencarian setelan`
     - settings, settings_title and search_settings_menu_item all use "Setelan"; using "pengaturan" for the same term on the same surface is inconsistent.
-- `sync_add_new_device_message` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Device" is translated as "Perangkat" here while the surrounding sync strings consistently use "peranti".
-    - Current: `Tidak Ada Perangkat Terhubung`
-    - Source: `No Devices Connected`
-    - Suggest: `Tidak Ada Peranti Terhubung`
-    - Neighbouring strings (sync_add_new_device_title, sync_connect_device, sync_send_to_all) all render "device" as "peranti"; this one is inconsistent on the same surface.
-- `sync_send_tab_empty_state_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "device" translated as "peranti" here while all neighbouring strings use "perangkat".
-    - Current: `minimal pada satu peranti lain`
-    - Source: `To send a tab, sign in to Firefox on at least one other device.`
-    - Suggest: `minimal pada satu perangkat lain`
-    - Terminology inconsistency on the same surface: sync_send_tab_empty_state_title and sync_no_devices_available_description use "perangkat".
 - `terms_of_use_prompt_title_option_a` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Terms of Use" is rendered as "Syarat Penggunaan" here but as "Ketentuan Penggunaan" in the related link string on the same prompt.
     - Current: `Syarat Penggunaan`
     - Source: `Terms of Use`
     - Suggest: `Ketentuan Penggunaan`
     - terms_of_use_prompt_link_terms_of_use translates the same source term "Terms of Use" as "Ketentuan Penggunaan"; both appear in the same terms-of-use prompt surface, so the term must be consistent.
-- `translation_option_bottom_sheet_switch_never_translate_site_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "settings" translated as "pengaturan" while the parallel error string uses "setelan" for the same term on the same surface.
-    - Current: `Menimpa semua pengaturan lainnya`
-    - Source: `Overrides all other settings`
-    - Suggest: `Menimpa semua setelan lainnya`
-    - Terminology inconsistency for "settings" within the same translation options sheet (cf. translation_option_bottom_sheet_error_warning_text "Beberapa setelan").
 - `webcompat_reporter_preview_bottom_sheet_header` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — "Preview" is translated as "Pratinjauan" here but as "Pratinjau" in the sibling string webcompat_reporter_preview_report.
     - Current: `Pratinjauan Laporan`
     - Source: `Report Preview`
@@ -735,9 +651,26 @@ _Nothing dismissed._
 
 _One line each in `locales/id/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (1)
+### Closed by the fixer (18)
 
+- `credit_cards_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string f67f4c57): unreliable finding: "Navigasi balik" is understandable, and the same source is rendered in several different ways elsewhere, so the choice is stylistic.
+- `delete_history_prompt_body_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string 3c81ea9d): unreliable finding: "perangkat" is a standard rendering of "device", and a single string using "peranti" does not show the established term.
+- `edit_login_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string f67f4c57): unreliable finding: The same source has different renderings across strings ("Navigasi mundur", "Arahkan kembali"), so which one to use is a matter of preference.
+- `ip_protection_locations_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string f67f4c57): unreliable finding: "balik" is a valid Indonesian word for "back" in navigation, and the other Navigate back strings use the same wording, so "kembali" would be a matter of style.
+- `ip_protection_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string f67f4c57): unreliable finding: "Navigasi balik" is understandable, acceptable Indonesian and matches the sibling Navigate back strings; the change is stylistic.
+- `ip_protection_toolbar_pill_label` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string 2e4b083d): unreliable finding: "hidup" pairs naturally with "mati", which the paired off label uses, so the on/off pair is consistent.
+- `login_details_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string f67f4c57): unreliable finding: "balik" is acceptable for "back", and the other Navigate back content descriptions use the same "Navigasi balik"; the change is stylistic.
+- `preference_doh_default_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string 127a1036): unreliable finding: "bawaan" is a standard Indonesian rendering of "default", and the mismatch with "baku" is a style difference, not an error.
+- `preference_doh_increased_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string 7b43a506): unreliable finding: "bawaan" is a standard Indonesian rendering of "default" and matches the parallel info string; changing it is a matter of preference.
+- `preference_enhanced_tracking_protection_custom` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string 67ff49f2): unreliable finding: "Ubahsuai" is a valid rendering of "Custom"; switching to "Ubahan" is a stylistic choice, not a confirmed error.
 - `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-11-30, string c24731c4): unreliable finding: The id tree uses both styles (curly 11, straight 5–6), so straight quotes are not a clear violation of a convention.
+- `preferences_category_sync_controls` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string d3e30f76): unreliable finding: "Sinkronkan" is a plausible label for the Sync category; preferring the noun "Sinkronisasi" is stylistic.
+- `preferences_enable_sync_title` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string faa8f445): unreliable finding: "Peranti" and "perangkat" are both standard Indonesian for "device"; the change is a preference, not a confirmed defect.
+- `preferences_passwords_save_logins_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string e2d0268a): unreliable finding: "Kata sandi" is the standard Indonesian term for password; using it alongside "sandi" is not a clear error.
+- `saved_logins_menu_dropdown_chevron_icon_content_description_2` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string d2b78fc4): unreliable finding: "Kata sandi" is the standard term for password; the shortening to "sandi" is a stylistic preference.
+- `sync_add_new_device_message` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string 3c4e5d13): unreliable finding: Another finding on the same surface claims neighbouring sync strings use "perangkat", contradicting this one's claim that they use "peranti"; the established term cannot be confirmed.
+- `sync_send_tab_empty_state_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string 726134a0): unreliable finding: Another finding on the same surface claims neighbouring sync strings use "peranti", contradicting this one; which term is established cannot be confirmed.
+- `translation_option_bottom_sheet_switch_never_translate_site_description` — `mozilla-mobile/fenix/app/src/main/res/values-in/strings.xml` — auto-suggest (2026-12-23, string d39b8969): unreliable finding: "Pengaturan" is a common, valid rendering of "settings" in Indonesian Firefox; one sibling using "setelan" does not establish which is the standard term.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/id/dismissed.txt` brings the finding back now._
 

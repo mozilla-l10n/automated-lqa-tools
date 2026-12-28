@@ -661,9 +661,12 @@
   "webauthn_related_origin_use_message": "7bb7449e 4cc9e443 3cba3b80"
  },
  "mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values/strings.xml": {
+  "mozac_protections_dashboard_empty_30_day_title": "c5f82851 d8b01f87 44403540",
   "mozac_protections_dashboard_empty_subtitle": "f2674a85 12a0ffc3 5a295af7",
   "mozac_protections_dashboard_empty_title": "843e82de 7d11eba8 ca14885d",
   "mozac_protections_dashboard_total_blocked_since_2": "eb3eab59 4d48433a 181cdf91",
+  "mozac_protections_dashboard_trackers_blocked_in_total": "30b8a178 6771ecac e5117587",
+  "mozac_protections_dashboard_trackers_blocked_last_30_days_title": "a18974ac d96b4c5b ff9d2fa3",
   "mozac_protections_dashboard_trackers_blocked_this_week_title": "779353c5 d5cc9c98 99af4d14"
  },
  "mozilla-mobile/android-components/components/feature/pwa/src/main/res/values/strings.xml": {
@@ -2267,6 +2270,9 @@
   "protection_panel_etp_toggle_on": "e09b1f40 201cd7a0 4fcce1fb",
   "protection_panel_permissions_title": "4c422ef4 3bd21635 6ad4a429",
   "protection_panel_privacy_and_security_settings_2": "2410a454 a1c0136c 55c56e16",
+  "protections_dashboard_fingerprinters_no_details": "82e2fb31 215cf9a5 cad5a02d",
+  "protections_dashboard_title": "297f17c7 34c3b912 d4281892",
+  "protections_dashboard_tracker_category_no_details": "db87d6b4 45a4d0f4 86ef082e",
   "pwa_site_controls_title_private": "91521b37 9b397dd9 6a0fcb89",
   "qr_code_display_close": "e427821a 0e7c6115 a739412a",
   "qr_code_display_download": "caa1f90e a98a5d8a 2e6c1784",
@@ -2632,9 +2638,11 @@
   "top_sites_sponsored_label": "bec6ae3d 31b7b94f 7c0d5724",
   "top_sites_toggle_frequently_visited_sites": "43a9cae0 ec370399 23e2384e",
   "top_sites_toggle_top_recent_sites_4": "16da5070 7bacfe4a f53bda3c",
+  "tracker_protections_dashboard_clear_cookies_and_site_data": "eb037971 75622cea 8c70efd3",
   "tracker_protections_dashboard_close_handlebar_content_description": "88608a4a 4a4ccbd5 84777214",
   "trackers_blocked_count_2": "2cad5b8c fe6f7ff8 f7ed5ffa",
   "trackers_blocked_empty": "facfbd0a 9f7e9658 79d69eb1",
+  "trackers_blocked_menu_item_remove": "4ec073bc 31282eee 508ddc24",
   "trackers_blocked_panel_num_cross_site_cookies": "7ff26c61 16f4b7bc df7421c0",
   "trackers_blocked_panel_num_cryptominers": "b2febd80 e4f948a5 2a64f046",
   "trackers_blocked_panel_num_fingerprinters": "d7a4de7c 6293f24c 14661180",

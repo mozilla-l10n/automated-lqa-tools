@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,686 |
+| **Strings reviewed this run** | 49 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,36 @@ Also for vi: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `delete_history_prompt_body_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The translation adds "toàn bộ" (all), so it says all history is deleted, but the user only deletes history for the time range they chose.
+    - Current: `Thao tác này sẽ xoá toàn bộ lịch sử khỏi %s`
+    - Source: `This deletes history from %s, including history synced with other devices.`
+    - Suggest: `Thao tác này sẽ xoá lịch sử khỏi %s`
+    - The source says "This deletes history from %s", and the comment says the dialog lets users pick a time range to delete. Saying "all history" describes a wider deletion than the product performs.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (4)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_port_blocked_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-vi/strings.xml` — The same sentence translates 'port' as 'cổng' and then leaves it as the English 'port'.
+    - Current: `cho port 80`
+    - Source: `{ <p> }The requested address specified a port (e.g., { <q> }mozilla.org:80{ </q> } for port 80 on mozilla.org) normally used for purposes { <em> }other{ </em> } than Web browsing. The browser has canceled the request fo…`
+    - Suggest: `cho cổng 80`
+    - Earlier in the same sentence 'a port' is 'một cổng'. Switching to the English 'port' for the same term is inconsistent.
+- `mozac_browser_errorpages_unknown_protocol_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-vi/strings.xml` — The English abbreviation 'e.g.,' is left untranslated inside a Vietnamese sentence.
+    - Current: `(e.g.,`
+    - Source: `{ <p> }The address specifies a protocol (e.g., { <q> }wxyz://{ </q> }) the browser does not recognize, so the browser cannot properly connect to the site.{ </p> } { <ul> } { <li> }Are you trying to access multimedia or…`
+    - Suggest: `(ví dụ:`
+    - The rest of the sentence is in Vietnamese. The port blocked message translates 'e.g.' as 'ví dụ:'.
+- `mozac_menu_customize_section_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — The opening curly quote before the section name placeholder is missing, so the quotes are unbalanced.
+    - Current: `Phần %1$s” đã bị xoá`
+    - Source: `Section “%1$s” removed`
+    - Suggest: `Phần “%1$s” đã bị xoá`
+    - The source wraps the section name in paired curly quotes (“%1$s”), and the sibling strings in this file do the same. Only the closing quote is present here.
+- `mozac_feature_addons_permissions_bookmarks_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-vi/strings.xml` — "Bookmarks" is rendered as "trang đánh dấu" here but as "dấu trang" in the matching update string and all the other bookmark strings.
+    - Current: `trang đánh dấu`
+    - Source: `Read and modify bookmarks`
+    - Suggest: `dấu trang`
+    - This string and its _for_update twin describe the same permission. Every other string in the batch uses "dấu trang", so this term is the inconsistent one.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +68,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,686 |
-| Missing strings | 31 |
+| Strings | 2,731 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,13 +85,7 @@ _Nothing retired._
 
 ### Completeness
 
-**31 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — 29
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-vi/strings.xml` — 1
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-vi/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -78,7 +95,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 23 | **curly-double** |
+| quotes | `curly-double` 24 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
@@ -90,10 +107,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (51)
+## 3. Open findings (48)
 
-> **Reads as a deliberate edit (2).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
+> **Reads as a deliberate edit (3).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
+- `delete_history_prompt_body_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The translation adds "toàn bộ" (all), so it says all history is deleted, but the user only deletes history for the time range they chose.
+    - Current: `Thao tác này sẽ xoá toàn bộ lịch sử khỏi %s`
+    - Source: `This deletes history from %s, including history synced with other devices.`
+    - Suggest: `Thao tác này sẽ xoá lịch sử khỏi %s`
+    - The source says "This deletes history from %s", and the comment says the dialog lets users pick a time range to delete. Saying "all history" describes a wider deletion than the product performs.
 - `nova_onboarding_marketing_body_line_three` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — "help Firefox win" is rendered as "so that Firefox can continue", which suggests Firefox's survival depends on the user's consent.
     - Current: `để Firefox có thể tiếp tục`
     - Source: `Please consider allowing to help Firefox win.`
@@ -110,9 +132,9 @@ _Also listed under their own category below._
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 29 |
-| 3 | Degraded language (grammar, spelling, terminology) | 19 |
-| 4 | Cosmetic (typography, spacing) | 3 |
+| 2 | Wrong content (says something other than the English) | 30 |
+| 3 | Degraded language (grammar, spelling, terminology) | 16 |
+| 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -215,6 +237,11 @@ _Nothing in this category._
     - Source: `Crash Reports`
     - Suggest: `Báo cáo sự cố`
     - Source names the data category 'Crash Reports'; 'Trình báo cáo lỗi' denotes the reporting program, and is inconsistent with 'Báo cáo sự cố' used in crash_reporting_description.
+- `delete_history_prompt_body_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The translation adds "toàn bộ" (all), so it says all history is deleted, but the user only deletes history for the time range they chose.
+    - Current: `Thao tác này sẽ xoá toàn bộ lịch sử khỏi %s`
+    - Source: `This deletes history from %s, including history synced with other devices.`
+    - Suggest: `Thao tác này sẽ xoá lịch sử khỏi %s`
+    - The source says "This deletes history from %s", and the comment says the dialog lets users pick a time range to delete. Saying "all history" describes a wider deletion than the product performs.
 - `firefox_suggest_header` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — The product name "Firefox Suggest" is translated as a generic phrase instead of being kept as a brand.
     - Current: `Đề xuất của Firefox`
     - Source: `Firefox Suggest`
@@ -351,29 +378,10 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_browser_errorpages_port_blocked_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-vi/strings.xml` — The same sentence translates 'port' as 'cổng' and then leaves it as the English 'port'.
-    - Current: `cho port 80`
-    - Source: `{ <p> }The requested address specified a port (e.g., { <q> }mozilla.org:80{ </q> } for port 80 on mozilla.org) normally used for purposes { <em> }other{ </em> } than Web browsing. The browser has canceled the request fo…`
-    - Suggest: `cho cổng 80`
-    - Earlier in the same sentence 'a port' is 'một cổng'. Switching to the English 'port' for the same term is inconsistent.
-- `mozac_browser_errorpages_unknown_protocol_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-vi/strings.xml` — The English abbreviation 'e.g.,' is left untranslated inside a Vietnamese sentence.
-    - Current: `(e.g.,`
-    - Source: `{ <p> }The address specifies a protocol (e.g., { <q> }wxyz://{ </q> }) the browser does not recognize, so the browser cannot properly connect to the site.{ </p> } { <ul> } { <li> }Are you trying to access multimedia or…`
-    - Suggest: `(ví dụ:`
-    - The rest of the sentence is in Vietnamese. The port blocked message translates 'e.g.' as 'ví dụ:'.
-- `mozac_feature_addons_permissions_bookmarks_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-vi/strings.xml` — "Bookmarks" is rendered as "trang đánh dấu" here but as "dấu trang" in the matching update string and all the other bookmark strings.
-    - Current: `trang đánh dấu`
-    - Source: `Read and modify bookmarks`
-    - Suggest: `dấu trang`
-    - This string and its _for_update twin describe the same permission. Every other string in the batch uses "dấu trang", so this term is the inconsistent one.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_menu_customize_section_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — The opening curly quote before the section name placeholder is missing, so the quotes are unbalanced.
-    - Current: `Phần %1$s” đã bị xoá`
-    - Source: `Section “%1$s” removed`
-    - Suggest: `Phần “%1$s” đã bị xoá`
-    - The source wraps the section name in paired curly quotes (“%1$s”), and the sibling strings in this file do the same. Only the closing quote is present here.
 - `microsurvey_uninstall_survey_title` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — There appear to be stray zero-width characters between "kiến" and "phản hồi".
     - Current: `Ý kiến ​​phản hồi`
     - Source: `Your feedback matters. Why are you uninstalling?`
@@ -411,8 +419,12 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (5)
+### Fixed to date (9)
 
+- `mozac_browser_errorpages_port_blocked_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-vi/strings.xml` — fixed 2026-12-28
+- `mozac_browser_errorpages_unknown_protocol_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-vi/strings.xml` — fixed 2026-12-28
+- `mozac_menu_customize_section_hidden` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-vi/strings.xml` — fixed 2026-12-28
+- `mozac_feature_addons_permissions_bookmarks_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-vi/strings.xml` — fixed 2026-12-28
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-12-07
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-12-07
 - `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-vi/strings.xml` — fixed 2026-12-07

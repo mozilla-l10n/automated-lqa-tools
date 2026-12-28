@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 14 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,33 @@ Also for fr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (5)
 
-_No new findings._
+- `mozac_protections_dashboard_trackers_blocked_in_total` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 traqueurs bloqués".
+    - Current: `[one] %1$s traqueurs bloqués au total`
+    - Source: `{$quantity ->} [one] %1$s tracker blocked in total [other] %1$s trackers blocked in total`
+    - Suggest: `[one] %1$s traqueur bloqué au total`
+    - The en-US singular variant is "tracker blocked". French uses the [one] variant for 0 and 1, so the noun and participle must be singular.
+- `trackers_blocked_panel_num_trackers_blocked_last_30_days` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 traqueurs bloqués".
+    - Current: `[one] %1$d traqueurs bloqués au cours des 30 derniers jours`
+    - Source: `{$quantity ->} [one] %1$d tracker blocked in the last 30 days [other] %1$d trackers blocked in the last 30 days`
+    - Suggest: `[one] %1$d traqueur bloqué au cours des 30 derniers jours`
+    - The en-US [one] variant is singular ("tracker blocked"). In French the noun and participle must agree in the singular.
+- `protections_dashboard_blocked_cross_site_cookies` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The plural variant reads "N blocage des cookies" ("N blocking of the cookies") instead of "N cookies bloqués".
+    - Current: `[other] %1$d blocage des cookies de pistage intersites`
+    - Source: `{$quantity ->} [one] Blocked %1$d cross-site tracking cookie [other] Blocked %1$d cross-site tracking cookies`
+    - Suggest: `[other] %1$d cookies de pistage intersites bloqués`
+    - The source says "Blocked N cross-site tracking cookies". The French puts the count in front of a singular noun meaning "blocking", which makes no sense and does not match the [one] variant.
+- `protections_dashboard_blocked_tracking_content` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 contenus utilisés".
+    - Current: `[one] %1$d contenus utilisés pour le pistage`
+    - Source: `{$quantity ->} [one] Blocked %1$d tracking content [other] Blocked %1$d tracking content`
+    - Suggest: `[one] %1$d contenu utilisé pour le pistage`
+    - The French [one] variant is used for 0 and 1, so "contenu" and "utilisé" must be singular.
+- `protections_dashboard_blocked_cryptominers` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 mineurs bloqués".
+    - Current: `[one] %1$d mineurs de cryptomonnaies bloqués`
+    - Source: `{$quantity ->} [one] Blocked %1$d cryptominer [other] Blocked %1$d cryptominers`
+    - Suggest: `[one] %1$d mineur de cryptomonnaies bloqué`
+    - The en-US singular variant is "Blocked 1 cryptominer". French needs a singular noun and participle here.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +69,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -73,11 +97,11 @@ The count includes Focus for Android's strings for this locale, which the same t
 | Convention | Counts | Inferred |
 |---|---|---|
 | quotes | `guillemet` 33 | **guillemet** |
-| apostrophe | `typographic` 708 | **typographic** |
+| apostrophe | `typographic` 713 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 2 | **em** |
-| nbsp | `total` 256, `before-punctuation` 169, `space-before-punctuation` 62 | _mixed_ |
-| register | `formal` 463 | **formal** |
+| nbsp | `total` 258, `before-punctuation` 169, `space-before-punctuation` 62 | _mixed_ |
+| register | `formal` 465 | **formal** |
 
 ---
 
@@ -89,7 +113,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/fr/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Access-key strings (IDs or attributes holding only the shortcut letter) contain no label text. Do not raise findings about the menu item's wording (e.g. "this page", word choice in the label) on these strings, and never propose a 'fix' identical to the current access key. Examples: main-context-menu-bookmark-link-3 ("M" suggested as "M"), markup-context-menu-paste-inner-html ("i" → "i"), text-action-copy-clean-link-to-highlight-2 ("C" → "C"). Report wording problems on the label string itself. Problems with the access-key value itself are not covered by this rule and should still be reported.
+- Some strings hold only an access key: a single letter such as "M", "i", "e" or "C", with the menu label stored in a separate string. Do not raise findings about the label's wording against these strings. The wording isn't in them, so the only possible fix repeats the same letter and changes nothing. Examples: main-context-menu-bookmark-link-3 ("M", finding about "this page" in the label), markup-context-menu-paste-inner-html ("i"), text-action-copy-clean-link-to-highlight-2 ("C"). Raise wording problems on the label string itself. This rule does not cover the access-key value; problems with the letter itself can still be raised.
     _Behind it: 4 dismissals, 4 of them rejected in Pontoon._
 
     - `main-context-menu-bookmark-link-3` (firefox) — _rejected, reason inferred_: The suggestion is identical to the original accesskey “M”, so it fixes nothing, and the finding is about the label’s wording (“this page”), which this accesskey-only string doesn’t contain.
@@ -99,14 +123,14 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (6)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 1 |
-| 3 | Degraded language (grammar, spelling, terminology) | 0 |
+| 2 | Wrong content (says something other than the English) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 4 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -120,10 +144,34 @@ _Nothing in this category._
     - Source: `Share how you discovered Firefox and that you use it with Mozilla’s marketing technology partners.`
     - Suggest: `Partagez avec les partenaires en technologies marketing de Mozilla la façon dont vous avez découvert Firefox et le fait que vous l’utilisez.`
     - The source means sharing, with Mozilla's marketing technology partners, how the user discovered Firefox and that they use it. The French reads as "Tell the story of your discovery... and explain that you use it with Mozilla's marketing partners", which changes the meaning (suggesting the user uses Firefox together with the partners) and loses the sharing/opt-in sense described in the developer co…
+- `protections_dashboard_blocked_cross_site_cookies` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The plural variant reads "N blocage des cookies" ("N blocking of the cookies") instead of "N cookies bloqués".
+    - Current: `[other] %1$d blocage des cookies de pistage intersites`
+    - Source: `{$quantity ->} [one] Blocked %1$d cross-site tracking cookie [other] Blocked %1$d cross-site tracking cookies`
+    - Suggest: `[other] %1$d cookies de pistage intersites bloqués`
+    - The source says "Blocked N cross-site tracking cookies". The French puts the count in front of a singular noun meaning "blocking", which makes no sense and does not match the [one] variant.
 
 ### C. Grammar, agreement & spelling
 
-_Nothing in this category._
+- `mozac_protections_dashboard_trackers_blocked_in_total` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 traqueurs bloqués".
+    - Current: `[one] %1$s traqueurs bloqués au total`
+    - Source: `{$quantity ->} [one] %1$s tracker blocked in total [other] %1$s trackers blocked in total`
+    - Suggest: `[one] %1$s traqueur bloqué au total`
+    - The en-US singular variant is "tracker blocked". French uses the [one] variant for 0 and 1, so the noun and participle must be singular.
+- `protections_dashboard_blocked_cryptominers` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 mineurs bloqués".
+    - Current: `[one] %1$d mineurs de cryptomonnaies bloqués`
+    - Source: `{$quantity ->} [one] Blocked %1$d cryptominer [other] Blocked %1$d cryptominers`
+    - Suggest: `[one] %1$d mineur de cryptomonnaies bloqué`
+    - The en-US singular variant is "Blocked 1 cryptominer". French needs a singular noun and participle here.
+- `protections_dashboard_blocked_tracking_content` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 contenus utilisés".
+    - Current: `[one] %1$d contenus utilisés pour le pistage`
+    - Source: `{$quantity ->} [one] Blocked %1$d tracking content [other] Blocked %1$d tracking content`
+    - Suggest: `[one] %1$d contenu utilisé pour le pistage`
+    - The French [one] variant is used for 0 and 1, so "contenu" and "utilisé" must be singular.
+- `trackers_blocked_panel_num_trackers_blocked_last_30_days` — `mozilla-mobile/fenix/app/src/main/res/values-fr/strings.xml` — The singular variant uses plural forms, giving "1 traqueurs bloqués".
+    - Current: `[one] %1$d traqueurs bloqués au cours des 30 derniers jours`
+    - Source: `{$quantity ->} [one] %1$d tracker blocked in the last 30 days [other] %1$d trackers blocked in the last 30 days`
+    - Suggest: `[one] %1$d traqueur bloqué au cours des 30 derniers jours`
+    - The en-US [one] variant is singular ("tracker blocked"). In French the noun and participle must agree in the singular.
 
 ### D. Terminology, register & consistency
 

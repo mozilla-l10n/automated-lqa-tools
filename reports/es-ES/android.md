@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,674 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,674 |
-| Missing strings | 43 |
+| Missing strings | 57 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,10 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-**43 strings** are not translated yet, concentrated in:
+**57 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — 34
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — 45
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-es-rES/strings.xml` — 3
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-es-rES/strings.xml` — 1
 
@@ -97,14 +98,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (110)
+## 3. Open findings (103)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 50 |
-| 3 | Degraded language (grammar, spelling, terminology) | 56 |
+| 3 | Degraded language (grammar, spelling, terminology) | 49 |
 | 4 | Cosmetic (typography, spacing) | 4 |
 
 ### A. Functional, markup, variables & plurals
@@ -459,11 +460,6 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_feature_addons_permissions_data_collection_optional_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — Formal address "identificarle" conflicts with the locale's informal register convention.
-    - Current: `El desarrollador dice que esta extensión quiere recopilar: %1$s`
-    - Source: `The developer says the extension wants to collect: %1$s`
-    - Suggest: `El desarrollador dice que la extensión quiere recopilar: %1$s`
-    - Source says "the extension"; the target adds the demonstrative "esta", changing the reference.
 - `mozac_feature_addons_permissions_data_collection_personallyIdentifyingInfo_long_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — Uses formal "identificarle" although the locale convention is the informal register.
     - Current: `información que puede identificarle personalmente`
     - Source: `Share personally identifying information with extension developer`
@@ -524,25 +520,10 @@ _Nothing in this category._
     - Source: `Feb`
     - Suggest: `Feb`
     - The developer comment specifies a short description used in the month chooser dialog; the target uses the full month name instead of an abbreviation (other months in this batch, e.g. Sep → Sept, are abbreviated).
-- `mozac_feature_prompts_identity_credentials_choose_account_for_provider` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — "Sign in" is translated as "Conéctate" instead of the established "Iniciar sesión".
-    - Current: `Conéctate con una cuenta de %1$s`
-    - Source: `Sign in with a %1$s account`
-    - Suggest: `Iniciar sesión con una cuenta de %1$s`
-    - Sibling strings in the same dialog family use "inicio de sesión"/"Iniciar sesión" for login/sign in; "Conéctate" is inconsistent terminology on the same surface.
 - `mozac_feature_prompts_jan` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — Short month abbreviation "Jan" is rendered as the full month name.
     - Current: `Enero`
     - Source: `Jan`
     - Suggest: `Ene`
-    - The developer comment specifies a short description for the month chooser dialog; the target gives the full month name rather than an abbreviation.
-- `mozac_feature_prompts_jul` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — Short month abbreviation "Jul" is rendered as the full month name.
-    - Current: `Julio`
-    - Source: `Jul`
-    - Suggest: `Jul`
-    - The developer comment specifies a short description for the month chooser dialog; the target gives the full month name rather than an abbreviation.
-- `mozac_feature_prompts_jun` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — Short month abbreviation "Jun" is rendered as the full month name.
-    - Current: `Junio`
-    - Source: `Jun`
-    - Suggest: `Jun`
     - The developer comment specifies a short description for the month chooser dialog; the target gives the full month name rather than an abbreviation.
 - `mozac_feature_sitepermissions_local_network_access_title` — `mozilla-mobile/android-components/components/feature/sitepermissions/src/main/res/values-es-rES/strings.xml` — Formal address "su red local" breaks the locale's informal register used in the surrounding permission dialogs.
     - Current: `conectados a su red local?`
@@ -599,16 +580,6 @@ _Nothing in this category._
     - Source: `Data about your device, hardware configuration, and how you use Firefox helps improve features, performance, and stability for everyone.`
     - Suggest: `cómo usas Firefox`
     - es-ES convention is informal (tú); the surrounding onboarding strings use "descubriste", "aceptas", "quieres".
-- `pdf_tools_signature_clear_button` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — "Clear" for erasing entered text should be "Borrar", not "Limpiar".
-    - Current: `Limpiar`
-    - Source: `Clear`
-    - Suggest: `Borrar`
-    - The developer comment says the button erases the text the user entered; es-ES convention for "Clear" in this sense is "Borrar".
-- `pdf_tools_signature_placeholder` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — "Type signature" translated as "Escribe tu firma" adds a possessive not in the source.
-    - Current: `Escribe tu firma`
-    - Source: `Type signature`
-    - Suggest: `Escribir firma`
-    - Source is a neutral placeholder "Type signature"; the Spanish adds "tu" (your), which the source does not state.
 - `preference_enhanced_tracking_protection_allow_list_dialog_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Formal address ("desactiva" with usted) breaks the informal register used elsewhere in the batch.
     - Current: `Si la desactiva, es posible que algunos sitios no funcionen`
     - Source: `This setting helps fix the most common site problems. If you turn it off, some sites may not work, and %1$s won’t be able to help troubleshoot those issues.`
@@ -624,11 +595,6 @@ _Nothing in this category._
     - Source: `Browsing data deleted`
     - Suggest: `Se han eliminado los datos de navegación`
     - "Browsing data" is rendered "datos de navegación" in the related Delete browsing data strings; "datos del navegador" means browser data.
-- `preferences_pbm_lock_screen_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Preference title rendered as an imperative sentence instead of an infinitive label.
-    - Current: `Utiliza el bloqueo de pantalla para ocultar pestañas en la navegación privada`
-    - Source: `Use screen lock to hide tabs in private browsing`
-    - Suggest: `Usar el bloqueo de pantalla para ocultar pestañas en la navegación privada`
-    - The source "Use screen lock to hide tabs in private browsing" is a settings toggle title; es-ES convention renders such labels with the infinitive, as in the sibling strings ("Guardar contraseñas", "Mostrar búsquedas recientes").
 - `preferences_toolbar_select_shortcut` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — Formal address "Seleccione" breaks the locale's informal register.
     - Current: `Seleccione un acceso directo`
     - Source: `Select a shortcut`
@@ -683,9 +649,15 @@ _Nothing dismissed._
 
 _One line each in `locales/es-ES/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (7)
 
-_Nothing closed by the fixer._
+- `mozac_feature_addons_permissions_data_collection_optional_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rES/strings.xml` — auto-suggest (2026-12-23, string cf7b24cf): unreliable finding: The summary cites "identificarle", which is not in this string, and "esta extensión" vs "la extensión" is a stylistic choice that does not change the meaning in context.
+- `mozac_feature_prompts_identity_credentials_choose_account_for_provider` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — auto-suggest (2026-12-23, string b4a93a6c): unreliable finding: "Conéctate" is an acceptable rendering of "Sign in" and the sibling strings cited cannot be verified here; the change is terminological preference.
+- `mozac_feature_prompts_jul` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — auto-suggest (2026-12-23, string db7cbc06): unreliable finding: Truncating "Julio" to "Jul" would need a cut mid-word that cannot be confirmed as needed without seeing the other month strings.
+- `mozac_feature_prompts_jun` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rES/strings.xml` — auto-suggest (2026-12-23, string 9665129e): unreliable finding: Truncating "Junio" to "Jun" would need a cut mid-word that cannot be confirmed as needed without seeing the other month strings.
+- `pdf_tools_signature_clear_button` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — auto-suggest (2026-12-23, string 2a91bd3b): unreliable finding: "Limpiar" is an acceptable rendering of Clear for a field; preferring "Borrar" is stylistic.
+- `pdf_tools_signature_placeholder` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — auto-suggest (2026-12-23, string cc944592): unreliable finding: "Escribe tu firma" is a natural Spanish placeholder conveying the same meaning; the change is stylistic.
+- `preferences_pbm_lock_screen_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rES/strings.xml` — auto-suggest (2026-12-23, string 5c217edc): unreliable finding: Using an informal imperative instead of an infinitive for a toggle title is a style preference; the current text is correct and in the right register.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-ES/dismissed.txt` brings the finding back now._
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 14 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for de: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `mozac_protections_dashboard_empty_30_day_title` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-de/strings.xml` — "Browse" (surf the web) is mistranslated as "Durchsehen" (look through).
+    - Current: `Durchsehen, um Ihre`
+    - Source: `Browse to see your 30-day tracker count`
+    - Suggest: `Surfen Sie, um Ihre`
+    - Here "Browse" means browsing the web, which builds up the tracker count. "Durchsehen" means looking through something, so the headline doesn't make sense. The same surface already uses "Surfen" ("Beim Surfen werden sie hier angezeigt").
+- `protections_dashboard_blocked_cryptominers` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — The singular variant uses the plural adjective ending "heimliche" instead of "heimlicher".
+    - Current: `[one] %1$d heimliche Digitalwährungsberechner`
+    - Source: `{$quantity ->} [one] Blocked %1$d cryptominer [other] Blocked %1$d cryptominers`
+    - Suggest: `[one] %1$d heimlicher Digitalwährungsberechner`
+    - In the [one] variant the masculine singular noun after a number takes the strong adjective ending -er ("1 heimlicher Digitalwährungsberechner"). "heimliche" is the plural form.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -75,7 +84,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `german-double` 33, `curly-double` 1 | **german-double** |
 | ellipsis | `char` 22 | **char** |
 | dash | `en` 9 | **en** |
-| register | `formal` 677 | **formal** |
+| register | `formal` 680 | **formal** |
 
 ---
 
@@ -85,14 +94,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (1)
+## 3. Open findings (3)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 0 |
-| 3 | Degraded language (grammar, spelling, terminology) | 1 |
+| 2 | Wrong content (says something other than the English) | 1 |
+| 3 | Degraded language (grammar, spelling, terminology) | 2 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -101,10 +110,19 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `mozac_protections_dashboard_empty_30_day_title` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-de/strings.xml` — "Browse" (surf the web) is mistranslated as "Durchsehen" (look through).
+    - Current: `Durchsehen, um Ihre`
+    - Source: `Browse to see your 30-day tracker count`
+    - Suggest: `Surfen Sie, um Ihre`
+    - Here "Browse" means browsing the web, which builds up the tracker count. "Durchsehen" means looking through something, so the headline doesn't make sense. The same surface already uses "Surfen" ("Beim Surfen werden sie hier angezeigt").
 
 ### C. Grammar, agreement & spelling
 
+- `protections_dashboard_blocked_cryptominers` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — The singular variant uses the plural adjective ending "heimliche" instead of "heimlicher".
+    - Current: `[one] %1$d heimliche Digitalwährungsberechner`
+    - Source: `{$quantity ->} [one] Blocked %1$d cryptominer [other] Blocked %1$d cryptominers`
+    - Suggest: `[one] %1$d heimlicher Digitalwährungsberechner`
+    - In the [one] variant the masculine singular noun after a number takes the strong adjective ending -er ("1 heimlicher Digitalwährungsberechner"). "heimliche" is the plural form.
 - `trackers_blocked_panel_num_trackers_blocked_this_week_2` — `mozilla-mobile/fenix/app/src/main/res/values-de/strings.xml` — The singular variant uses a plural verb form ("wurden") with a singular subject.
     - Current: `[one] %1$d Tracker wurden in dieser Woche blockiert`
     - Source: `{$quantity ->} [one] %1$d tracker blocked this week [other] %1$d trackers blocked this week`

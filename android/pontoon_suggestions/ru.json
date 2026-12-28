@@ -146,7 +146,7 @@
    "source": "Upload",
    "original": "Закачать",
    "text": "Загрузить",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The title and message of this dialog say «Загрузить файлы?» and «загружать», so the button now uses «Загрузить» instead of the colloquial «Закачать».",
@@ -155,7 +155,10 @@
     "id": 34199,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml/?string=320888",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -179,7 +182,7 @@
    "source": "Bad summary",
    "original": "Некорректное резюме",
    "text": "Плохое резюме",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "«Некорректное» means factually incorrect, but the source is \"Bad summary\", the opposite of «Хорошее резюме». The related click label says «плохое», so the edit uses «Плохое».",
@@ -188,7 +191,10 @@
     "id": 34200,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml/?string=339347",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -212,7 +218,7 @@
    "source": "Collections are now groups",
    "original": "Подборки теперь группы",
    "text": "Сборники теперь группы",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Every other string for this feature, such as the collections header and the create collection strings, translates \"Collections\" as «Сборники», so this one now does too.",
@@ -221,7 +227,10 @@
     "id": 34207,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=338689",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -245,7 +254,7 @@
    "source": "Get started",
    "original": "Начало работы",
    "text": "Начать",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This is a button label, and \"Начало работы\" reads as a heading. Changed it to the action \"Начать\".",
@@ -254,7 +263,10 @@
     "id": 34205,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=332883",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -278,7 +290,7 @@
    "source": "Try it free",
    "original": "Попробуйте его бесплатно",
    "text": "Попробуйте бесплатно",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This is a short badge label. Removed \"его\", which has nothing to refer to here.",
@@ -287,7 +299,10 @@
     "id": 34204,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=339350",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -311,7 +326,7 @@
    "source": "Satisfied",
    "original": "Доволен",
    "text": "Удовлетворяет",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Доволен\" assumes the user is male and doesn't match the impersonal \"Полностью удовлетворяет\" form in the other scale options. Changed it to \"Удовлетворяет\".",
@@ -320,7 +335,10 @@
     "id": 34206,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=304232",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -344,7 +362,7 @@
    "source": "Provider",
    "original": "Провайдер",
    "text": "Поставщик",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The custom DNS over HTTPS dialog title and the related strings translate \"provider\" as \"поставщик\". Changed it here to match.",
@@ -353,7 +371,10 @@
     "id": 34203,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=315832",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -377,7 +398,7 @@
    "source": "Enable privacy report",
    "original": "Включить отчёт о приватности",
    "text": "Включить отчёт о конфиденциальности",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The category header for the same feature on this settings screen says \"Отчёт о конфиденциальности\". Changed it here to match.",
@@ -386,7 +407,10 @@
     "id": 34202,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=338688",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -410,7 +434,7 @@
    "source": "Show recent searches",
    "original": "Показать недавние запросы",
    "text": "Показывать недавние запросы",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "This is an on/off setting, and the switches next to it use \"Показывать\". \"Показать\" sounds like a one-time action.",
@@ -419,7 +443,10 @@
     "id": 34201,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/ru/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=316070",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

@@ -205,8 +205,8 @@
    "source": "Open link in external app",
    "original": "Abrir link em app externo",
    "text": "Abrir link em aplicativo externo",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"aplicativo\" instead of \"app\", matching related strings such as \"Abrir em aplicativo\" and \"Sempre abrir links em aplicativos\".",
    "pontoon_pk": 12705429,
@@ -214,7 +214,10 @@
     "id": 34167,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values/strings.xml/?string=207327",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -238,8 +241,8 @@
    "source": "%1$s wants to create a passkey for %2$s.",
    "original": "%1$s quer criar uma senha para %2$s.",
    "text": "%1$s quer criar uma chave de acesso para %2$s.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "\"senha\" means password, but a passkey is a different credential. Replaced it with \"chave de acesso\".",
    "pontoon_pk": 12705431,
@@ -247,7 +250,10 @@
     "id": 34168,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml/?string=334021",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -271,8 +277,8 @@
    "source": "%1$s wants to use a passkey for %2$s.",
    "original": "%1$s quer usar uma senha de %2$s.",
    "text": "%1$s quer usar uma chave de acesso de %2$s.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "\"senha\" means password, but a passkey is a different credential. Replaced it with \"chave de acesso\".",
    "pontoon_pk": 12705432,
@@ -280,7 +286,10 @@
     "id": 34169,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml/?string=334022",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -304,8 +313,8 @@
    "source": "Shake your device, get a page summary from %1$s in seconds.",
    "original": "Agite o dispositivo para obter um resumo da página de %1$s em segundos.",
    "text": "Balance o dispositivo para obter um resumo da página de %1$s em segundos.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"balançar\" for the shake gesture, matching the feature label \"Balançar para resumir\" and the on-device consent message.",
    "pontoon_pk": 12705434,
@@ -313,7 +322,11 @@
     "id": 34171,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "mozac_summarize_shake_consent_off_device_message @ mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; likely reason (inferred): The original was probably fine: the finding on the sibling title string says the shake strings already use both \"balançar\" and \"agite\", so \"Agite\" was not a break from one fixed term.",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml/?string=332750",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -337,8 +350,8 @@
    "source": "Summarize with a shake?",
    "original": "Resumir sacudindo o dispositivo?",
    "text": "Resumir balançando o dispositivo?",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"balançar\" for the shake gesture, matching the feature label \"Balançar para resumir\".",
    "pontoon_pk": 12705433,
@@ -346,7 +359,11 @@
     "id": 34170,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "mozac_summarize_shake_consent_off_device_title @ mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/feature/summarize/src/main/res/values/strings.xml/?string=332749",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -370,8 +387,8 @@
    "source": "Sorry. %1$s had a problem and crashed.",
    "original": "Desculpe, o %1$s teve um problema e falhou.",
    "text": "Desculpe, o %1$s teve um problema e travou.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"travou\" for \"crashed\", matching the \"travamento\" wording in the other crash reporter strings.",
    "pontoon_pk": 7002981,
@@ -379,7 +396,11 @@
     "id": 34172,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "mozac_lib_crash_dialog_title @ mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml/?string=196868",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed (Pontoon restored an existing translation with this text rather than storing a new one)"
   },
   {
    "date": "2026-12-23",
@@ -403,8 +424,8 @@
    "source": "Gathering crash data",
    "original": "Coletando dados de falha",
    "text": "Coletando dados de travamento",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"travamento\" for \"crash\", matching \"dados de telemetria de travamentos\" and the other crash strings.",
    "pontoon_pk": 12705435,
@@ -412,7 +433,11 @@
     "id": 34173,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "mozac_lib_gathering_crash_data_in_progress @ mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml/?string=246930",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -436,8 +461,8 @@
    "source": "Gathering crash telemetry data",
    "original": "Recolhendo dados de telemetria de travamentos",
    "text": "Coletando dados de telemetria de travamentos",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"Coletando\" for \"Gathering\", matching the parallel string \"Coletando dados de falha\".",
    "pontoon_pk": 12705436,
@@ -445,7 +470,10 @@
     "id": 34174,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/android-components/components/lib/crash/src/main/res/values/strings.xml/?string=246416",
+   "outcome": "moved",
+   "note": "rejected, and the translation has changed since the suggestion; the finding stays open for the next review"
   },
   {
    "date": "2026-12-23",
@@ -469,8 +497,8 @@
    "source": "Save new login",
    "original": "Salvar nova conta",
    "text": "Salvar nova senha",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"senha\" for \"login\", matching \"Adicionar senha\" on the same screen.",
    "pontoon_pk": 12705438,
@@ -478,7 +506,11 @@
     "id": 34176,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "add_login_save_new_login_button_content_description @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=321024",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -502,8 +534,8 @@
    "source": "Override home region permanently",
    "original": "Substituir região local permanentemente",
    "text": "Substituir região inicial permanentemente",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "rejected",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "Uses \"região inicial\" for \"home region\", matching the other home-region debug strings.",
    "pontoon_pk": 12705439,
@@ -511,7 +543,11 @@
     "id": 34177,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "dismissal": "debug_drawer_override_home_region_permanently @ mozilla-mobile/fenix/app/src/main/res/values/strings.xml — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear",
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=317906",
+   "outcome": "dismissed",
+   "note": "rejected with the translation unchanged; dismissed"
   },
   {
    "date": "2026-12-23",
@@ -537,8 +573,8 @@
    "source": "Extensions can’t be moved into “More”",
    "original": "Extensões não podem ser movidas para \"Mais\"",
    "text": "Extensões não podem ser movidas para “Mais”",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-25",
    "comment": "",
    "reviewer_note": "The straight double quotes around Mais are replaced with curly quotes, matching the source and the pt-BR quote convention.",
    "pontoon_pk": 12705437,
@@ -546,7 +582,10 @@
     "id": 34175,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/pt-BR/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=345736",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

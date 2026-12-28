@@ -1,9 +1,9 @@
 {
- "input": "f71c6dbff3281ffd2bafd4b4db7ce5668f74884d42fd8c00547a602e9e747f15",
- "date": "2026-12-21",
+ "input": "33d4110b9ca4db884eab1858a2b342b3c27491d481f17e2fabf9974a0b9b5b19",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "In bulleted/enumerated list items, a lowercase initial letter is correct Slovenian orthography (Slovenian list rules differ from English: items either start lowercase or each item ends with terminal punctuation). Do not ask to capitalize the first letter of a list item to match English, e.g. \"upravitelj gesel\", \"zaupanja vredna shramba v oblaku\". Still flag a list whose items mix patterns (some capitalized, some not), or capitalized items that lack end punctuation on each item.",
+   "rule": "Slovenian list punctuation differs from English: in bulleted lists, either every item starts lowercase or every item ends with a closing punctuation mark. Do not flag a lowercase start on a list item, and do not ask to capitalise one item when the other items in the same list are also lowercase (e.g. `upravitelj gesel`, `zaupanja vredna shramba v oblaku`). Still flag a list that mixes the styles, such as one capitalised item among lowercase ones, or a lowercase start in a list that has neither consistent lowercase starts nor closing punctuation.",
    "support": [
     {
      "project": "android",

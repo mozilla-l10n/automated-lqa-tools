@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,699 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,699 |
-| Missing strings | 18 |
+| Missing strings | 32 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,9 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**18 strings** are not translated yet, concentrated in:
+**32 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 16
+- `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — 27
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-es-rMX/strings.xml` — 3
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-es-rMX/strings.xml` — 1
 
@@ -92,14 +93,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (131)
+## 3. Open findings (128)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 76 |
-| 3 | Degraded language (grammar, spelling, terminology) | 54 |
+| 3 | Degraded language (grammar, spelling, terminology) | 51 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -580,11 +581,6 @@ _Nothing in this category._
     - Source: `{ <p> }The browser is configured to use a proxy server, but the proxy could not be found.{ </p> } { <ul> } { <li> }Is the browser’s proxy configuration correct? Check the settings and try again.{ </li> } { <li> }Is the…`
     - Suggest: `Consulta con tu administrador de red`
     - The locale's register is informal, and the rest of the same string uses tú forms ("Comprueba", "vuelve a intentarlo"); the parallel proxy_connection_refused string uses "tu administrador de red".
-- `mozac_feature_addons_permissions_downloads_open_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rMX/strings.xml` — "device" translated as "equipo" while the parallel update string uses "dispositivo".
-    - Current: `Abrir archivos descargados en tu equipo`
-    - Source: `Open files downloaded to your device`
-    - Suggest: `Abrir archivos descargados en tu dispositivo`
-    - Source term "device" is rendered inconsistently on the same surface: the _for_update variant uses "dispositivo".
 - `mozac_feature_extensions_manager_notification_content_text` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rMX/strings.xml` — Uses formal "su sistema" instead of the locale's informal register ("tu sistema").
     - Current: `lo que hizo que su sistema fuera inestable`
     - Source: `One or more extensions stopped working, making your system unstable.`
@@ -600,11 +596,6 @@ _Nothing in this category._
     - Source: `Reminder: %1$s is still using your microphone. Tap to open the tab.`
     - Suggest: `Toca para abrir la pestaña.`
     - es-MX convention is informal (tú); the sibling notification strings use "Toca para abrir la pestaña".
-- `mozac_feature_prompts_identity_credentials_choose_account_for_provider` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — "Sign in" is translated as "Conéctate" instead of the standard "Inicia sesión".
-    - Current: `Conéctate con una cuenta de %1$s`
-    - Source: `Sign in with a %1$s account`
-    - Suggest: `Inicia sesión con una cuenta de %1$s`
-    - Other strings in the same dialog group use "inicio de sesión"/"Iniciar sesión" for sign in/login; "Conéctate" is inconsistent terminology.
 - `mozac_feature_prompts_suggest_strong_password_content_description` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — "strong password" is rendered as "contraseña fuerte" here but "contraseña segura" in the related visible label.
     - Current: `Sugerir una contraseña fuerte`
     - Source: `Suggest strong password`
@@ -665,11 +656,6 @@ _Nothing in this category._
     - Source: `Try another source language`
     - Suggest: `Prueba con otro idioma de origen`
     - es-MX convention is informal (tú); neighboring strings use "Selecciona", "Prueba traducciones privadas".
-- `unsubmitted_crash_requested_by_devs_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — "crash report" is rendered as "informe de error" while the sibling crash strings use "reporte de fallo"/"informe", creating inconsistent terminology on the same surface.
-    - Current: `Tienes un informe de error sin enviar sobre fallas bajo investigación.`
-    - Source: `You have an unsent crash report related to crashes being investigated. Sending it will help us improve %1$s. Closing this notification will ignore this report.`
-    - Suggest: `Tienes un informe de fallo sin enviar sobre fallas bajo investigación.`
-    - Same feature (unsubmitted crash dialogs) uses "reporte de fallo" in unsubmitted_crash_dialog_positive_button; "error" vs "fallo" is inconsistent for "crash".
 
 ### E. Typography, punctuation & spacing
 
@@ -690,9 +676,11 @@ _Nothing in this category._
 
 _One line each in `locales/es-MX/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (3)
 
-_Nothing closed by the fixer._
+- `mozac_feature_addons_permissions_downloads_open_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rMX/strings.xml` — auto-suggest (2026-12-23, string 3b8ab08f): unreliable finding: "equipo" is an accepted es-MX rendering of "device", also used in other strings, so the change is a matter of preference.
+- `mozac_feature_prompts_identity_credentials_choose_account_for_provider` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rMX/strings.xml` — auto-suggest (2026-12-23, string b4a93a6c): unreliable finding: "Conéctate" is an acceptable rendering of "Sign in"; preferring "Inicia sesión" is stylistic.
+- `unsubmitted_crash_requested_by_devs_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rMX/strings.xml` — auto-suggest (2026-12-23, string a002ba2d): unreliable finding: The finding itself says sibling strings mix "reporte de fallo" and "informe", and its suggestion matches neither, so there is no single established term to align with; "informe de error" is acceptable.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-MX/dismissed.txt` brings the finding back now._
 

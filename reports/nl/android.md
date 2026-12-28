@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 22 of 2,717 |
+| **Strings reviewed this run** | 14 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,9 @@ Also for nl: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (1)
+### 🆕 New findings (0)
 
-- `delete_history_prompt_body_3` — `mozilla-mobile/fenix/app/src/main/res/values-nl/strings.xml` — "synced with other devices" is rendered as "gesynchroniseerd vanaf andere apparaten" (synced from other devices), which narrows the scope of what gets deleted.
-    - Current: `inclusief geschiedenis gesynchroniseerd vanaf andere apparaten`
-    - Source: `This deletes history from %s, including history synced with other devices.`
-    - Suggest: `, inclusief geschiedenis die met andere apparaten is gesynchroniseerd`
-    - The source says the history is synced *with* other devices, and the developer comment says it is also deleted on the user's other synced devices. "vanaf" means *from*, so the Dutch only covers history that arrived from other devices.
+_No new findings._
 
 ### ✅ Fixed since the last run (0)
 
@@ -49,7 +45,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -80,7 +76,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | apostrophe | `typographic` 55 | **typographic** |
 | ellipsis | `char` 21 | **char** |
 | dash | `en` 6 | **en** |
-| register | `formal` 451 | **formal** |
+| register | `formal` 454 | **formal** |
 
 ---
 

@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,678 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,678 |
-| Missing strings | 39 |
+| Missing strings | 53 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,9 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**39 strings** are not translated yet, concentrated in:
+**53 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 36
+- `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — 47
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-fa/strings.xml` — 3
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-fa/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-fa/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-fa/strings.xml` — 1
@@ -90,14 +91,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (62)
+## 3. Open findings (58)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 26 |
-| 3 | Degraded language (grammar, spelling, terminology) | 36 |
+| 3 | Degraded language (grammar, spelling, terminology) | 32 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -382,31 +383,11 @@ _Nothing in this category._
     - Source: `Search logins`
     - Suggest: `جست‌وجوی ورودها`
     - "واردشده ها" ("imported/entered ones") is not the term for saved logins, and the detached "ها" should be joined (واردشده‌ها); the source means searching saved logins.
-- `mozac_feature_contextmenu_copy_link_text` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-fa/strings.xml` — Context menu item label is rendered as an imperative sentence instead of a noun-phrase action label.
-    - Current: `متن پیوند را رونوشت کنید`
-    - Source: `Copy link text`
-    - Suggest: `رونوشت از متن پیوند`
-    - Other context menu items are nominal labels; the source "Copy link text" is a menu action label, not an instruction addressed to the user.
-- `mozac_feature_contextmenu_open_link_in_external_app` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-fa/strings.xml` — "external app" rendered as "کاره‌ای دیگر", inconsistent with "برنامه" used for app elsewhere in the same surface.
-    - Current: `گشودن پیوند در کاره‌ای دیگر`
-    - Source: `Open link in external app`
-    - Suggest: `گشودن پیوند در برنامهٔ بیرونی`
-    - The same term "app" is translated "برنامه" in neighbouring strings (e.g. mozac_feature_applinks_normal_confirm_dialog_title, mozac_feature_customtabs_exit_button); "کاره" is an obscure coinage and inconsistent.
-- `mozac_selection_context_menu_search_privately_2` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-fa/strings.xml` — "Private Search" rendered as "جست‌وجوی ناشناس" (anonymous search) instead of the established term for private (خصوصی).
-    - Current: `جست‌وجوی ناشناس`
-    - Source: `Private Search`
-    - Suggest: `جست‌وجوی خصوصی`
-    - Elsewhere in the same file "private tab" is translated "زبانهٔ خصوصی"; using "ناشناس" here is inconsistent terminology for the Private browsing feature.
 - `mozac_feature_media_sharing_microphone` — `mozilla-mobile/android-components/components/feature/media/src/main/res/values-fa/strings.xml` — "Microphone is on" rendered as "صدابَر وصل است" (the sound device is connected), inconsistent with "میکروفون" and "روشن است" used in the neighbouring strings.
     - Current: `صدابَر وصل است`
     - Source: `Microphone is on`
     - Suggest: `میکروفون روشن است`
     - The related notification texts all use "میکروفون", and the parallel camera title uses "روشن است" for "is on"; "وصل است" means "is connected", not "is on".
-- `mozac_feature_prompts_sep` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-fa/strings.xml` — The abbreviated month name "Sep" is rendered with the full month name, contrary to the comment requesting a short description.
-    - Current: `سپتامبر`
-    - Source: `Sep`
-    - Suggest: `سپتا`
-    - Developer comment specifies "September month of the year (short description)" used in a compact month chooser; the target uses the full form.
 - `etp_cookies_title` — `mozilla-mobile/fenix/app/src/main/res/values-fa/strings.xml` — Here "cross-site" is translated as «میان‌مبدأ» (cross-origin), while the other tracking protection strings use «بین‌وبگاهی» or «میان‌وبگاهی», and "Cookies" is left singular.
     - Current: `کلوچک ردیاب میان‌مبدأ`
     - Source: `Cross-Site Tracking Cookies`
@@ -437,9 +418,12 @@ _Nothing dismissed._
 
 _One line each in `locales/fa/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (4)
 
-_Nothing closed by the fixer._
+- `mozac_feature_contextmenu_copy_link_text` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-fa/strings.xml` — auto-suggest (2026-12-23, string 4d9afc77): unreliable finding: A formal imperative menu label is acceptable in Persian; switching to a nominal label is a stylistic preference.
+- `mozac_feature_contextmenu_open_link_in_external_app` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-fa/strings.xml` — auto-suggest (2026-12-23, string a681ad34): unreliable finding: «کاره» is an established Persian equivalent for "app" and its use here cannot be confirmed as an error.
+- `mozac_feature_prompts_sep` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-fa/strings.xml` — auto-suggest (2026-12-23, string 9c092b46): unreliable finding: Persian has no standard abbreviated month names; the suggested «سپتا» is not an established short form.
+- `mozac_selection_context_menu_search_privately_2` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-fa/strings.xml` — auto-suggest (2026-12-23, string b0e86728): unreliable finding: «ناشناس» is commonly used for private browsing in Persian Firefox, so the inconsistency claim cannot be confirmed.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/fa/dismissed.txt` brings the finding back now._
 

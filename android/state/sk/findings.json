@@ -954,6 +954,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "B",
+  "check": "llm",
+  "current": "domény známych odtlačkov prehliadača, ktoré blokuje. Podozrivé odtlačky prehliadača sa započítavajú",
+  "dismissed_because": "",
+  "fid": "120bbe3eec30",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 2,
+  "last_seen": "2026-12-28",
+  "locale": "sk",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "The source and comment refer to fingerprinters, the tracking entities whose domains get recorded. A fingerprint has no domain and is not something you block. To my knowledge, Slovak Firefox uses \"zberače odtlačkov prehliadača\" for fingerprinters.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "82e2fb31",
+  "string_id": "protections_dashboard_fingerprinters_no_details",
+  "suggest": "domény známych zberačov odtlačkov prehliadača, ktoré blokuje. Podozrivé zberače odtlačkov prehliadača sa započítavajú",
+  "summary": "\"Fingerprinters\" (trackers that fingerprint) is rendered as \"odtlačky prehliadača\" (the browser fingerprints themselves), so the text says Firefox blocks fingerprints that have domains.",
+  "suppressed_by": ""
+ },
+ {
   "category": "C",
   "check": "llm",
   "current": "Nahraďte výraz s „%s“",
