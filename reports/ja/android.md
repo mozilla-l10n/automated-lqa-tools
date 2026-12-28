@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,682 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,682 |
-| Missing strings | 35 |
+| Missing strings | 49 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,9 +62,10 @@ _Nothing retired._
 
 ### Completeness
 
-**35 strings** are not translated yet, concentrated in:
+**49 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 33
+- `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — 44
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-ja/strings.xml` — 3
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ja/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ja/strings.xml` — 1
 
@@ -90,14 +91,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (140)
+## 3. Open findings (138)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 115 |
-| 3 | Degraded language (grammar, spelling, terminology) | 25 |
+| 3 | Degraded language (grammar, spelling, terminology) | 23 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -493,16 +494,6 @@ _Nothing in this category._
     - Source: `Very dissatisfied`
     - Suggest: `とても不満`
     - likert_scale_option_1 renders "Very satisfied" as とても満足; the symmetric scale endpoint should use the same intensifier for consistency on the same surface.
-- `onboarding_redesign_sync_body` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "encryption" mistranslated as 暗号 (cipher) instead of 暗号化.
-    - Current: `すべて暗号で保護されます。`
-    - Source: `Get bookmarks, tabs, and passwords on any device. All protected with encryption.`
-    - Suggest: `すべて暗号化で保護されます。`
-    - The source says "All protected with encryption"; 暗号 means "cipher/code", the standard Japanese term for encryption is 暗号化.
-- `preferences_credit_cards_sync_cards` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "Sync cards" is rendered as "クレジットカード情報" while the neighbouring card strings use 「カード情報」.
-    - Current: `クレジットカード情報を同期`
-    - Source: `Sync cards`
-    - Suggest: `カード情報を同期`
-    - Sibling strings (preferences_credit_cards_add_credit_card_2, _manage_saved_cards_2, _sync_cards_across_devices) all translate "card" as 「カード情報」; only this one adds 「クレジット」, an inconsistency on the same settings surface.
 - `preferences_privacy_report` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — "Privacy report" is rendered as プライバシー報告 here but プライバシーレポート in the related title string on the same screen.
     - Current: `プライバシー報告`
     - Source: `Privacy report`
@@ -541,9 +532,11 @@ _Nothing in this category._
 
 _One line each in `locales/ja/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (1)
+### Closed by the fixer (3)
 
 - `ip_protection_menu_limit_reached` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — auto-suggest (2026-11-30, string f8fee61c): unreliable finding: Spacing between a Latin unit and Japanese particle is a stylistic choice with no measured locale convention; "GBの" is acceptable.
+- `onboarding_redesign_sync_body` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — auto-suggest (2026-12-23, string ef9d8eb8): unreliable finding: 「暗号で保護されます」 is natural, acceptable Japanese for 'protected with encryption'; 暗号化 would be a stylistic alternative, not a correction.
+- `preferences_credit_cards_sync_cards` — `mozilla-mobile/fenix/app/src/main/res/values-ja/strings.xml` — auto-suggest (2026-12-23, string 7e9327f3): unreliable finding: 「クレジットカード情報」 accurately describes the credit card setting; dropping クレジット is a stylistic preference and the sibling strings cannot be verified here.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ja/dismissed.txt` brings the finding back now._
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 20 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,43 @@ Also for sv-SE: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (7)
 
-_Nothing was fixed._
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
+    - Current: `“%1$s”`
+    - Source: `Move into “%1$s”`
+    - Suggest: `”%1$s”`
+    - Swedish quotes are ”…”. The related announcement strings on this surface (mozac_menu_customize_item_moved_into/out_of) already use ”%2$s”.
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
+    - Current: `“%1$s”`
+    - Source: `Move out of “%1$s”`
+    - Suggest: `”%1$s”`
+    - Swedish quotes are ”…”. The related announcement strings on this surface already use ”%2$s”.
+- `mozac_feature_addons_permissions_notifications_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sv-rSE/strings.xml` — "Notifications" is rendered as "meddelanden" here but as "aviseringar" in the update variant of the same permission.
+    - Current: `Visa meddelanden till dig`
+    - Source: `Display notifications to you`
+    - Suggest: `Visa aviseringar till dig`
+    - These are the same notifications permission on the same permission surface. The _for_update string uses the standard term "aviseringar". "Meddelanden" means messages and is also used for the nativeMessaging permission ("Utbyta meddelanden"), so the two permissions could be confused.
+- `browser_menu_read_close` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — Reader view is "läsarvy" here but "Läsvy" in the matching menu item browser_menu_read.
+    - Current: `Stäng läsarvy`
+    - Source: `Close reader view`
+    - Suggest: `Stäng läsvy`
+    - Same feature on the same menu surface is named inconsistently between the open and close entries.
+- `nova_onboarding_sync_pairing_scan_button` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — 'parningskod' is inconsistent with 'parkopplingen' used in the title on the same pairing card.
+    - Current: `Skanna parningskod`
+    - Source: `Scan pairing code`
+    - Suggest: `Skanna parkopplingskod`
+    - The title on the same card uses 'parkoppling' for pairing. 'Parning' in Swedish usually means animal mating, so 'parkoppling' is the right term here.
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — "Inaktivera att hantera" is missing "för", so it is not grammatical.
+    - Current: `Inaktivera att hantera`
+    - Source: `Font size will match your Android settings. Disable to manage font size here.`
+    - Suggest: `Inaktivera för att hantera`
+    - Source: 'Disable to manage font size here'. In Swedish a purpose clause needs 'för att'.
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — Font size is called "Teckensnittstorlek" here (also missing the joining s), but "teckenstorlek" later in the same string and in the title.
+    - Current: `Teckensnittstorlek matchar`
+    - Source: `Font size will match your Android settings. Disable to manage font size here.`
+    - Suggest: `Teckenstorlek matchar`
+    - The same term should be rendered the same way on one surface. The title preference_accessibility_font_size_title uses 'Teckenstorlek', and the compound as written is misspelled (it would be 'teckensnittsstorlek').
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +79,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -72,7 +106,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 12, `straight-double` 9 | _mixed_ |
+| quotes | `curly-double` 10, `straight-double` 9 | _mixed_ |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 3 | **em** |
 
@@ -84,15 +118,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (78)
+## 3. Open findings (71)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 30 |
-| 3 | Degraded language (grammar, spelling, terminology) | 46 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 3 | Degraded language (grammar, spelling, terminology) | 41 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -408,11 +442,6 @@ _Nothing in this category._
     - Source: `2. Tap { <b> }Permissions{ </b> }`
     - Suggest: `2. Tryck på { <b> }`
     - 'Tap X' is 'Tryck på X' in Swedish. Without 'på' it reads as 'press/print Permissions'.
-- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — "Inaktivera att hantera" is missing "för", so it is not grammatical.
-    - Current: `Inaktivera att hantera`
-    - Source: `Font size will match your Android settings. Disable to manage font size here.`
-    - Suggest: `Inaktivera för att hantera`
-    - Source: 'Disable to manage font size here'. In Swedish a purpose clause needs 'för att'.
 - `preference_doh_default_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — "standard DNS-resolver" is written as two words when Swedish requires one compound.
     - Current: `standard DNS-resolver`
     - Source: `Use your default DNS resolver if there is a problem with the secure DNS provider`
@@ -461,44 +490,15 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_feature_addons_permissions_notifications_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sv-rSE/strings.xml` — "Notifications" is rendered as "meddelanden" here but as "aviseringar" in the update variant of the same permission.
-    - Current: `Visa meddelanden till dig`
-    - Source: `Display notifications to you`
-    - Suggest: `Visa aviseringar till dig`
-    - These are the same notifications permission on the same permission surface. The _for_update string uses the standard term "aviseringar". "Meddelanden" means messages and is also used for the nativeMessaging permission ("Utbyta meddelanden"), so the two permissions could be confused.
-- `browser_menu_read_close` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — Reader view is "läsarvy" here but "Läsvy" in the matching menu item browser_menu_read.
-    - Current: `Stäng läsarvy`
-    - Source: `Close reader view`
-    - Suggest: `Stäng läsvy`
-    - Same feature on the same menu surface is named inconsistently between the open and close entries.
 - `never_translate_site_header_preference` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — `never_translate_site_header_preference` quotes “Översätt aldrig den här webbplatsen” but the string it names, `translation_option_bottom_sheet_never_translate_site`, reads “Översätt aldrig denna sida”
     - Current: `För att lägga till en ny webbplats: Besök den och välj "Översätt aldrig den här webbplatsen" från översättningsmenyn.`
     - Source: `To add a new site: Visit it and select “Never translate this site” from the translation menu.`
     - Suggest: `Översätt aldrig denna sida`
     - In the source this string quotes “Never translate this site”, which is exactly the value of `translation_option_bottom_sheet_never_translate_site` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `nova_onboarding_sync_pairing_scan_button` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — 'parningskod' is inconsistent with 'parkopplingen' used in the title on the same pairing card.
-    - Current: `Skanna parningskod`
-    - Source: `Scan pairing code`
-    - Suggest: `Skanna parkopplingskod`
-    - The title on the same card uses 'parkoppling' for pairing. 'Parning' in Swedish usually means animal mating, so 'parkoppling' is the right term here.
-- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — Font size is called "Teckensnittstorlek" here (also missing the joining s), but "teckenstorlek" later in the same string and in the title.
-    - Current: `Teckensnittstorlek matchar`
-    - Source: `Font size will match your Android settings. Disable to manage font size here.`
-    - Suggest: `Teckenstorlek matchar`
-    - The same term should be rendered the same way on one surface. The title preference_accessibility_font_size_title uses 'Teckenstorlek', and the compound as written is misspelled (it would be 'teckensnittsstorlek').
 
 ### E. Typography, punctuation & spacing
 
-- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
-    - Current: `“%1$s”`
-    - Source: `Move into “%1$s”`
-    - Suggest: `”%1$s”`
-    - Swedish quotes are ”…”. The related announcement strings on this surface (mozac_menu_customize_item_moved_into/out_of) already use ”%2$s”.
-- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — English-style opening quotation mark “ used instead of the Swedish ”.
-    - Current: `“%1$s”`
-    - Source: `Move out of “%1$s”`
-    - Suggest: `”%1$s”`
-    - Swedish quotes are ”…”. The related announcement strings on this surface already use ”%2$s”.
+_Nothing in this category._
 
 ---
 
@@ -526,7 +526,14 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (2)
+### Fixed to date (9)
 
+- `mozac_menu_customize_move_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-12-28
+- `mozac_menu_customize_move_out_of` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-12-28
+- `mozac_feature_addons_permissions_notifications_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-12-28
+- `browser_menu_read_close` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-12-28
+- `nova_onboarding_sync_pairing_scan_button` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-12-28
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-12-28
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-12-28
 - `wrex_widget_error_load_failed_title` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-11-08
 - `wrex_widget_match_suspended` — `mozilla-mobile/fenix/app/src/main/res/values-sv-rSE/strings.xml` — fixed 2026-11-03

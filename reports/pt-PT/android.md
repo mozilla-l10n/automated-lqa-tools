@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 21 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,43 @@ Also for pt-PT: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md)
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (7)
 
-_Nothing was fixed._
+- `certificate_warning_homepage_card_hcr1_title` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Imperative uses informal 'tu' form (Atualiza) instead of the formal 'você' form used throughout the locale.
+    - Current: `Atualiza antes`
+    - Source: `Update before March 14`
+    - Suggest: `Atualize antes`
+    - pt-PT strings address the user with the formal imperative (e.g. 'Atualize o seu Firefox', 'Experimente', 'Abane o seu dispositivo'); 'Atualiza' breaks this register.
+- `errorpage_httpsonly_message_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Somente HTTPS" is Brazilian Portuguese; the pt-PT name for the mode is "Apenas HTTPS".
+    - Current: `modo Somente HTTPS`
+    - Source: `However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.`
+    - Suggest: `modo Apenas HTTPS`
+    - "Somente" is a pt-BR form; pt-PT Firefox calls the mode "Apenas HTTPS".
+- `ip_protection_mozilla_vpn_upsell_button` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Product name "Mozilla VPN" is rendered as "a VPN da Mozilla", which doesn't match the headline on the same card.
+    - Current: `Obtenha a VPN da Mozilla`
+    - Source: `Get Mozilla VPN`
+    - Suggest: `Obtenha a Mozilla VPN`
+    - Mozilla VPN is a standalone product name (per the comment), and the headline on the same card keeps "a Mozilla VPN"; the button should keep the brand name too.
+- `microsurvey_close_handle_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Survey" is rendered as "inquérito" here, while every other microsurvey string uses "questionário".
+    - Current: `Fechar inquérito`
+    - Source: `Close survey`
+    - Suggest: `Fechar questionário`
+    - The same microsurvey surface uses "questionário" in the header, completion, icon and Nimbus survey strings. This screen-reader label should use the same term.
+- `opening_screen_homepage_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Homepage" is rendered as "página principal", while the sibling strings in this group use "página inicial".
+    - Current: `Abrir na página principal`
+    - Source: `Open on homepage`
+    - Suggest: `Abrir na página inicial`
+    - On the same settings surface, opening_screen_homepage and opening_screen_after_four_hours_of_inactivity(_summary) translate Homepage as "página inicial".
+- `preference_auto_battery_theme` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Battery Saver" is rendered as the generic "gestão da bateria" (battery management) instead of the name of the Android feature.
+    - Current: `gestão da bateria`
+    - Source: `Set by Battery Saver`
+    - Suggest: `poupança de bateria`
+    - The source names the specific Android Battery Saver mode, which pt-PT Android calls "Poupança de bateria". "Gestão da bateria" describes something else.
+- `preference_doh_default_protection_info_1` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "você" breaks the formal pt-PT register, which addresses the user without a pronoun.
+    - Current: `que você selecionar`
+    - Source: `Use the provider you select`
+    - Suggest: `que selecionar`
+    - pt-PT UI text avoids "você" and uses the third person without a pronoun, as the other strings in this batch do ("Ative", "Toque", "Aceda").
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +79,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -84,14 +118,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (62)
+## 3. Open findings (52)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 23 |
-| 3 | Degraded language (grammar, spelling, terminology) | 37 |
+| 3 | Degraded language (grammar, spelling, terminology) | 27 |
 | 4 | Cosmetic (typography, spacing) | 2 |
 
 ### A. Functional, markup, variables & plurals
@@ -361,56 +395,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `certificate_warning_homepage_card_hcr1_title` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Imperative uses informal 'tu' form (Atualiza) instead of the formal 'você' form used throughout the locale.
-    - Current: `Atualiza antes`
-    - Source: `Update before March 14`
-    - Suggest: `Atualize antes`
-    - pt-PT strings address the user with the formal imperative (e.g. 'Atualize o seu Firefox', 'Experimente', 'Abane o seu dispositivo'); 'Atualiza' breaks this register.
-- `errorpage_httpsonly_message_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Somente HTTPS" is Brazilian Portuguese; the pt-PT name for the mode is "Apenas HTTPS".
-    - Current: `modo Somente HTTPS`
-    - Source: `However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.`
-    - Suggest: `modo Apenas HTTPS`
-    - "Somente" is a pt-BR form; pt-PT Firefox calls the mode "Apenas HTTPS".
-- `etp_cookies_description_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Uses "rastreadores" for trackers, while the surrounding tracking-protection strings use "monitorização" terms.
-    - Current: `rastreadores (como redes de anúncios)`
-    - Source: `Total Cookie Protection isolates cookies to the site you’re on so trackers like ad networks can’t use them to follow you across sites.`
-    - Suggest: `elementos de monitorização (como redes de anúncios)`
-    - Inconsistent with the "monitorização" terminology used elsewhere on the same ETP surface.
-- `etp_redirect_trackers_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Uses "rastreamento" for tracking, while the surrounding tracking-protection strings use "monitorização".
-    - Current: `sites de rastreamento conhecidos`
-    - Source: `Clears cookies set by redirects to known tracking websites.`
-    - Suggest: `sites de monitorização conhecidos`
-    - Inconsistent with the established pt-PT term "monitorização" used in the other strings on this screen.
-- `ip_protection_mozilla_vpn_upsell_button` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — Product name "Mozilla VPN" is rendered as "a VPN da Mozilla", which doesn't match the headline on the same card.
-    - Current: `Obtenha a VPN da Mozilla`
-    - Source: `Get Mozilla VPN`
-    - Suggest: `Obtenha a Mozilla VPN`
-    - Mozilla VPN is a standalone product name (per the comment), and the headline on the same card keeps "a Mozilla VPN"; the button should keep the brand name too.
-- `ip_protection_toolbar_pill_label_off` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — The off-state pill label uses "desligada" while its on-state counterpart uses "ativada" and the matching accessibility text uses "desativada".
-    - Current: `VPN desligada`
-    - Source: `VPN off`
-    - Suggest: `VPN desativada`
-    - The two toolbar pill labels (VPN on / VPN off) are shown in the same place and should form a consistent pair; "ativada" pairs with "desativada", as already used in ip_protection_toolbar_pill_description_off.
-- `microsurvey_close_handle_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Survey" is rendered as "inquérito" here, while every other microsurvey string uses "questionário".
-    - Current: `Fechar inquérito`
-    - Source: `Close survey`
-    - Suggest: `Fechar questionário`
-    - The same microsurvey surface uses "questionário" in the header, completion, icon and Nimbus survey strings. This screen-reader label should use the same term.
-- `opening_screen_homepage_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Homepage" is rendered as "página principal", while the sibling strings in this group use "página inicial".
-    - Current: `Abrir na página principal`
-    - Source: `Open on homepage`
-    - Suggest: `Abrir na página inicial`
-    - On the same settings surface, opening_screen_homepage and opening_screen_after_four_hours_of_inactivity(_summary) translate Homepage as "página inicial".
-- `preference_auto_battery_theme` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "Battery Saver" is rendered as the generic "gestão da bateria" (battery management) instead of the name of the Android feature.
-    - Current: `gestão da bateria`
-    - Source: `Set by Battery Saver`
-    - Suggest: `poupança de bateria`
-    - The source names the specific Android Battery Saver mode, which pt-PT Android calls "Poupança de bateria". "Gestão da bateria" describes something else.
-- `preference_doh_default_protection_info_1` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — "você" breaks the formal pt-PT register, which addresses the user without a pronoun.
-    - Current: `que você selecionar`
-    - Source: `Use the provider you select`
-    - Suggest: `que selecionar`
-    - pt-PT UI text avoids "você" and uses the third person without a pronoun, as the other strings in this batch do ("Ative", "Toque", "Aceda").
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -424,14 +409,16 @@ _Nothing in this category._
 
 ## 4. Appendix
 
-### Dismissed by hand (0)
+### Dismissed by hand (1)
 
-_Nothing dismissed._
+- `ip_protection_toolbar_pill_label_off` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — pontoon-rejected (2026-12-23): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/pt-PT/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (1)
+### Closed by the fixer (3)
 
+- `etp_cookies_description_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — auto-suggest (2026-12-23, string c25f2bc5): unreliable finding: "rastreadores" is a valid pt-PT term and its inconsistency with the rest of the surface cannot be confirmed from the given data.
+- `etp_redirect_trackers_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — auto-suggest (2026-12-23, string 20175b29): unreliable finding: "rastreamento" is a valid pt-PT term and the claimed inconsistency cannot be confirmed from the given data.
 - `mozac_feature_prompts_jan` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rPT/strings.xml` — auto-suggest (2026-11-30, string 2751cbd9): unreliable finding: pt-PT orthography writes month abbreviations in lowercase, and I can't see the sibling strings to confirm they are capitalised.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pt-PT/dismissed.txt` brings the finding back now._
@@ -446,8 +433,15 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (13)
+### Fixed to date (20)
 
+- `certificate_warning_homepage_card_hcr1_title` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-28
+- `errorpage_httpsonly_message_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-28
+- `ip_protection_mozilla_vpn_upsell_button` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-28
+- `microsurvey_close_handle_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-28
+- `opening_screen_homepage_summary` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-28
+- `preference_auto_battery_theme` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-28
+- `preference_doh_default_protection_info_1` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-28
 - `mozac_menu_customize_item_moved_into` — `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-07
 - `wrex_widget_matches_and_results` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-07
 - `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-pt-rPT/strings.xml` — fixed 2026-12-02

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,695 |
+| **Strings reviewed this run** | 41 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,37 @@ Also for pt-BR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (6)
 
-_Nothing was fixed._
+- `mozac_feature_contextmenu_open_link_in_external_app` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-pt-rBR/strings.xml` — "app" is used instead of "aplicativo", inconsistent with the other strings on the same surface.
+    - Current: `Abrir link em app externo`
+    - Source: `Open link in external app`
+    - Suggest: `Abrir link em aplicativo externo`
+    - Elsewhere in the same batch "app" is consistently translated as "aplicativo" (e.g. "Abrir em aplicativo", "Sempre abrir links em aplicativos").
+- `webauthn_related_origin_create_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rBR/strings.xml` — "passkey" is translated as "senha" (password) instead of the established term "chave de acesso".
+    - Current: `%1$s quer criar uma senha para %2$s.`
+    - Source: `%1$s wants to create a passkey for %2$s.`
+    - Suggest: `%1$s quer criar uma chave de acesso para %2$s.`
+    - A passkey is not a password; Mozilla pt-BR uses "chave de acesso". Using "senha" confuses it with password prompts in the same file.
+- `webauthn_related_origin_use_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rBR/strings.xml` — "passkey" is translated as "senha" (password) instead of "chave de acesso".
+    - Current: `%1$s quer usar uma senha de %2$s.`
+    - Source: `%1$s wants to use a passkey for %2$s.`
+    - Suggest: `%1$s quer usar uma chave de acesso de %2$s.`
+    - A passkey is a distinct credential type; rendering it as "senha" says something other than the source.
+- `mozac_lib_gathering_crash_telemetry_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-pt-rBR/strings.xml` — "Gathering" rendered as "Recolhendo" whereas the parallel string uses "Coletando".
+    - Current: `Recolhendo dados de telemetria de travamentos`
+    - Source: `Gathering crash telemetry data`
+    - Suggest: `Coletando dados de telemetria de travamentos`
+    - The sibling string mozac_lib_gathering_crash_data_in_progress translates "Gathering" as "Coletando"; "Recolhendo" is also European Portuguese usage.
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
+    - Current: `Extensões não podem ser movidas para "Mais"`
+    - Source: `Extensions can’t be moved into “More”`
+    - The locale's quote convention is `curly-double` (23 occurrences).
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — Straight double quotes are used around "Mais" instead of the locale's curly double quotes.
+    - Current: `"Mais"`
+    - Source: `Extensions can’t be moved into “More”`
+    - Suggest: `“Mais”`
+    - The source uses curly quotes, pt-BR's house style is curly double quotes, and the other strings in this batch use “…”.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +73,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,695 |
-| Missing strings | 22 |
+| Strings | 2,731 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -58,17 +86,11 @@ _Nothing retired._
 | Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
-| Typography deviations from this locale's own norm | 1 |
+| Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-**22 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — 20
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rBR/strings.xml` — 1
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-pt-rBR/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -78,9 +100,9 @@ The count includes Focus for Android's strings for this locale, which the same t
 
 | Convention | Counts | Inferred |
 |---|---|---|
-| quotes | `curly-double` 23, `straight-double` 1 | **curly-double** |
+| quotes | `curly-double` 24 | **curly-double** |
 | ellipsis | `char` 21 | **char** |
-| register | `informal` 230 | **informal** |
+| register | `informal` 232 | **informal** |
 
 ---
 
@@ -90,15 +112,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (97)
+## 3. Open findings (82)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 61 |
-| 3 | Degraded language (grammar, spelling, terminology) | 34 |
-| 4 | Cosmetic (typography, spacing) | 2 |
+| 2 | Wrong content (says something other than the English) | 59 |
+| 3 | Degraded language (grammar, spelling, terminology) | 23 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -513,100 +535,36 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_feature_contextmenu_open_link_in_external_app` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-pt-rBR/strings.xml` — "app" is used instead of "aplicativo", inconsistent with the other strings on the same surface.
-    - Current: `Abrir link em app externo`
-    - Source: `Open link in external app`
-    - Suggest: `Abrir link em aplicativo externo`
-    - Elsewhere in the same batch "app" is consistently translated as "aplicativo" (e.g. "Abrir em aplicativo", "Sempre abrir links em aplicativos").
-- `webauthn_related_origin_create_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rBR/strings.xml` — "passkey" is translated as "senha" (password) instead of the established term "chave de acesso".
-    - Current: `%1$s quer criar uma senha para %2$s.`
-    - Source: `%1$s wants to create a passkey for %2$s.`
-    - Suggest: `%1$s quer criar uma chave de acesso para %2$s.`
-    - A passkey is not a password; Mozilla pt-BR uses "chave de acesso". Using "senha" confuses it with password prompts in the same file.
-- `webauthn_related_origin_use_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rBR/strings.xml` — "passkey" is translated as "senha" (password) instead of "chave de acesso".
-    - Current: `%1$s quer usar uma senha de %2$s.`
-    - Source: `%1$s wants to use a passkey for %2$s.`
-    - Suggest: `%1$s quer usar uma chave de acesso de %2$s.`
-    - A passkey is a distinct credential type; rendering it as "senha" says something other than the source.
-- `mozac_summarize_shake_consent_off_device_message` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-pt-rBR/strings.xml` — "Shake your device" is translated as "Agite o dispositivo", inconsistent with "balançar" used for the same gesture in the other summarize strings.
-    - Current: `Agite o dispositivo`
-    - Source: `Shake your device, get a page summary from %1$s in seconds.`
-    - Suggest: `Balance o dispositivo`
-    - The same source verb "shake" is translated as "balançar" in mozac_summarize_settings_shake_to_summarize and mozac_summarize_shake_consent_on_device_message; mixing verbs on the same feature surface is inconsistent.
-- `mozac_summarize_shake_consent_off_device_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-pt-rBR/strings.xml` — "shake" is rendered as "sacudindo" here but as "balançar"/"agite" in the other shake-to-summarize strings, breaking terminology consistency on the same surface.
-    - Current: `Resumir sacudindo o dispositivo?`
-    - Source: `Summarize with a shake?`
-    - Suggest: `Resumir balançando o dispositivo?`
-    - The feature label mozac_summarize_settings_shake_to_summarize uses "Balançar para resumir"; using a third verb for the same gesture is inconsistent.
-- `mozac_lib_crash_dialog_title` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-pt-rBR/strings.xml` — "crashed" rendered as "falhou" while the rest of the crash strings use "travamento/travar".
-    - Current: `teve um problema e falhou`
-    - Source: `Sorry. %1$s had a problem and crashed.`
-    - Suggest: `teve um problema e travou`
-    - The same surface (crash reporter) uses "travamento" consistently elsewhere (mozac_lib_crash_channel, dialog_checkbox, no_crashes); "falhou" is inconsistent terminology.
-- `mozac_lib_gathering_crash_data_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-pt-rBR/strings.xml` — "crash data" translated as "dados de falha" while the sibling telemetry string and the rest of the file use "travamento".
-    - Current: `Coletando dados de falha`
-    - Source: `Gathering crash data`
-    - Suggest: `Coletando dados de travamento`
-    - Inconsistent with mozac_lib_gathering_crash_telemetry_in_progress ("dados de telemetria de travamentos") and the other crash strings in the same file.
-- `mozac_lib_gathering_crash_telemetry_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-pt-rBR/strings.xml` — "Gathering" rendered as "Recolhendo" whereas the parallel string uses "Coletando".
-    - Current: `Recolhendo dados de telemetria de travamentos`
-    - Source: `Gathering crash telemetry data`
-    - Suggest: `Coletando dados de telemetria de travamentos`
-    - The sibling string mozac_lib_gathering_crash_data_in_progress translates "Gathering" as "Coletando"; "Recolhendo" is also European Portuguese usage.
-- `add_login_save_new_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — "login" rendered as "conta" while the surrounding add-login screen strings use "senha".
-    - Current: `Salvar nova conta`
-    - Source: `Save new login`
-    - Suggest: `Salvar nova senha`
-    - Related strings (add_login_2 "Adicionar senha") use "senha" for login; "conta" is inconsistent on the same surface.
-- `debug_drawer_override_home_region_permanently` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — "home region" rendered as "região local" instead of the "região inicial" used in all other region strings.
-    - Current: `Substituir região local permanentemente`
-    - Source: `Override home region permanently`
-    - Suggest: `Substituir região inicial permanentemente`
-    - Other strings (debug_drawer_home_region_label, debug_drawer_override_home_region_label, debug_drawer_override_region) translate "home region" as "região inicial"; this one is inconsistent.
-- `ip_protection_locations_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — "Navigate back" translated inconsistently as "Voltar à página anterior" here versus "Voltar" in the sibling string.
-    - Current: `Voltar à página anterior`
-    - Source: `Navigate back`
-    - Suggest: `Voltar`
-    - ip_protection_navigate_back_button_content_description has the same source "Navigate back" and is translated "Voltar"; this back button navigates within settings screens, not to a previous web page.
-- `preference_option_autoplay_allowed_wifi_subtext` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — "Wi-Fi" is written as "WiFi", inconsistent with the source and with the sibling string using "Wi-Fi".
-    - Current: `rede WiFi`
-    - Source: `Audio and video will play on Wi-Fi`
-    - Suggest: `rede Wi-Fi`
-    - The source brand spelling is "Wi-Fi"; the same surface (autoplay settings) uses Wi-Fi elsewhere.
-- `share_qr_code` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — "QR Code" is rendered as "Código QR" instead of the established pt-BR term "QR Code".
-    - Current: `Código QR`
-    - Source: `QR Code`
-    - Suggest: `QR Code`
-    - pt-BR Mozilla products use "QR code"/"QR Code"; "Código QR" is the pt-PT/es form and is inconsistent with the locale's terminology.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
-- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — `edit_menu_items_extensions_cannot_be_moved_into_more` uses straight double quotes
-    - Current: `Extensões não podem ser movidas para "Mais"`
-    - Source: `Extensions can’t be moved into “More”`
-    - The locale's quote convention is `curly-double` (23 occurrences).
-- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — Straight double quotes are used around "Mais" instead of the locale's curly double quotes.
-    - Current: `"Mais"`
-    - Source: `Extensions can’t be moved into “More”`
-    - Suggest: `“Mais”`
-    - The source uses curly quotes, pt-BR's house style is curly double quotes, and the other strings in this batch use “…”.
+_Nothing in this category._
 
 ---
 
 ## 4. Appendix
 
-### Dismissed by hand (4)
+### Dismissed by hand (10)
 
+- `add_login_save_new_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
 - `change_file_extension_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — the exclamation mark is a wanted change
+- `debug_drawer_override_home_region_permanently` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
 - `enhanced_tracking_protection_blocked` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — pontoon-rejected (2026-10-12): rejected in Pontoon without comment; reason unclear
 - `ip_protection_onboarding_body` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — "WiFi" is the spelling pt-BR uses throughout (9 strings, no "Wi-Fi"); intended
 - `ip_protection_promo_body_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — "WiFi" is the spelling pt-BR uses throughout (9 strings, no "Wi-Fi"); intended
+- `mozac_lib_crash_dialog_title` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-pt-rBR/strings.xml` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
+- `mozac_lib_gathering_crash_data_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-pt-rBR/strings.xml` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
+- `mozac_summarize_shake_consent_off_device_message` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-pt-rBR/strings.xml` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; likely reason (inferred): The original was probably fine: the finding on the sibling title string says the shake strings already use both "balançar" and "agite", so "Agite" was not a break from one fixed term.
+- `mozac_summarize_shake_consent_off_device_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-pt-rBR/strings.xml` — pontoon-rejected (2026-12-25): rejected in Pontoon without comment; reason unclear
 
 _One line each in `locales/pt-BR/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (3)
 
-_Nothing closed by the fixer._
+- `ip_protection_locations_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — auto-suggest (2026-12-23, string 4e18eed9): unreliable finding: "Voltar à página anterior" correctly describes a back button; aligning it with the shorter sibling wording is a stylistic choice, not a demonstrable error.
+- `preference_option_autoplay_allowed_wifi_subtext` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — auto-suggest (2026-12-23, string d3eedf04): The pt-BR conventions state that "WiFi" (no hyphen) is the house spelling for en-US "Wi-Fi".
+- `share_qr_code` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — auto-suggest (2026-12-23, string 5db06230): unreliable finding: "Código QR" is a common, correct pt-BR term, and nothing in the provided data shows the locale uses "QR Code" instead.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/pt-BR/dismissed.txt` brings the finding back now._
 
@@ -620,8 +578,14 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (7)
+### Fixed to date (13)
 
+- `mozac_feature_contextmenu_open_link_in_external_app` — `mozilla-mobile/android-components/components/feature/contextmenu/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-12-28
+- `webauthn_related_origin_create_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-12-28
+- `webauthn_related_origin_use_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-12-28
+- `mozac_lib_gathering_crash_telemetry_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-12-28
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-12-28
+- `edit_menu_items_extensions_cannot_be_moved_into_more` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-12-28
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-10-18
 - `connection_security_panel_local_pdf` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-10-18
 - `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-pt-rBR/strings.xml` — fixed 2026-10-18

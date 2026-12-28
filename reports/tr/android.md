@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 1 of 2,700 |
+| **Strings reviewed this run** | 10 of 2,705 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,33 @@ Also for tr: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `preference_accessibility_force_enable_zoom_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-tr/strings.xml` — The summary speaks to the user with the informal imperative "etkinleştir", but the locale's register is formal.
+    - Current: `bu hareketi etkinleştir.`
+    - Source: `Enable to allow pinch and zoom, even on websites that prevent this gesture.`
+    - Suggest: `bu hareketi etkinleştirin.`
+    - The tr locale addresses users formally, and sibling summaries in the same screen use formal imperatives ("büyütün veya küçültün", "bu ayarı kapatın"). This full-sentence summary uses the informal "etkinleştir".
+- `mozac_feature_addons_permissions_management_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-tr/strings.xml` — "extension" is rendered as "eklenti" (add-on) here but as "uzantı" in the parallel _for_update string and elsewhere in the file.
+    - Current: `Eklenti kullanımını izleme ve temaları yönetme`
+    - Source: `Monitor extension usage and manage themes`
+    - Suggest: `Uzantı kullanımını izleme ve temaları yönetme`
+    - Source says "Monitor extension usage"; the identical string mozac_feature_addons_permissions_management_description_for_update uses "Uzantı", and "uzantı" is the established term for "extension" ("eklenti" = add-on).
+- `mozac_feature_prompt_folder_upload_confirm_title` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-tr/strings.xml` — "Upload" is rendered as "gönderilsin" in the dialog title but as "Karşıya yükle" in the confirm button and message of the same dialog.
+    - Current: `Dosyalar gönderilsin mi?`
+    - Source: `Upload files?`
+    - Suggest: `Dosyalar karşıya yüklensin mi?`
+    - Same source term "upload" in one dialog must use one term; the message and positive button use "karşıya yükle".
+- `browser_menu_read_or_listen` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Reader view" is translated as "Okuyucu görüntüleme" here but as "Okuyucu görünümü" in the reader view panel strings.
+    - Current: `Okuyucu görüntüleme`
+    - Source: `Reader view, read or listen to page`
+    - Suggest: `Okuyucu görünümü`
+    - "Reader View" is the name of a feature, and the reader view panel string (reader_mode_panel_content_description_2) calls it "Okuyucu görünümü", the usual Firefox Turkish term. "Görüntüleme" means "viewing" (the action), not "view" (the mode), so the screen reader gives users two different names for the same feature.
+- `deleting_browsing_data_in_progress` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "browsing data" is rendered as "Göz atma verileri" here while the same term is translated "gezinti verileri" in the related delete-browsing-data dialog string.
+    - Current: `Göz atma verileri siliniyor…`
+    - Source: `Deleting browsing data…`
+    - Suggest: `Gezinti verileri siliniyor…`
+    - delete_browsing_data_prompt_message_3 in the same surface uses “gezinti verileri” for "browsing data"; using a different term for the same feature is inconsistent.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +69,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,700 |
-| Missing strings | 17 |
+| Strings | 2,705 |
+| Missing strings | 26 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,10 +86,10 @@ _Nothing retired._
 
 ### Completeness
 
-**17 strings** are not translated yet, concentrated in:
+**26 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — 15
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-tr/strings.xml` — 1
+- `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — 24
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-tr/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-tr/strings.xml` — 1
 
 _Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
@@ -91,14 +115,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (118)
+## 3. Open findings (89)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 68 |
-| 3 | Degraded language (grammar, spelling, terminology) | 49 |
+| 3 | Degraded language (grammar, spelling, terminology) | 20 |
 | 4 | Cosmetic (typography, spacing) | 1 |
 
 ### A. Functional, markup, variables & plurals
@@ -484,151 +508,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_browser_errorpages_page_refresh` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-tr/strings.xml` — Informal imperative "dene" violates the locale's formal register.
-    - Current: `Yeniden dene`
-    - Source: `Try Again`
-    - Suggest: `Yeniden deneyin`
-    - The tr locale convention is formal address; other imperatives in this batch use the -in form.
-- `preference_accessibility_force_enable_zoom_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-tr/strings.xml` — The summary speaks to the user with the informal imperative "etkinleştir", but the locale's register is formal.
-    - Current: `bu hareketi etkinleştir.`
-    - Source: `Enable to allow pinch and zoom, even on websites that prevent this gesture.`
-    - Suggest: `bu hareketi etkinleştirin.`
-    - The tr locale addresses users formally, and sibling summaries in the same screen use formal imperatives ("büyütün veya küçültün", "bu ayarı kapatın"). This full-sentence summary uses the informal "etkinleştir".
-- `mozac_feature_addons_permissions_management_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-tr/strings.xml` — "extension" is rendered as "eklenti" (add-on) here but as "uzantı" in the parallel _for_update string and elsewhere in the file.
-    - Current: `Eklenti kullanımını izleme ve temaları yönetme`
-    - Source: `Monitor extension usage and manage themes`
-    - Suggest: `Uzantı kullanımını izleme ve temaları yönetme`
-    - Source says "Monitor extension usage"; the identical string mozac_feature_addons_permissions_management_description_for_update uses "Uzantı", and "uzantı" is the established term for "extension" ("eklenti" = add-on).
-- `mozac_feature_prompt_folder_upload_confirm_title` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-tr/strings.xml` — "Upload" is rendered as "gönderilsin" in the dialog title but as "Karşıya yükle" in the confirm button and message of the same dialog.
-    - Current: `Dosyalar gönderilsin mi?`
-    - Source: `Upload files?`
-    - Suggest: `Dosyalar karşıya yüklensin mi?`
-    - Same source term "upload" in one dialog must use one term; the message and positive button use "karşıya yükle".
-- `mozac_summarize_settings_shake_to_summarize` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-tr/strings.xml` — Imperative informal "salla" conflicts with the formal register used elsewhere in the same feature ("sallayın").
-    - Current: `Özetlemek için salla`
-    - Source: `Shake to summarize`
-    - Suggest: `Özetlemek için sallayın`
-    - The locale convention is formal address, and sibling strings use "sallayın"/"ayarlayın".
-- `add_login_save_new_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "login" translated as "hesap" (account) while the surrounding add-login screen uses "parola" (password).
-    - Current: `Yeni hesabı kaydet`
-    - Source: `Save new login`
-    - Suggest: `Yeni parolayı kaydet`
-    - add_login_2 renders the same feature as "Parola ekle"; using "hesap" here is inconsistent terminology on the same surface.
-- `bookmark_empty_list_guest_cta` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative used where the locale convention is formal address.
-    - Current: `Eşitlemek için giriş yap`
-    - Source: `Sign in to sync`
-    - Suggest: `Eşitlemek için giriş yapın`
-    - The tr locale uses the formal (-ın) imperative form, as in the surrounding strings ("Yeniden deneyin.", "Tüm yer imlerinizi bir arada tutun"); this button uses the informal "yap".
-- `browser_menu_read_or_listen` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Reader view" is translated as "Okuyucu görüntüleme" here but as "Okuyucu görünümü" in the reader view panel strings.
-    - Current: `Okuyucu görüntüleme`
-    - Source: `Reader view, read or listen to page`
-    - Suggest: `Okuyucu görünümü`
-    - "Reader View" is the name of a feature, and the reader view panel string (reader_mode_panel_content_description_2) calls it "Okuyucu görünümü", the usual Firefox Turkish term. "Görüntüleme" means "viewing" (the action), not "view" (the mode), so the screen reader gives users two different names for the same feature.
-- `deleting_browsing_data_in_progress` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "browsing data" is rendered as "Göz atma verileri" here while the same term is translated "gezinti verileri" in the related delete-browsing-data dialog string.
-    - Current: `Göz atma verileri siliniyor…`
-    - Source: `Deleting browsing data…`
-    - Suggest: `Gezinti verileri siliniyor…`
-    - delete_browsing_data_prompt_message_3 in the same surface uses “gezinti verileri” for "browsing data"; using a different term for the same feature is inconsistent.
-- `edit_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Edit login" is translated as "Hesabı düzenle" (edit account) rather than the login/password entry term.
-    - Current: `Hesabı düzenle`
-    - Source: `Edit login`
-    - Suggest: `Hesap bilgilerini düzenle`
-    - The string refers to a saved login entry, not a user account; "Hesabı düzenle" suggests editing an account, which conflicts with the related password terminology (e.g. edit_2 "Parola düzenle").
-- `exceptions_empty_message_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "tracking protection" rendered as "izlenme koruması" instead of the established "izleme koruması".
-    - Current: `izlenme korumasını`
-    - Source: `Exceptions let you disable tracking protection for selected sites.`
-    - Suggest: `izleme korumasını`
-    - Elsewhere in the same file "tracking" is rendered as "takip/izleme" (e.g. "Takip kodu", "Takip amaçlı içerikler"); "izlenme koruması" is inconsistent terminology for Tracking Protection.
-- `exceptions_empty_message_learn_more_link` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative used where the locale convention is formal address.
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn more`
-    - Suggest: `Daha fazla bilgi alın`
-    - The tr locale uses the formal (plural) imperative, as in the surrounding strings ("Ayarlara git" aside, e.g. "telemetriyi etkinleştirin", "yeniden başlatın"); "al" is the informal singular form.
-- `inactive_tabs_auto_close_message_snackbar` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Auto-close" is translated as "Otomatik kapatma" here but as "kendiliğinden kapatılsın" in the related header string.
-    - Current: `Otomatik kapatma açıldı`
-    - Source: `Auto-close enabled`
-    - Suggest: `Kendiliğinden kapatma açıldı`
-    - The same auto-close feature on the same surface (inactive tabs auto-close message) uses two different terms; tr Firefox consistently uses "kendiliğinden" for auto-close.
-- `ip_protection_onboarding_body_link_promo` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative "al" used where the locale convention is formal address.
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn more`
-    - Suggest: `Daha fazla bilgi alın`
-    - tr convention is the formal imperative; "al" is the informal singular form.
-- `ip_protection_recommended_location` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Recommended" as an option label is rendered as the progressive "Öneriliyor" instead of "Önerilen".
-    - Current: `Öneriliyor`
-    - Source: `Recommended`
-    - Suggest: `Önerilen`
-    - The string labels the recommended server location option; Turkish uses the adjective "Önerilen", not "Öneriliyor" ("is being recommended").
-- `lens_opt_out_title` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative "bul" used where the locale convention is formal address.
-    - Current: `Google Lens ile bul`
-    - Source: `Find it with Google Lens`
-    - Suggest: `Google Lens ile bulun`
-    - tr convention is the formal imperative; other strings in the same feature use the -in form.
-- `lens_opt_out_try_it_now_button` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative used where the locale convention is formal address.
-    - Current: `Hemen dene`
-    - Source: `Try it now`
-    - Suggest: `Hemen deneyin`
-    - tr convention is the formal (plural) imperative, used in other buttons in this batch (e.g. "VPN’i açın", "deneyin").
-- `nova_onboarding_marketing_body_link_text_1` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Link text uses informal imperative "al" instead of the established formal register.
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn More`
-    - Suggest: `Daha fazla bilgi alın`
-    - The locale's register convention is formal (siz); every other button/link in this batch uses the formal imperative ("Bildirimleri aç", "Temanızı seçin").
-- `pdf_tools_signature_placeholder` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative "yaz" breaks the locale's formal register.
-    - Current: `İmzanızı yaz`
-    - Source: `Type signature`
-    - Suggest: `İmzanızı yazın`
-    - The tr locale convention is formal address; other imperatives in this batch use the formal form. "yaz" is the informal singular imperative.
-- `preference_enhanced_tracking_protection_explanation_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative "al" violates the locale's formal register convention.
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn more`
-    - Suggest: `Daha fazla bilgi alın`
-    - The tr locale uses the formal (plural/polite) imperative; other strings in this batch use "bilgi alın" (preference_search_learn_about_fx_suggest).
-- `saved_logins_add_new_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "login" translated as "hesap" (account), inconsistent with the password terminology used elsewhere in this surface.
-    - Current: `Yeni hesap ekle`
-    - Source: `Add new login`
-    - Suggest: `Yeni parola ekle`
-    - Other strings in the same logins/passwords screen use "parola" (e.g. "Parolaları sırala menüsü"); "hesap" (account) is a different concept from a saved login.
-- `setup_checklist_subtitle_5_steps_fourth_step` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Almost there!" is translated inconsistently as "Bitmek üzere!" here versus "Az kaldı!" in the parallel 3-step string.
-    - Current: `Bitmek üzere!`
-    - Source: `Almost there! You’re just 1 step away from the finish line.`
-    - Suggest: `Az kaldı!`
-    - The same source phrase "Almost there!" on the same setup-checklist surface is rendered two different ways (setup_checklist_subtitle_3_steps_second_step uses "Az kaldı!").
-- `sign_in_with_email` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Imperative uses informal "yap" instead of the formal form used elsewhere in the same screen.
-    - Current: `E-posta ile giriş yap`
-    - Source: `Use email instead`
-    - Suggest: `Bunun yerine e-posta kullanın`
-    - Locale register is formal ("giriş yapın" is used in sign_in_with_camera and setup_checklist_task_account_sync); also the source is "Use email instead".
-- `synced_tabs_sign_in_button` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Informal imperative "giriş yap" violates the locale's formal register.
-    - Current: `Eşitlemek için giriş yap`
-    - Source: `Sign in to sync`
-    - Suggest: `Eşitlemek için giriş yapın`
-    - The tr locale convention is formal address (second-person plural imperative), as used elsewhere (e.g. "Bu ekranı açık tutun").
-- `translation_settings_control_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Learn more" link text uses the informal imperative "al", deviating from the locale's formal register.
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn more`
-    - Suggest: `Daha fazla bilgi alın`
-    - The tr locale convention is formal address; other imperative UI strings in this batch use the formal plural ("Dil seçin", "deneyin", "Kullanın").
-- `translation_settings_control_title` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Translations" rendered in the singular here while the identical source term is plural ("Çeviriler") in translation_settings_toolbar_title on the same settings surface.
-    - Current: `Çeviri`
-    - Source: `Translations`
-    - Suggest: `Çeviriler`
-    - Source is "Translations" (plural); the sibling string translation_settings_toolbar_title on the same dialog uses "Çeviriler", making this inconsistent.
-- `translations_bottom_sheet_info_message_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "Learn more" link text uses the informal imperative "al" instead of the formal form.
-    - Current: `Daha fazla bilgi al`
-    - Source: `Learn more`
-    - Suggest: `Daha fazla bilgi alın`
-    - The established tr register is formal; imperative verbs addressed to the user should take the formal plural ending.
-- `translations_bottom_sheet_translate_from_unsupported_language` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — Imperative "dene" is informal, contrary to the locale's formal register.
-    - Current: `Başka bir kaynak dil dene`
-    - Source: `Try another source language`
-    - Suggest: `Başka bir kaynak dil deneyin`
-    - The tr locale uses formal address for user-directed imperatives; compare "Yeniden dene"/"Dil seçin" conventions where formal plural is expected.
-- `webcompat_reporter_etp_checkbox_text_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — "tracking protection" is rendered as "İzlenme koruması" instead of the established Turkish term "İzleyici koruması".
-    - Current: `İzlenme koruması tarafından engellenen öğelerin listesini gönder`
-    - Source: `Send list of items blocked by tracking protection`
-    - Suggest: `İzleyici koruması tarafından engellenen öğelerin listesini gönder`
-    - Mozilla tr consistently uses "izleyici koruması" (Gelişmiş İzleyici Koruması) for "tracking protection"; "izlenme koruması" is inconsistent with the rest of the product.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -648,10 +528,34 @@ _Nothing dismissed._
 
 _One line each in `locales/tr/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (26)
 
+- `add_login_save_new_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string a2f4b57a): unreliable finding: Turkish Firefox has used "hesap" for "login", so "hesabı" can't be confirmed as wrong terminology.
 - `ai_controls_block_dialog_what_will_be_blocked` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-11-30, string 184d296c): unreliable finding: A question-form heading above a list is natural and acceptable in Turkish; changing it would be a style choice.
+- `bookmark_empty_list_guest_cta` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string b20e789d): unreliable finding: This is a call-to-action button, where the bare imperative is a common style in Turkish, so the informal form isn't clearly a register error.
+- `edit_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 074ac2bc): Turkish Firefox deliberately translates saved "logins" as "hesaplar" (e.g. "Kayıtlı hesaplar"), so "Hesabı düzenle" matches the established terminology.
+- `exceptions_empty_message_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 3749e273): "İzlenme koruması" is the established Turkish Firefox term for Tracking Protection (e.g. "Gelişmiş izlenme koruması").
+- `exceptions_empty_message_learn_more_link` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string ee0db254): unreliable finding: Turkish Firefox commonly uses the short imperative for button/link labels; "Daha fazla bilgi al" is the standard rendering of "Learn more".
+- `inactive_tabs_auto_close_message_snackbar` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 08275bba): unreliable finding: The related header string is not visible to verify, and "Otomatik kapatma" is acceptable Turkish.
+- `ip_protection_onboarding_body_link_promo` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string ee0db254): unreliable finding: Short imperative is the usual form for link labels in Turkish Firefox; "Daha fazla bilgi al" is standard.
+- `ip_protection_recommended_location` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string dcd07f30): unreliable finding: "Öneriliyor" is plausible as a badge/status label; the change is stylistic.
+- `lens_opt_out_title` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 71539fa1): unreliable finding: Titles and button-style labels in Turkish Firefox often use the short imperative; not clearly a register error.
+- `lens_opt_out_try_it_now_button` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 1b0579f8): unreliable finding: Button labels in Turkish Firefox commonly use the short imperative (e.g. "Hemen dene"); not clearly a defect.
+- `mozac_browser_errorpages_page_refresh` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string bc4a5ec7): unreliable finding: This is a short button label; the bare imperative is a common button style in Turkish, so the informal form here is not clearly a register error.
+- `mozac_summarize_settings_shake_to_summarize` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 94ad96c0): unreliable finding: This is a short settings toggle label, where the bare imperative is an acceptable label style, so it isn't clearly a register error.
+- `nova_onboarding_marketing_body_link_text_1` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string ee0db254): unreliable finding: "Daha fazla bilgi al" is the standard Turkish Firefox link label for "Learn more".
 - `onboarding_marketing_redesign_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-11-30, string 4e719f09): unreliable finding: A question-form link label is idiomatic in Turkish; dropping the question mark would also require rewording, so it's a preference.
+- `pdf_tools_signature_placeholder` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 6dab4916): unreliable finding: Short imperative in placeholders/labels is common in Turkish Firefox; the change is a style preference.
+- `preference_enhanced_tracking_protection_explanation_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string ee0db254): unreliable finding: "Daha fazla bilgi al" is the customary Turkish Mozilla label for "Learn more" links; bare imperatives are normal on buttons/links, so the formal sentence register does not clearly apply.
+- `saved_logins_add_new_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 18e9c83e): unreliable finding: Turkish Firefox commonly renders saved logins as "hesap"; "parola" (password) is not clearly a better equivalent for a login entry.
+- `setup_checklist_subtitle_5_steps_fourth_step` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string ab81b3ad): unreliable finding: "Bitmek üzere!" is a correct rendering of "Almost there!"; aligning it with the 3-step variant would be a stylistic change.
+- `sign_in_with_email` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 9f0f56f5): unreliable finding: This is a button label, where the bare imperative ("giriş yap") is the normal Turkish UI form; the register claim cannot be confirmed as a defect.
+- `synced_tabs_sign_in_button` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string b20e789d): unreliable finding: Button labels in Turkish UI conventionally use the bare imperative ("giriş yap"); the formal register applies to sentences addressed to the user.
+- `translation_settings_control_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string ee0db254): unreliable finding: "Daha fazla bilgi al" is the customary Turkish label for "Learn more" links; bare imperatives are normal on links/buttons.
+- `translation_settings_control_title` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 3da65b01): unreliable finding: The singular "Çeviri" is a natural Turkish feature-name heading; the difference from the toolbar title may be intentional and is not clearly an error.
+- `translations_bottom_sheet_info_message_learn_more` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string ee0db254): unreliable finding: "Daha fazla bilgi al" is the customary Turkish label for "Learn more" links; bare imperatives are normal on links/buttons.
+- `translations_bottom_sheet_translate_from_unsupported_language` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 1866749c): unreliable finding: This is a button/action label, where the bare imperative "dene" is the normal Turkish UI form.
+- `webcompat_reporter_etp_checkbox_text_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — auto-suggest (2026-12-23, string 41086e59): Turkish Firefox's established term for tracking protection is "İzlenme Koruması" (Gelişmiş İzlenme Koruması), which this string already uses.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/tr/dismissed.txt` brings the finding back now._
 
@@ -665,8 +569,13 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (8)
+### Fixed to date (13)
 
+- `preference_accessibility_force_enable_zoom_summary` — `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-tr/strings.xml` — fixed 2026-12-28
+- `mozac_feature_addons_permissions_management_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-tr/strings.xml` — fixed 2026-12-28
+- `mozac_feature_prompt_folder_upload_confirm_title` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-tr/strings.xml` — fixed 2026-12-28
+- `browser_menu_read_or_listen` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-12-28
+- `deleting_browsing_data_in_progress` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-12-28
 - `mozac_lib_send_crash_report_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-tr/strings.xml` — fixed 2026-12-02
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-12-02
 - `preference_summary_delete_browsing_data_on_quit_2` — `mozilla-mobile/fenix/app/src/main/res/values-tr/strings.xml` — fixed 2026-12-02

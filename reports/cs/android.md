@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,679 |
+| **Strings reviewed this run** | 57 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,41 @@ Also for cs: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `protections_dashboard_blocked_fingerprinters` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — In the "few" variant, the participle doesn't agree with the neuter noun "vytváření".
+    - Current: `Zablokovány %1$d vytváření otisku prohlížeče`
+    - Source: `{$quantity ->} [one] Blocked %1$d fingerprinter [other] Blocked %1$d fingerprinters`
+    - Suggest: `Zablokována %1$d vytváření otisku prohlížeče`
+    - "Vytváření" is neuter, and with 2–4 its neuter plural participle is "zablokována". "Zablokovány" is the masculine inanimate/feminine form, which is ungrammatical here.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `mozac_feature_media_sharing_camera_and_microphone_text` — `mozilla-mobile/android-components/components/feature/media/src/main/res/values-cs/strings.xml` — "camera" is rendered as "fotoaparát" here while the related notification title string uses "kamera", an inconsistency on the same surface.
+    - Current: `váš mikrofon a fotoaparát`
+    - Source: `Tap to open the tab that’s using your microphone and camera.`
+    - Suggest: `váš mikrofon a kameru`
+    - mozac_feature_media_sharing_camera and mozac_feature_media_sharing_camera_and_microphone translate "camera" as "kamera", and the reminder string mozac_feature_media_sharing_camera_and_microphone_reminder_text_2 also uses "kameru"; using "fotoaparát" for the same WebRTC camera is inconsistent.
+- `mozac_feature_prompts_manage_logins_2` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — "Manage passwords" is rendered as "Správa přihlašovacích údajů" (manage logins/credentials), inconsistent with the other password strings in the same prompt.
+    - Current: `Správa přihlašovacích údajů`
+    - Source: `Manage passwords`
+    - Suggest: `Správa hesel`
+    - The source term is "passwords", translated as "hesla" in the sibling strings (mozac_feature_prompts_saved_logins_2 "Uložená hesla", expand/collapse "uložená hesla"). Using "přihlašovací údaje" here is the legacy "logins" term and is inconsistent on the same surface.
+- `mozac_feature_summarize_feedback_bad_content_description` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-cs/strings.xml` — "summary" is rendered as "shrnutí" here but as "souhrn" in every other string on the same surface.
+    - Current: `Špatné shrnutí`
+    - Source: `Bad summary`
+    - Suggest: `Špatný souhrn`
+    - The parallel strings (mozac_feature_summarize_feedback_good_content_description, the click labels, the paywall error) all use "souhrn" for "summary"; mixing in "shrnutí" is an inconsistency on the same feature surface.
+- `mozac_summarize_shake_consent_off_device_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-cs/strings.xml` — "shake" is translated as "protřepáním" (shaking a liquid/bottle), inconsistent with "zatřesením" used in the other shake strings.
+    - Current: `Shrnout protřepáním?`
+    - Source: `Summarize with a shake?`
+    - Suggest: `Vytvořit souhrn zatřesením?`
+    - All other strings in the same feature render the shake gesture as "zatřást/zatřesením" (e.g. mozac_summarize_settings_shake_to_summarize "Vytvořit souhrn zatřesením"); "protřepání" means shaking a container of liquid and is wrong for a device gesture.
+- `ip_protection_location_unavailable` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — "Location" is rendered inconsistently within one string as "Poloha" and "umístění".
+    - Current: `Poloha není dostupná. Zvolte jiné umístění.`
+    - Source: `Location unavailable. Choose another location.`
+    - Suggest: `Umístění není dostupné. Zvolte jiné umístění.`
+    - All other VPN location strings use "umístění"; using "Poloha" here is inconsistent with the same term in the same sentence and screen.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +73,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,679 |
-| Missing strings | 38 |
+| Strings | 2,731 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,14 +90,7 @@ _Nothing retired._
 
 ### Completeness
 
-**38 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — 33
-- `mozilla-mobile/android-components/components/compose/settings/src/main/res/values-cs/strings.xml` — 3
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — 1
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-cs/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -91,14 +112,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (99)
+## 3. Open findings (89)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 63 |
-| 3 | Degraded language (grammar, spelling, terminology) | 36 |
+| 3 | Degraded language (grammar, spelling, terminology) | 26 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -491,6 +512,11 @@ _Nothing in this category._
     - Source: `Get suggestions from the web related to your search`
     - Suggest: `Získat návrhy z webu související s vaším vyhledáváním`
     - The source means suggestions related to your search; the participle must agree with "návrhy" (accusative plural), not with "webu".
+- `protections_dashboard_blocked_fingerprinters` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — In the "few" variant, the participle doesn't agree with the neuter noun "vytváření".
+    - Current: `Zablokovány %1$d vytváření otisku prohlížeče`
+    - Source: `{$quantity ->} [one] Blocked %1$d fingerprinter [other] Blocked %1$d fingerprinters`
+    - Suggest: `Zablokována %1$d vytváření otisku prohlížeče`
+    - "Vytváření" is neuter, and with 2–4 its neuter plural participle is "zablokována". "Zablokovány" is the masculine inanimate/feminine form, which is ungrammatical here.
 - `review_prompt_feedback_button` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — Wrong case: "Zanechat" requires the accusative "zpětnou vazbu", not the genitive "zpětné vazby".
     - Current: `Zanechat zpětné vazby`
     - Source: `Leave feedback`
@@ -514,61 +540,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_feature_media_sharing_camera_and_microphone_text` — `mozilla-mobile/android-components/components/feature/media/src/main/res/values-cs/strings.xml` — "camera" is rendered as "fotoaparát" here while the related notification title string uses "kamera", an inconsistency on the same surface.
-    - Current: `váš mikrofon a fotoaparát`
-    - Source: `Tap to open the tab that’s using your microphone and camera.`
-    - Suggest: `váš mikrofon a kameru`
-    - mozac_feature_media_sharing_camera and mozac_feature_media_sharing_camera_and_microphone translate "camera" as "kamera", and the reminder string mozac_feature_media_sharing_camera_and_microphone_reminder_text_2 also uses "kameru"; using "fotoaparát" for the same WebRTC camera is inconsistent.
-- `mozac_feature_prompts_manage_logins_2` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — "Manage passwords" is rendered as "Správa přihlašovacích údajů" (manage logins/credentials), inconsistent with the other password strings in the same prompt.
-    - Current: `Správa přihlašovacích údajů`
-    - Source: `Manage passwords`
-    - Suggest: `Správa hesel`
-    - The source term is "passwords", translated as "hesla" in the sibling strings (mozac_feature_prompts_saved_logins_2 "Uložená hesla", expand/collapse "uložená hesla"). Using "přihlašovací údaje" here is the legacy "logins" term and is inconsistent on the same surface.
-- `mozac_feature_prompts_redirect_dialog_title` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — "this site" is translated as "tento server" while the parallel dialog title translates "this site" as "této stránky".
-    - Current: `Povolit přesměrování na tento server?`
-    - Source: `Allow redirect to this site?`
-    - Suggest: `Povolit přesměrování na tuto stránku?`
-    - Both mozac_feature_prompts_popup_dialog_title and this string use "site" in the source; rendering one as "stránka" and the other as "server" is inconsistent terminology on the same surface.
-- `mozac_feature_summarize_feedback_bad_content_description` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-cs/strings.xml` — "summary" is rendered as "shrnutí" here but as "souhrn" in every other string on the same surface.
-    - Current: `Špatné shrnutí`
-    - Source: `Bad summary`
-    - Suggest: `Špatný souhrn`
-    - The parallel strings (mozac_feature_summarize_feedback_good_content_description, the click labels, the paywall error) all use "souhrn" for "summary"; mixing in "shrnutí" is an inconsistency on the same feature surface.
-- `mozac_summarize_shake_consent_off_device_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-cs/strings.xml` — "shake" is translated as "protřepáním" (shaking a liquid/bottle), inconsistent with "zatřesením" used in the other shake strings.
-    - Current: `Shrnout protřepáním?`
-    - Source: `Summarize with a shake?`
-    - Suggest: `Vytvořit souhrn zatřesením?`
-    - All other strings in the same feature render the shake gesture as "zatřást/zatřesením" (e.g. mozac_summarize_settings_shake_to_summarize "Vytvořit souhrn zatřesením"); "protřepání" means shaking a container of liquid and is wrong for a device gesture.
-- `browser_menu_add_to_homescreen` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — "Home screen" is translated inconsistently as "plocha" here but "domovská obrazovka" in the neighboring strings.
-    - Current: `Přidat na plochu`
-    - Source: `Add to Home screen`
-    - Suggest: `Přidat na domovskou obrazovku`
-    - browser_menu_add_app_to_homescreen and browser_menu_add_to_homescreen_xiaomi use "domovská obrazovka" for the same source term on the same surface.
-- `clear_permissions_on_all_sites` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — "sites" is rendered as "servery" (servers) instead of the standard "stránky/weby" used elsewhere in the same surface.
-    - Current: `Vymazat oprávnění pro všechny servery`
-    - Source: `Clear permissions on all sites`
-    - Suggest: `Vymazat oprávnění pro všechny stránky`
-    - Source says "all sites"; other strings in this batch translate "site(s)"/"websites" as "stránky"/"weby" (e.g. clear_site_data_dialog_description). "Servery" means servers and is inconsistent terminology.
-- `ip_protection_location_unavailable` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — "Location" is rendered inconsistently within one string as "Poloha" and "umístění".
-    - Current: `Poloha není dostupná. Zvolte jiné umístění.`
-    - Source: `Location unavailable. Choose another location.`
-    - Suggest: `Umístění není dostupné. Zvolte jiné umístění.`
-    - All other VPN location strings use "umístění"; using "Poloha" here is inconsistent with the same term in the same sentence and screen.
-- `preference_doh_exceptions_add_site` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — "Site" is translated as "Server" while the neighbouring DoH exception strings use "web"/"servery" inconsistently.
-    - Current: `Server`
-    - Source: `Site`
-    - Suggest: `Web`
-    - The related buttons preference_doh_exceptions_add and preference_doh_add_site_description translate "Add site" as "Přidat web"; the input field label for the same concept should use the same term.
-- `preferences_site_settings` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — "Site settings" rendered as "Nastavení serveru" instead of the established "Nastavení stránky/webu".
-    - Current: `Nastavení serveru`
-    - Source: `Site settings`
-    - Suggest: `Nastavení stránky`
-    - "Site" in Firefox refers to a website, not a server; "server" is a wrong/legacy term inconsistent with other site-related strings.
-- `quick_setting_option_autoplay_allowed` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — Autoplay option label omits "automatické přehrávání" while the sibling options include it, making the set inconsistent.
-    - Current: `Povolit zvuk i video`
-    - Source: `Allow audio and video`
-    - Suggest: `Povolit automatické přehrávání zvuků i videí`
-    - The two related autoplay options are translated as "Blokovat automatické přehrávání zvuků"/"...zvuků i videí"; this one drops the autoplay notion, so the same setting group uses inconsistent terminology.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -585,9 +557,14 @@ _Nothing in this category._
 
 _One line each in `locales/cs/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (6)
 
-_Nothing closed by the fixer._
+- `browser_menu_add_to_homescreen` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — auto-suggest (2026-12-23, string 83057ef2): unreliable finding: "Plocha" is a common Czech Android term for the home screen, and the claimed inconsistency with sibling strings cannot be verified here.
+- `clear_permissions_on_all_sites` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — auto-suggest (2026-12-23, string e39f0265): unreliable finding: Czech Mozilla localization appears to use "server" for "site" on purpose, so this wording is plausibly intentional.
+- `mozac_feature_prompts_redirect_dialog_title` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — auto-suggest (2026-12-23, string afd7d41f): unreliable finding: Czech Mozilla localization appears to use "server" for "site" on purpose, so this wording is plausibly intentional rather than an error.
+- `preference_doh_exceptions_add_site` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — auto-suggest (2026-12-23, string 9c979c8c): unreliable finding: "Server" for "site" appears to be an established Czech Mozilla term, and the sibling wording can't be checked here.
+- `preferences_site_settings` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — auto-suggest (2026-12-23, string 35ba3b8e): unreliable finding: "Nastavení serveru" appears to follow the Czech Mozilla practice of translating "site" as "server".
+- `quick_setting_option_autoplay_allowed` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — auto-suggest (2026-12-23, string 2ef417ba): unreliable finding: The en-US source "Allow audio and video" doesn't mention autoplay either, so "Povolit zvuk i video" is accurate; adding the autoplay wording to match sibling strings would be a style choice, not a fix for an error.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/cs/dismissed.txt` brings the finding back now._
 
@@ -601,8 +578,13 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (7)
+### Fixed to date (12)
 
+- `mozac_feature_media_sharing_camera_and_microphone_text` — `mozilla-mobile/android-components/components/feature/media/src/main/res/values-cs/strings.xml` — fixed 2026-12-28
+- `mozac_feature_prompts_manage_logins_2` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — fixed 2026-12-28
+- `mozac_feature_summarize_feedback_bad_content_description` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-cs/strings.xml` — fixed 2026-12-28
+- `mozac_summarize_shake_consent_off_device_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-cs/strings.xml` — fixed 2026-12-28
+- `ip_protection_location_unavailable` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — fixed 2026-12-28
 - `mozac_feature_prompt_folder_upload_confirm_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-cs/strings.xml` — fixed 2026-10-18
 - `bookmark_saved_in_folder_snackbar` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — fixed 2026-10-18
 - `delete_all_history_group_prompt_message` — `mozilla-mobile/fenix/app/src/main/res/values-cs/strings.xml` — fixed 2026-10-18

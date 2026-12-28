@@ -24,7 +24,7 @@
    "source": "Move into “%1$s”",
    "original": "Flytta till “%1$s”",
    "text": "Flytta till ”%1$s”",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The opening quotation mark was the English-style “; Swedish uses ” on both sides, as the related move announcements on this menu already do.",
@@ -33,7 +33,10 @@
     "id": 34208,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-android/mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml/?string=345732",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -57,7 +60,7 @@
    "source": "Move out of “%1$s”",
    "original": "Flytta från “%1$s”",
    "text": "Flytta från ”%1$s”",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The opening quotation mark was the English-style “; Swedish uses ” on both sides, as the related move announcements on this menu already do.",
@@ -66,7 +69,10 @@
     "id": 34209,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-android/mozilla-mobile/android-components/components/compose/menu/src/main/res/values/strings.xml/?string=345733",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -90,7 +96,7 @@
    "source": "Display notifications to you",
    "original": "Visa meddelanden till dig",
    "text": "Visa aviseringar till dig",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Notifications are called \"aviseringar\" in the update variant of this same permission; \"meddelanden\" means messages and is used for the native messaging permission.",
@@ -99,7 +105,10 @@
     "id": 34210,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-android/mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml/?string=206760",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -123,7 +132,7 @@
    "source": "Close reader view",
    "original": "Stäng läsarvy",
    "text": "Stäng läsvy",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The matching menu entry for opening reader view uses \"Läsvy\"; this aligns the close entry with it.",
@@ -132,7 +141,10 @@
     "id": 34211,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=212335",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -156,7 +168,7 @@
    "source": "Scan pairing code",
    "original": "Skanna parningskod",
    "text": "Skanna parkopplingskod",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The title on the same pairing card uses \"parkoppling\"; \"parning\" usually means mating, so this now reads \"parkopplingskod\".",
@@ -165,7 +177,10 @@
     "id": 34212,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=344402",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -191,7 +206,7 @@
    "source": "Font size will match your Android settings. Disable to manage font size here.",
    "original": "Teckensnittstorlek matchar dina Android-inställningar. Inaktivera att hantera teckenstorlek här.",
    "text": "Teckenstorlek matchar dina Android-inställningar. Inaktivera för att hantera teckenstorlek här.",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Added the missing \"för\" in the purpose clause, and changed the misspelled \"Teckensnittstorlek\" to \"Teckenstorlek\", matching the rest of the string and the title.",
@@ -200,7 +215,10 @@
     "id": 34213,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/sv-SE/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=199624",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

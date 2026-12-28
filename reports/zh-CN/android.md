@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,609 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 43 |
 | Strings | 2,609 |
-| Missing strings | 108 |
+| Missing strings | 122 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 1 |
 | Files with no en-US counterpart | 0 |
@@ -62,12 +62,13 @@ _Nothing retired._
 
 ### Completeness
 
-**108 strings** are not translated yet, concentrated in:
+**122 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 81
+- `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — 92
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-zh-rCN/strings.xml` — 15
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-zh-rCN/strings.xml` — 3
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-zh-rCN/strings.xml` — 3
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-zh-rCN/strings.xml` — 2
 
 **Files absent from the locale:**
@@ -97,14 +98,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (122)
+## 3. Open findings (111)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 84 |
-| 3 | Degraded language (grammar, spelling, terminology) | 32 |
+| 3 | Degraded language (grammar, spelling, terminology) | 21 |
 | 4 | Cosmetic (typography, spacing) | 6 |
 
 ### A. Functional, markup, variables & plurals
@@ -455,61 +456,11 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_feature_addons_permissions_declarative_net_request_feedback_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — Inconsistent verb for "Read" vs. the paired _for_update string is fine, but "Access browsing history" and "Access browsing history." are rendered with two different verbs (获取 vs 访问).
-    - Current: `获取浏览历史`
-    - Source: `Read your browsing history`
-    - Suggest: `访问浏览历史`
-    - mozac_feature_addons_permissions_history_description ("Access browsing history") is translated as 获取浏览历史 while its _for_update twin with identical source wording uses 访问浏览历史; the same term must be rendered consistently on the same surface.
 - `mozac_feature_addons_permissions_devtools_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — "access" rendered as 存取 (Traditional Chinese/Taiwan usage) instead of the zh-CN term used in the twin string.
     - Current: `让开发者工具可以存取您打开的标签页中的数据`
     - Source: `Extend developer tools to access your data in open tabs`
     - Suggest: `让开发者工具可以获取您打开的标签页中的数据`
     - 存取 is not standard zh-CN terminology here; the paired _for_update string uses 获取 for the same source wording.
-- `mozac_ui_tabcounter_duplicate_tab` — `mozilla-mobile/android-components/components/ui/tabcounter/src/main/res/values-zh-rCN/strings.xml` — "Duplicate tab" is translated as "克隆标签页" (clone) instead of the standard 复制标签页.
-    - Current: `克隆标签页`
-    - Source: `Duplicate tab`
-    - Suggest: `复制标签页`
-    - The established zh-CN term for the Duplicate tab menu option is 复制标签页; 克隆 is inconsistent terminology.
-- `browser_menu_add_to_tab_group` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "group" (tab group) rendered as "群组", which in zh-CN means a social/chat group rather than a tab group.
-    - Current: `添加到群组`
-    - Source: `Add to group`
-    - Suggest: `添加到标签页组`
-    - In Firefox zh-CN, tab groups are rendered with 标签页组/分组; 群组 denotes a people group and is the wrong term here.
-- `browser_menu_read` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Reader view" rendered as 阅读模式 while browser_menu_customize_reader_view_2 uses 阅读器视图 on the same menu.
-    - Current: `阅读模式`
-    - Source: `Reader view`
-    - Suggest: `阅读器视图`
-    - The same source term "Reader View" is translated inconsistently within the same browser menu surface (see "定制阅读器视图").
-- `close_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — Tab "group" is rendered as 群组 (a social group), the wrong term for a tab group.
-    - Current: `将永久删除此群组。`
-    - Source: `This deletes the group permanently.`
-    - Suggest: `将永久删除此标签页分组。`
-    - Source refers to a tab group; 群组 in Firefox zh-CN means a group of people/chat group, while tab groups are 分组.
-- `close_tab_and_delete_group_confirmation_dialog_confirm` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — Tab "group" is rendered as 群组 instead of the tab-group term 分组.
-    - Current: `删除群组`
-    - Source: `Delete group`
-    - Suggest: `删除分组`
-    - The dialog concerns a tab group; 群组 is the term for a group of people, not a tab group.
-- `close_tab_and_delete_group_confirmation_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — Tab "group" is rendered as 群组 instead of the tab-group term 分组.
-    - Current: `关闭标签页并删除群组？`
-    - Source: `Close tab and delete group?`
-    - Suggest: `关闭标签页并删除分组？`
-    - The dialog concerns deleting a tab group; 群组 is the wrong term for tab groups in Firefox zh-CN.
-- `delete_tab_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "group" (tab group) is translated as 群组 while elsewhere history group uses 分组; 群组 means a group of people.
-    - Current: `将永久删除此群组。`
-    - Source: `This deletes the group permanently.`
-    - Suggest: `将永久删除此分组。`
-    - Tab group terminology should be consistent with 分组 used in delete_history_group_snackbar; 群组 denotes a social group.
-- `edit_login_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Navigate back" is rendered as 后退 here but as 浏览上一页 in etp_back_button_content_description, an inconsistency for the same source string on the same surface.
-    - Current: `后退`
-    - Source: `Navigate back`
-    - Suggest: `返回上一页`
-    - Same source string "Navigate back" in content descriptions should use one consistent rendering; the two current variants differ.
-- `lens_camera_mode_qr` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "QR scanner" is translated as "扫码器", dropping the QR qualifier used elsewhere (二维码).
-    - Current: `扫码器`
-    - Source: `QR scanner`
-    - Suggest: `二维码扫描器`
-    - Other strings in the same feature use "二维码" for QR (e.g. lens_camera_qr_no_code_found); "扫码器" is inconsistent and vaguer than the source.
 - `preferences_credit_cards_manage_saved_cards_2` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Manage cards" is rendered as "管理信用卡" (manage credit cards), inconsistent with the surrounding "卡片" terminology used for the same source term.
     - Current: `管理信用卡`
     - Source: `Manage cards`
@@ -520,11 +471,6 @@ _Nothing in this category._
     - Source: `Sync cards across devices`
     - Suggest: `跨设备同步卡片信息`
     - Source uses the generic term "cards"; the related string preferences_credit_cards_sync_cards uses 卡片信息.
-- `preferences_https_only_on_private` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — Summary state string "On in private tabs" is translated as an action ("启用") instead of a state, inconsistent with the parallel string 对所有标签页开启.
-    - Current: `仅在隐私标签页启用`
-    - Source: `On in private tabs`
-    - Suggest: `仅在隐私标签页开启`
-    - This is the summary showing the current state ("On in private tabs"), parallel to preferences_https_only_on_all which uses 开启; using 启用 duplicates the option label preferences_https_only_in_private_tabs and breaks consistency between state and option strings.
 - `synced_tabs_connect_another_device` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — "Connect another device" rendered as 绑定 here but 连接 elsewhere (sync_connect_device).
     - Current: `绑定其他设备`
     - Source: `Connect another device.`
@@ -579,9 +525,20 @@ _Nothing dismissed._
 
 _One line each in `locales/zh-CN/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (13)
 
+- `browser_menu_add_to_tab_group` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 9388cfd2): unreliable finding: 群组 is used consistently for tab groups across these strings and the suggested replacements disagree; choosing a new term is a terminology decision, not a confirmed defect.
+- `browser_menu_read` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 9d5939ee): unreliable finding: 阅读模式 is a common, acceptable zh-CN rendering of Reader view; aligning with another string is a stylistic choice.
+- `close_tab_and_delete_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 22463431): unreliable finding: 群组 is used consistently for tab groups in this file and the proposed alternatives conflict; no established term is demonstrated.
+- `close_tab_and_delete_group_confirmation_dialog_confirm` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string e9d9e830): unreliable finding: 群组 is used consistently for tab groups in this file and the proposed alternatives conflict; no established term is demonstrated.
+- `close_tab_and_delete_group_confirmation_dialog_title` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 24ad748e): unreliable finding: 群组 is used consistently for tab groups in this file and the proposed alternatives conflict; no established term is demonstrated.
+- `delete_tab_group_confirmation_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 22463431): unreliable finding: The cited 分组 is for history groups, a different feature; 群组 is used consistently for tab groups here.
+- `edit_login_navigate_back_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 0ebf0b97): unreliable finding: 后退 is a correct, standard rendering of "Navigate back"; the suggestion matches neither existing variant and is stylistic.
+- `lens_camera_mode_qr` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string f3e3e908): unreliable finding: 扫码器 is the common Chinese term for a QR-code scanner (扫码 colloquially means scanning a QR code), so the wording is plausibly acceptable and the change is stylistic.
+- `mozac_feature_addons_permissions_declarative_net_request_feedback_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 3f5f07b8): The finding concerns a different string ("Access browsing history"); the quoted text 获取浏览历史 does not appear in this translation, which correctly renders "Read your browsing history".
+- `mozac_ui_tabcounter_duplicate_tab` — `mozilla-mobile/android-components/components/ui/tabcounter/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string 162a26f5): unreliable finding: 克隆标签页 is the established zh-CN Firefox rendering of "Duplicate tab"; no evidence shows it is wrong.
 - `other_default_search_engine_suggestion_header` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-11-30, string f46fbc92): unreliable finding: The interpunct separator is a plausible stylistic choice for a header and does not clearly constitute an error.
+- `preferences_https_only_on_private` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-12-23, string ac64c30e): unreliable finding: 启用 and 开启 both correctly describe the on state, so the choice between them is stylistic, not an error.
 - `top_sites_menu_sponsor_privacy` — `mozilla-mobile/fenix/app/src/main/res/values-zh-rCN/strings.xml` — auto-suggest (2026-11-30, string 4b06011f): unreliable finding: The ampersand mirrors the source symbol; replacing it with 与 is a stylistic rewording rather than a clear defect.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/zh-CN/dismissed.txt` brings the finding back now._

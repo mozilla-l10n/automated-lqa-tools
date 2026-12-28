@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,338 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 42 |
 | Strings | 2,338 |
-| Missing strings | 379 |
+| Missing strings | 393 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 2 |
 | Files with no en-US counterpart | 0 |
@@ -62,9 +62,9 @@ _Nothing retired._
 
 ### Completeness
 
-**379 strings** are not translated yet, concentrated in:
+**393 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 254
+- `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — 265
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-ar/strings.xml` — 33
 - `mozilla-mobile/android-components/components/feature/listentopage/src/main/res/values/strings.xml` — 31
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ar/strings.xml` — 21
@@ -72,9 +72,9 @@ _Nothing retired._
 - `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-ar/strings.xml` — 9
 - `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ar/strings.xml` — 7
 - `mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml` — 7
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-ar/strings.xml` — 4
 - `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-ar/strings.xml` — 4
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-ar/strings.xml` — 2
-- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-ar/strings.xml` — 1
 - `mozilla-mobile/android-components/components/feature/ipprotection/src/main/res/values-ar/strings.xml` — 1
 
 **Files absent from the locale:**
@@ -105,7 +105,7 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (120)
+## 3. Open findings (118)
 
 > **Reads as a deliberate edit (3).** The translation makes the product assert something the en-US never said. Whether that was intended cannot be told from the text, which is the problem: a user cannot tell either. Read these first.
 
@@ -131,7 +131,7 @@ _Also listed under their own category below._
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
 | 2 | Wrong content (says something other than the English) | 48 |
-| 3 | Degraded language (grammar, spelling, terminology) | 67 |
+| 3 | Degraded language (grammar, spelling, terminology) | 65 |
 | 4 | Cosmetic (typography, spacing) | 5 |
 
 ### A. Functional, markup, variables & plurals
@@ -666,11 +666,6 @@ _Nothing in this category._
     - Source: `Removes history (including history synced from other devices)`
     - Suggest: `التأريخ`
     - The same source term 'history' is translated as التأريخ in delete_from_history and download_delete_dialog_from_history; using السجل here is inconsistent on the same deletion surface.
-- `felt_privacy_info_card_subtitle_3` — `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — "Tabs" is rendered as "التبويبات" here, while the tab-group string uses "لسان".
-    - Current: `التبويبات الخاصة`
-    - Source: `%1$s deletes your cookies, history, and site data when you close all your private tabs.`
-    - Suggest: `الألسنة الخاصة`
-    - The same UI term is translated two different ways in the browser.
 - `ip_protection_location_title` — `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — "Location" is "المكان" here but "الموقع" in ip_protection_location_section on the same VPN settings screen.
     - Current: `المكان`
     - Source: `Location`
@@ -706,11 +701,6 @@ _Nothing in this category._
     - Source: `Reconnect to Sync`
     - Suggest: `أعِد الاتصال بـ«المزامنة»`
     - Sync (the Firefox Sync service) is rendered as "«المزامنة»" in sync_sign_in and synced_tabs_sign_in_button; "التزامن" means synchronicity and is inconsistent on the same share dialog.
-- `tabs_header_tab_group_counter_title` — `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — Uses "لسان/الألسنة" for tab, where every other tab-tray string uses "تبويب/تبويبات", and "اضغط" where its siblings use "انقر".
-    - Current: `مجموعة لسان مفتوحة. اضغط للتبديل بين الألسنة.`
-    - Source: `{$quantity ->} [one] %1$d tab group open. Tap to switch tabs. [other] %1$d tab groups open. Tap to switch tabs.`
-    - Suggest: `مجموعة تبويبات مفتوحة. انقر للانتقال بين التبويبات.`
-    - The sibling counter strings (normal, private and synced tabs) say "التبويبات" and "انقر للانتقال بين التبويبات". Screen reader users get inconsistent terms on the same surface.
 - `terms_of_use_prompt_message_2` — `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — Addresses the user in the plural ("تأخذوا"), while the locale otherwise uses the singular.
     - Current: `نرجو أن تأخذوا`
     - Source: `Please take a moment to review and accept. %1$s.`
@@ -760,9 +750,10 @@ _Nothing dismissed._
 
 _One line each in `locales/ar/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (2)
 
-_Nothing closed by the fixer._
+- `felt_privacy_info_card_subtitle_3` — `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — auto-suggest (2026-12-23, string c8c2157c): unreliable finding: The only cited evidence for لسان is create_tab_group_content_description, which itself is inconsistent with its sheet title using تبويب; التبويبات matches the surrounding tab strings.
+- `tabs_header_tab_group_counter_title` — `mozilla-mobile/fenix/app/src/main/res/values-ar/strings.xml` — auto-suggest (2026-12-23, string e0ee5fe7): unreliable finding: لسان/ألسنة is a long-standing Mozilla Arabic term for tab, and the claimed sibling usage cannot be verified here; the change would be a broad terminology rewrite.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ar/dismissed.txt` brings the finding back now._
 

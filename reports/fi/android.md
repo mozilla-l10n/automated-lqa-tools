@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
 | **Strings reviewed this run** | 0 of 2,639 |
 
@@ -46,7 +46,7 @@ _Nothing retired._
 |---|---|
 | Files | 44 |
 | Strings | 2,639 |
-| Missing strings | 78 |
+| Missing strings | 92 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -62,10 +62,11 @@ _Nothing retired._
 
 ### Completeness
 
-**78 strings** are not translated yet, concentrated in:
+**92 strings** are not translated yet, concentrated in:
 
-- `mozilla-mobile/fenix/app/src/main/res/values-fi/strings.xml` — 53
+- `mozilla-mobile/fenix/app/src/main/res/values-fi/strings.xml` — 64
 - `mozilla-mobile/android-components/components/compose/menu/src/main/res/values-fi/strings.xml` — 23
+- `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-fi/strings.xml` — 3
 - `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-fi/strings.xml` — 1
 - `mozilla-mobile/android-components/components/compose/base/src/main/res/values-fi/strings.xml` — 1
 

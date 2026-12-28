@@ -1,8 +1,8 @@
 {
  "_meta": {
   "locale": "sv-SE",
-  "prose_chunks": 2969,
-  "strings": 2969
+  "prose_chunks": 2984,
+  "strings": 2984
  },
  "apostrophe": {
   "straight": 0,
@@ -30,7 +30,7 @@
   "total": 0
  },
  "quotes": {
-  "curly-double": 12,
+  "curly-double": 10,
   "straight-double": 9
  }
 }

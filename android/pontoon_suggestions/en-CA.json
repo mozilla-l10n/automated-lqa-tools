@@ -24,7 +24,7 @@
    "source": "Remove widget",
    "original": "Remove Widget",
    "text": "Remove widget",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "Changed \"Widget\" to lowercase so this item uses sentence case, matching the source and other menu items like \"Move up\" and \"Move down\".",
@@ -33,7 +33,10 @@
     "id": 34034,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/en-CA/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=343651",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

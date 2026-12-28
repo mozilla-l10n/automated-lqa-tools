@@ -830,6 +830,30 @@
   "suppressed_by": ""
  },
  {
+  "category": "C",
+  "check": "llm",
+  "current": "[one] %1$s traqueurs bloqués au total",
+  "dismissed_because": "",
+  "fid": "139d69084945",
+  "file": "mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 3,
+  "last_seen": "2026-12-28",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US singular variant is \"tracker blocked\". French uses the [one] variant for 0 and 1, so the noun and participle must be singular.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "8fe97e9e",
+  "string_id": "mozac_protections_dashboard_trackers_blocked_in_total",
+  "suggest": "[one] %1$s traqueur bloqué au total",
+  "summary": "The singular variant uses plural forms, giving \"1 traqueurs bloqués\".",
+  "suppressed_by": ""
+ },
+ {
   "category": "B",
   "check": "llm",
   "current": "Empattement",
@@ -1576,6 +1600,78 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "[other] %1$d blocage des cookies de pistage intersites",
+  "dismissed_because": "",
+  "fid": "97ae78859a1b",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 2,
+  "last_seen": "2026-12-28",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The source says \"Blocked N cross-site tracking cookies\". The French puts the count in front of a singular noun meaning \"blocking\", which makes no sense and does not match the [one] variant.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "6400c33a",
+  "string_id": "protections_dashboard_blocked_cross_site_cookies",
+  "suggest": "[other] %1$d cookies de pistage intersites bloqués",
+  "summary": "The plural variant reads \"N blocage des cookies\" (\"N blocking of the cookies\") instead of \"N cookies bloqués\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "[one] %1$d mineurs de cryptomonnaies bloqués",
+  "dismissed_because": "",
+  "fid": "41b4ed8a21a5",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 3,
+  "last_seen": "2026-12-28",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US singular variant is \"Blocked 1 cryptominer\". French needs a singular noun and participle here.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "0497a1c1",
+  "string_id": "protections_dashboard_blocked_cryptominers",
+  "suggest": "[one] %1$d mineur de cryptomonnaies bloqué",
+  "summary": "The singular variant uses plural forms, giving \"1 mineurs bloqués\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "[one] %1$d contenus utilisés pour le pistage",
+  "dismissed_because": "",
+  "fid": "99436451a6ea",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 3,
+  "last_seen": "2026-12-28",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The French [one] variant is used for 0 and 1, so \"contenu\" and \"utilisé\" must be singular.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "9654fbc5",
+  "string_id": "protections_dashboard_blocked_tracking_content",
+  "suggest": "[one] %1$d contenu utilisé pour le pistage",
+  "summary": "The singular variant uses plural forms, giving \"1 contenus utilisés\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Afficher le bouton des onglets récents",
   "dismissed_because": "",
   "fid": "c6620ff7df28",
@@ -1859,6 +1955,30 @@
   "string_id": "tab_tray_close_tabs_banner_message",
   "suggest": "depuis un jour, une semaine ou un mois",
   "summary": "\"in the past day, week, or month\" is mistranslated as plural periods \"les derniers jours, semaines ou mois\".",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "[one] %1$d traqueurs bloqués au cours des 30 derniers jours",
+  "dismissed_because": "",
+  "fid": "92f9999c7a9b",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 3,
+  "last_seen": "2026-12-28",
+  "locale": "fr",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "The en-US [one] variant is singular (\"tracker blocked\"). In French the noun and participle must agree in the singular.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "c9b1c81a",
+  "string_id": "trackers_blocked_panel_num_trackers_blocked_last_30_days",
+  "suggest": "[one] %1$d traqueur bloqué au cours des 30 derniers jours",
+  "summary": "The singular variant uses plural forms, giving \"1 traqueurs bloqués\".",
   "suppressed_by": ""
  },
  {

@@ -1,9 +1,9 @@
 {
- "input": "d70b59fe4260a1b8345d9fa7746172205d471756ac6fa1aeb28aacec07a1eab4",
- "date": "2026-12-22",
+ "input": "36192bcffadb03916c04802977335329ea6e030cb20934dc76391ff982bbf594",
+ "date": "2026-12-28",
  "proposals": [
   {
-   "rule": "Access-key strings (IDs or attributes holding only the shortcut letter) contain no label text. Do not raise findings about the menu item's wording (e.g. \"this page\", word choice in the label) on these strings, and never propose a 'fix' identical to the current access key. Examples: main-context-menu-bookmark-link-3 (\"M\" suggested as \"M\"), markup-context-menu-paste-inner-html (\"i\" → \"i\"), text-action-copy-clean-link-to-highlight-2 (\"C\" → \"C\"). Report wording problems on the label string itself. Problems with the access-key value itself are not covered by this rule and should still be reported.",
+   "rule": "Some strings hold only an access key: a single letter such as \"M\", \"i\", \"e\" or \"C\", with the menu label stored in a separate string. Do not raise findings about the label's wording against these strings. The wording isn't in them, so the only possible fix repeats the same letter and changes nothing. Examples: main-context-menu-bookmark-link-3 (\"M\", finding about \"this page\" in the label), markup-context-menu-paste-inner-html (\"i\"), text-action-copy-clean-link-to-highlight-2 (\"C\"). Raise wording problems on the label string itself. This rule does not cover the access-key value; problems with the letter itself can still be raised.",
    "support": [
     {
      "project": "firefox",

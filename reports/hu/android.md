@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 0 of 2,699 |
+| **Strings reviewed this run** | 36 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -22,9 +22,33 @@ Also for hu: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 _No new findings._
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (5)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — "device" is translated as "számítógép" (computer) in a mobile browser string.
+    - Current: `Csatlakoztatva van a számítógép a hálózathoz?`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `Csatlakoztatva van az eszköz a hálózathoz?`
+    - The source says "Is the device connected to an active network?"; "számítógép" means computer, which is wrong on Android and diverges from the source term "device".
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — `mozac_browser_errorpages_offline_message` quotes “Próbálja újra” but the string it names, `mozac_browser_errorpages_page_refresh`, reads “Újrapróbálkozás”
+    - Current: `{ <p> }A böngésző kapcsolat nélküli módban van, ezért nem tud csatlakozni a kért elemhez.{ </p> } { <ul> } { <li> }Csatlakoztatva van a számítógép a hálózathoz?{ </li> } { <li> }Nyomja meg a „Próbálja újra” gombot az on…`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `Újrapróbálkozás`
+    - In the source this string quotes “Try Again”, which is exactly the value of `mozac_browser_errorpages_page_refresh` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `mozac_browser_errorpages_security_bad_hsts_cert_back` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — "Go Back" is rendered inconsistently with the parallel bad_cert string.
+    - Current: `Ugrás vissza`
+    - Source: `Go Back`
+    - Suggest: `Visszalépés`
+    - The same source label "Go Back" is translated "Visszalépés" in mozac_browser_errorpages_security_bad_cert_back on the same error-page surface; the two buttons should match.
+- `download_navigate_settings_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Content description rendered as an imperative command instead of a noun-style description of the control.
+    - Current: `Navigáljon a Letöltési beállításokhoz`
+    - Source: `Navigate to Downloads Settings`
+    - Suggest: `Navigálás a letöltési beállításokhoz`
+    - The source "Navigate to Downloads Settings" is a content description naming the button action; the parallel string download_navigate_back_description uses the noun form "Navigálás visszafelé", so the imperative here is inconsistent.
+- `download_item_paused_description_unknown_total_size` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "paused" is rendered as the noun "szünet" instead of "szüneteltetve", inconsistent with the parallel string.
+    - Current: `%1$s • szünet`
+    - Source: `%1$s • paused`
+    - Suggest: `%1$s • szüneteltetve`
+    - The sibling string download_item_paused_description translates the same source word "paused" as "szüneteltetve"; "szünet" (a break/pause noun) is inconsistent on the same downloads list surface.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,8 +69,8 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,699 |
-| Missing strings | 18 |
+| Strings | 2,731 |
+| Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
 | Files with no en-US counterpart | 0 |
@@ -55,20 +79,14 @@ _Nothing retired._
 | Android escaping (apostrophes, quotes, ampersands) | 0 |
 | printf placeholder mismatches | 0 |
 | Plural / select selector mismatches | 0 |
-| Text quoting a UI label that no longer matches | 1 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 0 |
 
 ### Completeness
 
-**18 strings** are not translated yet, concentrated in:
-
-- `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — 16
-- `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-hu/strings.xml` — 1
-- `mozilla-mobile/android-components/components/compose/base/src/main/res/values-hu/strings.xml` — 1
-
-_Completeness is reported, never raised as a finding: a missing string needs translating, not fixing._
+The locale is complete against the en-US source.
 
 ### Conventions detected in this locale
 
@@ -90,14 +108,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (122)
+## 3. Open findings (109)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 68 |
-| 3 | Degraded language (grammar, spelling, terminology) | 54 |
+| 2 | Wrong content (says something other than the English) | 66 |
+| 3 | Degraded language (grammar, spelling, terminology) | 43 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -116,11 +134,6 @@ _Nothing in this category._
     - Source: `{ <p> }The requested site did not respond to a connection request and the browser has stopped waiting for a reply.{ </p> } { <ul> } { <li> }Could the server be experiencing high demand or a temporary outage? Try again l…`
     - Suggest: `Lehetséges, hogy tűzfal vagy proxy mögött van az eszköze vagy a hálózata?`
     - The source refers to the device, not a computer; this is a mobile browser error page.
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — "device" is translated as "számítógép" (computer) in a mobile browser string.
-    - Current: `Csatlakoztatva van a számítógép a hálózathoz?`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `Csatlakoztatva van az eszköz a hálózathoz?`
-    - The source says "Is the device connected to an active network?"; "számítógép" means computer, which is wrong on Android and diverges from the source term "device".
 - `mozac_browser_errorpages_port_blocked_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — "The browser has canceled the request" is rendered as "a böngésző nem engedélyezi ezt a lekérést" (does not allow), changing the meaning/tense.
     - Current: `A böngésző nem engedélyezi ezt a lekérést az Ön védelme és biztonsága érdekében.`
     - Source: `{ <p> }The requested address specified a port (e.g., { <q> }mozilla.org:80{ </q> } for port 80 on mozilla.org) normally used for purposes { <em> }other{ </em> } than Web browsing. The browser has canceled the request fo…`
@@ -406,7 +419,12 @@ _Nothing in this category._
     - Source: `Suggestions from sponsors`
     - Suggest: `Javaslatok szponzoroktól`
     - The source names the source of the suggestions (sponsors), parallel to "Suggestions from %1$s" which is correctly rendered as "Javaslatok a következőtől: %1$s".
-- _…and 9 more; see `state/` for the full list._
+- `remote_improvements_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Source says Firefox will improve features, performance and stability; the target says it will install modifications affecting them.
+    - Current: `A Firefox funkciókat, teljesítményt és stabilitást érintő módosításokat fog telepíteni a frissítések között.`
+    - Source: `Firefox will improve features, performance, and stability between updates. Changes applied remotely.`
+    - Suggest: `A Firefox javítja a funkciókat, a teljesítményt és a stabilitást a frissítések között.`
+    - "improve features, performance, and stability" is not "install modifications affecting …"; the meaning is altered.
+- _…and 8 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -618,66 +636,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — `mozac_browser_errorpages_offline_message` quotes “Próbálja újra” but the string it names, `mozac_browser_errorpages_page_refresh`, reads “Újrapróbálkozás”
-    - Current: `{ <p> }A böngésző kapcsolat nélküli módban van, ezért nem tud csatlakozni a kért elemhez.{ </p> } { <ul> } { <li> }Csatlakoztatva van a számítógép a hálózathoz?{ </li> } { <li> }Nyomja meg a „Próbálja újra” gombot az on…`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `Újrapróbálkozás`
-    - In the source this string quotes “Try Again”, which is exactly the value of `mozac_browser_errorpages_page_refresh` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `mozac_browser_errorpages_security_bad_hsts_cert_back` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — "Go Back" is rendered inconsistently with the parallel bad_cert string.
-    - Current: `Ugrás vissza`
-    - Source: `Go Back`
-    - Suggest: `Visszalépés`
-    - The same source label "Go Back" is translated "Visszalépés" in mozac_browser_errorpages_security_bad_cert_back on the same error-page surface; the two buttons should match.
-- `webauthn_related_origin_create_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-hu/strings.xml` — "passkey" is rendered as "jelkód" (passcode) instead of the established Hungarian term "jelszó nélküli belépési kulcs"/"belépési kulcs".
-    - Current: `jelkódot akar létrehozni`
-    - Source: `%1$s wants to create a passkey for %2$s.`
-    - Suggest: `belépési kulcsot akar létrehozni`
-    - "jelkód" means passcode/PIN, not passkey; Mozilla Hungarian uses "belépési kulcs" for passkey.
-- `webauthn_related_origin_use_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-hu/strings.xml` — "passkey" is rendered as "jelkód" (passcode) instead of the established Hungarian term for passkey.
-    - Current: `jelkódot akar használni`
-    - Source: `%1$s wants to use a passkey for %2$s.`
-    - Suggest: `belépési kulcsot akar használni`
-    - "jelkód" means passcode/PIN, not passkey; Mozilla Hungarian uses "belépési kulcs" for passkey.
-- `debug_drawer_fab_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "drawer" (UI panel) is translated as "fiók" (drawer of furniture/account), inconsistent with the other debug drawer strings.
-    - Current: `Hibakereső fiók megnyitása`
-    - Source: `Open debug drawer`
-    - Suggest: `Hibakereső fiók megnyitása (egységesítendő a többi „debug drawer” fordítással)`
-    - Other strings in the same feature avoid a translation of "drawer" entirely (e.g. "Navigálás visszafelé"); "fiók" is the term used for account/box and is misleading here.
-- `download_item_paused_description_unknown_total_size` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "paused" is rendered as the noun "szünet" instead of "szüneteltetve", inconsistent with the parallel string.
-    - Current: `%1$s • szünet`
-    - Source: `%1$s • paused`
-    - Suggest: `%1$s • szüneteltetve`
-    - The sibling string download_item_paused_description translates the same source word "paused" as "szüneteltetve"; "szünet" (a break/pause noun) is inconsistent on the same downloads list surface.
-- `download_navigate_settings_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — Content description rendered as an imperative command instead of a noun-style description of the control.
-    - Current: `Navigáljon a Letöltési beállításokhoz`
-    - Source: `Navigate to Downloads Settings`
-    - Suggest: `Navigálás a letöltési beállításokhoz`
-    - The source "Navigate to Downloads Settings" is a content description naming the button action; the parallel string download_navigate_back_description uses the noun form "Navigálás visszafelé", so the imperative here is inconsistent.
-- `edit_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "login" as a stored credential entry is rendered as the action "Bejelentkezés" (signing in) instead of the saved credential.
-    - Current: `Bejelentkezés szerkesztése`
-    - Source: `Edit login`
-    - Suggest: `Bejelentkezési adatok szerkesztése`
-    - In the passwords/logins screen, "Edit login" refers to editing a saved login entry, not to the act of signing in; Hungarian Firefox uses "bejelentkezési adatok" for stored logins.
-- `microsurvey_feature_icon_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "Survey" is rendered as "Felmérés" here while every other microsurvey string in the same surface uses "Kérdőív"/"felmérés" inconsistently.
-    - Current: `Felmérés funkció ikonja`
-    - Source: `Survey feature icon`
-    - Suggest: `Kérdőív funkció ikonja`
-    - microsurvey_close_handle_content_description translates "Close survey" as "Kérdőív bezárása"; the same term on the same surface should be consistent.
-- `preferences_toolbar_select_shortcut` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "shortcut" is rendered as "indítóikon" (launcher icon), which is the wrong term for a toolbar shortcut.
-    - Current: `Válasszon egy indítóikont`
-    - Source: `Select a shortcut`
-    - Suggest: `Válasszon egy parancsikont`
-    - "Shortcut" here is a toolbar action shortcut, not a launcher/home-screen icon; "indítóikon" denotes an app launcher icon.
-- `preferences_toolbar_shortcut` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "Toolbar shortcut" is rendered with "indítóikon" (launcher icon), the wrong term.
-    - Current: `Eszköztár indítóikonja`
-    - Source: `Toolbar shortcut`
-    - Suggest: `Eszköztár parancsikonja`
-    - The shortcut is a toolbar action, not a launcher icon; "indítóikon" means app launcher icon.
-- `tab_group_three_dot_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — "More options" rendered as "További beállítások" (more settings) instead of "További lehetőségek".
-    - Current: `További beállítások`
-    - Source: `More options`
-    - Suggest: `További lehetőségek`
-    - "Options" here refers to menu options, not settings ("beállítások"); the established rendering for the three-dot menu content description is "További lehetőségek".
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -693,10 +652,18 @@ _Nothing dismissed._
 
 _One line each in `locales/hu/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (2)
+### Closed by the fixer (10)
 
 - `add_to_tab_group_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-11-30, string 05f888f5): unreliable finding: "Add to" is an incomplete phrase leading to a choice; marking it with an ellipsis in Hungarian is a plausible stylistic choice, not a clear error.
 - `bookmark_sort_menu_a_to_z` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-11-30, string 6d8726b9): Hungarian orthography requires a hyphen when attaching suffixes to letters (A-tól, Z-ig); this is not a range dash, so the en dash convention does not apply.
+- `debug_drawer_fab_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string 4cb832bc): unreliable finding: The suggested wording is identical to the current translation, so no concrete defect is identified.
+- `edit_login_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string 2e704556): unreliable finding: Hungarian Firefox commonly uses "bejelentkezés" for saved login entries, so the current wording is plausibly correct.
+- `microsurvey_feature_icon_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string 020335ec): unreliable finding: The finding itself notes that the surface mixes "Kérdőív" and "felmérés", so "Felmérés" cannot be shown to be the outlier.
+- `preferences_toolbar_select_shortcut` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string 88864df2): unreliable finding: "indítóikon" is a plausible rendering for a toolbar shortcut, and nothing shown proves the locale uses "parancsikon" here.
+- `preferences_toolbar_shortcut` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string 227d9609): unreliable finding: "Indítóikon" is a plausible deliberate rendering for the toolbar shortcut button, and nothing shows that a different term for "shortcut" is established in this context; the change would be a preference.
+- `tab_group_three_dot_button_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string 8fa5ae34): unreliable finding: "További beállítások" is a common, acceptable Hungarian rendering of "More options" for overflow menus, and no evidence is given that "További lehetőségek" is the established term.
+- `webauthn_related_origin_create_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string d4c96fed): unreliable finding: Nothing provided shows that "belépési kulcs" is the locale's established term for passkey, and "jelkód" may be the existing locale choice.
+- `webauthn_related_origin_use_message` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-hu/strings.xml` — auto-suggest (2026-12-23, string 84078efa): unreliable finding: Nothing provided shows that "belépési kulcs" is the locale's established term for passkey, and "jelkód" may be the existing locale choice.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/hu/dismissed.txt` brings the finding back now._
 
@@ -710,8 +677,13 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (4)
+### Fixed to date (9)
 
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — fixed 2026-12-28
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — fixed 2026-12-28
+- `mozac_browser_errorpages_security_bad_hsts_cert_back` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-hu/strings.xml` — fixed 2026-12-28
+- `download_item_paused_description_unknown_total_size` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-28
+- `download_navigate_settings_description` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-28
 - `certificate_warning_push_notification_pnw2_title` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-02
 - `micro_survey_feedback_confirmation` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-02
 - `nova_onboarding_tou_body_line_3` — `mozilla-mobile/fenix/app/src/main/res/values-hu/strings.xml` — fixed 2026-12-02

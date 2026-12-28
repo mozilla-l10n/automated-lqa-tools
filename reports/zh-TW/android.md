@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 14 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,9 +18,18 @@ Also for zh-TW: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `mozac_protections_dashboard_empty_30_day_title` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-zh-rTW/strings.xml` — "Browse" (meaning go browse the web) is rendered as 瀏覽此處, "browse this place", which gives the user the wrong instruction.
+    - Current: `瀏覽此處，即可檢視`
+    - Source: `Browse to see your 30-day tracker count`
+    - Suggest: `開始上網，即可檢視`
+    - This text appears when no trackers have been blocked yet. The source asks the user to browse the web so that counts build up. 瀏覽此處 tells the user to browse or look at the current screen, which does not produce a tracker count.
+- `mozac_protections_dashboard_trackers_blocked_in_total` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-zh-rTW/strings.xml` — The translation drops "in total", so the all-time count can't be told apart from the 30-day count shown in the same header.
+    - Current: `已封鎖 %1$s 組追蹤器`
+    - Source: `{$quantity ->} [one] %1$s tracker blocked in total [other] %1$s trackers blocked in total`
+    - Suggest: `總共已封鎖 %1$s 組追蹤器`
+    - The developer comment says this line summarizes the all-time total, and it sits under the 30-day count. Without 總共/累計 the reader can't tell which period the number covers.
 
 ### ✅ Fixed since the last run (0)
 
@@ -45,7 +54,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -74,7 +83,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 |---|---|---|
 | quotes | `corner` 44 | **corner** |
 | ellipsis | `char` 21 | **char** |
-| fullwidth | `punctuation` 1146 | **punctuation** |
+| fullwidth | `punctuation` 1154 | **punctuation** |
 
 ---
 
@@ -86,7 +95,7 @@ _Nothing reported._
 
 Recurring reasons in this locale's tool-written dismissals. Nothing here reaches the reviewer until a person adds it to `android/locales/zh-TW/conventions.md`; an inferred reason is a model's guess at why a Pontoon reviewer said no.
 
-- Labelling a visible "Dismiss" button on a prompt, message or dialog 知道了！ is an accepted zh-TW rendering. Do not flag it as wrong, as reading like acceptance, or as needing to become 取消 (取消 means "Cancel", a different action). Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all correctly use 知道了！. It is still a defect if the string is not a dismiss/acknowledge control, for example an accessibility description that has to say what the control does, or if the wording would confirm an action the user did not take.
+- For a visible "Dismiss" button on a prompt, message or dialog, 知道了！ is an accepted zh-TW rendering. Do not flag it as wrong, as sounding like an acceptance (e.g. of saving a payment method), or as unsuitable for a button, and do not suggest 取消 instead, since 取消 means "Cancel", which is a different action. Examples: mozac_feature_prompts_save_payment_method_dismiss, ip_protection_settings_message_dismiss and webcompat_reporter_edit_url_dialog_dismiss all keep 知道了！. A finding is still valid if the Dismiss string is not a button label, or if the translation changes what the action does.
     _Behind it: 3 dismissals, 2 of them rejected in Pontoon._
 
     - `ip_protection_settings_message_dismiss` — _rejected, reason inferred_: The string ID points to a visible dismiss button on a settings message, not an accessibility description, and 知道了！ is a normal, valid acknowledgement label for that button, so the finding was likely wrong.
@@ -95,13 +104,13 @@ Recurring reasons in this locale's tool-written dismissals. Nothing here reaches
 
 ---
 
-## 3. Open findings (0)
+## 3. Open findings (2)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 0 |
+| 2 | Wrong content (says something other than the English) | 2 |
 | 3 | Degraded language (grammar, spelling, terminology) | 0 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
@@ -111,7 +120,16 @@ _Nothing in this category._
 
 ### B. Mistranslation, reversed meaning, wrong names & brand
 
-_Nothing in this category._
+- `mozac_protections_dashboard_empty_30_day_title` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-zh-rTW/strings.xml` — "Browse" (meaning go browse the web) is rendered as 瀏覽此處, "browse this place", which gives the user the wrong instruction.
+    - Current: `瀏覽此處，即可檢視`
+    - Source: `Browse to see your 30-day tracker count`
+    - Suggest: `開始上網，即可檢視`
+    - This text appears when no trackers have been blocked yet. The source asks the user to browse the web so that counts build up. 瀏覽此處 tells the user to browse or look at the current screen, which does not produce a tracker count.
+- `mozac_protections_dashboard_trackers_blocked_in_total` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-zh-rTW/strings.xml` — The translation drops "in total", so the all-time count can't be told apart from the 30-day count shown in the same header.
+    - Current: `已封鎖 %1$s 組追蹤器`
+    - Source: `{$quantity ->} [one] %1$s tracker blocked in total [other] %1$s trackers blocked in total`
+    - Suggest: `總共已封鎖 %1$s 組追蹤器`
+    - The developer comment says this line summarizes the all-time total, and it sits under the 30-day count. Without 總共/累計 the reader can't tell which period the number covers.
 
 ### C. Grammar, agreement & spelling
 

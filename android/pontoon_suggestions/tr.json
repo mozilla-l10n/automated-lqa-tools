@@ -114,8 +114,8 @@
    "source": "Enable to allow pinch and zoom, even on websites that prevent this gesture.",
    "original": "Sıkıştırma ve yakınlaştırma hareketine izin vermeyen sitelerde bu hareketi etkinleştir.",
    "text": "Sıkıştırma ve yakınlaştırma hareketine izin vermeyen sitelerde bu hareketi etkinleştirin.",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "This summary sentence uses the informal \"etkinleştir\". Sibling summaries on the same screen use formal imperatives such as \"büyütün veya küçültün\", so I changed it to \"etkinleştirin\".",
    "pontoon_pk": 12705487,
@@ -123,7 +123,10 @@
     "id": 34223,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/android-components/components/compose/settings/src/main/res/values/strings.xml/?string=347114",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -147,7 +150,7 @@
    "source": "Monitor extension usage and manage themes",
    "original": "Eklenti kullanımını izleme ve temaları yönetme",
    "text": "Uzantı kullanımını izleme ve temaları yönetme",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "\"Extension\" is translated \"Uzantı\" in the identical string used for updates, while \"eklenti\" means add-on. I changed it to \"Uzantı\" to match.",
@@ -156,7 +159,10 @@
     "id": 34224,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/android-components/components/feature/addons/src/main/res/values/strings.xml/?string=206756",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -180,8 +186,8 @@
    "source": "Upload files?",
    "original": "Dosyalar gönderilsin mi?",
    "text": "Dosyalar karşıya yüklensin mi?",
-   "status": "pending",
-   "status_date": "2026-12-23",
+   "status": "approved",
+   "status_date": "2026-12-24",
    "comment": "",
    "reviewer_note": "The message and confirm button of this dialog translate \"upload\" as \"karşıya yükle\". I changed the title to \"karşıya yüklensin\" so the dialog uses one term.",
    "pontoon_pk": 12705489,
@@ -189,7 +195,10 @@
     "id": 34225,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml/?string=320886",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -213,7 +222,7 @@
    "source": "Reader view, read or listen to page",
    "original": "Okuyucu görüntüleme, sayfayı okuma ve dinleme",
    "text": "Okuyucu görünümü, sayfayı okuma ve dinleme",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The reader view panel calls this feature \"Okuyucu görünümü\". \"Görüntüleme\" means the act of viewing, not the view mode, so I changed it to match the panel.",
@@ -222,7 +231,10 @@
     "id": 34227,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=343280",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   },
   {
    "date": "2026-12-23",
@@ -246,7 +258,7 @@
    "source": "Deleting browsing data…",
    "original": "Göz atma verileri siliniyor…",
    "text": "Gezinti verileri siliniyor…",
-   "status": "pending",
+   "status": "approved",
    "status_date": "2026-12-23",
    "comment": "",
    "reviewer_note": "The related delete-browsing-data dialog translates \"browsing data\" as \"gezinti verileri\". I changed this to \"Gezinti verileri\" to match.",
@@ -255,7 +267,10 @@
     "id": 34226,
     "author": "V44eFCZ5-QJsScR8gBcqjr9g-aQ",
     "date": "2026-12-23"
-   }
+   },
+   "pontoon_url": "https://pontoon.mozilla.org/tr/firefox-for-android/mozilla-mobile/fenix/app/src/main/res/values/strings.xml/?string=204934",
+   "outcome": "approved",
+   "note": "approved in Pontoon; the finding closes as fixed when the repository has the new text"
   }
  ]
 }

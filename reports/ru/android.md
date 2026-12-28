@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 23 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,66 @@ Also for ru: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus fo
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (2)
 
-_No new findings._
+- `protections_dashboard_blocked_cryptominers` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The singular variant uses the active past-tense verb "Заблокировал" where it needs the passive participle "Заблокирован".
+    - Current: `Заблокировал %1$d криптомайнер`
+    - Source: `{$quantity ->} [one] Blocked %1$d cryptominer [other] Blocked %1$d cryptominers`
+    - Suggest: `Заблокирован %1$d криптомайнер`
+    - The title means "Blocked 1 cryptominer". "Заблокировал" ("[he] blocked") has no subject. The other categories correctly use "Заблокирован".
+- `mozac_protections_dashboard_empty_30_day_title` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-ru/strings.xml` — "Browse" is rendered as "Перейдите" ("go to") with no destination, so it doesn't say "browse the web".
+    - Current: `Перейдите, чтобы увидеть`
+    - Source: `Browse to see your 30-day tracker count`
+    - Suggest: `Пользуйтесь браузером, чтобы увидеть`
+    - The source asks the user to browse the web so the 30-day count can build up. "Перейдите" means "go/navigate to" and needs a destination, so on its own it gives the user no clear instruction.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (9)
 
-_Nothing was fixed._
+- `mozac_feature_prompt_folder_upload_confirm_positive_button_text` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ru/strings.xml` — "Upload" is rendered as "Закачать", inconsistent with the dialog title/message which use "Загрузить".
+    - Current: `Закачать`
+    - Source: `Upload`
+    - Suggest: `Загрузить`
+    - The related strings mozac_feature_prompt_folder_upload_confirm_title ("Загрузить файлы?") and _message ("загружать") use "загрузить"; "Закачать" is colloquial and inconsistent on the same dialog.
+- `mozac_feature_summarize_feedback_bad_content_description` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — "Bad summary" rendered as "Некорректное резюме" (incorrect summary), inconsistent with the paired click label "плохое".
+    - Current: `Некорректное резюме`
+    - Source: `Bad summary`
+    - Suggest: `Плохое резюме`
+    - Source is "Bad summary", the counterpart of "Good summary" ("Хорошее резюме"); "некорректное" means factually incorrect and conflicts with the related click-label translation "оценить резюме как плохое".
+- `collections_migration_homepage_banner_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Collections" is translated as "Подборки" here, while all other collection strings in the same feature use "Сборники".
+    - Current: `Подборки теперь группы`
+    - Source: `Collections are now groups`
+    - Suggest: `Сборники теперь группы`
+    - Terminology inconsistency: collections_header and all create_collection_* strings render "Collection(s)" as "Сборник/Сборники".
+- `ip_protection_get_started` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Button label translated as a noun phrase instead of a call to action.
+    - Current: `Начало работы`
+    - Source: `Get started`
+    - Suggest: `Начать`
+    - The developer comment says this is a button that starts the VPN authentication flow; "Начало работы" is a heading-style noun phrase, not a button action.
+- `ip_protection_menu_try_vpn_cta` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Badge label is expanded into a full imperative sentence with a redundant pronoun, far longer than the source badge.
+    - Current: `Попробуйте его бесплатно`
+    - Source: `Try it free`
+    - Suggest: `Попробовать бесплатно`
+    - Developer comment says this is a badge label; "его" has no antecedent in a badge and the phrase is much longer than "Try it free".
+- `likert_scale_option_2` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Likert scale options mix impersonal ("Полностью удовлетворяет") and personal masculine forms ("Доволен"), which is inconsistent and gendered.
+    - Current: `Доволен`
+    - Source: `Satisfied`
+    - Suggest: `Удовлетворяет`
+    - Options 1 and 5 use the impersonal "удовлетворяет" form; options 2–4 switch to masculine adjectives, breaking consistency on the same surface and assuming the user's gender.
+- `preference_doh_provider_custom_dialog_textfield` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Provider" is translated as "Провайдер" while the neighbouring DoH strings use "поставщик".
+    - Current: `Провайдер`
+    - Source: `Provider`
+    - Suggest: `Поставщик`
+    - Inconsistent terminology on the same surface: preference_doh_provider_custom_dialog_title and the protection summaries render "provider" as "поставщик".
+- `preferences_privacy_report_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Privacy report" is rendered inconsistently: "Отчёт о конфиденциальности" in the category header but "отчёт о приватности" in the title.
+    - Current: `Включить отчёт о приватности`
+    - Source: `Enable privacy report`
+    - Suggest: `Включить отчёт о конфиденциальности`
+    - The adjacent string preferences_privacy_report translates the same feature name "Privacy report" as "Отчёт о конфиденциальности"; the same feature on the same settings screen must use one term.
+- `preferences_show_recent_search_suggestions` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Toggle preference title uses perfective imperative "Показать" instead of the imperfective used in the sibling toggles.
+    - Current: `Показать недавние запросы`
+    - Source: `Show recent searches`
+    - Suggest: `Показывать недавние запросы`
+    - Neighbouring switch preferences use "Показывать" (Show voice search, Show trending suggestions); "Показать" implies a one-off action rather than a persistent setting.
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +98,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -75,7 +128,7 @@ The count includes Focus for Android's strings for this locale, which the same t
 | quotes | `guillemet` 54 | **guillemet** |
 | ellipsis | `char` 21 | **char** |
 | dash | `em` 9 | **em** |
-| register | `informal` 167, `formal` 483 | _mixed_ |
+| register | `informal` 168, `formal` 489 | _mixed_ |
 
 ---
 
@@ -85,15 +138,15 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (132)
+## 3. Open findings (116)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 83 |
-| 3 | Degraded language (grammar, spelling, terminology) | 48 |
-| 4 | Cosmetic (typography, spacing) | 1 |
+| 2 | Wrong content (says something other than the English) | 84 |
+| 3 | Degraded language (grammar, spelling, terminology) | 32 |
+| 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
 
@@ -181,6 +234,11 @@ _Nothing in this category._
     - Source: `Use email mask`
     - Suggest: `Использовать псевдоним эл. почты`
     - The source is a chip action label "Use email mask" (singular); the translation pluralizes it and uses a suggestive imperative instead of an action label.
+- `mozac_protections_dashboard_empty_30_day_title` — `mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values-ru/strings.xml` — "Browse" is rendered as "Перейдите" ("go to") with no destination, so it doesn't say "browse the web".
+    - Current: `Перейдите, чтобы увидеть`
+    - Source: `Browse to see your 30-day tracker count`
+    - Suggest: `Пользуйтесь браузером, чтобы увидеть`
+    - The source asks the user to browse the web so the 30-day count can build up. "Перейдите" means "go/navigate to" and needs a destination, so on its own it gives the user no clear instruction.
 - `mozac_feature_qr_scanner` — `mozilla-mobile/android-components/components/feature/qr/src/main/res/values-ru/strings.xml` — "QR scanner" is rendered as "barcode reader", naming a different technology.
     - Current: `Считыватель штрих-кодов`
     - Source: `QR scanner`
@@ -396,12 +454,7 @@ _Nothing in this category._
     - Source: `Delete or remove downloads`
     - Suggest: `Удаление или удаление загрузок с устройства`
     - The source distinguishes deleting the download record from removing the file; "уничтожение" (destruction) is not the meaning, and "загрузки" singular contradicts the plural "downloads".
-- `preferences_downloads_default_location_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Default download location" is rendered as "Адрес для загрузок" (address) instead of a folder/save location.
-    - Current: `Адрес для загрузок по умолчанию`
-    - Source: `Default download location`
-    - Suggest: `Папка для загрузок по умолчанию`
-    - The preference sets the default folder on the device where downloads are saved; "адрес" suggests a URL, which is the wrong content.
-- _…and 26 more; see `state/` for the full list._
+- _…and 27 more; see `state/` for the full list._
 
 ### C. Grammar, agreement & spelling
 
@@ -515,6 +568,11 @@ _Nothing in this category._
     - Source: `Firefox cares about your privacy. Learn more in our %1$s.`
     - Suggest: `Узнайте больше в нашем Уведомлении о конфиденциальности.`
     - The link text for this string is "Уведомление о конфиденциальности" in the nominative, so the composed sentence reads "в нашем Уведомление о конфиденциальности" — case/agreement mismatch.
+- `protections_dashboard_blocked_cryptominers` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The singular variant uses the active past-tense verb "Заблокировал" where it needs the passive participle "Заблокирован".
+    - Current: `Заблокировал %1$d криптомайнер`
+    - Source: `{$quantity ->} [one] Blocked %1$d cryptominer [other] Blocked %1$d cryptominers`
+    - Suggest: `Заблокирован %1$d криптомайнер`
+    - The title means "Blocked 1 cryptominer". "Заблокировал" ("[he] blocked") has no subject. The other categories correctly use "Заблокирован".
 - `shortcuts_update_error` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Imperative instruction rendered as infinitives instead of imperatives.
     - Current: `Удалить существующие ярлыки и попробовать снова.`
     - Source: `Failed to update the app icon. Remove existing shortcuts and try again.`
@@ -548,96 +606,7 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_browser_awesomebar_remove_suggestion` — `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-ru/strings.xml` — "suggestion" is rendered as «подсказку» in the adjacent string but as «предложение» here, an inconsistent and incorrect term for a search suggestion.
-    - Current: `Удалить предложение`
-    - Source: `Remove suggestion`
-    - Suggest: `Удалить подсказку`
-    - The sibling string mozac_browser_awesomebar_edit_suggestion translates "suggestion" as «подсказка»; «предложение» on the same surface is inconsistent and misleading (it reads as "offer/sentence").
-- `mozac_feature_addons_failed_to_uninstall` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — Inconsistent formatting compared with the parallel "Failed to …" strings, which use "Ошибка при … %1$s" without a colon.
-    - Current: `Ошибка при удалении: %1$s`
-    - Source: `Failed to uninstall %1$s`
-    - Suggest: `Ошибка при удалении %1$s`
-    - mozac_feature_addons_failed_to_remove uses "Ошибка при удалении %1$s" for the same pattern; the colon here is an inconsistent rendering of the same construction on the same surface.
-- `mozac_feature_prompt_folder_upload_confirm_positive_button_text` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ru/strings.xml` — "Upload" is rendered as "Закачать", inconsistent with the dialog title/message which use "Загрузить".
-    - Current: `Закачать`
-    - Source: `Upload`
-    - Suggest: `Загрузить`
-    - The related strings mozac_feature_prompt_folder_upload_confirm_title ("Загрузить файлы?") and _message ("загружать") use "загрузить"; "Закачать" is colloquial and inconsistent on the same dialog.
-- `mozac_feature_summarize_feedback_bad_content_description` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — "Bad summary" rendered as "Некорректное резюме" (incorrect summary), inconsistent with the paired click label "плохое".
-    - Current: `Некорректное резюме`
-    - Source: `Bad summary`
-    - Suggest: `Плохое резюме`
-    - Source is "Bad summary", the counterpart of "Good summary" ("Хорошее резюме"); "некорректное" means factually incorrect and conflicts with the related click-label translation "оценить резюме как плохое".
-- `mozac_feature_summarize_loading_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — "Summarizing…" is translated with a first-person verb "Резюмирую…" instead of an impersonal progress label.
-    - Current: `Резюмирую…`
-    - Source: `Summarizing…`
-    - Suggest: `Резюмирование…`
-    - UI progress labels in ru use impersonal noun forms; the first-person singular verb makes the app speak as "I", which conflicts with the locale's register.
-- `mozac_summarize_info_error_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — First-person "Не могу" breaks the impersonal/formal register used for app messages.
-    - Current: `Не могу резюмировать прямо сейчас`
-    - Source: `Can’t summarize right now`
-    - Suggest: `Не удалось резюмировать прямо сейчас`
-    - The English "Can’t summarize right now" is impersonal; the Russian rendering makes the app speak in the first person singular, which conflicts with the locale's formal, impersonal register.
-- `collections_migration_homepage_banner_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Collections" is translated as "Подборки" here, while all other collection strings in the same feature use "Сборники".
-    - Current: `Подборки теперь группы`
-    - Source: `Collections are now groups`
-    - Suggest: `Сборники теперь группы`
-    - Terminology inconsistency: collections_header and all create_collection_* strings render "Collection(s)" as "Сборник/Сборники".
-- `customize_toggle_pocket_sponsored` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Sponsored stories" is rendered as "Статьи спонсоров" while the related "Stories" section uses "Истории", creating inconsistent terminology on the same screen.
-    - Current: `Статьи спонсоров`
-    - Source: `Sponsored stories`
-    - Suggest: `Спонсируемые истории`
-    - customize_toggle_pocket_3 translates "Stories" as "Истории" and customize_toggle_contile translates "Sponsored" as "Спонсируемые"; the same surface should use the same terms.
-- `download_rename_error_cannot_rename_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — First-person "Не могу" is used where the source is an impersonal "Can't rename file".
-    - Current: `Не могу переименовать файл`
-    - Source: `Can’t rename file`
-    - Suggest: `Не удалось переименовать файл`
-    - The dialog title states that the file cannot be renamed; Russian UI convention (and the accompanying description string) uses an impersonal form, not the app speaking in first person.
-- `edit_menu_items_item_cannot_be_hidden` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — The alert speaks in the first person ("I can't") instead of the impersonal form standard in UI messages.
-    - Current: `Не могу скрыть`
-    - Source: `Can’t hide this menu button`
-    - Suggest: `Невозможно скрыть`
-    - The source "Can't hide this menu button" is impersonal. "Не могу" makes the app say "I", which is not how Russian UI messages are written.
-- `ip_protection_get_started` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Button label translated as a noun phrase instead of a call to action.
-    - Current: `Начало работы`
-    - Source: `Get started`
-    - Suggest: `Начать`
-    - The developer comment says this is a button that starts the VPN authentication flow; "Начало работы" is a heading-style noun phrase, not a button action.
-- `ip_protection_menu_try_vpn_cta` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Badge label is expanded into a full imperative sentence with a redundant pronoun, far longer than the source badge.
-    - Current: `Попробуйте его бесплатно`
-    - Source: `Try it free`
-    - Suggest: `Попробовать бесплатно`
-    - Developer comment says this is a badge label; "его" has no antecedent in a badge and the phrase is much longer than "Try it free".
-- `likert_scale_option_2` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Likert scale options mix impersonal ("Полностью удовлетворяет") and personal masculine forms ("Доволен"), which is inconsistent and gendered.
-    - Current: `Доволен`
-    - Source: `Satisfied`
-    - Suggest: `Удовлетворяет`
-    - Options 1 and 5 use the impersonal "удовлетворяет" form; options 2–4 switch to masculine adjectives, breaking consistency on the same surface and assuming the user's gender.
-- `preference_doh_provider_custom_dialog_textfield` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Provider" is translated as "Провайдер" while the neighbouring DoH strings use "поставщик".
-    - Current: `Провайдер`
-    - Source: `Provider`
-    - Suggest: `Поставщик`
-    - Inconsistent terminology on the same surface: preference_doh_provider_custom_dialog_title and the protection summaries render "provider" as "поставщик".
-- `preferences_privacy_report_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "Privacy report" is rendered inconsistently: "Отчёт о конфиденциальности" in the category header but "отчёт о приватности" in the title.
-    - Current: `Включить отчёт о приватности`
-    - Source: `Enable privacy report`
-    - Suggest: `Включить отчёт о конфиденциальности`
-    - The adjacent string preferences_privacy_report translates the same feature name "Privacy report" as "Отчёт о конфиденциальности"; the same feature on the same settings screen must use one term.
-- `preferences_shake_to_summarize` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Preference title translated as an imperative instruction rather than a setting label.
-    - Current: `Встряхните, чтобы резюмировать`
-    - Source: `Shake to summarize`
-    - Suggest: `Встряхнуть, чтобы резюмировать`
-    - The source is a toggle preference title "Shake to summarize"; Russian preference titles use the infinitive, not a command addressed to the user.
-- `preferences_show_recent_search_suggestions` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — Toggle preference title uses perfective imperative "Показать" instead of the imperfective used in the sibling toggles.
-    - Current: `Показать недавние запросы`
-    - Source: `Show recent searches`
-    - Suggest: `Показывать недавние запросы`
-    - Neighbouring switch preferences use "Показывать" (Show voice search, Show trending suggestions); "Показать" implies a one-off action rather than a persistent setting.
-- `tab_tray_add_new_collection` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — "collection" is translated as "сборник" here while the sibling string uses "подборка".
-    - Current: `Создать новый сборник`
-    - Source: `Add new collection`
-    - Suggest: `Создать новую подборку`
-    - tab_manager_multiselect_menu_item_add_to_collection renders "collection" as "подборка"; using "сборник" on the same surface is inconsistent terminology.
+_Nothing in this category._
 
 ### E. Typography, punctuation & spacing
 
@@ -653,9 +622,17 @@ _Nothing dismissed._
 
 _One line each in `locales/ru/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (9)
 
-_Nothing closed by the fixer._
+- `customize_toggle_pocket_sponsored` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string 665bfa7c): unreliable finding: «Статьи спонсоров» is a correct rendering; switching to «Спонсируемые истории» is a full rewording based on preference.
+- `download_rename_error_cannot_rename_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string f7973839): unreliable finding: First-person «Не могу» appears consistently in several ru strings as a deliberate style; the suggested «Не удалось» changes the meaning.
+- `edit_menu_items_item_cannot_be_hidden` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string 30069a66): unreliable finding: First-person «Не могу» is used consistently across several ru strings, so changing it is a stylistic preference rather than a confirmed defect.
+- `mozac_browser_awesomebar_remove_suggestion` — `mozilla-mobile/android-components/components/compose/awesomebar/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string a1019ed6): unreliable finding: «Предложение» is a standard Russian rendering of search "suggestion"; the sibling's wording cannot be confirmed here and the current term is acceptable.
+- `mozac_feature_addons_failed_to_uninstall` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string b569e97c): unreliable finding: The colon before the add-on name is valid Russian and its removal is a stylistic preference, not an error.
+- `mozac_feature_summarize_loading_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string 516820dd): unreliable finding: First-person app messages («Резюмирую…», «Не могу…») appear deliberately across several ru strings; changing it is a style choice.
+- `mozac_summarize_info_error_title` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string 34320bc4): unreliable finding: First-person «Не могу» is used consistently in several ru strings; the suggested «Не удалось» also changes the meaning ("failed" vs "can't").
+- `preferences_shake_to_summarize` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string e1298cf4): unreliable finding: The imperative instruction works fine as a label for this feature, and the infinitive version is a matter of style, arguably worse.
+- `tab_tray_add_new_collection` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — auto-suggest (2026-12-23, string 42dcf2c5): unreliable finding: I can't confirm which term is standard; I believe the Russian Firefox for Android uses "сборник" for collections in many places, so the other string may be the odd one out.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/ru/dismissed.txt` brings the finding back now._
 
@@ -669,8 +646,17 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (6)
+### Fixed to date (15)
 
+- `mozac_feature_prompt_folder_upload_confirm_positive_button_text` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `mozac_feature_summarize_feedback_bad_content_description` — `mozilla-mobile/android-components/components/feature/summarize/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `collections_migration_homepage_banner_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `ip_protection_get_started` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `ip_protection_menu_try_vpn_cta` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `likert_scale_option_2` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `preference_doh_provider_custom_dialog_textfield` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `preferences_privacy_report_title` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
+- `preferences_show_recent_search_suggestions` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-28
 - `mozac_feature_downloads_third_party_app_chooser_dialog_title` — `mozilla-mobile/android-components/components/feature/downloads/src/main/res/values-ru/strings.xml` — fixed 2026-12-02
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-02
 - `add_login_hostname_invalid_text_3` — `mozilla-mobile/fenix/app/src/main/res/values-ru/strings.xml` — fixed 2026-12-02

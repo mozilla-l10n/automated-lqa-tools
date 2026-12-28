@@ -720,6 +720,30 @@
  {
   "category": "B",
   "check": "llm",
+  "current": "Durchsehen, um Ihre",
+  "dismissed_because": "",
+  "fid": "d0e5f29d4578",
+  "file": "mozilla-mobile/android-components/components/feature/protection-dashboard/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 2,
+  "last_seen": "2026-12-28",
+  "locale": "de",
+  "origin": {
+   "confidence": "high"
+  },
+  "rationale": "Here \"Browse\" means browsing the web, which builds up the tracker count. \"Durchsehen\" means looking through something, so the headline doesn't make sense. The same surface already uses \"Surfen\" (\"Beim Surfen werden sie hier angezeigt\").",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "65f83946",
+  "string_id": "mozac_protections_dashboard_empty_30_day_title",
+  "suggest": "Surfen Sie, um Ihre",
+  "summary": "\"Browse\" (surf the web) is mistranslated as \"Durchsehen\" (look through).",
+  "suppressed_by": ""
+ },
+ {
+  "category": "B",
+  "check": "llm",
   "current": "Sie werden sie hier sehen.",
   "dismissed_because": "auto-suggest (2026-11-02, string 44a6f360): 'Sie werden sie hier sehen.' correctly means 'You will see them here' with formal 'Sie' as subject; the meaning is not reversed.",
   "fid": "9eefab44d47f",
@@ -2105,6 +2129,30 @@
   "string_id": "protection_panel_etp_toggle_enabled_description_2",
   "suggest": "Wenn etwas auf dieser Website nicht richtig funktioniert, versuchen Sie, ihn zu deaktivieren.",
   "summary": "\"looks broken\" is mistranslated as \"beschädigt aussieht\" and the imperative drops the \"try\" hedge.",
+  "suppressed_by": ""
+ },
+ {
+  "category": "C",
+  "check": "llm",
+  "current": "[one] %1$d heimliche Digitalwährungsberechner",
+  "dismissed_because": "",
+  "fid": "c172e71d590c",
+  "file": "mozilla-mobile/fenix/app/src/main/res/values/strings.xml",
+  "first_seen": "2026-12-28",
+  "impact": 3,
+  "last_seen": "2026-12-28",
+  "locale": "de",
+  "origin": {
+   "confidence": "medium"
+  },
+  "rationale": "In the [one] variant the masculine singular noun after a number takes the strong adjective ending -er (\"1 heimlicher Digitalwährungsberechner\"). \"heimliche\" is the plural form.",
+  "reads_as_deliberate": false,
+  "resolved_on": "",
+  "status": "open",
+  "string_hash": "cde33624",
+  "string_id": "protections_dashboard_blocked_cryptominers",
+  "suggest": "[one] %1$d heimlicher Digitalwährungsberechner",
+  "summary": "The singular variant uses the plural adjective ending \"heimliche\" instead of \"heimlicher\".",
   "suppressed_by": ""
  },
  {

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Generated** | 2026-12-22 |
-| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `dcc8e6c0977a` |
-| **Previous run** | 2026-12-21 @ `4430b5598a85` |
+| **Generated** | 2026-12-28 |
+| **Locale tree** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **en-US reference** | `https://github.com/mozilla-l10n/android-l10n` @ `45c7e8cd6890` |
+| **Previous run** | 2026-12-22 @ `dcc8e6c0977a` |
 | **Mode** | incremental |
-| **Strings reviewed this run** | 18 of 2,717 |
+| **Strings reviewed this run** | 38 of 2,731 |
 
 Findings are keyed by string id, never by line number. The locale is assessed against its source only.
 
@@ -18,13 +18,141 @@ Also for es-AR: [Firefox](firefox.md) · [Firefox iOS](firefox_ios.md) · [Focus
 
 ## Changes in this run
 
-### 🆕 New findings (0)
+### 🆕 New findings (1)
 
-_No new findings._
+- `tracker_protections_dashboard_clear_cookies_and_site_data` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "datos del sitio" (singular) narrows the action to one site, while the button clears data for all sites.
+    - Current: `datos del sitio`
+    - Source: `Clear cookies and site data`
+    - Suggest: `datos de sitios`
+    - Per the developer comment, the button opens a screen to delete all past cookies and site data across sites; "del sitio" refers to a single site.
 
-### ✅ Fixed since the last run (0)
+### ✅ Fixed since the last run (25)
 
-_Nothing was fixed._
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — Button name in the message does not match the actual button label "Probar de nuevo".
+    - Current: `Presioná “Intentar de nuevo”`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `Presioná “Probar de nuevo”`
+    - The source quotes the “Try Again” button, which is translated as "Probar de nuevo" in mozac_browser_errorpages_page_refresh; the quoted label must match.
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — `mozac_browser_errorpages_offline_message` quotes “Intentar de nuevo” but the string it names, `mozac_browser_errorpages_page_refresh`, reads “Probar de nuevo”
+    - Current: `{ <p> }El navegador está funcionando en el modo sin conexión y no puede conectarse al ítem solicitado.{ </p> }{ <ul> }{ <li> }¿El dispositivo está conectado a una red activa?{ </li> }{ <li> }Presioná “Intentar de nuevo”…`
+    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
+    - Suggest: `Probar de nuevo`
+    - In the source this string quotes “Try Again”, which is exactly the value of `mozac_browser_errorpages_page_refresh` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
+- `mozac_feature_addons_permissions_trial_ml_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rAR/strings.xml` — Permission description rendered as an imperative command to the user instead of an infinitive describing what the add-on can do.
+    - Current: `Descargá y ejecutá modelos de IA en tu dispositivo`
+    - Source: `Download and run AI models on your device`
+    - Suggest: `Descargar y ejecutar modelos de IA en el dispositivo`
+    - The source "Download and run AI models on your device" describes a capability the extension requests, like all other permission descriptions in this file ("Acceder a…", "Controlar…"). The voseo imperative turns it into an instruction to the user; the parallel _for_update string correctly uses "Descargar y ejecutar…".
+- `mozac_feature_autofill_confirmation_authenticity` — `mozilla-mobile/android-components/components/feature/autofill/src/main/res/values-es-rAR/strings.xml` — Uses "Desea" (usted) instead of the voseo/tuteo register used throughout es-AR strings.
+    - Current: `¿Desea continuar autocompletando las credenciales seleccionadas?`
+    - Source: `%1$s could not verify the authenticity of the application. Do you want to proceed with autofilling the selected credentials?`
+    - Suggest: `¿Querés continuar autocompletando las credenciales seleccionadas?`
+    - es-AR uses voseo (e.g. "¿Querés…" in mozac_feature_applinks_normal_confirm_dialog_message); "Desea" is the formal usted form and breaks the locale's form of address.
+- `mozac_feature_prompts_choose_a_color` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rAR/strings.xml` — Uses "usted" imperative instead of the voseo register used throughout es-AR.
+    - Current: `Elija un color`
+    - Source: `Choose a color`
+    - Suggest: `Elegí un color`
+    - The rest of the batch uses voseo ("Tocá", "Mantené", "Asegurate", "¿Querés?"); "Elija" is the usted form and breaks the locale's established form of address.
+- `mozac_feature_prompts_jan` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rAR/strings.xml` — The short form for January in Spanish is "Ene", not "En".
+    - Current: `En`
+    - Source: `Jan`
+    - Suggest: `Ene`
+    - Standard Spanish three-letter month abbreviation for enero is "Ene"; "En" is inconsistent with the other abbreviations such as "Dic".
+- `mozac_lib_gathering_crash_data_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-es-rAR/strings.xml` — "crash" rendered as "colgada", inconsistent with "fallo(s)" used in all other crash strings in the same file.
+    - Current: `Recopilando datos de la colgada`
+    - Source: `Gathering crash data`
+    - Suggest: `Recopilando datos del fallo`
+    - Every other string in this file translates "crash" as "fallo"; "colgada" is an inconsistent and colloquial term for the same surface.
+- `addons_does_not_require_permissions` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "extension" is rendered as "complemento" (add-on) instead of "extensión", inconsistent with the other extension strings in this batch.
+    - Current: `Este complemento no requiere ningún permiso.`
+    - Source: `This extension doesn’t require any permissions.`
+    - Suggest: `Esta extensión no requiere ningún permiso.`
+    - The source says "extension"; elsewhere (addon_ga_message_*) the locale correctly uses "extensiones". "Complemento" is the term for "add-on".
+- `addons_permissions_allow_for_all_sites_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses tuteo forms ("confías", "puedes") instead of the voseo/es-AR form of address used elsewhere in the locale.
+    - Current: `Si confías en esta extensión, puedes darle permisos en todos los sitios web.`
+    - Source: `If you trust this extension, you can give it permission on every website.`
+    - Suggest: `Si confiás en esta extensión, podés darle permisos en todos los sitios web.`
+    - es-AR consistently uses voseo (confiás, podés) for second-person address; "confías/puedes" is es-ES/neutral tuteo and breaks register consistency.
+- `ai_controls_block_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Register switches from impersonal to voseo within the same string.
+    - Current: `Después, se podrá desbloquear todo lo que quieras seguir usando.`
+    - Source: `You won’t see new or current AI enhancements in %1$s, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.  Blocking also affects extensions that use AI provided by %1$s.`
+    - Suggest: `Después, vas a poder desbloquear todo lo que quieras seguir usando.`
+    - The source uses second person throughout ("You won’t see…", "you can unblock"); the translation mixes impersonal "se verán"/"se podrá" with the voseo "quieras", inconsistent with the voseo register used in the surrounding AI-controls strings.
+- `connection_security_panel_qualified_certificate` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Regulation (EU)" rendered as "Regulación (EU)" instead of the standard Spanish "Reglamento (UE)".
+    - Current: `la Regulación (EU) 2024/1183`
+    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
+    - Suggest: `el Reglamento (UE) 2024/1183`
+    - The official Spanish name of an EU Regulation is "Reglamento (UE)"; "Regulación (EU)" is a calque with an untranslated abbreviation.
+- `errorpage_httpsonly_message_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal "usted" form instead of the voseo/tuteo register used throughout the es-AR locale.
+    - Current: `Si continúa al sitio web, no debe ingresar ninguna información sensible. Si continúa, el modo solo HTTPS se desactivará temporalmente para el sitio.`
+    - Source: `However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.`
+    - Suggest: `Si continuás al sitio web, no debés ingresar ninguna información sensible. Si continuás, el modo solo HTTPS se desactivará temporalmente para el sitio.`
+    - es-AR strings address the user with voseo (e.g. "Probá de nuevo", "Usaste tus 5 máscaras"); this string switches to formal "usted", breaking the locale's form of address.
+- `experiments_snackbar` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — English term "telemetry" left untranslated in an otherwise Spanish sentence.
+    - Current: `Habilitar telemetry para enviar datos.`
+    - Source: `Enable telemetry to send data.`
+    - Suggest: `Habilitar la telemetría para enviar datos.`
+    - "telemetry" is a common noun, not a brand; es-AR uses "telemetría".
+- `ip_protection_data_limit_reached_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal/third-person "su" instead of the voseo second person used consistently elsewhere in es-AR.
+    - Current: `Se usaron los %1$d GB de datos de su VPN.`
+    - Source: `You’ve used all %1$d GB of your VPN data. Access resets next month.`
+    - Suggest: `Usaste los %1$d GB de datos de tu VPN.`
+    - The source "You’ve used all %1$d GB of your VPN data" addresses the user directly; the rest of the batch uses voseo/informal forms ("Probá de nuevo", "para vos"), so "su" breaks the locale's established form of address.
+- `ip_protection_settings_message_gpi_reset_upsell_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
+    - Current: `Active la VPN`
+    - Source: `Turn on VPN for an extra privacy boost, free every month.`
+    - Suggest: `Activá la VPN`
+    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá" in this same batch); "Active" is the usted form and breaks the established register.
+- `ip_protection_settings_message_gpi_upsell_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
+    - Current: `Aumente el límite`
+    - Source: `Boost your VPN data limit to %1$s GB`
+    - Suggest: `Aumentá el límite`
+    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá"); "Aumente" is the usted form and breaks the established register.
+- `nova_onboarding_sync_pairing_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal usted ("Vaya… su computadora") instead of the voseo that es-AR uses to address the user.
+    - Current: `Vaya a { <b> }firefox.com/pair{ </b> } en su computadora`
+    - Source: `No QR code? Go to { <b> }firefox.com/pair{ </b> } on your computer.`
+    - Suggest: `Andá a { <b> }firefox.com/pair{ </b> } en tu computadora`
+    - es-AR Firefox speaks to the user with voseo (Andá, tu). Using the formal usted imperative and possessive here breaks that form of address.
+- `phone_feature_blocked_step_settings` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the tuteo/usted form "Vaya" instead of the voseo form used in the surrounding steps.
+    - Current: `1. Vaya a los ajustes de Android`
+    - Source: `1. Go to Android Settings`
+    - Suggest: `1. Andá a los ajustes de Android`
+    - The sibling steps use voseo ("Tocá", "Cambiá"), the established es-AR form of address; "Vaya" is inconsistent usted form.
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses peninsular "aquí" alongside voseo, inconsistent with es-AR "acá".
+    - Current: `Desactivá aquí para administrar el tamaño de la fuente.`
+    - Source: `Font size will match your Android settings. Disable to manage font size here.`
+    - Suggest: `Desactivá acá para administrar el tamaño de la fuente.`
+    - es-AR convention uses "acá" rather than "aquí"; the string already uses voseo elsewhere.
+- `preference_doh_default_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Imperative "Usá" breaks the infinitive pattern of the other bullet points in the same list.
+    - Current: `Usá la resolución de DNS predeterminada`
+    - Source: `Use your default DNS resolver if there is a problem with the secure DNS provider`
+    - Suggest: `Usar la resolución de DNS predeterminada`
+    - Bullets 1, 3, 4 and 5 all use the infinitive ("Usar", "Desactivar"); this one switches to the voseo imperative for the same source construction "Use ...".
+- `preference_doh_default_protection_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal "su privacidad" where es-AR addresses the user with "tu".
+    - Current: `para proteger su privacidad.`
+    - Source: `%1$s decides when to use secure DNS to protect your privacy.`
+    - Suggest: `para proteger tu privacidad.`
+    - The locale addresses the user informally (voseo/tu), as in the neighboring strings; "su" is the usted form.
+- `preference_downloads_folder_permission_lost` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses "usted" form instead of the voseo register used elsewhere in es-AR.
+    - Current: `No tiene permiso para usar esta carpeta. Pruebe elegir una diferente.`
+    - Source: `You don’t have permission to use this folder. Try choosing a different one.`
+    - Suggest: `No tenés permiso para usar esta carpeta. Probá elegir una diferente.`
+    - es-AR strings address the user with voseo (e.g. "Vos controlás cuándo usar DNS seguro", "¿Estás seguro…?"); the formal "usted" form breaks the locale's form of address.
+- `preferences_email_masks_suggest_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the "usted" form ("Oculte su") instead of the voseo/tuteo register used throughout es-AR strings.
+    - Current: `Oculte su correo electrónico real para proteger la bandeja de entrada del spam.`
+    - Source: `Hide your real email to protect your inbox from spam. Some sites don’t support email masks.`
+    - Suggest: `Ocultá tu correo electrónico real para proteger la bandeja de entrada del spam.`
+    - es-AR Firefox strings address the user informally (e.g. "Las pestañas que no viste..."); the formal imperative "Oculte su" breaks the established form of address.
+- `restart_warning_dialog_button_positive_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "icono" is inconsistent with "ícono" used in the surrounding icon-change strings.
+    - Current: `Cambiar icono`
+    - Source: `Change icon`
+    - Suggest: `Cambiar ícono`
+    - The related strings (restart_warning_dialog_title, restart_and_shortcuts_removal_warning_dialog_body) use the es-AR spelling "ícono".
+- `synced_tabs_collapse_group` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Collapse" is rendered as "Ocultar" (hide) instead of "Contraer", inconsistent with the paired "Expandir" string.
+    - Current: `Ocultar grupo de pestañas sincronizadas`
+    - Source: `Collapse group of synced tabs`
+    - Suggest: `Contraer grupo de pestañas sincronizadas`
+    - The source says "Collapse group of synced tabs"; the counterpart string uses "Expandir", so the standard antonym "Contraer" is expected. "Ocultar" means "hide".
 
 ### ↩︎ Withdrawn — no longer considered a defect (0)
 
@@ -45,7 +173,7 @@ _Nothing retired._
 | Check | Result |
 |---|---|
 | Files | 44 |
-| Strings | 2,717 |
+| Strings | 2,731 |
 | Missing strings | 0 |
 | Obsolete strings | 0 |
 | Files absent from the locale | 0 |
@@ -55,7 +183,7 @@ _Nothing retired._
 | Android escaping (apostrophes, quotes, ampersands) | 0 |
 | printf placeholder mismatches | 0 |
 | Plural / select selector mismatches | 0 |
-| Text quoting a UI label that no longer matches | 1 |
+| Text quoting a UI label that no longer matches | 0 |
 | Source-language spellings left unchanged | 0 |
 | Markup & `data-l10n-name` defects | 0 |
 | Typography deviations from this locale's own norm | 0 |
@@ -84,14 +212,14 @@ _Nothing reported._
 
 ---
 
-## 3. Open findings (102)
+## 3. Open findings (73)
 
 
 | Impact | Meaning | Count |
 |---|---|---|
 | 1 | Broken output (blank value, broken markup, wrong variable) | 0 |
-| 2 | Wrong content (says something other than the English) | 41 |
-| 3 | Degraded language (grammar, spelling, terminology) | 61 |
+| 2 | Wrong content (says something other than the English) | 40 |
+| 3 | Degraded language (grammar, spelling, terminology) | 33 |
 | 4 | Cosmetic (typography, spacing) | 0 |
 
 ### A. Functional, markup, variables & plurals
@@ -120,11 +248,6 @@ _Nothing in this category._
     - Source: `Try connecting on a different device. Check your modem or router. Disconnect and reconnect to Wi-Fi.`
     - Suggest: `Probá conectarte desde un dispositivo diferente.`
     - The source suggests using another device to connect, not connecting to another device.
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — Button name in the message does not match the actual button label "Probar de nuevo".
-    - Current: `Presioná “Intentar de nuevo”`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `Presioná “Probar de nuevo”`
-    - The source quotes the “Try Again” button, which is translated as "Probar de nuevo" in mozac_browser_errorpages_page_refresh; the quoted label must match.
 - `mozac_browser_errorpages_safe_browsing_unwanted_uri_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — "serving unwanted software" mistranslated as "instalar software no deseado".
     - Current: `por instalar software no deseado`
     - Source: `{ <p> }The site at %1$s has been reported as serving unwanted software and has been blocked based on your security preferences.{ </p> }`
@@ -310,6 +433,11 @@ _Nothing in this category._
     - Source: `%1$s can close tabs you haven’t viewed over the past month.`
     - Suggest: `pestañas que no viste durante el último mes`
     - The source says tabs you haven't viewed, not tabs you haven't opened; the sibling string tab_tray_inactive_onboarding_message correctly uses "no se vieron".
+- `tracker_protections_dashboard_clear_cookies_and_site_data` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "datos del sitio" (singular) narrows the action to one site, while the button clears data for all sites.
+    - Current: `datos del sitio`
+    - Source: `Clear cookies and site data`
+    - Suggest: `datos de sitios`
+    - Per the developer comment, the button opens a screen to delete all past cookies and site data across sites; "del sitio" refers to a single site.
 
 ### C. Grammar, agreement & spelling
 
@@ -451,166 +579,21 @@ _Nothing in this category._
 
 ### D. Terminology, register & consistency
 
-- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — `mozac_browser_errorpages_offline_message` quotes “Intentar de nuevo” but the string it names, `mozac_browser_errorpages_page_refresh`, reads “Probar de nuevo”
-    - Current: `{ <p> }El navegador está funcionando en el modo sin conexión y no puede conectarse al ítem solicitado.{ </p> }{ <ul> }{ <li> }¿El dispositivo está conectado a una red activa?{ </li> }{ <li> }Presioná “Intentar de nuevo”…`
-    - Source: `{ <p> }The browser is operating in its offline mode and cannot connect to the requested item.{ </p> } { <ul> } { <li> }Is the device connected to an active network?{ </li> } { <li> }Press “Try Again” to switch to online…`
-    - Suggest: `Probar de nuevo`
-    - In the source this string quotes “Try Again”, which is exactly the value of `mozac_browser_errorpages_page_refresh` -- it is naming a piece of UI. The two have been translated differently, so the message points at a label the user cannot see. Fixing either string resolves this, and the check is re-derived every run.
-- `mozac_feature_addons_permissions_trial_ml_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rAR/strings.xml` — Permission description rendered as an imperative command to the user instead of an infinitive describing what the add-on can do.
-    - Current: `Descargá y ejecutá modelos de IA en tu dispositivo`
-    - Source: `Download and run AI models on your device`
-    - Suggest: `Descargar y ejecutar modelos de IA en el dispositivo`
-    - The source "Download and run AI models on your device" describes a capability the extension requests, like all other permission descriptions in this file ("Acceder a…", "Controlar…"). The voseo imperative turns it into an instruction to the user; the parallel _for_update string correctly uses "Descargar y ejecutar…".
-- `mozac_feature_autofill_confirmation_authenticity` — `mozilla-mobile/android-components/components/feature/autofill/src/main/res/values-es-rAR/strings.xml` — Uses "Desea" (usted) instead of the voseo/tuteo register used throughout es-AR strings.
-    - Current: `¿Desea continuar autocompletando las credenciales seleccionadas?`
-    - Source: `%1$s could not verify the authenticity of the application. Do you want to proceed with autofilling the selected credentials?`
-    - Suggest: `¿Querés continuar autocompletando las credenciales seleccionadas?`
-    - es-AR uses voseo (e.g. "¿Querés…" in mozac_feature_applinks_normal_confirm_dialog_message); "Desea" is the formal usted form and breaks the locale's form of address.
-- `mozac_feature_prompts_choose_a_color` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rAR/strings.xml` — Uses "usted" imperative instead of the voseo register used throughout es-AR.
-    - Current: `Elija un color`
-    - Source: `Choose a color`
-    - Suggest: `Elegí un color`
-    - The rest of the batch uses voseo ("Tocá", "Mantené", "Asegurate", "¿Querés?"); "Elija" is the usted form and breaks the locale's established form of address.
-- `mozac_feature_prompts_jan` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rAR/strings.xml` — The short form for January in Spanish is "Ene", not "En".
-    - Current: `En`
-    - Source: `Jan`
-    - Suggest: `Ene`
-    - Standard Spanish three-letter month abbreviation for enero is "Ene"; "En" is inconsistent with the other abbreviations such as "Dic".
-- `mozac_lib_gathering_crash_data_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-es-rAR/strings.xml` — "crash" rendered as "colgada", inconsistent with "fallo(s)" used in all other crash strings in the same file.
-    - Current: `Recopilando datos de la colgada`
-    - Source: `Gathering crash data`
-    - Suggest: `Recopilando datos del fallo`
-    - Every other string in this file translates "crash" as "fallo"; "colgada" is an inconsistent and colloquial term for the same surface.
-- `addons_does_not_require_permissions` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "extension" is rendered as "complemento" (add-on) instead of "extensión", inconsistent with the other extension strings in this batch.
-    - Current: `Este complemento no requiere ningún permiso.`
-    - Source: `This extension doesn’t require any permissions.`
-    - Suggest: `Esta extensión no requiere ningún permiso.`
-    - The source says "extension"; elsewhere (addon_ga_message_*) the locale correctly uses "extensiones". "Complemento" is the term for "add-on".
-- `addons_permissions_allow_for_all_sites_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses tuteo forms ("confías", "puedes") instead of the voseo/es-AR form of address used elsewhere in the locale.
-    - Current: `Si confías en esta extensión, puedes darle permisos en todos los sitios web.`
-    - Source: `If you trust this extension, you can give it permission on every website.`
-    - Suggest: `Si confiás en esta extensión, podés darle permisos en todos los sitios web.`
-    - es-AR consistently uses voseo (confiás, podés) for second-person address; "confías/puedes" is es-ES/neutral tuteo and breaks register consistency.
-- `ai_controls_block_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Register switches from impersonal to voseo within the same string.
-    - Current: `Después, se podrá desbloquear todo lo que quieras seguir usando.`
-    - Source: `You won’t see new or current AI enhancements in %1$s, or pop-ups about them. Afterwards, you can unblock anything you want to keep using.  Blocking also affects extensions that use AI provided by %1$s.`
-    - Suggest: `Después, vas a poder desbloquear todo lo que quieras seguir usando.`
-    - The source uses second person throughout ("You won’t see…", "you can unblock"); the translation mixes impersonal "se verán"/"se podrá" with the voseo "quieras", inconsistent with the voseo register used in the surrounding AI-controls strings.
-- `connection_security_panel_qualified_certificate` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Regulation (EU)" rendered as "Regulación (EU)" instead of the standard Spanish "Reglamento (UE)".
-    - Current: `la Regulación (EU) 2024/1183`
-    - Source: `Qualified as specified in Regulation (EU) 2024/1183.`
-    - Suggest: `el Reglamento (UE) 2024/1183`
-    - The official Spanish name of an EU Regulation is "Reglamento (UE)"; "Regulación (EU)" is a calque with an untranslated abbreviation.
-- `download_pause_action` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Content description for the pause action button uses the noun "Pausa" instead of the verb.
-    - Current: `Pausa`
-    - Source: `Pause`
-    - Suggest: `Pausar`
-    - The source "Pause" is an action button label/content description; Spanish action labels use the infinitive (cf. "Descargar", "Cancelar", "Borrar" in this batch).
-- `errorpage_httpsonly_message_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal "usted" form instead of the voseo/tuteo register used throughout the es-AR locale.
-    - Current: `Si continúa al sitio web, no debe ingresar ninguna información sensible. Si continúa, el modo solo HTTPS se desactivará temporalmente para el sitio.`
-    - Source: `However, it’s also possible that an attacker is involved. If you continue to the website, you should not enter any sensitive info. If you continue, HTTPS-Only mode will be turned off temporarily for the site.`
-    - Suggest: `Si continuás al sitio web, no debés ingresar ninguna información sensible. Si continuás, el modo solo HTTPS se desactivará temporalmente para el sitio.`
-    - es-AR strings address the user with voseo (e.g. "Probá de nuevo", "Usaste tus 5 máscaras"); this string switches to formal "usted", breaking the locale's form of address.
-- `experiments_snackbar` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — English term "telemetry" left untranslated in an otherwise Spanish sentence.
-    - Current: `Habilitar telemetry para enviar datos.`
-    - Source: `Enable telemetry to send data.`
-    - Suggest: `Habilitar la telemetría para enviar datos.`
-    - "telemetry" is a common noun, not a brand; es-AR uses "telemetría".
-- `ip_protection_data_limit_reached_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal/third-person "su" instead of the voseo second person used consistently elsewhere in es-AR.
-    - Current: `Se usaron los %1$d GB de datos de su VPN.`
-    - Source: `You’ve used all %1$d GB of your VPN data. Access resets next month.`
-    - Suggest: `Usaste los %1$d GB de datos de tu VPN.`
-    - The source "You’ve used all %1$d GB of your VPN data" addresses the user directly; the rest of the batch uses voseo/informal forms ("Probá de nuevo", "para vos"), so "su" breaks the locale's established form of address.
-- `ip_protection_settings_message_gpi_reset_upsell_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
-    - Current: `Active la VPN`
-    - Source: `Turn on VPN for an extra privacy boost, free every month.`
-    - Suggest: `Activá la VPN`
-    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá" in this same batch); "Active" is the usted form and breaks the established register.
-- `ip_protection_settings_message_gpi_upsell_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the formal usted imperative instead of es-AR voseo.
-    - Current: `Aumente el límite`
-    - Source: `Boost your VPN data limit to %1$s GB`
-    - Suggest: `Aumentá el límite`
-    - The es-AR locale addresses the user with voseo (e.g. "Cambiá", "Ingresá"); "Aumente" is the usted form and breaks the established register.
-- `nova_onboarding_sync_pairing_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal usted ("Vaya… su computadora") instead of the voseo that es-AR uses to address the user.
-    - Current: `Vaya a { <b> }firefox.com/pair{ </b> } en su computadora`
-    - Source: `No QR code? Go to { <b> }firefox.com/pair{ </b> } on your computer.`
-    - Suggest: `Andá a { <b> }firefox.com/pair{ </b> } en tu computadora`
-    - es-AR Firefox speaks to the user with voseo (Andá, tu). Using the formal usted imperative and possessive here breaks that form of address.
-- `phone_feature_blocked_step_settings` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the tuteo/usted form "Vaya" instead of the voseo form used in the surrounding steps.
-    - Current: `1. Vaya a los ajustes de Android`
-    - Source: `1. Go to Android Settings`
-    - Suggest: `1. Andá a los ajustes de Android`
-    - The sibling steps use voseo ("Tocá", "Cambiá"), the established es-AR form of address; "Vaya" is inconsistent usted form.
-- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses peninsular "aquí" alongside voseo, inconsistent with es-AR "acá".
-    - Current: `Desactivá aquí para administrar el tamaño de la fuente.`
-    - Source: `Font size will match your Android settings. Disable to manage font size here.`
-    - Suggest: `Desactivá acá para administrar el tamaño de la fuente.`
-    - es-AR convention uses "acá" rather than "aquí"; the string already uses voseo elsewhere.
-- `preference_doh_default_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Imperative "Usá" breaks the infinitive pattern of the other bullet points in the same list.
-    - Current: `Usá la resolución de DNS predeterminada`
-    - Source: `Use your default DNS resolver if there is a problem with the secure DNS provider`
-    - Suggest: `Usar la resolución de DNS predeterminada`
-    - Bullets 1, 3, 4 and 5 all use the infinitive ("Usar", "Desactivar"); this one switches to the voseo imperative for the same source construction "Use ...".
-- `preference_doh_default_protection_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses formal "su privacidad" where es-AR addresses the user with "tu".
-    - Current: `para proteger su privacidad.`
-    - Source: `%1$s decides when to use secure DNS to protect your privacy.`
-    - Suggest: `para proteger tu privacidad.`
-    - The locale addresses the user informally (voseo/tu), as in the neighboring strings; "su" is the usted form.
-- `preference_doh_off_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Summary rendered as an imperative while parallel option summaries use infinitive form.
-    - Current: `Usá la resolución de DNS predeterminada`
-    - Source: `Use your default DNS resolver`
-    - Suggest: `Usar la resolución de DNS predeterminada`
-    - This is the summary of an option in the same list as "Usar el proveedor seleccionado" / "Solo usar la resolución de DNS predeterminada…", which use the infinitive; the imperative is inconsistent on the same surface.
-- `preference_downloads_folder_permission_lost` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses "usted" form instead of the voseo register used elsewhere in es-AR.
-    - Current: `No tiene permiso para usar esta carpeta. Pruebe elegir una diferente.`
-    - Source: `You don’t have permission to use this folder. Try choosing a different one.`
-    - Suggest: `No tenés permiso para usar esta carpeta. Probá elegir una diferente.`
-    - es-AR strings address the user with voseo (e.g. "Vos controlás cuándo usar DNS seguro", "¿Estás seguro…?"); the formal "usted" form breaks the locale's form of address.
-- `preferences_email_masks_suggest_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — Uses the "usted" form ("Oculte su") instead of the voseo/tuteo register used throughout es-AR strings.
-    - Current: `Oculte su correo electrónico real para proteger la bandeja de entrada del spam.`
-    - Source: `Hide your real email to protect your inbox from spam. Some sites don’t support email masks.`
-    - Suggest: `Ocultá tu correo electrónico real para proteger la bandeja de entrada del spam.`
-    - es-AR Firefox strings address the user informally (e.g. "Las pestañas que no viste..."); the formal imperative "Oculte su" breaks the established form of address.
 - `protection_panel_etp_toggle_label` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Enhanced Tracking Protection" is rendered with a non-standard term instead of the established "Protección contra rastreo mejorada".
     - Current: `Protección de rastreo aumentada`
     - Source: `Enhanced Tracking Protection`
     - Suggest: `Protección contra rastreo mejorada`
     - Mozilla's established Spanish term for Enhanced Tracking Protection is "Protección contra rastreo mejorada"; the surrounding strings already use "protección contra rastreo", so "Protección de rastreo aumentada" is inconsistent and mistranslates "Enhanced" as "aumentada".
-- `restart_warning_dialog_button_positive_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "icono" is inconsistent with "ícono" used in the surrounding icon-change strings.
-    - Current: `Cambiar icono`
-    - Source: `Change icon`
-    - Suggest: `Cambiar ícono`
-    - The related strings (restart_warning_dialog_title, restart_and_shortcuts_removal_warning_dialog_body) use the es-AR spelling "ícono".
 - `saved_login_clear_hostname` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Clear" rendered as "Eliminar" while all sibling Clear-field strings use "Borrar".
     - Current: `Eliminar nombre de host`
     - Source: `Clear hostname`
     - Suggest: `Borrar nombre de host`
     - saved_login_clear_username, saved_logins_clear_password and saved_logins_clear_search_text_button_content_description all translate "Clear" as "Borrar"; "Eliminar" (delete) is inconsistent on the same surface.
-- `settings_search_clear_recent_searches_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Clear all" is translated as "Eliminar todo" (Delete all) instead of the standard "Borrar todo".
-    - Current: `Eliminar todo`
-    - Source: `Clear all`
-    - Suggest: `Borrar todo`
-    - "Clear" is consistently rendered as "Borrar" in Firefox es-AR; "Eliminar" corresponds to "Delete".
 - `shortcut_url_hint` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Shortcut" is rendered as "acceso directo" here while the neighbouring shortcut strings use "atajo".
     - Current: `URL del acceso directo`
     - Source: `Shortcut URL`
     - Suggest: `URL del atajo`
     - shortcut_name_hint, shortcut_max_limit_title and shortcut_max_limit_content all translate "shortcut" as "atajo"; this string on the same surface uses a different term.
-- `synced_tabs_collapse_group` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Collapse" is rendered as "Ocultar" (hide) instead of "Contraer", inconsistent with the paired "Expandir" string.
-    - Current: `Ocultar grupo de pestañas sincronizadas`
-    - Source: `Collapse group of synced tabs`
-    - Suggest: `Contraer grupo de pestañas sincronizadas`
-    - The source says "Collapse group of synced tabs"; the counterpart string uses "Expandir", so the standard antonym "Contraer" is expected. "Ocultar" means "hide".
-- `tab_group_onboarding_item_dismiss_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Onboarding" rendered as "incorporación", which is wrong in this UI context.
-    - Current: `Descartar la incorporación del grupo de pestañas`
-    - Source: `Dismiss tab group onboarding`
-    - Suggest: `Descartar la introducción a los grupos de pestañas`
-    - The source refers to the onboarding card introducing tab groups; "incorporación" (hiring/joining) is a misleading rendering of the product term.
-- `top_sites_menu_settings` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "Settings" translated as "Opciones" instead of the standard "Ajustes/Configuración" used elsewhere.
-    - Current: `Opciones`
-    - Source: `Settings`
-    - Suggest: `Configuración`
-    - Inconsistent with the term used for "Settings" elsewhere in the app; "Opciones" corresponds to "Options".
 - `uninstall_survey_error_failed` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — "prompt" rendered as "indicador", which does not mean a system dialog/prompt.
     - Current: `No se pudo abrir el indicador de desinstalación del sistema`
     - Source: `Failed to open the system uninstall prompt, please use the system uninstall action directly.`
@@ -631,9 +614,13 @@ _Nothing dismissed._
 
 _One line each in `locales/es-AR/dismissed.txt`. Delete the line and the finding returns._
 
-### Closed by the fixer (0)
+### Closed by the fixer (5)
 
-_Nothing closed by the fixer._
+- `download_pause_action` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — auto-suggest (2026-12-23, string c6700c43): unreliable finding: "Pausa" is a widely used, acceptable label for a pause button in Spanish UIs; changing it to "Pausar" is a stylistic preference.
+- `preference_doh_off_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — auto-suggest (2026-12-23, string 637ffe74): unreliable finding: "Usá" is a correct voseo imperative and choosing infinitive vs imperative for a summary is stylistic; the sibling strings cannot be verified here.
+- `settings_search_clear_recent_searches_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — auto-suggest (2026-12-23, string 0098c456): unreliable finding: "Eliminar todo" is an acceptable rendering for clearing recent searches and no specific sibling inconsistency is shown.
+- `tab_group_onboarding_item_dismiss_content_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — auto-suggest (2026-12-23, string fbc4428b): unreliable finding: "Incorporación" is a plausible established rendering of "onboarding" in this locale, and the finding gives no evidence of a different es-AR term; switching to "introducción" is a preference.
+- `top_sites_menu_settings` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — auto-suggest (2026-12-23, string 7c7cb58c): unreliable finding: The finding cites no instances showing "Configuración" is the es-AR term elsewhere, and "Opciones" is a common Spanish label for a settings menu item, so the inconsistency cannot be confirmed.
 
 _The Pontoon suggestions workflow's model judged these wrong, or could not confirm them (`unreliable finding`); no person has decided. Each lapses when its string changes, and deleting its line in `locales/es-AR/dismissed.txt` brings the finding back now._
 
@@ -647,8 +634,33 @@ _Nothing withdrawn._
 
 _A finding is withdrawn when a check stops raising it while the string itself never changed: the check was wrong, not the translation. Kept separate from fixes so the fixed count stays honest._
 
-### Fixed to date (8)
+### Fixed to date (33)
 
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `mozac_browser_errorpages_offline_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `mozac_feature_addons_permissions_trial_ml_description` — `mozilla-mobile/android-components/components/feature/addons/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `mozac_feature_autofill_confirmation_authenticity` — `mozilla-mobile/android-components/components/feature/autofill/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `mozac_feature_prompts_choose_a_color` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `mozac_feature_prompts_jan` — `mozilla-mobile/android-components/components/feature/prompts/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `mozac_lib_gathering_crash_data_in_progress` — `mozilla-mobile/android-components/components/lib/crash/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `addons_does_not_require_permissions` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `addons_permissions_allow_for_all_sites_subtitle` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `ai_controls_block_dialog_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `connection_security_panel_qualified_certificate` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `errorpage_httpsonly_message_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `experiments_snackbar` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `ip_protection_data_limit_reached_description` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `ip_protection_settings_message_gpi_reset_upsell_message` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `ip_protection_settings_message_gpi_upsell_title` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `nova_onboarding_sync_pairing_body` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `phone_feature_blocked_step_settings` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `preference_accessibility_auto_size_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `preference_doh_default_protection_info_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `preference_doh_default_protection_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `preference_downloads_folder_permission_lost` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `preferences_email_masks_suggest_summary` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `restart_warning_dialog_button_positive_2` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
+- `synced_tabs_collapse_group` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-28
 - `create_collection_deselect_all` — `mozilla-mobile/fenix/app/src/main/res/values-es-rAR/strings.xml` — fixed 2026-12-07
 - `mozac_browser_errorpages_httpsonly_message` — `mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values-es-rAR/strings.xml` — fixed 2026-10-18
 - `mozac_feature_pwa_site_controls_notification_text` — `mozilla-mobile/android-components/components/feature/pwa/src/main/res/values-es-rAR/strings.xml` — fixed 2026-10-18
